@@ -1,6 +1,6 @@
 # Novidades
 
-## 0.1.0 - 23/12/2026
+## 2.0 - 23/12/2026
 
 - Primeira versão do Vanilla Enhancement sobre o CleanSlate. Precisa de campanha nova.
 - Flogi's Techmod completo: 760 construções novas, 21 tecnologias, besteiros, berserkers, séquitos e 77 companhias de mercenários.

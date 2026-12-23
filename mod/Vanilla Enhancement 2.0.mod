@@ -1,6 +1,6 @@
-name="Vanilla Enhancement - CleanSlate com Techmod"
-path="mod/Vanilla Enhancement - CleanSlate com Techmod"
-user_dir="Vanilla Enhancement - CleanSlate com Techmod"
+name="Vanilla Enhancement 2.0"
+path="mod/Vanilla Enhancement 2.0"
+user_dir="Vanilla Enhancement 2.0"
 picture="cleanslate.jpg"
 tags={ Gameplay Graphics Events }
 replace_path="common"

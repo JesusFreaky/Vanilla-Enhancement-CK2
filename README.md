@@ -1,4 +1,4 @@
-# Vanilla Enhancement — CK2
+# Vanilla Enhancement 2.0 — CK2
 
 Modpack para Crusader Kings II feito para multiplayer e campanhas longas. Junta o conteúdo do Vanilla Enhancement original sobre a base do CleanSlate, que já vem dentro do mod.
 
