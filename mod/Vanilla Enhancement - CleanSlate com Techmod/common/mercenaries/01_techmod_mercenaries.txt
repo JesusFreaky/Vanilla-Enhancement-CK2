@@ -1,0 +1,608 @@
+# Flogi's Techmod: 01_techmod_mercenaries.txt
+
+naval_merc_composition = {
+	levy_size = 9
+	galleys = 30
+}
+
+lost_company_composition = {
+	levy_size = 1
+	archers = 100
+	pikemen = 100
+	heavy_infantry = 200
+	light_infantry = 300
+	knights = 10
+}
+
+herculianer_composition = {
+	levy_size = 4
+	archers = 200
+	pikemen = 200
+	heavy_infantry = 400
+}
+
+jovian_composition = {
+	levy_size = 4
+	archers = 200
+	pikemen = 200
+	heavy_infantry = 400
+}
+
+gilded_daggers_composition = {
+	levy_size = 4
+	light_infantry = 500
+	pikemen = 150
+}
+
+legion_blacksea_composition = {
+	levy_size = 3
+	light_infantry = 500
+	berserker = 50
+	archers = 100
+	galleys = 30
+}
+
+blacksea_band_composition = {
+	levy_size = 1
+	light_infantry = 500
+	berserker = 50
+	archers = 100
+	galleys = 20
+}
+
+swedish_band_composition = {
+	levy_size = 1
+	light_infantry = 500
+	heavy_infantry = 250
+	berserker = 500
+}
+
+danish_band_composition = {
+	levy_size = 1
+	light_infantry = 400
+	heavy_infantry = 350
+	berserker = 500
+}
+
+norwegian_band_composition = {
+	levy_size = 1
+	light_infantry = 300
+	heavy_infantry = 350
+	berserker = 600
+}
+
+spanish_company_composition = {
+	levy_size = 2
+	heavy_infantry = 500
+	archers = 200
+	light_cavalry = 175
+}
+
+spanish_legion_composition = {
+	levy_size = 3
+	light_infantry = 50
+	light_cavalry = 100
+	pikemen = 500
+	heavy_infantry = 200
+	archers = 100
+}
+
+spanish_horsemen_composition = {
+	levy_size = 2
+	light_infantry = 300
+	light_cavalry = 500
+	knights = 100
+}
+
+spears_composition = {
+	levy_size = 2
+	heavy_infantry = 200
+	light_infantry = 200
+	pikemen = 750
+	crossbowmen = 100
+}
+
+green_swords_composition = {
+	levy_size = 3
+	heavy_infantry = 450
+	light_infantry = 450
+	light_cavalry = 50
+	archers = 50
+}
+
+highlander_composition = {
+	levy_size = 3
+	light_infantry = 550
+	pikemen = 500
+	berserker = 200
+}
+
+welsh_archers_composition = {
+	levy_size = 2
+	light_infantry = 200
+	archers = 500
+}
+
+english_longbows_composition = {
+	levy_size = 2
+	light_infantry = 250
+	archers = 750
+}
+
+irish_company_composition = {
+	levy_size = 3
+	light_infantry = 700
+	pikemen = 200
+	archers = 150
+}
+
+wolftails_composition = {
+	levy_size = 3
+	light_infantry = 600
+	archers = 300
+	light_cavalry = 250
+}
+
+hedge_knights_composition = {
+	levy_size = 4
+	heavy_infantry = 750
+	knights = 100
+}
+
+turkman_legion_composition = {
+	levy_size = 4
+	light_cavalry = 250
+	knights = 50
+	horse_archers = 250
+}
+
+rus_legion_composition = {
+	levy_size = 3
+	heavy_infantry = 1000
+}
+
+russian_exiles_composition = {
+	levy_size = 4
+	light_infantry = 250
+	heavy_infantry = 250
+	archers = 100
+	light_cavalry = 150
+}
+
+dutch_composition = {
+	levy_size = 4
+	light_infantry = 250
+	heavy_infantry = 250
+	pikemen = 500
+	archers = 250
+}
+
+german_company_composition = {
+	levy_size = 4
+	heavy_infantry = 550
+	pikemen = 500
+	archers = 200
+	light_cavalry = 250
+	knights = 150
+}
+
+roam_regiment_composition = {
+	levy_size = 4
+	light_infantry = 250
+	heavy_infantry = 100
+	archers = 100
+	light_cavalry = 100
+	horse_archers = 100
+}
+
+ventura_company_composition = {
+	levy_size = 4
+	light_infantry = 250
+	heavy_infantry = 450
+	crossbowmen = 150
+	pikemen = 200
+}
+
+genoese_crossbowmen_composition = {
+	levy_size = 3
+	heavy_infantry = 450
+	crossbowmen = 500
+	pikemen = 200
+}
+
+rurik_raiders_composition = {
+	levy_size = 4
+	light_infantry = 250
+	heavy_infantry = 450
+	archers = 200
+	berserker = 350
+}
+
+foresters_composition = {
+	levy_size = 2
+	light_infantry = 500
+	archers = 250
+	berserker = 350
+}
+
+brotherhood_shield_composition = {
+	levy_size = 4
+	berserker = 500
+	light_infantry = 200
+	knights = 150
+}
+
+legion_nile_composition = {
+	levy_size = 4
+	light_infantry = 500
+	archers = 250
+	light_cavalry = 300
+	camel_cavalry = 50
+	galleys = 20
+}
+
+soldiers_moon_composition = {
+	levy_size = 4
+	light_infantry = 50
+	heavy_infantry = 500
+	archers = 200
+	light_cavalry = 25
+	galleys = 25
+}
+
+egypt_band_composition = {
+	levy_size = 4
+	light_infantry = 200
+	archers = 125
+	light_cavalry = 150
+}
+
+arabic_band_composition = {
+	levy_size = 4
+	camel_cavalry = 200
+	light_infantry = 400
+	light_cavalry = 200
+	archers = 100
+}
+
+legion_sun_composition = {
+	levy_size = 4
+	light_infantry = 300
+	heavy_infantry = 300
+	archers = 200
+	galleys = 50
+}
+
+nomadic_raiders_composition = {
+	levy_size = 4
+	camel_cavalry = 400
+	light_infantry = 200
+	light_cavalry = 500
+}
+
+ethiopian_company_composition = {
+	levy_size = 4
+	light_infantry = 500
+	heavy_infantry = 300
+	archers = 200
+}
+
+nubian_company_composition = {
+	levy_size = 4
+	light_cavalry = 500
+	horse_archers = 300
+}
+
+broken_arrow_composition = {
+	levy_size = 4
+	heavy_infantry = 300
+	archers = 400
+	crossbowmen = 100
+}
+
+ghanaian_company_composition = {
+	levy_size = 4
+	light_infantry = 500
+	heavy_infantry = 50
+}
+
+songhai_company_composition = {
+	levy_size = 2
+	light_infantry = 1000
+	heavy_infantry = 100
+	pikemen = 200
+}
+
+songhai_band_composition = {
+	levy_size = 2
+	light_infantry = 500
+	heavy_infantry = 50
+	pikemen = 100
+}
+
+rome_legions_composition = {
+	levy_size = 4
+	heavy_infantry = 1000
+	pikemen = 750
+	archers = 250
+	light_cavalry = 200
+	knights = 50
+}
+
+pirates_1_composition = {
+	levy_size = 4
+	light_infantry = 100
+	heavy_infantry = 10
+	archers = 30
+	berserker = 20
+	galleys = 20
+}
+
+pirates_2_composition = {
+	levy_size = 4
+	light_infantry = 90
+	heavy_infantry = 25
+	archers = 30
+	berserker = 30
+	galleys = 25
+}
+
+pirates_3_composition = {
+	levy_size = 4
+	light_infantry = 110
+	heavy_infantry = 50
+	archers = 30
+	berserker = 40
+	galleys = 20
+}
+
+pirates_4_composition = {
+	levy_size = 4
+	light_infantry = 95
+	heavy_infantry = 30
+	archers = 40
+	berserker = 15
+	galleys = 25
+}
+
+pirates_5_composition = {
+	levy_size = 4
+	light_infantry = 75
+	heavy_infantry = 10
+	archers = 50
+	galleys = 20
+}
+
+pirates_6_composition = {
+	levy_size = 4
+	light_infantry = 130
+	archers = 20
+	galleys = 15
+}
+
+pirates_7_composition = {
+	levy_size = 4
+	light_infantry = 120
+	heavy_infantry = 35
+	archers = 40
+	galleys = 16
+}
+
+pirates_8_composition = {
+	levy_size = 4
+	light_infantry = 130
+	heavy_infantry = 25
+	archers = 30
+	galleys = 18
+}
+
+pirates_9_composition = {
+	levy_size = 4
+	light_infantry = 100
+	archers = 30
+	galleys = 10
+}
+
+pirates_10_composition = {
+	levy_size = 4
+	light_infantry = 175
+	archers = 40
+	galleys = 12
+}
+
+pirates_11_composition = {
+	levy_size = 4
+	light_infantry = 200
+	heavy_infantry = 22
+	archers = 55
+	galleys = 25
+}
+
+pirates_12_composition = {
+	levy_size = 4
+	light_infantry = 155
+	heavy_infantry = 75
+	archers = 45
+	galleys = 20
+}
+
+d_indian_1_composition = {
+	levy_size = 3
+	light_infantry = 400
+	light_cavalry = 100
+	archers = 200
+	war_elephants = 20
+}
+
+d_indian_2_composition = {
+	levy_size = 3
+	light_infantry = 400
+	heavy_infantry = 400
+	light_cavalry = 100
+	archers = 150
+	war_elephants = 100
+}
+
+d_indian_3_composition = {
+	levy_size = 3
+	light_infantry = 400
+	heavy_infantry = 100
+	light_cavalry = 50
+	knights = 10
+	archers = 100
+}
+
+d_indian_4_composition = {
+	levy_size = 3
+	light_infantry = 100
+	heavy_infantry = 300
+	light_cavalry = 150
+	knights = 75
+	archers = 75
+}
+
+d_indian_5_composition = {
+	levy_size = 3
+	light_infantry = 400
+	heavy_infantry = 50
+	light_cavalry = 300
+	archers = 150
+	war_elephants = 50
+}
+
+d_indian_6_composition = {
+	levy_size = 3
+	light_infantry = 800
+	light_cavalry = 300
+	archers = 300
+	war_elephants = 50
+}
+
+d_indian_7_composition = {
+	levy_size = 3
+	light_infantry = 400
+	heavy_infantry = 50
+	light_cavalry = 300
+	archers = 150
+	war_elephants = 50
+}
+
+d_indian_8_composition = {
+	levy_size = 3
+	heavy_infantry = 450
+	light_cavalry = 100
+	knights = 200
+	archers = 50
+	war_elephants = 150
+}
+
+d_indian_9_composition = {
+	levy_size = 3
+	light_infantry = 250
+	heavy_infantry = 250
+	light_cavalry = 500
+	archers = 200
+}
+
+d_indian_10_composition = {
+	levy_size = 3
+	light_infantry = 600
+	heavy_infantry = 200
+	archers = 150
+}
+
+d_indian_11_composition = {
+	levy_size = 3
+	light_infantry = 200
+	heavy_infantry = 150
+	light_cavalry = 300
+	knights = 100
+	archers = 150
+	war_elephants = 50
+}
+
+d_indian_12_composition = {
+	levy_size = 3
+	heavy_infantry = 500
+	knights = 50
+	war_elephants = 250
+}
+
+d_indian_13_composition = {
+	levy_size = 3
+	light_infantry = 300
+	heavy_infantry = 350
+	light_cavalry = 200
+	knights = 100
+	archers = 300
+	war_elephants = 75
+}
+
+d_indian_14_composition = {
+	levy_size = 3
+	light_infantry = 200
+	heavy_infantry = 200
+	light_cavalry = 100
+	knights = 25
+	archers = 75
+}
+
+d_indian_15_composition = {
+	levy_size = 3
+	heavy_infantry = 650
+	light_cavalry = 75
+	knights = 55
+	archers = 175
+	war_elephants = 100
+}
+
+d_indian_16_composition = {
+	levy_size = 3
+	light_infantry = 40
+	heavy_infantry = 250
+	light_cavalry = 250
+	knights = 50
+	archers = 200
+	war_elephants = 75
+}
+
+d_indian_17_composition = {
+	levy_size = 3
+	light_infantry = 750
+	light_cavalry = 250
+	archers = 200
+	war_elephants = 75
+}
+
+d_indian_18_composition = {
+	levy_size = 3
+	light_infantry = 200
+	heavy_infantry = 120
+	light_cavalry = 70
+	knights = 10
+	archers = 80
+}
+
+d_indian_19_composition = {
+	levy_size = 3
+	light_infantry = 120
+	heavy_infantry = 500
+	light_cavalry = 250
+	knights = 90
+	archers = 190
+	war_elephants = 20
+}
+
+d_indian_20_composition = {
+	levy_size = 3
+	horse_archers = 370
+	light_cavalry = 200
+	knights = 45
+}
+
+d_indian_21_composition = {
+	levy_size = 3
+	horse_archers = 570
+	light_cavalry = 280
+	knights = 80
+}

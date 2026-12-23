@@ -1,0 +1,79 @@
+spriteTypes = {
+
+###############################################
+## Traits
+###############################################
+
+	spriteType = {
+		name = "GFX_trait_jude"
+		texturefile = "gfx/traits/jude.tga"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+	}	
+		spriteType = {
+		name = "GFX_trait_money_lender"
+		texturefile = "gfx/traits/money_lender.tga"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+	}	
+
+###############################################
+## Geldleihsystem) Money Lending System
+###############################################
+	spriteType = {
+		name = "GFX_borrow_money_merc_1"
+		texturefile = "gfx\\interface\\decision_icon_borrow_money.dds"
+	}
+	spriteType = {
+		name = "GFX_borrow_money_merc_2"
+		texturefile = "gfx\\interface\\decision_icon_borrow_money.dds"
+	}	
+	spriteType = {
+		name = "GFX_borrow_money_merc_3"
+		texturefile = "gfx\\interface\\decision_icon_borrow_money.dds"
+	}	
+	spriteType = {
+		name = "GFX_borrow_money_merc_4"
+		texturefile = "gfx\\interface\\decision_icon_borrow_money.dds"
+	}	
+	spriteType = {
+		name = "GFX_borrow_money_merc_5"
+		texturefile = "gfx\\interface\\decision_icon_borrow_money.dds"
+	}	
+	spriteType = {
+		name = "GFX_repay_money_merc_1"
+		texturefile = "gfx\\interface\\decision_icon_repay_loan.dds"
+	}	
+		spriteType = {
+		name = "GFX_repay_money_merc_2"
+		texturefile = "gfx\\interface\\decision_icon_repay_loan.dds"
+	}	
+		spriteType = {
+		name = "GFX_repay_money_merc_3"
+		texturefile = "gfx\\interface\\decision_icon_repay_loan.dds"
+	}	
+		spriteType = {
+		name = "GFX_repay_money_merc_4"
+		texturefile = "gfx\\interface\\decision_icon_repay_loan.dds"
+	}	
+		spriteType = {
+		name = "GFX_repay_money_merc_5"
+		texturefile = "gfx\\interface\\decision_icon_repay_loan.dds"
+	}	
+		spriteType = {
+		name = "GFX_become_moneylender"
+		texturefile = "gfx\\interface\\decision_icon_borrow_money.dds"
+	}
+		spriteType = {
+		name = "GFX_investition_1"
+		texturefile = "gfx\\interface\\decision_icon_borrow_money.dds"
+	}
+		spriteType = {
+		name = "GFX_investition_2"
+		texturefile = "gfx\\interface\\decision_icon_borrow_money.dds"
+	}	
+	
+	
+}

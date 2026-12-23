@@ -1,0 +1,88 @@
+# Vanilla Enhancement: titulos que ficarem com gavelkind passam para primogenitura
+namespace = VESUC
+
+character_event = {
+	id = VESUC.1
+
+	hide_window = yes
+	is_triggered_only = yes # on_startup, on_yearly_pulse
+
+	only_rulers = yes
+
+	trigger = {
+		NOR = {
+			has_global_flag = shattered_succession_gavelkind
+			has_global_flag = shattered_succession_elective_gavelkind
+		}
+
+		any_demesne_title = {
+			title = succ_law_title
+
+			OR = {
+				has_law = succ_gavelkind
+				has_law = succ_elective_gavelkind
+			}
+
+			is_law_potential = succ_primogeniture
+		}
+	}
+
+	immediate = {
+		any_demesne_title = {
+			limit = {
+				title = succ_law_title
+
+				OR = {
+					has_law = succ_gavelkind
+					has_law = succ_elective_gavelkind
+				}
+
+				is_law_potential = succ_primogeniture
+			}
+
+			add_law = {
+				law = succ_primogeniture
+				cooldown = no
+				opinion_effect = no
+			}
+		}
+	}
+}
+
+# VESUC.2 - Vanilla Enhancement: em campanha nova, reinos que cairam em seniority por falta de lei viram primogenitura
+# (o gavelkind ficou so para pagaos tribais, e sem ele o jogo escolhia seniority).
+character_event = {
+	id = VESUC.2
+
+	hide_window = yes
+	is_triggered_only = yes # on_startup
+
+	only_rulers = yes
+
+	trigger = {
+		is_save_game = no
+		NOT = { has_global_flag = shattered_succession_seniority }
+
+		any_demesne_title = {
+			title = succ_law_title
+			has_law = succ_seniority
+			is_law_potential = succ_primogeniture
+		}
+	}
+
+	immediate = {
+		any_demesne_title = {
+			limit = {
+				title = succ_law_title
+				has_law = succ_seniority
+				is_law_potential = succ_primogeniture
+			}
+
+			add_law = {
+				law = succ_primogeniture
+				cooldown = no
+				opinion_effect = no
+			}
+		}
+	}
+}

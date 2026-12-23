@@ -1,0 +1,11 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ve_found_republic"
+		texturefile = "gfx\\interface\\decision_icon_adopt_republicanism.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ve_restore_monarchy"
+		texturefile = "gfx\\interface\\decision_icon_adopt_feudalism.dds"
+	}
+}

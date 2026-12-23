@@ -1,0 +1,584 @@
+# Flogi's Techmod: 01_techmod_event_modifiers.txt
+
+geb‰ude_1_1 = {
+	icon = 17
+	church_opinion = 3
+	monthly_character_piety = 0.5
+}
+
+geb‰ude_1_2 = {
+	icon = 17
+	church_opinion = 6
+	monthly_character_piety = 1.0
+}
+
+geb‰ude_1_3 = {
+	icon = 17
+	church_opinion = 10
+	monthly_character_piety = 2.0
+}
+
+geb‰ude_2_1 = {
+	icon = 7
+	general_opinion = 3
+}
+
+geb‰ude_2_2 = {
+	icon = 7
+	general_opinion = 7
+}
+
+geb‰ude_2_3 = {
+	icon = 7
+	general_opinion = 10
+}
+
+geb‰ude_3_1 = {
+	icon = 3
+	diplomacy = 1
+}
+
+geb‰ude_3_2 = {
+	icon = 3
+	diplomacy = 2
+}
+
+geb‰ude_3_3 = {
+	icon = 3
+	diplomacy = 3
+}
+
+geb‰ude_4_1 = {
+	icon = 1
+	martial = 1
+}
+
+geb‰ude_4_2 = {
+	icon = 1
+	martial = 2
+}
+
+geb‰ude_4_3 = {
+	icon = 1
+	martial = 3
+}
+
+geb‰ude_5_1 = {
+	icon = 4
+	stewardship = 1
+}
+
+geb‰ude_5_2 = {
+	icon = 4
+	stewardship = 2
+}
+
+geb‰ude_5_3 = {
+	icon = 4
+	stewardship = 3
+}
+
+geb‰ude_6_1 = {
+	icon = 5
+	intrigue = 1
+}
+
+geb‰ude_6_2 = {
+	icon = 5
+	intrigue = 2
+}
+
+geb‰ude_6_3 = {
+	icon = 5
+	intrigue = 3
+}
+
+geb‰ude_7_1 = {
+	icon = 2
+	learning = 1
+}
+
+geb‰ude_7_2 = {
+	icon = 2
+	learning = 2
+}
+
+geb‰ude_7_3 = {
+	icon = 2
+	learning = 3
+}
+
+geb‰ude_8_1 = {
+	icon = 18
+	fertility = 0.05
+	health = 0.25
+}
+
+geb‰ude_8_2 = {
+	icon = 18
+	fertility = 0.075
+	health = 0.5
+}
+
+geb‰ude_8_3 = {
+	icon = 18
+	fertility = 0.1
+	health = 0.75
+}
+
+geb‰ude_9_1 = {
+	icon = 9
+	monthly_character_prestige = 0.5
+}
+
+geb‰ude_9_2 = {
+	icon = 9
+	monthly_character_prestige = 1.5
+}
+
+geb‰ude_9_3 = {
+	icon = 9
+	monthly_character_prestige = 3.0
+}
+
+geb‰ude_10_1 = {
+	icon = 10
+	build_time_modifier = -0.02
+	build_cost_modifier = -0.05
+}
+
+geb‰ude_10_2 = {
+	icon = 10
+	build_time_modifier = -0.04
+	build_cost_modifier = -0.10
+}
+
+geb‰ude_10_3 = {
+	icon = 10
+	build_time_modifier = -0.06
+	build_cost_modifier = -0.15
+}
+
+revolt_1_1 = {
+	icon = 31
+	local_revolt_risk = 0.02
+}
+
+revolt_1_2 = {
+	icon = 31
+	local_revolt_risk = 0.04
+}
+
+revolt_1_3 = {
+	icon = 31
+	local_revolt_risk = 0.06
+}
+
+revolt_1_4 = {
+	icon = 31
+	local_revolt_risk = 0.08
+}
+
+revolt_1_5 = {
+	icon = 31
+	local_revolt_risk = 0.1
+}
+
+revolt_2_1 = {
+	icon = 31
+	local_revolt_risk = 0.01
+}
+
+revolt_2_2 = {
+	icon = 31
+	local_revolt_risk = 0.02
+}
+
+revolt_2_3 = {
+	icon = 31
+	local_revolt_risk = 0.03
+}
+
+revolt_2_4 = {
+	icon = 31
+	local_revolt_risk = 0.04
+}
+
+revolt_2_5 = {
+	icon = 31
+	local_revolt_risk = 0.05
+}
+
+revolt_3_1 = {
+	icon = 31
+	local_revolt_risk = 0.005
+}
+
+revolt_3_2 = {
+	icon = 31
+	local_revolt_risk = 0.010
+}
+
+revolt_3_3 = {
+	icon = 31
+	local_revolt_risk = 0.015
+}
+
+revolt_3_4 = {
+	icon = 31
+	local_revolt_risk = 0.020
+}
+
+revolt_3_5 = {
+	icon = 31
+	local_revolt_risk = 0.025
+}
+
+revolt_4_1 = {
+	icon = 13
+	local_revolt_risk = -0.005
+}
+
+revolt_4_2 = {
+	icon = 13
+	local_revolt_risk = -0.010
+}
+
+revolt_4_3 = {
+	icon = 13
+	local_revolt_risk = -0.015
+}
+
+revolt_4_4 = {
+	icon = 13
+	local_revolt_risk = -0.020
+}
+
+revolt_4_5 = {
+	icon = 13
+	local_revolt_risk = -0.025
+}
+
+revolt_5_1 = {
+	icon = 13
+	local_revolt_risk = -0.005
+}
+
+revolt_5_2 = {
+	icon = 13
+	local_revolt_risk = -0.010
+}
+
+revolt_5_3 = {
+	icon = 13
+	local_revolt_risk = -0.015
+}
+
+revolt_5_4 = {
+	icon = 13
+	local_revolt_risk = -0.020
+}
+
+revolt_5_5 = {
+	icon = 13
+	local_revolt_risk = -0.025
+}
+
+revolt_6_1 = {
+	icon = 13
+	local_revolt_risk = -0.005
+}
+
+revolt_6_2 = {
+	icon = 13
+	local_revolt_risk = -0.01
+}
+
+revolt_6_3 = {
+	icon = 13
+	local_revolt_risk = -0.015
+}
+
+revolt_6_4 = {
+	icon = 13
+	local_revolt_risk = -0.020
+}
+
+revolt_6_5 = {
+	icon = 13
+	local_revolt_risk = -0.025
+}
+
+revolt_7_1 = {
+	icon = 13
+	local_revolt_risk = -0.03
+}
+
+revolt_7_2 = {
+	icon = 13
+	local_revolt_risk = -0.06
+}
+
+revolt_7_3 = {
+	icon = 13
+	local_revolt_risk = -0.09
+}
+
+revolt_7_4 = {
+	icon = 13
+	local_revolt_risk = -0.12
+}
+
+revolt_7_5 = {
+	icon = 13
+	local_revolt_risk = -0.15
+}
+
+terr_geb_1_1 = {
+	icon = 11
+	local_build_cost_modifier = -0.02
+}
+
+terr_geb_1_2 = {
+	icon = 11
+	local_build_cost_modifier = -0.04
+}
+
+terr_geb_1_3 = {
+	icon = 11
+	local_build_cost_modifier = -0.06
+}
+
+terr_geb_1_4 = {
+	icon = 11
+	local_build_cost_modifier = -0.08
+}
+
+terr_geb_1_5 = {
+	icon = 11
+	local_build_cost_modifier = -0.02
+}
+
+terr_geb_2_1 = {
+	icon = 11
+	local_build_time_modifier = -0.02
+}
+
+terr_geb_2_2 = {
+	icon = 11
+	local_build_time_modifier = -0.04
+}
+
+terr_geb_2_3 = {
+	icon = 11
+	local_build_time_modifier = -0.06
+}
+
+terr_geb_2_4 = {
+	icon = 11
+	local_build_time_modifier = -0.08
+}
+
+terr_geb_2_5 = {
+	icon = 11
+	local_build_time_modifier = -0.02
+}
+
+terr_geb_3_1 = {
+	icon = 11
+	local_build_cost_modifier = -0.03
+}
+
+terr_geb_3_2 = {
+	icon = 11
+	local_build_cost_modifier = -0.05
+}
+
+terr_geb_3_3 = {
+	icon = 11
+	local_build_cost_modifier = -0.08
+}
+
+terr_geb_3_4 = {
+	icon = 11
+	local_build_cost_modifier = -0.1
+}
+
+borrowed_from_lender_1 = {
+	icon = 24
+	church_opinion = -3
+}
+
+borrowed_from_lender_2 = {
+	icon = 24
+	church_opinion = -5
+	local_build_cost_modifier = 0.05
+}
+
+borrowed_from_lender_3 = {
+	icon = 24
+	general_opinion = -5
+	local_build_cost_modifier = 0.10
+}
+
+borrowed_from_lender_4 = {
+	icon = 24
+	general_opinion = -7
+	local_build_cost_modifier = 0.15
+	monthly_character_prestige = -0.5
+}
+
+borrowed_from_lender_5 = {
+	icon = 24
+	general_opinion = -10
+	local_build_cost_modifier = 0.20
+	monthly_character_prestige = -1.0
+}
+
+lended_money = {
+	icon = 6
+	diplomacy = 3
+	stewardship = 3
+	general_opinion = 5
+	monthly_character_prestige = 1.0
+}
+
+investition_klein_1 = {
+	icon = 6
+	general_opinion = 2
+	build_cost_modifier = -0.05
+	global_tax_modifier = 0.05
+}
+
+investition_klein_2 = {
+	icon = 6
+	general_opinion = 4
+	build_cost_modifier = -0.10
+	global_tax_modifier = 0.10
+}
+
+investition_klein_3 = {
+	icon = 6
+	general_opinion = 6
+	build_cost_modifier = -0.15
+	global_tax_modifier = 0.15
+}
+
+investition_groﬂ_1 = {
+	icon = 6
+	general_opinion = 6
+	build_cost_modifier = -0.15
+	global_tax_modifier = 0.15
+}
+
+investition_groﬂ_2 = {
+	icon = 6
+	general_opinion = 8
+	build_cost_modifier = -0.20
+	global_tax_modifier = 0.20
+}
+
+investition_groﬂ_3 = {
+	icon = 6
+	general_opinion = 10
+	build_cost_modifier = -0.25
+	global_tax_modifier = 0.25
+}
+
+investition_riesig_1 = {
+	icon = 6
+	general_opinion = 10
+	build_cost_modifier = -0.25
+	global_tax_modifier = 0.25
+}
+
+investition_riesig_2 = {
+	icon = 6
+	general_opinion = 12
+	build_cost_modifier = -0.30
+	global_tax_modifier = 0.30
+}
+
+investition_riesig_3 = {
+	icon = 6
+	general_opinion = 14
+	build_cost_modifier = -0.35
+	global_tax_modifier = 0.35
+}
+
+investition_fail = {
+	icon = 24
+	general_opinion = -5
+	build_cost_modifier = 0.05
+	global_tax_modifier = -0.05
+}
+
+investition_ausland_klein_1 = {
+	icon = 6
+	diplomacy = 1
+	build_cost_modifier = -0.025
+	global_tax_modifier = 0.025
+}
+
+investition_ausland_klein_2 = {
+	icon = 6
+	diplomacy = 1
+	build_cost_modifier = -0.05
+	global_tax_modifier = 0.05
+}
+
+investition_ausland_klein_3 = {
+	icon = 6
+	diplomacy = 1
+	build_cost_modifier = -0.075
+	global_tax_modifier = 0.075
+}
+
+investition_ausland_groﬂ_1 = {
+	icon = 6
+	diplomacy = 1
+	build_cost_modifier = -0.075
+	global_tax_modifier = 0.075
+}
+
+investition_ausland_groﬂ_2 = {
+	icon = 6
+	diplomacy = 1
+	build_cost_modifier = -0.10
+	global_tax_modifier = 0.10
+}
+
+investition_ausland_groﬂ_3 = {
+	icon = 6
+	diplomacy = 1
+	build_cost_modifier = -0.125
+	global_tax_modifier = 0.125
+}
+
+investition_ausland_riesig_1 = {
+	icon = 6
+	diplomacy = 1
+	build_cost_modifier = -0.125
+	global_tax_modifier = 0.125
+}
+
+investition_ausland_riesig_2 = {
+	icon = 6
+	diplomacy = 1
+	build_cost_modifier = -0.15
+	global_tax_modifier = 0.15
+}
+
+investition_ausland_riesig_3 = {
+	icon = 6
+	diplomacy = 1
+	build_cost_modifier = -0.175
+	global_tax_modifier = 0.175
+}
+
+investition_ausland_fail = {
+	icon = 24
+	diplomacy = -1
+	build_cost_modifier = 0.05
+	global_tax_modifier = -0.05
+}

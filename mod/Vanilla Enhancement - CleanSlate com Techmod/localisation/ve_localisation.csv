@@ -1,0 +1,33 @@
+#CODE;ENGLISH;FRENCH;GERMAN;;SPANISH;;;;;;;;;x
+ve_found_republic;Declare the Merchant Republic;;;;;;;;;;;;;x
+ve_found_republic_desc;Renounce the feudal ways and rule the [Root.PrimaryTitle.GetFullName] as the head of a merchant republic. Four other families may become your rivals in trade.;;;;;;;;;;;;;x
+ve_found_republic_city_tooltip;You personally hold a §YCity§! in your capital province;;;;;;;;;;;;;x
+ve_found_republic_trade_post_tooltip;No merchant republic has a §YTrade Post§! in your demesne;;;;;;;;;;;;;x
+ve_found_republic_effect_tooltip;Your realm becomes a §YMerchant Republic§! and your capital moves to the city;;;;;;;;;;;;;x
+ve_restore_monarchy;Abolish the Republic;;;;;;;;;;;;;x
+ve_restore_monarchy_desc;The bureaucrats and excess of the Republic have become too much. It is time to rule as a monarch.;;;;;;;;;;;;;x
+ve_restore_monarchy_castle_tooltip;You personally hold a §YCastle§! in your capital province;;;;;;;;;;;;;x
+ve_restore_monarchy_effect_tooltip;Your realm becomes §YFeudal§! and your capital moves to the castle;;;;;;;;;;;;;x
+ve_founded_republic_positive;Founded Republic;;;;;;;;;;;;;x
+ve_founded_republic_negative;Founded Republic;;;;;;;;;;;;;x
+ve_abolished_republic;Abolished the Republic;;;;;;;;;;;;;x
+EVTNAME_VEGOV_1;A New Republic;;;;;;;;;;;;;x
+EVTDESC_VEGOV_1;Traders bring word that [From.GetTitledName] has renounced [From.GetHerHis] feudal title and now rules [From.PrimaryTitle.GetName] as the head of a merchant republic. A call has gone out to every enterprising family to help build a city worthy of it.;;;;;;;;;;;;;x
+EVTOPTA_VEGOV_1;Glory to the Republic and its citizens!;;;;;;;;;;;;;x
+EVTOPTB_VEGOV_1;What insanity is this?;;;;;;;;;;;;;x
+EVTOPTC_VEGOV_1;As if I needed more competition.;;;;;;;;;;;;;x
+EVTNAME_VEGOV_3;The Republic Falls;;;;;;;;;;;;;x
+EVTDESC_VEGOV_3;[From.GetTitledName] has dismissed the councils of the Republic, moved into the castle and now rules [From.PrimaryTitle.GetName] as a monarch.;;;;;;;;;;;;;x
+EVTOPTA_VEGOV_3;One realm, one ruler.;;;;;;;;;;;;;x
+EVTOPTB_VEGOV_3;So ends the Republic.;;;;;;;;;;;;;x
+CHRONICLE_VE_FOUNDED_REPUBLIC;[From.GetDynName] founded a merchant republic in [From.GetHerHis] domains, abandoning the old feudal ways.;;;;;;;;;;;;;x
+CHRONICLE_VE_RESTORED_MONARCHY;[From.GetDynName] abolished the republic and restored the monarchy.;;;;;;;;;;;;;x
+chivalry_flesh_wound_timer;Recent Flesh Wound;;;;;;;;;;;;;x
+chivalry_gym_timer;Recently Trained;;;;;;;;;;;;;x
+chivalry_army_timer;Replenishing Troops;;;;;;;;;;;;;x
+raiding_adventurer_buy_title;Buy This County;;;;;;;;;;;;;x
+raiding_adventurer_buy_title_desc;Offer §Y150 gold§! to the owner of this county to give your raiders a home.\n§YNeeds:§! no land of your own.\n§RThe owner may refuse.§!;;;;;;;;;;;;;x
+convert_tribal_to_temple;Upgrade to Temple;;;;;;;;;;;;;x
+convert_tribal_to_temple_desc;Turn this tribal holding into a §YTemple§!.\n§YNeeds:§! a level 4 hillfort and a county of your faith.\nIf it is the county capital, a §GCastle§! and a §GCity§! are also founded when there is room.;;;;;;;;;;;;;x
+EVTOPTD_CHI_1951;*Skip the Duel Engine*;;;;;;;;;;;;;x
+EVTTOOLTIPHF20329;A foreign guest will take me aside to teach me something.;;;;;;;;;;;;;x

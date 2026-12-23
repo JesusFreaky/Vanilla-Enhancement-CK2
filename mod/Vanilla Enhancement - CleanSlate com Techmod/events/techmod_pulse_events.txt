@@ -1,0 +1,1168 @@
+# Flogi's Techmod: atualizacao anual dos bonus de construcoes, sem checagem diaria
+namespace = tmpulse
+
+# Condados: bonus de terreno e risco de revolta conforme as construcoes da capital do condado
+character_event = {
+	id = tmpulse.1
+	hide_window = yes
+	is_triggered_only = yes
+	only_rulers = yes
+	immediate = {
+		any_demesne_province = {
+			limit = {
+				capital_holding = {
+					NOT = { holding_type = nomad }
+				}
+			}
+			if = {
+				limit = {
+					NOR = {
+						has_province_modifier = terr_geb_2_1
+						has_province_modifier = terr_geb_2_2
+						has_province_modifier = terr_geb_2_3
+						has_province_modifier = terr_geb_2_4
+					}
+					capital_holding = {
+						OR = {
+							has_building = ca_geb_terr_2_1
+							has_building = ct_geb_terr_2_1
+							has_building = trib_geb_terr_2_1
+						}
+					}
+				}
+				add_province_modifier = {
+					name = terr_geb_2_1
+					duration = -1
+				}
+			}
+			if = {
+				limit = {
+					NOR = {
+						has_province_modifier = terr_geb_2_2
+						has_province_modifier = terr_geb_2_3
+						has_province_modifier = terr_geb_2_4
+					}
+					capital_holding = {
+						OR = {
+							has_building = ca_geb_terr_2_2
+							has_building = ct_geb_terr_2_2
+							has_building = trib_geb_terr_2_2
+						}
+					}
+				}
+				add_province_modifier = {
+					name = terr_geb_2_2
+					duration = -1
+				}
+				remove_province_modifier = terr_geb_2_1
+			}
+			if = {
+				limit = {
+					NOR = {
+						has_province_modifier = terr_geb_2_3
+						has_province_modifier = terr_geb_2_4
+					}
+					capital_holding = {
+						OR = {
+							has_building = ca_geb_terr_2_3
+							has_building = ct_geb_terr_2_3
+							has_building = trib_geb_terr_2_3
+						}
+					}
+				}
+				add_province_modifier = {
+					name = terr_geb_2_3
+					duration = -1
+				}
+				remove_province_modifier = terr_geb_2_1
+				remove_province_modifier = terr_geb_2_2
+			}
+			if = {
+				limit = {
+					NOT = { has_province_modifier = terr_geb_2_4 }
+					capital_holding = {
+						OR = {
+							has_building = ca_geb_terr_2_4
+							has_building = ct_geb_terr_2_4
+							has_building = trib_geb_terr_2_4
+						}
+					}
+				}
+				add_province_modifier = {
+					name = terr_geb_2_4
+					duration = -1
+				}
+				remove_province_modifier = terr_geb_2_1
+				remove_province_modifier = terr_geb_2_2
+				remove_province_modifier = terr_geb_2_3
+			}
+			if = {
+				limit = {
+					NOT = { has_province_modifier = terr_geb_2_5 }
+					capital_holding = {
+						OR = {
+							has_building = ca_geb_terr_2_5
+							has_building = ct_geb_terr_2_5
+							has_building = trib_geb_terr_2_5
+						}
+					}
+				}
+				add_province_modifier = {
+					name = terr_geb_2_5
+					duration = -1
+				}
+				remove_province_modifier = terr_geb_2_1
+				remove_province_modifier = terr_geb_2_2
+				remove_province_modifier = terr_geb_2_3
+				remove_province_modifier = terr_geb_2_4
+			}
+			if = {
+				limit = {
+					NOR = {
+						has_province_modifier = terr_geb_1_1
+						has_province_modifier = terr_geb_1_2
+						has_province_modifier = terr_geb_1_3
+						has_province_modifier = terr_geb_1_4
+					}
+					capital_holding = {
+						OR = {
+							has_building = ca_geb_terr_4_1
+							has_building = ct_geb_terr_4_1
+							has_building = trib_geb_terr_4_1
+						}
+					}
+				}
+				add_province_modifier = {
+					name = terr_geb_1_1
+					duration = -1
+				}
+			}
+			if = {
+				limit = {
+					NOR = {
+						has_province_modifier = terr_geb_1_2
+						has_province_modifier = terr_geb_1_3
+						has_province_modifier = terr_geb_1_4
+					}
+					capital_holding = {
+						OR = {
+							has_building = ca_geb_terr_4_2
+							has_building = ct_geb_terr_4_2
+							has_building = trib_geb_terr_4_2
+						}
+					}
+				}
+				add_province_modifier = {
+					name = terr_geb_1_2
+					duration = -1
+				}
+				remove_province_modifier = terr_geb_1_1
+			}
+			if = {
+				limit = {
+					NOR = {
+						has_province_modifier = terr_geb_1_3
+						has_province_modifier = terr_geb_1_4
+					}
+					capital_holding = {
+						OR = {
+							has_building = ca_geb_terr_4_3
+							has_building = ct_geb_terr_4_3
+							has_building = trib_geb_terr_4_3
+						}
+					}
+				}
+				add_province_modifier = {
+					name = terr_geb_1_3
+					duration = -1
+				}
+				remove_province_modifier = terr_geb_1_1
+				remove_province_modifier = terr_geb_1_2
+			}
+			if = {
+				limit = {
+					NOT = { has_province_modifier = terr_geb_1_4 }
+					capital_holding = {
+						OR = {
+							has_building = ca_geb_terr_4_4
+							has_building = ct_geb_terr_4_4
+							has_building = trib_geb_terr_4_4
+						}
+					}
+				}
+				add_province_modifier = {
+					name = terr_geb_1_4
+					duration = -1
+				}
+				remove_province_modifier = terr_geb_1_1
+				remove_province_modifier = terr_geb_1_2
+				remove_province_modifier = terr_geb_1_3
+			}
+			if = {
+				limit = {
+					NOT = { has_province_modifier = terr_geb_1_5 }
+					capital_holding = {
+						OR = {
+							has_building = ca_geb_terr_4_5
+							has_building = ct_geb_terr_4_5
+							has_building = trib_geb_terr_4_5
+						}
+					}
+				}
+				add_province_modifier = {
+					name = terr_geb_1_5
+					duration = -1
+				}
+				remove_province_modifier = terr_geb_1_1
+				remove_province_modifier = terr_geb_1_2
+				remove_province_modifier = terr_geb_1_3
+				remove_province_modifier = terr_geb_1_4
+			}
+			if = {
+				limit = {
+					NOR = {
+						has_province_modifier = terr_geb_3_1
+						has_province_modifier = terr_geb_3_2
+						has_province_modifier = terr_geb_3_3
+						has_province_modifier = terr_geb_3_4
+					}
+					capital_holding = {
+						OR = {
+							has_building = ca_ress_10_1
+							has_building = ct_ress_10_1
+							has_building = tb_ress_10_1
+						}
+					}
+				}
+				add_province_modifier = {
+					name = terr_geb_3_1
+					duration = -1
+				}
+			}
+			if = {
+				limit = {
+					NOR = {
+						has_province_modifier = terr_geb_3_2
+						has_province_modifier = terr_geb_3_3
+						has_province_modifier = terr_geb_3_4
+					}
+					capital_holding = {
+						OR = {
+							has_building = ca_ress_10_2
+							has_building = ct_ress_10_2
+							has_building = tb_ress_10_2
+						}
+					}
+				}
+				add_province_modifier = {
+					name = terr_geb_3_2
+					duration = -1
+				}
+				remove_province_modifier = terr_geb_3_1
+			}
+			if = {
+				limit = {
+					NOR = {
+						has_province_modifier = terr_geb_3_3
+						has_province_modifier = terr_geb_3_4
+					}
+					capital_holding = {
+						OR = {
+							has_building = ca_ress_10_3
+							has_building = ct_ress_10_3
+							has_building = tb_ress_10_3
+						}
+					}
+				}
+				add_province_modifier = {
+					name = terr_geb_3_3
+					duration = -1
+				}
+				remove_province_modifier = terr_geb_3_1
+				remove_province_modifier = terr_geb_3_2
+			}
+			if = {
+				limit = {
+					NOT = { has_province_modifier = terr_geb_3_4 }
+					capital_holding = {
+						OR = {
+							has_building = ca_ress_10_4
+							has_building = ct_ress_10_4
+							has_building = tb_ress_10_4
+						}
+					}
+				}
+				add_province_modifier = {
+					name = terr_geb_3_4
+					duration = -1
+				}
+				remove_province_modifier = terr_geb_3_1
+				remove_province_modifier = terr_geb_3_2
+				remove_province_modifier = terr_geb_3_3
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_game_rule = {
+						name = flogis_mod_REVOLT
+						value = vanilla_REVOLT
+					}
+				}
+			}
+			any_demesne_province = {
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_1_1
+							has_province_modifier = revolt_1_2
+							has_province_modifier = revolt_1_3
+							has_province_modifier = revolt_1_4
+							has_province_modifier = revolt_1_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_arm_1
+								has_building = ct_geb_arm_1
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_1_1
+						duration = -1
+					}
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_1_2
+							has_province_modifier = revolt_1_3
+							has_province_modifier = revolt_1_4
+							has_province_modifier = revolt_1_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_arm_2
+								has_building = ct_geb_arm_2
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_1_2
+						duration = -1
+					}
+					remove_province_modifier = revolt_1_1
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_1_3
+							has_province_modifier = revolt_1_4
+							has_province_modifier = revolt_1_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_arm_3
+								has_building = ct_geb_arm_3
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_1_3
+						duration = -1
+					}
+					remove_province_modifier = revolt_1_1
+					remove_province_modifier = revolt_1_2
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_1_4
+							has_province_modifier = revolt_1_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_arm_4
+								has_building = ct_geb_arm_4
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_1_4
+						duration = -1
+					}
+					remove_province_modifier = revolt_1_1
+					remove_province_modifier = revolt_1_2
+					remove_province_modifier = revolt_1_3
+				}
+				if = {
+					limit = {
+						NOT = { has_province_modifier = revolt_1_5 }
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_arm_5
+								has_building = ct_geb_arm_5
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_1_5
+						duration = -1
+					}
+					remove_province_modifier = revolt_1_1
+					remove_province_modifier = revolt_1_2
+					remove_province_modifier = revolt_1_3
+					remove_province_modifier = revolt_1_4
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_2_1
+							has_province_modifier = revolt_2_2
+							has_province_modifier = revolt_2_3
+							has_province_modifier = revolt_2_4
+							has_province_modifier = revolt_2_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_buerg_1
+								has_building = ct_geb_buerg_1
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_2_1
+						duration = -1
+					}
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_2_2
+							has_province_modifier = revolt_2_3
+							has_province_modifier = revolt_2_4
+							has_province_modifier = revolt_2_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_buerg_2
+								has_building = ct_geb_buerg_2
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_2_2
+						duration = -1
+					}
+					remove_province_modifier = revolt_2_1
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_2_3
+							has_province_modifier = revolt_2_4
+							has_province_modifier = revolt_2_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_buerg_3
+								has_building = ct_geb_buerg_3
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_2_3
+						duration = -1
+					}
+					remove_province_modifier = revolt_2_1
+					remove_province_modifier = revolt_2_2
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_2_4
+							has_province_modifier = revolt_2_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_buerg_4
+								has_building = ct_geb_buerg_4
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_2_4
+						duration = -1
+					}
+					remove_province_modifier = revolt_2_1
+					remove_province_modifier = revolt_2_2
+					remove_province_modifier = revolt_2_3
+				}
+				if = {
+					limit = {
+						NOT = { has_province_modifier = revolt_2_5 }
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_buerg_5
+								has_building = ct_geb_buerg_5
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_2_5
+						duration = -1
+					}
+					remove_province_modifier = revolt_2_1
+					remove_province_modifier = revolt_2_2
+					remove_province_modifier = revolt_2_3
+					remove_province_modifier = revolt_2_4
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_3_1
+							has_province_modifier = revolt_3_2
+							has_province_modifier = revolt_3_3
+							has_province_modifier = revolt_3_4
+							has_province_modifier = revolt_3_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_adl_1
+								has_building = ct_geb_adl_1
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_3_1
+						duration = -1
+					}
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_3_2
+							has_province_modifier = revolt_3_3
+							has_province_modifier = revolt_3_4
+							has_province_modifier = revolt_3_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_adl_2
+								has_building = ct_geb_adl_2
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_3_2
+						duration = -1
+					}
+					remove_province_modifier = revolt_3_1
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_3_3
+							has_province_modifier = revolt_3_4
+							has_province_modifier = revolt_3_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_adl_3
+								has_building = ct_geb_adl_3
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_3_3
+						duration = -1
+					}
+					remove_province_modifier = revolt_3_1
+					remove_province_modifier = revolt_3_2
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_3_4
+							has_province_modifier = revolt_3_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_adl_4
+								has_building = ct_geb_adl_4
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_3_4
+						duration = -1
+					}
+					remove_province_modifier = revolt_3_1
+					remove_province_modifier = revolt_3_2
+					remove_province_modifier = revolt_3_3
+				}
+				if = {
+					limit = {
+						NOT = { has_province_modifier = revolt_3_5 }
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_adl_5
+								has_building = ct_geb_adl_5
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_3_5
+						duration = -1
+					}
+					remove_province_modifier = revolt_3_1
+					remove_province_modifier = revolt_3_2
+					remove_province_modifier = revolt_3_3
+					remove_province_modifier = revolt_3_4
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_4_1
+							has_province_modifier = revolt_4_2
+							has_province_modifier = revolt_4_3
+							has_province_modifier = revolt_4_4
+							has_province_modifier = revolt_4_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_wall_1
+								has_building = ct_wall_1
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_4_1
+						duration = -1
+					}
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_4_2
+							has_province_modifier = revolt_4_3
+							has_province_modifier = revolt_4_4
+							has_province_modifier = revolt_4_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_wall_2
+								has_building = ct_wall_2
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_4_2
+						duration = -1
+					}
+					remove_province_modifier = revolt_4_1
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_4_3
+							has_province_modifier = revolt_4_4
+							has_province_modifier = revolt_4_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_wall_3
+								has_building = ct_wall_3
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_4_3
+						duration = -1
+					}
+					remove_province_modifier = revolt_4_1
+					remove_province_modifier = revolt_4_2
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_4_4
+							has_province_modifier = revolt_4_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_wall_4
+								has_building = ct_wall_4
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_4_4
+						duration = -1
+					}
+					remove_province_modifier = revolt_4_1
+					remove_province_modifier = revolt_4_2
+					remove_province_modifier = revolt_4_3
+				}
+				if = {
+					limit = {
+						NOT = { has_province_modifier = revolt_4_5 }
+						capital_holding = {
+							OR = {
+								has_building = ca_wall_5
+								has_building = ct_wall_5
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_4_5
+						duration = -1
+					}
+					remove_province_modifier = revolt_4_1
+					remove_province_modifier = revolt_4_2
+					remove_province_modifier = revolt_4_3
+					remove_province_modifier = revolt_4_4
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_5_1
+							has_province_modifier = revolt_5_2
+							has_province_modifier = revolt_5_3
+							has_province_modifier = revolt_5_4
+							has_province_modifier = revolt_5_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_wall_q_1
+								has_building = ct_wall_q_1
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_5_1
+						duration = -1
+					}
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_5_2
+							has_province_modifier = revolt_5_3
+							has_province_modifier = revolt_5_4
+							has_province_modifier = revolt_5_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_wall_q_2
+								has_building = ct_wall_q_2
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_5_2
+						duration = -1
+					}
+					remove_province_modifier = revolt_5_1
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_5_3
+							has_province_modifier = revolt_5_4
+							has_province_modifier = revolt_5_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_wall_q_3
+								has_building = ct_wall_q_3
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_5_3
+						duration = -1
+					}
+					remove_province_modifier = revolt_5_1
+					remove_province_modifier = revolt_5_2
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_5_4
+							has_province_modifier = revolt_5_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_wall_q_4
+								has_building = ct_wall_q_4
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_5_4
+						duration = -1
+					}
+					remove_province_modifier = revolt_5_1
+					remove_province_modifier = revolt_5_2
+					remove_province_modifier = revolt_5_3
+				}
+				if = {
+					limit = {
+						NOT = { has_province_modifier = revolt_5_5 }
+						capital_holding = {
+							OR = {
+								has_building = ca_wall_q_5
+								has_building = ct_wall_q_5
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_5_5
+						duration = -1
+					}
+					remove_province_modifier = revolt_5_1
+					remove_province_modifier = revolt_5_2
+					remove_province_modifier = revolt_5_3
+					remove_province_modifier = revolt_5_4
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_6_1
+							has_province_modifier = revolt_6_2
+							has_province_modifier = revolt_6_3
+							has_province_modifier = revolt_6_4
+							has_province_modifier = revolt_6_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_keep_2
+								has_building = ct_training_grounds_2
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_6_1
+						duration = -1
+					}
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_6_2
+							has_province_modifier = revolt_6_3
+							has_province_modifier = revolt_6_4
+							has_province_modifier = revolt_6_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_keep_3
+								has_building = ct_training_grounds_3
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_6_2
+						duration = -1
+					}
+					remove_province_modifier = revolt_6_1
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_6_3
+							has_province_modifier = revolt_6_4
+							has_province_modifier = revolt_6_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_keep_4
+								has_building = ct_training_grounds_4
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_6_3
+						duration = -1
+					}
+					remove_province_modifier = revolt_6_1
+					remove_province_modifier = revolt_6_2
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_6_4
+							has_province_modifier = revolt_6_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_keep_5
+								has_building = ct_training_grounds_5
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_6_4
+						duration = -1
+					}
+					remove_province_modifier = revolt_6_1
+					remove_province_modifier = revolt_6_2
+					remove_province_modifier = revolt_6_3
+				}
+				if = {
+					limit = {
+						NOT = { has_province_modifier = revolt_6_5 }
+						capital_holding = {
+							OR = {
+								has_building = ca_keep_6
+								has_building = ct_training_grounds_6
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_6_5
+						duration = -1
+					}
+					remove_province_modifier = revolt_6_1
+					remove_province_modifier = revolt_6_2
+					remove_province_modifier = revolt_6_3
+					remove_province_modifier = revolt_6_4
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_7_1
+							has_province_modifier = revolt_7_2
+							has_province_modifier = revolt_7_3
+							has_province_modifier = revolt_7_4
+							has_province_modifier = revolt_7_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_armh_1
+								has_building = ct_geb_armh_1
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_7_1
+						duration = -1
+					}
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_7_2
+							has_province_modifier = revolt_7_3
+							has_province_modifier = revolt_7_4
+							has_province_modifier = revolt_7_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_armh_2
+								has_building = ct_geb_armh_2
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_7_2
+						duration = -1
+					}
+					remove_province_modifier = revolt_7_1
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_7_3
+							has_province_modifier = revolt_7_4
+							has_province_modifier = revolt_7_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_armh_3
+								has_building = ct_geb_armh_3
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_7_3
+						duration = -1
+					}
+					remove_province_modifier = revolt_7_1
+					remove_province_modifier = revolt_7_2
+				}
+				if = {
+					limit = {
+						NOR = {
+							has_province_modifier = revolt_7_4
+							has_province_modifier = revolt_7_5
+						}
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_armh_4
+								has_building = ct_geb_armh_4
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_7_4
+						duration = -1
+					}
+					remove_province_modifier = revolt_7_1
+					remove_province_modifier = revolt_7_2
+					remove_province_modifier = revolt_7_3
+				}
+				if = {
+					limit = {
+						NOT = { has_province_modifier = revolt_7_5 }
+						capital_holding = {
+							OR = {
+								has_building = ca_geb_armh_5
+								has_building = ct_geb_armh_5
+							}
+						}
+					}
+					add_province_modifier = {
+						name = revolt_7_5
+						duration = -1
+					}
+					remove_province_modifier = revolt_7_1
+					remove_province_modifier = revolt_7_2
+					remove_province_modifier = revolt_7_3
+					remove_province_modifier = revolt_7_4
+				}
+				if = {
+					limit = { no_revolt_in_nomad = yes }
+					remove_province_modifier = revolt_1_1
+					remove_province_modifier = revolt_1_2
+					remove_province_modifier = revolt_1_3
+					remove_province_modifier = revolt_1_4
+					remove_province_modifier = revolt_1_5
+					remove_province_modifier = revolt_2_1
+					remove_province_modifier = revolt_2_2
+					remove_province_modifier = revolt_2_3
+					remove_province_modifier = revolt_2_4
+					remove_province_modifier = revolt_2_5
+					remove_province_modifier = revolt_3_1
+					remove_province_modifier = revolt_3_2
+					remove_province_modifier = revolt_3_3
+					remove_province_modifier = revolt_3_4
+					remove_province_modifier = revolt_3_5
+					remove_province_modifier = revolt_4_1
+					remove_province_modifier = revolt_4_2
+					remove_province_modifier = revolt_4_3
+					remove_province_modifier = revolt_4_4
+					remove_province_modifier = revolt_4_5
+					remove_province_modifier = revolt_5_1
+					remove_province_modifier = revolt_5_2
+					remove_province_modifier = revolt_5_3
+					remove_province_modifier = revolt_5_4
+					remove_province_modifier = revolt_5_5
+					remove_province_modifier = revolt_6_1
+					remove_province_modifier = revolt_6_2
+					remove_province_modifier = revolt_6_3
+					remove_province_modifier = revolt_6_4
+					remove_province_modifier = revolt_6_5
+					remove_province_modifier = revolt_7_1
+					remove_province_modifier = revolt_7_2
+					remove_province_modifier = revolt_7_3
+					remove_province_modifier = revolt_7_4
+					remove_province_modifier = revolt_7_5
+				}
+			}
+		}
+		any_demesne_province = {
+			if = {
+				limit = {
+					has_province_modifier = revolt_1_5
+					has_province_modifier = revolt_1_4
+				}
+				remove_province_modifier = revolt_1_4
+			}
+			if = {
+				limit = {
+					has_province_modifier = revolt_2_5
+					has_province_modifier = revolt_2_4
+				}
+				remove_province_modifier = revolt_2_4
+			}
+			if = {
+				limit = {
+					has_province_modifier = revolt_3_5
+					has_province_modifier = revolt_3_4
+				}
+				remove_province_modifier = revolt_3_4
+			}
+			if = {
+				limit = {
+					has_province_modifier = revolt_4_5
+					has_province_modifier = revolt_4_4
+				}
+				remove_province_modifier = revolt_4_4
+			}
+			if = {
+				limit = {
+					has_province_modifier = revolt_5_5
+					has_province_modifier = revolt_5_4
+				}
+				remove_province_modifier = revolt_5_4
+			}
+			if = {
+				limit = {
+					has_province_modifier = revolt_6_5
+					has_province_modifier = revolt_6_4
+				}
+				remove_province_modifier = revolt_6_4
+			}
+			if = {
+				limit = {
+					has_province_modifier = revolt_7_5
+					has_province_modifier = revolt_7_4
+				}
+				remove_province_modifier = revolt_7_4
+			}
+			if = {
+				limit = {
+					has_province_modifier = terr_geb_1_5
+					has_province_modifier = terr_geb_1_4
+				}
+				remove_province_modifier = terr_geb_1_4
+			}
+			if = {
+				limit = {
+					has_province_modifier = terr_geb_2_5
+					has_province_modifier = terr_geb_2_4
+				}
+				remove_province_modifier = terr_geb_2_4
+			}
+		}
+	}
+	option = { name = OK }
+}
+
+# Todo personagem judeu recebe o traco do Techmod
+character_event = {
+	id = tmpulse.2
+	hide_window = yes
+	is_triggered_only = yes
+	only_rulers = yes
+	immediate = {
+		if = {
+			limit = {
+				religion_group = jewish_group
+				NOT = { trait = jude }
+			}
+			add_trait = jude
+		}
+		any_courtier = {
+			limit = {
+				religion_group = jewish_group
+				NOT = { trait = jude }
+			}
+			add_trait = jude
+		}
+	}
+	option = { name = OK }
+}
+

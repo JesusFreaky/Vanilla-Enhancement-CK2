@@ -1,0 +1,288 @@
+# Vanilla Enhancement: fundar uma republica mercante ou restaurar a monarquia
+# Adaptado de Founder of the Republic e Founder of the Monarchy para o CleanSlate
+decisions = {
+
+	ve_found_republic = {
+		is_high_prio = yes
+		only_playable = yes
+
+		ai = no
+
+		potential = {
+			has_dlc = "The Republic"
+			is_feudal = yes
+			is_patrician = no
+			higher_real_tier_than = COUNT
+			could_be_temporal_religious_head_trigger = yes
+		}
+
+		allow = {
+			wealth >= 500
+			independent = yes
+			war = no
+			prisoner = no
+			has_regent = no
+
+			capital_scope = {
+				is_coastal = yes
+			}
+
+			trigger_if = {
+				limit = { has_dlc = "Way of Life" }
+
+				OR = {
+					has_focus = focus_business
+					trait = vaishya
+				}
+			}
+
+			custom_tooltip = {
+				text = ve_found_republic_city_tooltip
+
+				hidden_tooltip = {
+					any_demesne_title = {
+						real_tier = BARON
+						holding_type = city
+
+						location = {
+							is_capital = yes
+						}
+					}
+				}
+			}
+
+			custom_tooltip = {
+				text = ve_found_republic_trade_post_tooltip
+
+				hidden_tooltip = {
+					NOT = {
+						any_demesne_province = {
+							has_trade_post = yes
+						}
+					}
+				}
+			}
+		}
+
+		effect = {
+			wealth = -500
+			prestige = -250
+
+			custom_tooltip = { text = ve_found_republic_effect_tooltip }
+
+			if = {
+				limit = {
+					OR = {
+						trait = brahmin
+						trait = kshatriya
+					}
+				}
+
+				add_trait = vaishya
+			}
+
+			hidden_effect = {
+				if = {
+					limit = {
+						OR = {
+							has_law = cognatic_succession
+							has_law = enatic_cognatic_succession
+						}
+						gender_equality_trigger = yes
+					}
+
+					any_demesne_title = {
+						limit = {
+							title = succ_law_title
+							is_law_potential = true_cognatic_succession
+						}
+
+						add_law = {
+							law = true_cognatic_succession
+							cooldown = no
+							opinion_effect = no
+						}
+					}
+				}
+
+				any_demesne_title = {
+					limit = { has_title_flag = ve_republic_abolished }
+					clr_title_flag = ve_republic_abolished
+				}
+
+				random_demesne_title = {
+					limit = {
+						real_tier = BARON
+						holding_type = city
+
+						location = {
+							is_capital = yes
+						}
+					}
+
+					make_capital_holding = yes
+				}
+			}
+
+			create_family_palace = yes
+			set_government_type = merchant_republic_government
+
+			hidden_effect = {
+				if = {
+					limit = {
+						num_of_government_vassals = {
+							government = merchant_republic_government
+							value < 1
+						}
+					}
+
+					# Vassalos de cidades viram as outras familias patricias
+					any_unique_dynasty_vassal = {
+						count = 4
+
+						limit = {
+							is_republic = yes
+							is_patrician = no
+							prisoner = no
+							is_incapable = no
+							is_adult = yes
+							is_lowborn = no
+						}
+
+						if = {
+							limit = {
+								OR = {
+									has_law = cognatic_succession
+									has_law = enatic_cognatic_succession
+								}
+								gender_equality_trigger = yes
+							}
+
+							any_demesne_title = {
+								limit = {
+									title = succ_law_title
+									is_law_potential = true_cognatic_succession
+								}
+
+								add_law = {
+									law = true_cognatic_succession
+									cooldown = no
+									opinion_effect = no
+								}
+							}
+						}
+
+						create_family_palace = yes
+						set_government_type = merchant_republic_government
+					}
+				}
+
+				chronicle = {
+					entry = CHRONICLE_VE_FOUNDED_REPUBLIC
+					picture = GFX_evt_busy_trading_dock_republic
+				}
+
+				narrative_event = { id = VEGOV.1 }
+				character_event = { id = VEGOV.2 days = 2 }
+			}
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	ve_restore_monarchy = {
+		is_high_prio = yes
+		only_playable = yes
+
+		ai = no
+
+		potential = {
+			is_merchant_republic = yes
+			is_patrician = yes
+		}
+
+		allow = {
+			higher_real_tier_than = COUNT
+			independent = yes
+			ruled_years >= 10
+			prestige >= 4000
+			war = no
+			prisoner = no
+			has_regent = no
+
+			custom_tooltip = {
+				text = ve_restore_monarchy_castle_tooltip
+
+				hidden_tooltip = {
+					any_demesne_title = {
+						real_tier = BARON
+						holding_type = castle
+
+						location = {
+							is_capital = yes
+						}
+					}
+				}
+			}
+		}
+
+		effect = {
+			custom_tooltip = { text = ve_restore_monarchy_effect_tooltip }
+
+			any_vassal = {
+				opinion = {
+					modifier = ve_abolished_republic
+					who = ROOT
+				}
+			}
+
+			hidden_effect = {
+				any_demesne_title = {
+					limit = { higher_real_tier_than = COUNT }
+					set_title_flag = ve_republic_abolished
+				}
+
+				random_demesne_title = {
+					limit = {
+						real_tier = BARON
+						holding_type = castle
+
+						location = {
+							is_capital = yes
+						}
+					}
+
+					make_capital_holding = yes
+				}
+			}
+
+			set_correct_feudal_government_type_effect = yes
+
+			if = {
+				limit = {
+					higher_real_tier_than = KING
+					NOT = { has_dlc = "Conclave" }
+				}
+
+				primary_title = {
+					add_law = feudal_administration
+				}
+			}
+
+			hidden_effect = {
+				chronicle = {
+					entry = CHRONICLE_VE_RESTORED_MONARCHY
+					picture = GFX_evt_castle_construction
+				}
+
+				narrative_event = { id = VEGOV.3 }
+			}
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

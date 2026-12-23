@@ -1,0 +1,11 @@
+# Flogi's Techmod: 01_techmod_opinion_modifiers.txt
+
+lended_money = { opinion = 25 }
+
+refused_lend_money = { opinion = -10 }
+
+invest_pos = { opinion = 20 }
+
+invest_neg = { opinion = -10 }
+
+invest_fail = { opinion = -10 }

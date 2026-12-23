@@ -1,0 +1,438 @@
+# Flogi's Techmod: construcoes novas (fort)
+
+fort = {
+	fa_geb_fort_1_0 = {
+		desc = fa_geb_fort_1_0_desc
+		add_number_to_name = no
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 0
+			TECH_CONSTRUCTION >= 0
+			TECH_NOBLE_CUSTOMS >= 0
+			TECH_SIEGE_EQUIPMENT >= 0
+			fort_building_allow = yes
+		}
+		gold_cost = 300
+		build_time = 720
+		fort_level = 1.0
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_1_1 = {
+		desc = fa_geb_fort_1_1_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 2
+			TECH_CONSTRUCTION >= 2
+			TECH_NOBLE_CUSTOMS >= 2
+			TECH_SIEGE_EQUIPMENT >= 2
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_1_0
+		add_number_to_name = no
+		gold_cost = 300
+		build_time = 720
+		fort_level = 1.0
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_1_2 = {
+		desc = fa_geb_fort_1_2_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 4
+			TECH_CONSTRUCTION >= 4
+			TECH_NOBLE_CUSTOMS >= 4
+			TECH_SIEGE_EQUIPMENT >= 4
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_1_1
+		add_number_to_name = no
+		gold_cost = 300
+		build_time = 720
+		fort_level = 1.0
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_1_3 = {
+		desc = fa_geb_fort_1_3_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 6
+			TECH_CONSTRUCTION >= 6
+			TECH_NOBLE_CUSTOMS >= 6
+			TECH_SIEGE_EQUIPMENT >= 6
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_1_2
+		add_number_to_name = no
+		gold_cost = 300
+		build_time = 720
+		fort_level = 1.0
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_6_0 = {
+		desc = fa_geb_fort_6_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 0
+			TECH_CONSTRUCTION >= 0
+			TECH_POPULAR_CUSTOMS >= 0
+			TECH_RECRUITMENT >= 0
+			fort_building_allow = yes
+		}
+		prerequisites = { fa_geb_fort_1_0 }
+		gold_cost = 50
+		build_time = 360
+		fort_level = 0.5
+		light_infantry = 25
+		light_cavalry = 50
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_6_1 = {
+		desc = fa_geb_fort_6_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 2
+			TECH_CONSTRUCTION >= 2
+			TECH_POPULAR_CUSTOMS >= 2
+			TECH_RECRUITMENT >= 2
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_6_0
+		prerequisites = { fa_geb_fort_1_1 }
+		gold_cost = 200
+		build_time = 720
+		fort_level = 0.5
+		light_infantry = 25
+		light_cavalry = 50
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_6_2 = {
+		desc = fa_geb_fort_6_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 4
+			TECH_CONSTRUCTION >= 4
+			TECH_POPULAR_CUSTOMS >= 4
+			TECH_RECRUITMENT >= 4
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_6_1
+		prerequisites = { fa_geb_fort_1_2 }
+		gold_cost = 300
+		build_time = 720
+		fort_level = 0.5
+		light_infantry = 50
+		light_cavalry = 100
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_6_3 = {
+		desc = fa_geb_fort_6_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 6
+			TECH_CONSTRUCTION >= 6
+			TECH_POPULAR_CUSTOMS >= 6
+			TECH_RECRUITMENT >= 6
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_6_2
+		prerequisites = { fa_geb_fort_1_3 }
+		gold_cost = 400
+		build_time = 720
+		fort_level = 0.5
+		light_infantry = 50
+		light_cavalry = 100
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_5_0 = {
+		desc = fa_geb_fort_5_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 0
+			TECH_CONSTRUCTION >= 0
+			TECH_NOBLE_CUSTOMS >= 0
+			TECH_RECRUITMENT >= 0
+			fort_building_allow = yes
+		}
+		prerequisites = { fa_geb_fort_1_0 }
+		gold_cost = 200
+		build_time = 1200
+		garrison_size = 0.25
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_5_1 = {
+		desc = fa_geb_fort_5_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 2
+			TECH_CONSTRUCTION >= 2
+			TECH_NOBLE_CUSTOMS >= 2
+			TECH_RECRUITMENT >= 2
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_5_0
+		prerequisites = { fa_geb_fort_1_1 }
+		gold_cost = 250
+		build_time = 1200
+		garrison_size = 0.25
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_5_2 = {
+		desc = fa_geb_fort_5_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 4
+			TECH_CONSTRUCTION >= 4
+			TECH_NOBLE_CUSTOMS >= 4
+			TECH_RECRUITMENT >= 4
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_5_1
+		prerequisites = { fa_geb_fort_1_2 }
+		gold_cost = 300
+		build_time = 1200
+		garrison_size = 0.25
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_5_3 = {
+		desc = fa_geb_fort_5_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 6
+			TECH_CONSTRUCTION >= 6
+			TECH_NOBLE_CUSTOMS >= 6
+			TECH_RECRUITMENT >= 6
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_5_2
+		prerequisites = { fa_geb_fort_1_3 }
+		gold_cost = 400
+		build_time = 1200
+		garrison_size = 0.25
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_2_0 = {
+		desc = fa_geb_fort_2_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 0
+			TECH_CONSTRUCTION >= 0
+			TECH_NOBLE_CUSTOMS >= 0
+			TECH_HEAVY_INFANTRY >= 0
+			fort_building_allow = yes
+		}
+		prerequisites = { fa_geb_fort_1_0 }
+		gold_cost = 100
+		build_time = 720
+		heavy_infantry = 50
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_2_1 = {
+		desc = fa_geb_fort_2_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 2
+			TECH_CONSTRUCTION >= 2
+			TECH_NOBLE_CUSTOMS >= 2
+			TECH_HEAVY_INFANTRY >= 2
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_2_0
+		prerequisites = { fa_geb_fort_1_1 }
+		gold_cost = 150
+		build_time = 720
+		heavy_infantry = 50
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_2_2 = {
+		desc = fa_geb_fort_2_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 4
+			TECH_CONSTRUCTION >= 4
+			TECH_NOBLE_CUSTOMS >= 4
+			TECH_HEAVY_INFANTRY >= 4
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_2_1
+		prerequisites = { fa_geb_fort_1_2 }
+		gold_cost = 200
+		build_time = 720
+		heavy_infantry = 50
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_2_3 = {
+		desc = fa_geb_fort_2_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 6
+			TECH_CONSTRUCTION >= 6
+			TECH_NOBLE_CUSTOMS >= 6
+			TECH_HEAVY_INFANTRY >= 6
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_2_2
+		prerequisites = { fa_geb_fort_1_3 }
+		gold_cost = 300
+		build_time = 720
+		heavy_infantry = 50
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_3_0 = {
+		desc = fa_geb_fort_3_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 0
+			TECH_CONSTRUCTION >= 0
+			TECH_NOBLE_CUSTOMS >= 0
+			TECH_LIGHT_INFANTRY >= 0
+			fort_building_allow = yes
+		}
+		prerequisites = { fa_geb_fort_1_0 }
+		gold_cost = 100
+		build_time = 560
+		archers = 50
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_3_1 = {
+		desc = fa_geb_fort_3_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 2
+			TECH_CONSTRUCTION >= 2
+			TECH_NOBLE_CUSTOMS >= 2
+			TECH_LIGHT_INFANTRY >= 2
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_3_0
+		prerequisites = { fa_geb_fort_1_1 }
+		gold_cost = 100
+		build_time = 560
+		archers = 50
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_3_2 = {
+		desc = fa_geb_fort_3_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 4
+			TECH_CONSTRUCTION >= 4
+			TECH_NOBLE_CUSTOMS >= 4
+			TECH_LIGHT_INFANTRY >= 4
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_3_1
+		prerequisites = { fa_geb_fort_1_2 }
+		gold_cost = 150
+		build_time = 560
+		archers = 50
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_3_3 = {
+		desc = fa_geb_fort_3_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 6
+			TECH_CONSTRUCTION >= 6
+			TECH_NOBLE_CUSTOMS >= 6
+			TECH_LIGHT_INFANTRY >= 6
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_3_2
+		prerequisites = { fa_geb_fort_1_3 }
+		gold_cost = 200
+		build_time = 560
+		archers = 50
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_4_0 = {
+		desc = fa_geb_fort_4_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 0
+			TECH_CONSTRUCTION >= 0
+			TECH_NOBLE_CUSTOMS >= 0
+			TECH_CAVALRY >= 0
+			fort_building_allow = yes
+		}
+		prerequisites = { fa_geb_fort_1_0 }
+		gold_cost = 150
+		build_time = 720
+		knights = 10
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_4_1 = {
+		desc = fa_geb_fort_4_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 2
+			TECH_CONSTRUCTION >= 2
+			TECH_NOBLE_CUSTOMS >= 2
+			TECH_CAVALRY >= 2
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_4_0
+		prerequisites = { fa_geb_fort_1_1 }
+		gold_cost = 200
+		build_time = 720
+		knights = 10
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_4_2 = {
+		desc = fa_geb_fort_4_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 4
+			TECH_CONSTRUCTION >= 4
+			TECH_NOBLE_CUSTOMS >= 4
+			TECH_CAVALRY >= 4
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_4_1
+		prerequisites = { fa_geb_fort_1_2 }
+		gold_cost = 200
+		build_time = 720
+		knights = 10
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+	fa_geb_fort_4_3 = {
+		desc = fa_geb_fort_4_0_desc
+		trigger = {
+			TECH_FORTIFICATIONS_CONSTRUCTION >= 6
+			TECH_CONSTRUCTION >= 6
+			TECH_NOBLE_CUSTOMS >= 6
+			TECH_CAVALRY >= 6
+			fort_building_allow = yes
+		}
+		upgrades_from = fa_geb_fort_4_2
+		prerequisites = { fa_geb_fort_1_3 }
+		gold_cost = 200
+		build_time = 720
+		knights = 10
+		military_techpoints = 0.01
+		ai_creation_factor = 105
+		extra_tech_building_start = -1
+	}
+}

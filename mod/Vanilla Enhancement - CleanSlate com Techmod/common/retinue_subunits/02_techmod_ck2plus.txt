@@ -1,0 +1,2959 @@
+# Flogi's Techmod: sequitos
+
+RETTYPE_CUL_En1 = {
+	first_type = 1
+	first_amount = 100
+	second_type = 5
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = english
+			culture = welsh
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.1
+		archers_offensive = 0.3
+	}
+}
+
+RETTYPE_CUL_En2 = {
+	first_type = 5
+	first_amount = 200
+	second_type = 3
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = english
+			culture = welsh
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_offensive = 0.3
+		light_cavalry_offensive = 0.1
+	}
+}
+
+RETTYPE_CUL_En3 = {
+	first_type = 1
+	first_amount = 150
+	second_type = 0
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = english
+			culture = welsh
+			culture = pictish
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.2
+		light_infantry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Sc1 = {
+	first_type = 2
+	first_amount = 300
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = scottish
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = { pikemen_defensive = 0.4 }
+}
+
+RETTYPE_CUL_Sc2 = {
+	first_type = 2
+	first_amount = 200
+	second_type = 0
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = scottish
+			culture = pictish
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		pikemen_defensive = 0.3
+		light_infantry_defensive = 0.1
+	}
+}
+
+RETTYPE_CUL_Sc3 = {
+	first_type = 2
+	first_amount = 150
+	second_type = 5
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = scottish
+			culture = pictish
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		pikemen_defensive = 0.2
+		archers_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Ba1 = {
+	first_type = 1
+	first_amount = 200
+	second_type = 3
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = pomeranian
+			culture_group = baltic
+			culture_group = finno_ugric
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_defensive = 0.3
+		light_cavalry_defensive = 0.3
+	}
+}
+
+RETTYPE_CUL_Ba2 = {
+	first_type = 1
+	first_amount = 200
+	second_type = 5
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = pomeranian
+			culture_group = baltic
+			culture_group = finno_ugric
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_defensive = 0.3
+		archers_defensive = 0.1
+	}
+}
+
+RETTYPE_CUL_Ba3 = {
+	first_type = 1
+	first_amount = 150
+	second_type = 0
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = pomeranian
+			culture_group = baltic
+			culture_group = finno_ugric
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_defensive = 0.2
+		light_infantry_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_At1 = {
+	first_type = 6
+	first_amount = 200
+	second_type = 3
+	second_amount = 100
+	special_troops = horse_archers
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = altaic
+			culture = persian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		horse_archers_offensive = 0.3
+		light_cavalry_offensive = 0.1
+	}
+}
+
+RETTYPE_CUL_At2 = {
+	first_type = 6
+	first_amount = 150
+	second_type = 0
+	second_amount = 150
+	special_troops = horse_archers
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = altaic
+			culture = persian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		horse_archers_offensive = 0.2
+		light_infantry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_At3 = {
+	first_type = 5
+	first_amount = 150
+	second_type = 3
+	second_amount = 150
+	special_troops = horse_archers
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = altaic
+			culture = persian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Fr1 = {
+	first_type = 4
+	first_amount = 125
+	second_type = 3
+	second_amount = 175
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = french
+			culture = occitan
+			culture = norman
+			culture = breton
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		knights_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Fr2 = {
+	first_type = 1
+	first_amount = 150
+	second_type = 3
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = french
+			culture = occitan
+			culture = norman
+			culture = breton
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Fr3 = {
+	first_type = 1
+	first_amount = 200
+	second_type = 5
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = french
+			culture = occitan
+			culture = norman
+			culture = breton
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.3
+		archers_offensive = 0.1
+	}
+}
+
+RETTYPE_CUL_G1 = {
+	first_type = 4
+	first_amount = 100
+	second_type = 3
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = central_germanic
+			culture_group = west_germanic
+			culture = bohemian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		knights_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_G2 = {
+	first_type = 1
+	first_amount = 100
+	second_type = 2
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = central_germanic
+			culture_group = west_germanic
+			culture = bohemian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_defensive = 0.2
+		pikemen_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_G3 = {
+	first_type = 5
+	first_amount = 100
+	second_type = 1
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = central_germanic
+			culture_group = west_germanic
+			culture = bohemian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_offensive = 0.1
+		heavy_infantry_offensive = 0.3
+	}
+}
+
+RETTYPE_CUL_Ib1 = {
+	first_type = 4
+	first_amount = 50
+	second_type = 3
+	second_amount = 250
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = iberian
+			culture = andalusian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		knights_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Ib2 = {
+	first_type = 1
+	first_amount = 150
+	second_type = 3
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = visigothic
+			culture_group = iberian
+			culture = andalusian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Ib3 = {
+	first_type = 0
+	first_amount = 150
+	second_type = 3
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = visigothic
+			culture_group = iberian
+			culture = andalusian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_infantry_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_It1 = {
+	first_type = 2
+	first_amount = 250
+	second_type = 1
+	second_amount = 50
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = { culture = italian }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		pikemen_offensive = 0.2
+		heavy_infantry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_It2 = {
+	first_type = 2
+	first_amount = 200
+	second_type = 0
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = { culture = italian }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		pikemen_offensive = 0.2
+		light_infantry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_It3 = {
+	first_type = 2
+	first_amount = 150
+	second_type = 5
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = { culture = italian }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		pikemen_offensive = 0.2
+		archers_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_R1 = {
+	first_type = 1
+	first_amount = 200
+	second_type = 3
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture_group = east_slavic
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.3
+		light_cavalry_offensive = 0.1
+	}
+}
+
+RETTYPE_CUL_R2 = {
+	first_type = 1
+	first_amount = 250
+	second_type = 6
+	second_amount = 50
+	special_troops = horse_archers
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture_group = east_slavic
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.3
+		horse_archers_offensive = 0.1
+	}
+}
+
+RETTYPE_CUL_R3 = {
+	first_type = 1
+	first_amount = 100
+	second_type = 0
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = { culture_group = east_slavic }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.2
+		light_infantry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_N1 = {
+	first_type = 1
+	first_amount = 300
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = north_germanic
+			culture = anglo_saxon
+			culture = frankish
+			culture = frisian
+			culture = suebi
+		}
+		NOT = { culture = saxon }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.2
+		heavy_infantry_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_N2 = {
+	first_type = 1
+	first_amount = 200
+	second_type = 5
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = north_germanic
+			culture = anglo_saxon
+			culture = frankish
+			culture = frisian
+			culture = suebi
+		}
+		NOT = { culture = saxon }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.2
+		heavy_infantry_defensive = 0.1
+		archers_defensive = 0.1
+	}
+}
+
+RETTYPE_CUL_N3 = {
+	first_type = 1
+	first_amount = 150
+	second_type = 0
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = north_germanic
+			culture = anglo_saxon
+			culture = frankish
+			culture = frisian
+			culture = suebi
+		}
+		NOT = { culture = saxon }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_defensive = 0.2
+		light_infantry_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Hu1 = {
+	first_type = 6
+	first_amount = 150
+	second_type = 3
+	second_amount = 150
+	special_troops = horse_archers
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = hungarian
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		horse_archers_defensive = 0.2
+		light_cavalry_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Hu2 = {
+	first_type = 6
+	first_amount = 100
+	second_type = 5
+	second_amount = 200
+	special_troops = horse_archers
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = hungarian
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		horse_archers_defensive = 0.2
+		archers_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Hu3 = {
+	first_type = 6
+	first_amount = 50
+	second_type = 0
+	second_amount = 250
+	special_troops = horse_archers
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = hungarian
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		horse_archers_defensive = 0.2
+		light_infantry_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_P1 = {
+	first_type = 4
+	first_amount = 100
+	second_type = 3
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = polish
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		knights_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_P2 = {
+	first_type = 1
+	first_amount = 200
+	second_type = 3
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = polish
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_P3 = {
+	first_type = 1
+	first_amount = 150
+	second_type = 5
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = polish
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.2
+		archers_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Bd1 = {
+	first_type = 6
+	first_amount = 300
+	special_troops = camel_cavalry
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = { culture = bedouin }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		camel_cavalry_offensive = 0.2
+		camel_cavalry_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Bd2 = {
+	first_type = 6
+	first_amount = 150
+	second_type = 5
+	second_amount = 150
+	special_troops = camel_cavalry
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = { culture = bedouin }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		camel_cavalry_offensive = 0.1
+		camel_cavalry_defensive = 0.1
+		archers_defensive = 0.1
+		archers_offensive = 0.1
+	}
+}
+
+RETTYPE_CUL_Bd3 = {
+	first_type = 0
+	first_amount = 150
+	second_type = 5
+	second_amount = 150
+	special_troops = camel_cavalry
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = { culture = bedouin }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_infantry_defensive = 0.1
+		light_infantry_offensive = 0.1
+		archers_defensive = 0.1
+		archers_offensive = 0.1
+	}
+}
+
+RETTYPE_CUL_Ep1 = {
+	first_type = 4
+	first_amount = 50
+	second_type = 6
+	second_amount = 250
+	special_troops = camel_cavalry
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = egyptian
+			culture = coptic
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		knights_defensive = 0.2
+		camel_cavalry_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Ep2 = {
+	first_type = 6
+	first_amount = 100
+	second_type = 3
+	second_amount = 200
+	special_troops = camel_cavalry
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = egyptian
+			culture = coptic
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_cavalry_defensive = 0.2
+		camel_cavalry_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Ep3 = {
+	first_type = 1
+	first_amount = 200
+	second_type = 5
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = egyptian
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_defensive = 0.2
+		archers_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Lv1 = {
+	first_type = 1
+	first_amount = 200
+	second_type = 3
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = levantine
+			culture = assyrian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_defensive = 0.2
+		light_cavalry_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Lv2 = {
+	first_type = 5
+	first_amount = 150
+	second_type = 3
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = levantine
+			culture = assyrian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_defensive = 0.2
+		light_cavalry_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Lv3 = {
+	first_type = 1
+	first_amount = 100
+	second_type = 0
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = levantine
+			culture = assyrian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_defensive = 0.2
+		light_infantry_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Ar1 = {
+	first_type = 4
+	first_amount = 100
+	second_type = 3
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = armenian
+			culture = kurdish
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		knights_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Ar2 = {
+	first_type = 4
+	first_amount = 50
+	second_type = 1
+	second_amount = 250
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = armenian
+			culture = kurdish
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		knights_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Ar3 = {
+	first_type = 1
+	first_amount = 200
+	second_type = 0
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = armenian
+			culture = kurdish
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		knights_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Ge1 = {
+	first_type = 4
+	first_amount = 50
+	second_type = 1
+	second_amount = 250
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = georgian
+			culture = alan
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		knights_offensive = 0.2
+		heavy_infantry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Ge2 = {
+	first_type = 1
+	first_amount = 200
+	second_type = 3
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = georgian
+			culture = alan
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Ge3 = {
+	first_type = 1
+	first_amount = 150
+	second_type = 5
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = georgian
+			culture = alan
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.2
+		archers_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Bz1 = {
+	first_type = 4
+	first_amount = 100
+	second_type = 3
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = greek
+			culture = roman
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		knights_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Bz2 = {
+	first_type = 1
+	first_amount = 250
+	second_type = 6
+	second_amount = 50
+	special_troops = horse_archers
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = greek
+			culture = roman
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.2
+		horse_archers_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Bz3 = {
+	first_type = 1
+	first_amount = 150
+	second_type = 5
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = greek
+			culture = roman
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_offensive = 0.2
+		archers_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Ir1 = {
+	first_type = 1
+	first_amount = 250
+	second_type = 3
+	second_amount = 50
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = irish
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_defensive = 0.3
+		light_cavalry_morale = 0.1
+	}
+}
+
+RETTYPE_CUL_Ir2 = {
+	first_type = 1
+	first_amount = 100
+	second_type = 0
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = irish
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_defensive = 0.1
+		light_infantry_defensive = 0.3
+	}
+}
+
+RETTYPE_CUL_Ir3 = {
+	first_type = 5
+	first_amount = 150
+	second_type = 0
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = irish
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_defensive = 0.2
+		light_infantry_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Et1 = {
+	first_type = 2
+	first_amount = 200
+	second_type = 0
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		OR = {
+			culture = ethiopian
+			culture = somali
+			culture = nubian
+			culture = daju
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		pikemen_offensive = 0.2
+		light_infantry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Et2 = {
+	first_type = 5
+	first_amount = 200
+	second_type = 3
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = ethiopian
+			culture = somali
+			culture = nubian
+			culture = daju
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Et3 = {
+	first_type = 5
+	first_amount = 150
+	second_type = 0
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = ethiopian
+			culture = somali
+			culture = nubian
+			culture = daju
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_offensive = 0.2
+		light_infantry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Wa1 = {
+	first_type = 5
+	first_amount = 200
+	second_type = 3
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		culture_group = west_african
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Wa2 = {
+	first_type = 5
+	first_amount = 200
+	second_type = 0
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture_group = west_african
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_offensive = 0.2
+		light_infantry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Wa3 = {
+	first_type = 5
+	first_amount = 100
+	second_type = 2
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture_group = west_african
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_offensive = 0.2
+		pikemen_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Sl1 = {
+	first_type = 3
+	first_amount = 300
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = south_slavic
+			culture = arberian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_cavalry_defensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Sl2 = {
+	first_type = 3
+	first_amount = 150
+	second_type = 5
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = south_slavic
+			culture = arberian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_cavalry_defensive = 0.2
+		archers_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Sl3 = {
+	first_type = 3
+	first_amount = 100
+	second_type = 0
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = south_slavic
+			culture = arberian
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_cavalry_defensive = 0.2
+		light_infantry_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_D1 = {
+	first_type = 2
+	first_amount = 300
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = { culture = dutch }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		pikemen_defensive = 0.2
+		pikemen_morale = 0.2
+	}
+}
+
+RETTYPE_CUL_D2 = {
+	first_type = 2
+	first_amount = 200
+	second_type = 5
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = { culture = dutch }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		pikemen_defensive = 0.2
+		pikemen_morale = 0.1
+		archers_defensive = 0.1
+	}
+}
+
+RETTYPE_CUL_D3 = {
+	first_type = 0
+	first_amount = 150
+	second_type = 2
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = { culture = dutch }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_infantry_defensive = 0.1
+		pikemen_defensive = 0.2
+		pikemen_morale = 0.1
+	}
+}
+
+RETTYPE_CUL_Ma1 = {
+	first_type = 3
+	first_amount = 200
+	second_type = 2
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = { culture = berber }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_cavalry_defensive = 0.2
+		pikemen_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Ma2 = {
+	first_type = 5
+	first_amount = 100
+	second_type = 2
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = { culture = berber }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_defensive = 0.2
+		pikemen_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Ma3 = {
+	first_type = 5
+	first_amount = 200
+	second_type = 3
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = { culture = berber }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_defensive = 0.2
+		light_cavalry_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Azt1 = {
+	first_type = 1
+	first_amount = 300
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = nahua
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = { heavy_infantry_offensive = 0.4 }
+}
+
+RETTYPE_CUL_Azt2 = {
+	first_type = 0
+	first_amount = 200
+	second_type = 1
+	second_amount = 100
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = nahua
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_infantry_offensive = 0.2
+		heavy_infantry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_Azt3 = {
+	first_type = 0
+	first_amount = 150
+	second_type = 5
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = nahua
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_infantry_offensive = 0.2
+		archers_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_JEWISH1 = {
+	first_type = 1
+	first_amount = 300
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture_group = israelite
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = { heavy_infantry_defensive = 0.4 }
+}
+
+RETTYPE_CUL_JEWISH2 = {
+	first_type = 0
+	first_amount = 150
+	second_type = 5
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture_group = israelite
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_infantry_offensive = 0.2
+		archers_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_JEWISH3 = {
+	first_type = 0
+	first_amount = 150
+	second_type = 5
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture_group = israelite
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_infantry_offensive = 0.2
+		archers_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_INDIAN1 = {
+	first_type = 5
+	first_amount = 282
+	second_type = 6
+	second_amount = 18
+	special_troops = war_elephants
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = indo_aryan_group
+			culture_group = dravidian_group
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_offensive = 0.2
+		war_elephants_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_INDIAN2 = {
+	first_type = 1
+	first_amount = 150
+	second_type = 0
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = indo_aryan_group
+			culture_group = dravidian_group
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_infantry_offensive = 0.2
+		heavy_infantry_defensive = 0.3
+	}
+}
+
+RETTYPE_CUL_INDIAN3 = {
+	first_type = 5
+	first_amount = 150
+	second_type = 0
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture_group = indo_aryan_group
+			culture_group = dravidian_group
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_infantry_offensive = 0.2
+		archers_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_NUBIAN1 = {
+	first_type = 5
+	first_amount = 150
+	second_type = 0
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = nubian
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_offensive = 0.2
+		light_infantry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_NUBIAN2 = {
+	first_type = 1
+	first_amount = 150
+	second_type = 2
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = nubian
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_defensive = 0.2
+		pikemen_defensive = 0.2
+	}
+}
+
+RETTYPE_CUL_NUBIAN3 = {
+	first_type = 1
+	first_amount = 150
+	second_type = 0
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = nubian
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_defensive = 0.2
+		light_infantry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_afghan_1 = {
+	first_type = 0
+	first_amount = 150
+	second_type = 5
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = afghan
+			culture = baloch
+			culture = sogdian
+			culture = saka
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_infantry_offensive = 0.1
+		light_infantry_defensive = 0.1
+		archers_offensive = 0.1
+		archers_morale = 0.1
+	}
+}
+
+RETTYPE_CUL_afghan_2 = {
+	first_type = 0
+	first_amount = 150
+	second_type = 1
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = afghan
+			culture = baloch
+			culture = sogdian
+			culture = saka
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_infantry_offensive = 0.1
+		light_infantry_defensive = 0.1
+		heavy_infantry_offensive = 0.1
+		heavy_infantry_morale = 0.1
+	}
+}
+
+RETTYPE_CUL_afghan_3 = {
+	first_type = 3
+	first_amount = 300
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		OR = {
+			culture = afghan
+			culture = baloch
+			culture = sogdian
+			culture = saka
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_cavalry_defensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+HORDE_RETTYPE_CAV1_PLUS = {
+	first_type = 3
+	first_amount = 250
+	hire_cost = 10
+	costs_prestige = yes
+	maintenance_multiplier = 0.27
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = yes
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+}
+
+HORDE_RETTYPE_CAV2_PLUS = {
+	first_type = 3
+	first_amount = 225
+	second_type = 6
+	second_amount = 25
+	special_troops = horse_archers
+	hire_cost = 25
+	costs_prestige = yes
+	maintenance_multiplier = 0.5263
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = yes
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+}
+
+HORDE_RETTYPE_CAV3_PLUS = {
+	first_type = 3
+	first_amount = 200
+	second_type = 6
+	second_amount = 50
+	special_troops = horse_archers
+	hire_cost = 25
+	maintenance_multiplier = 0.125
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = yes
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+}
+
+HORDE_RETTYPE_CAV4_PLUS = {
+	first_type = 3
+	first_amount = 150
+	second_type = 6
+	second_amount = 100
+	special_troops = horse_archers
+	hire_cost = 50
+	maintenance_multiplier = 0.238
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = yes
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+}
+
+HORDE_RETTYPE_CAV5_PLUS = {
+	first_type = 3
+	first_amount = 200
+	second_type = 4
+	second_amount = 50
+	hire_cost = 50
+	maintenance_multiplier = 0.227
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = yes
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+}
+
+HORDE_RETTYPE_CAV6_PLUS = {
+	first_type = 3
+	first_amount = 100
+	second_type = 4
+	second_amount = 150
+	hire_cost = 75
+	maintenance_multiplier = 0.25
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = yes
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+}
+
+HORDE_RETTYPE_CAV7_PLUS = {
+	first_type = 6
+	first_amount = 250
+	special_troops = horse_archers
+	hire_cost = 75
+	maintenance_multiplier = 0.3
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = yes
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+}
+
+HORDE_RETTYPE_INDIAN_PLUS = {
+	first_type = 3
+	first_amount = 200
+	second_type = 6
+	second_amount = 50
+	special_troops = war_elephants
+	hire_cost = 100
+	maintenance_multiplier = 0.625
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = yes
+		capital_scope = { region = world_india }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+}
+
+HORDE_RETTYPE_DESERT_PLUS = {
+	first_type = 3
+	first_amount = 100
+	second_type = 6
+	second_amount = 150
+	special_troops = camel_cavalry
+	hire_cost = 50
+	maintenance_multiplier = 0.416
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = yes
+		capital_scope = { terrain = desert }
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+}
+
+HORDE_RETTYPE_EUROPE_PLUS = {
+	first_type = 4
+	first_amount = 250
+	hire_cost = 100
+	maintenance_multiplier = 0.37
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = yes
+		capital_scope = {
+			OR = {
+				region = world_europe_west
+				region = world_europe_south
+			}
+		}
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+}
+
+RETTYPE_CUL_Cp3 = {
+	first_type = 1
+	first_amount = 300
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = coptic
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = { heavy_infantry_defensive = 0.3 }
+}
+
+RETTYPE_CUL_HAN1 = {
+	first_type = 5
+	first_amount = 300
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = han
+	}
+	modifier = { archers_defensive = 0.2 }
+}
+
+RETTYPE_CUL_HAN2 = {
+	first_type = 5
+	first_amount = 100
+	second_type = 2
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = han
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_defensive = 0.2
+		pikemen_offensive = 0.1
+	}
+}
+
+RETTYPE_CUL_HAN3 = {
+	first_type = 5
+	first_amount = 150
+	second_type = 3
+	second_amount = 150
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = han
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		archers_defensive = 0.2
+		light_cavalry_offensive = 0.1
+	}
+}
+
+RETTYPE_CUL_TIBET1 = {
+	first_type = 0
+	first_amount = 250
+	second_type = 3
+	second_amount = 50
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture_group = tibetan_group
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_infantry_offensive = 0.5
+		light_infantry_defensive = 0.3
+		light_infantry_morale = 0.1
+		light_cavalry_offensive = 0.2
+		light_cavalry_defensive = 0.2
+		light_cavalry_morale = 0.1
+	}
+}
+
+RETTYPE_CUL_TIBET2 = {
+	first_type = 0
+	first_amount = 300
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture_group = tibetan_group
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_infantry_offensive = 0.5
+		light_infantry_defensive = 0.3
+		light_infantry_morale = 0.1
+	}
+}
+
+RETTYPE_CUL_TIBET3 = {
+	first_type = 1
+	first_amount = 50
+	second_type = 5
+	second_amount = 250
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture_group = tibetan_group
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		heavy_infantry_defensive = 0.3
+		archers_defensive = 0.2
+		archers_offensive = 0.1
+		heavy_infantry_morale = 0.1
+	}
+}
+
+RETTYPE_CUL_JURCHEN_PLUS = {
+	first_type = 4
+	first_amount = 75
+	second_type = 3
+	second_amount = 175
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture = jurchen
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_cavalry_offensive = 0.1
+		light_cavalry_morale = 0.1
+		knights_offensive = 0.1
+		knights_defensive = 0.1
+	}
+}
+
+RETTYPE_CUL_CAf1 = {
+	first_type = 4
+	first_amount = 100
+	second_type = 3
+	second_amount = 200
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture_group = central_african
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		knights_offensive = 0.2
+		light_cavalry_offensive = 0.2
+	}
+}
+
+RETTYPE_CUL_CAf2 = {
+	first_type = 6
+	first_amount = 200
+	second_type = 3
+	second_amount = 100
+	special_troops = horse_archers
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture_group = central_african
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		horse_archers_offensive = 0.3
+		light_cavalry_offensive = 0.1
+	}
+}
+
+RETTYPE_CUL_CAf3 = {
+	first_type = 3
+	first_amount = 300
+	potential = {
+		can_have_retinues = yes
+		is_nomadic = no
+		culture_group = central_african
+		NOR = {
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = flogi_retinue
+			}
+			has_game_rule = {
+				name = flogis_mod_retinue
+				value = vanilla_retinue
+			}
+		}
+	}
+	modifier = {
+		light_cavalry_defensive = 0.1
+		light_cavalry_offensive = 0.3
+	}
+}

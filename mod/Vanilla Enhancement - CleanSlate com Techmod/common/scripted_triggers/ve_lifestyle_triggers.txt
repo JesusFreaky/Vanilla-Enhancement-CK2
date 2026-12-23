@@ -1,0 +1,107 @@
+# Vanilla Enhancement: sem limite de estilos de vida (Unlimited Lifestyle Traits).
+# Cada gatilho confere se o personagem ja tem o traco ou um oposto.
+# Para criar um limite, troque o "always = yes" abaixo, por exemplo, por: lifestyle_traits < 3
+has_lifestyle_room_trigger = {
+	always = yes
+}
+
+can_gain_lifestyle_administrator_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOT = { trait = administrator }
+}
+
+can_gain_lifestyle_architect_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOT = { trait = architect }
+}
+
+can_gain_lifestyle_celibate_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOR = {
+		trait = celibate
+		trait = hedonist
+		trait = master_seducer
+		trait = master_seductress
+	}
+}
+
+can_gain_lifestyle_duelist_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOT = { trait = duelist }
+}
+
+can_gain_lifestyle_game_master_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOT = { trait = game_master }
+}
+
+can_gain_lifestyle_gardener_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOT = { trait = gardener }
+}
+
+can_gain_lifestyle_hedonist_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOR = {
+		trait = hedonist
+		trait = celibate
+	}
+}
+
+can_gain_lifestyle_hunter_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOT = { trait = hunter }
+}
+
+can_gain_lifestyle_impaler_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOT = { trait = impaler }
+}
+
+can_gain_lifestyle_master_schemer_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOT = { trait = master_schemer }
+}
+
+can_gain_lifestyle_master_seducer_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOR = {
+		trait = master_seducer
+		trait = master_seductress
+		trait = celibate
+	}
+}
+
+can_gain_lifestyle_master_seductress_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOR = {
+		trait = master_seductress
+		trait = master_seducer
+		trait = celibate
+	}
+}
+
+can_gain_lifestyle_mystic_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOT = { trait = mystic }
+}
+
+can_gain_lifestyle_scholar_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOT = { trait = scholar }
+}
+
+can_gain_lifestyle_socializer_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOT = { trait = socializer }
+}
+
+can_gain_lifestyle_strategist_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOT = { trait = strategist }
+}
+
+can_gain_lifestyle_theologian_trigger = {
+	has_lifestyle_room_trigger = yes
+	NOT = { trait = theologian }
+}

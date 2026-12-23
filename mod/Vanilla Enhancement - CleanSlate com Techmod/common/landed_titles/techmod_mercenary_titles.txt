@@ -1,0 +1,1144 @@
+# Flogi's Techmod: techmod_mercenary_titles.txt
+
+d_lost_company = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 562
+	culture = greek
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = lost_company_composition
+}
+
+d_herculianer = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 541
+	culture = greek
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = herculianer_composition
+}
+
+d_jovian = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 541
+	culture = greek
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = jovian_composition
+}
+
+d_gilded_daggers = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 499
+	culture = greek
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = gilded_daggers_composition
+}
+
+d_legion_blacksea = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 582
+	culture = greek
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = legion_blacksea_composition
+}
+
+d_blacksea_band = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 647
+	culture = greek
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = blacksea_band_composition
+}
+
+d_swedish_band = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 152
+	culture = swedish
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = swedish_band_composition
+}
+
+d_danish_band = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 169
+	culture = danish
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = danish_band_composition
+}
+
+d_norwegian_band = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 105
+	culture = norwegian
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = norwegian_band_composition
+}
+
+d_spanish_company = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 382
+	culture = castilian
+	mercenary = yes
+	title = "CONDOTTIERO"
+	foa = "CONDOTTIERO_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = spanish_company_composition
+}
+
+d_spanish_legion = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 376
+	culture = castilian
+	mercenary = yes
+	title = "CONDOTTIERO"
+	foa = "CONDOTTIERO_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = spanish_legion_composition
+}
+
+d_spanish_horsemen = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 378
+	culture = castilian
+	mercenary = yes
+	title = "CONDOTTIERO"
+	foa = "CONDOTTIERO_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = spanish_horsemen_composition
+}
+
+d_spears = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 442
+	culture = italian
+	mercenary = yes
+	title = "CONDOTTIERO"
+	foa = "CONDOTTIERO_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = spears_composition
+}
+
+d_green_swords = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 61
+	culture = english
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = green_swords_composition
+}
+
+d_highlander = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 83
+	culture = scottish
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = highlander_composition
+}
+
+d_welsh_archers = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 20
+	culture = welsh
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = welsh_archers_composition
+}
+
+d_english_longbows = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 55
+	culture = english
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = english_longbows_composition
+}
+
+d_irish_company = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 11
+	culture = irish
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = irish_company_composition
+}
+
+d_wolftails = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 28
+	culture = welsh
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = wolftails_composition
+}
+
+d_hedge_knights = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 48
+	culture = english
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = hedge_knights_composition
+}
+
+d_turkman_legion = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 553
+	culture = turkish
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = turkman_legion_composition
+}
+
+d_rus_legion = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 823
+	culture = russian
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = rus_legion_composition
+}
+
+d_russian_exiles = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 809
+	culture = russian
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = russian_exiles_composition
+}
+
+d_dutch = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 261
+	culture = dutch
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = dutch_composition
+}
+
+d_german_company = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 195
+	culture = german
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = german_company_composition
+}
+
+d_roam_regiment = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 667
+	culture = vlach
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = roam_regiment_composition
+}
+
+d_ventura_company = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 447
+	culture = italian
+	mercenary = yes
+	title = "CONDOTTIERO"
+	foa = "CONDOTTIERO_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = ventura_company_composition
+}
+
+d_genoese_crossbowmen = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 435
+	culture = italian
+	mercenary = yes
+	title = "CONDOTTIERO"
+	foa = "CONDOTTIERO_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = genoese_crossbowmen_composition
+}
+
+d_rurik_raiders = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 797
+	culture = russian
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = rurik_raiders_composition
+}
+
+d_foresters = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 776
+	culture = lithuanian
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = foresters_composition
+}
+
+d_brotherhood_shield = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 762
+	culture = prussian
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = brotherhood_shield_composition
+}
+
+d_legion_nile = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1616
+	culture = egyptian
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = legion_nile_composition
+}
+
+d_soldiers_moon = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 491
+	culture = greek
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = soldiers_moon_composition
+}
+
+d_egypt_band = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1618
+	culture = egyptian
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = egypt_band_composition
+}
+
+d_arabic_band = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1533
+	culture = bedouin
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = arabic_band_composition
+}
+
+d_legion_sun = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1547
+	culture = bedouin
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = legion_sun_composition
+}
+
+d_nomadic_raiders = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1536
+	culture = bedouin
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = nomadic_raiders_composition
+}
+
+d_ethiopian_company = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1576
+	culture = bedouin
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = ethiopian_company_composition
+}
+
+d_nubian_company = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1597
+	culture = berber
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = nubian_company_composition
+}
+
+d_broken_arrow = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1557
+	culture = bedouin
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = broken_arrow_composition
+}
+
+d_ghanaian_company = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1694
+	culture = mande
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = ghanaian_company_composition
+}
+
+d_songhai_company = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1694
+	culture = mande
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = songhai_company_composition
+}
+
+d_songhai_band = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1694
+	culture = mande
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = songhai_band_composition
+}
+
+d_rome_legions = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 464
+	culture = roman
+	mercenary = yes
+	title = "CONDOTTIERO"
+	foa = "CONDOTTIERO_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = rome_legions_composition
+}
+
+d_pirates_1 = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 785
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = pirates_1_composition
+}
+
+d_pirates_2 = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 147
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = pirates_2_composition
+}
+
+d_pirates_3 = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 87
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = pirates_3_composition
+}
+
+d_pirates_4 = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 6
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = pirates_4_composition
+}
+
+d_pirates_5 = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 386
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = pirates_5_composition
+}
+
+d_pirates_6 = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1679
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = pirates_6_composition
+}
+
+d_pirates_7 = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 490
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = pirates_7_composition
+}
+
+d_pirates_8 = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 562
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = pirates_8_composition
+}
+
+d_pirates_9 = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 650
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = pirates_9_composition
+}
+
+d_pirates_10 = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1559
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = pirates_10_composition
+}
+
+d_pirates_11 = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1371
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = pirates_11_composition
+}
+
+d_pirates_12 = {
+	color = { 130 173 70 }
+	color2 = { 255 255 255 }
+	capital = 1266
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.00
+	mercenary_type = pirates_12_composition
+}
+
+d_indian_1 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1237
+	culture = telugu
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_1_composition
+}
+
+d_indian_2 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1250
+	culture = telugu
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_2_composition
+}
+
+d_indian_3 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1258
+	culture = tamil
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_3_composition
+}
+
+d_indian_4 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1225
+	culture = oriya
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_4_composition
+}
+
+d_indian_5 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1220
+	culture = oriya
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_5_composition
+}
+
+d_indian_6 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1327
+	culture = hindustani
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_6_composition
+}
+
+d_indian_7 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1316
+	culture = hindustani
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_7_composition
+}
+
+d_indian_8 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1179
+	culture = assamese
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_8_composition
+}
+
+d_indian_9 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1175
+	culture = assamese
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_9_composition
+}
+
+d_indian_10 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1395
+	culture = panjabi
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_10_composition
+}
+
+d_indian_11 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1389
+	culture = panjabi
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_11_composition
+}
+
+d_indian_12 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1381
+	culture = sindhi
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_12_composition
+}
+
+d_indian_13 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1372
+	culture = sindhi
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_13_composition
+}
+
+d_indian_14 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1261
+	culture = sinhala
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_14_composition
+}
+
+d_indian_15 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1264
+	culture = sinhala
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_15_composition
+}
+
+d_indian_16 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1371
+	culture = gujarati
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_16_composition
+}
+
+d_indian_17 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1362
+	culture = gujarati
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_17_composition
+}
+
+d_indian_18 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1315
+	culture = hindustani
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_18_composition
+}
+
+d_indian_19 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1189
+	culture = bengali
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_19_composition
+}
+
+d_indian_20 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1409
+	culture = zoroastrian
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_20_composition
+}
+
+d_indian_21 = {
+	color = { 110 60 30 }
+	color2 = { 255 255 255 }
+	capital = 1458
+	culture = baloch
+	mercenary = yes
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	landless = yes
+	primary = yes
+	independent = yes
+	strength_growth_per_century = 1.0
+	mercenary_type = d_indian_21_composition
+}

@@ -1,0 +1,14 @@
+ve_founded_republic_positive = {
+	opinion = 20
+	years = 10
+}
+
+ve_founded_republic_negative = {
+	opinion = -15
+	years = 100
+}
+
+ve_abolished_republic = {
+	opinion = -50
+	years = 30
+}

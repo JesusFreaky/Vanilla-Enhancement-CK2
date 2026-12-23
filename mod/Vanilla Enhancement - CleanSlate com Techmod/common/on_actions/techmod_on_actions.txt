@@ -1,0 +1,44 @@
+# Flogi's Techmod: ajustes anuais
+on_startup = {
+	events = {
+		tmpulse.1
+		tmpulse.2
+	}
+}
+
+on_yearly_pulse = {
+	events = {
+		tmpulse.1
+		tmpulse.2
+		flogi_hauptstadt.1
+		flogi_hauptstadt.2
+		flogi_hauptstadt.3
+		flogi_hauptstadt.4
+		flogi_hauptstadt.5
+		flogi_hauptstadt.6
+		flogi_hauptstadt.7
+		flogi_hauptstadt.8
+		flogi_hauptstadt.9
+		flogi_hauptstadt.10
+		flogi_hauptstadt.11
+		flogi_hauptstadt.12
+		flogi_hauptstadt.13
+		flogi_hauptstadt.14
+		flogi_hauptstadt.15
+		flogi_hauptstadt.16
+		flogi_hauptstadt.17
+		flogi_hauptstadt.18
+		flogi_hauptstadt.19
+		flogi_hauptstadt.20
+		flogi_hauptstadt.21
+		flogi_hauptstadt.22
+		flogi_hauptstadt.23
+		flogi_hauptstadt.24
+		flogi_hauptstadt.25
+		flogi_hauptstadt.26
+		flogi_hauptstadt.27
+		flogi_hauptstadt.28
+		flogi_hauptstadt.29
+		flogi_hauptstadt.30
+	}
+}

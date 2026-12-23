@@ -1,0 +1,114 @@
+# Vanilla Enhancement: fundacao da republica e restauracao da monarquia
+namespace = VEGOV
+
+narrative_event = {
+	id = VEGOV.1
+	title = EVTNAME_VEGOV_1
+	desc = EVTDESC_VEGOV_1
+	picture = GFX_evt_busy_trading_dock_republic
+
+	major = yes
+	is_triggered_only = yes # ve_found_republic
+
+	major_trigger = {
+		ai = no
+	}
+
+	option = {
+		name = EVTOPTA_VEGOV_1
+		trigger = { character = FROM }
+	}
+
+	option = {
+		name = EVTOPTB_VEGOV_1
+
+		trigger = {
+			NOT = { character = FROM }
+			is_patrician = no
+		}
+	}
+
+	option = {
+		name = EVTOPTC_VEGOV_1
+
+		trigger = {
+			NOT = { character = FROM }
+			is_patrician = yes
+		}
+	}
+}
+
+# Espera a chegada das familias patricias
+character_event = {
+	id = VEGOV.2
+
+	hide_window = yes
+	is_triggered_only = yes # ve_found_republic
+
+	immediate = {
+		any_vassal = {
+			limit = {
+				OR = {
+					is_patrician = yes
+					trait = midas_touched
+					trait = fortune_builder
+					trait = vaishya
+				}
+			}
+
+			opinion = { modifier = ve_founded_republic_positive who = ROOT }
+		}
+
+		any_courtier = {
+			limit = {
+				OR = {
+					trait = midas_touched
+					trait = fortune_builder
+					trait = vaishya
+				}
+			}
+
+			opinion = { modifier = ve_founded_republic_positive who = ROOT }
+		}
+
+		any_dynasty_member = {
+			limit = {
+				is_adult = yes
+				is_feudal = yes
+				NOT = { character = ROOT }
+
+				NOR = {
+					trait = midas_touched
+					trait = fortune_builder
+					trait = vaishya
+				}
+			}
+
+			opinion = { modifier = ve_founded_republic_negative who = ROOT }
+		}
+	}
+}
+
+narrative_event = {
+	id = VEGOV.3
+	title = EVTNAME_VEGOV_3
+	desc = EVTDESC_VEGOV_3
+	picture = GFX_evt_castle_construction
+
+	major = yes
+	is_triggered_only = yes # ve_restore_monarchy
+
+	major_trigger = {
+		ai = no
+	}
+
+	option = {
+		name = EVTOPTA_VEGOV_3
+		trigger = { character = FROM }
+	}
+
+	option = {
+		name = EVTOPTB_VEGOV_3
+		trigger = { NOT = { character = FROM } }
+	}
+}

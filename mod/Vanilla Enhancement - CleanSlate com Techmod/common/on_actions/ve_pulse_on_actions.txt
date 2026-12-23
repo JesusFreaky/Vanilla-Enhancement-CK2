@@ -1,0 +1,14 @@
+# Vanilla Enhancement: sorteio anual dos eventos de provincia do VIET e fim do gavelkind fora dos pagaos tribais
+on_startup = {
+	events = {
+		VESUC.1
+		VESUC.2
+	}
+}
+
+on_yearly_pulse = {
+	events = {
+		vepulse.1
+		VESUC.1
+	}
+}
