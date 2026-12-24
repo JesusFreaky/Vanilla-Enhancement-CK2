@@ -1,5 +1,16 @@
 # Novidades
 
+## 2.2 - 24/12/2026
+
+Comece uma campanha nova: a tecnologia inicial corrigida só vale nela. A versão anterior a estas correções rodou de 769 a 780, em modo observador, sem travar.
+
+- Logo, tela de abertura e telas de carregamento novas.
+- Ícones próprios para as decisões, ambições, sociedades, linhagens e Great Works novas.
+- Tibete, Nepal, Caxemira e Pamir voltaram a ter tecnologia inicial, perdida quando a Índia saiu do mapa.
+- Bônus que o jogo ignorava em linhagens, Great Works, repúblicas mercantes e ordens religiosas agora funcionam. O limite de vassalos deu lugar a opinião de vassalos.
+- A IA só pega empréstimo quando tem renda para pagar, e dá menos calote.
+- As janelas de escolha do Ruler Designer têm imagem.
+
 ## 2.1 - 24/12/2026
 
 Precisa de campanha nova: saves da versão anterior não funcionam. Esta versão ainda não foi testada no jogo.

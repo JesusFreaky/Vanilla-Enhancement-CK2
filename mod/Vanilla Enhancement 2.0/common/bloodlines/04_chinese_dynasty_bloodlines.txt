@@ -8,7 +8,7 @@ li_tang_bloodline_01 = {
 	tech_growth_modifier = 0.05
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_bloodlines_symbol_taoist
+	picture = GFX_bloodline_ve_li_tang_bloodline_01
 	flags = { historical_bloodline }
 }
 
@@ -27,7 +27,7 @@ li_tang_bloodline_02 = {
 	}
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_bloodlines_symbol_horse
+	picture = GFX_bloodline_ve_li_tang_bloodline_02
 	flags = { historical_bloodline }
 }
 
@@ -42,7 +42,7 @@ zhao_song_bloodline_01 = {
 	global_tax_modifier = 0.03
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_bloodlines_symbol_taoist
+	picture = GFX_bloodline_ve_zhao_song_bloodline_01
 	flags = { historical_bloodline }
 }
 
@@ -56,6 +56,6 @@ zhao_song_bloodline_02 = {
 	tech_growth_modifier = 0.1
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_bloodlines_symbol_taoist
+	picture = GFX_bloodline_ve_zhao_song_bloodline_02
 	flags = { historical_bloodline }
 }

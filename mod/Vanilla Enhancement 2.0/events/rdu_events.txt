@@ -5,6 +5,7 @@ namespace = rdu_events
 #Trait Maintenance
 character_event = {
 	id = rdu_events.1
+	picture = GFX_evt_council
 	ai = no
 	desc = "EVTDESCrdu_events.1"
 	
@@ -32,6 +33,7 @@ character_event = {
 # Main menu
 character_event = {
 	id = rdu_events.2
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.2"
 
 	hide_from = yes
@@ -61,6 +63,7 @@ character_event = {
 # Troops menu
 character_event = {
 	id = rdu_events.3
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.3"
 
 	hide_from = yes
@@ -91,6 +94,7 @@ character_event = {
 # Complete armies: every regular troop type, split into three flanks
 character_event = {
 	id = rdu_events.4
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.4"
 
 	hide_from = yes
@@ -283,6 +287,7 @@ character_event = {
 # Gold, prestige and piety
 character_event = {
 	id = rdu_events.5
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.5"
 
 	hide_from = yes
@@ -313,6 +318,7 @@ character_event = {
 # Gold
 character_event = {
 	id = rdu_events.6
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.6"
 
 	hide_from = yes
@@ -343,6 +349,7 @@ character_event = {
 # Prestige
 character_event = {
 	id = rdu_events.7
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.7"
 
 	hide_from = yes
@@ -373,6 +380,7 @@ character_event = {
 # Piety
 character_event = {
 	id = rdu_events.8
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.8"
 
 	hide_from = yes
@@ -403,6 +411,7 @@ character_event = {
 # Special troops: Special cavalry
 character_event = {
 	id = rdu_events.30
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.30"
 
 	hide_from = yes
@@ -433,6 +442,7 @@ character_event = {
 # Regular troops, one type (1)
 character_event = {
 	id = rdu_events.22
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.22"
 
 	hide_from = yes
@@ -463,6 +473,7 @@ character_event = {
 # Regular troops, one type (2)
 character_event = {
 	id = rdu_events.23
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.23"
 
 	hide_from = yes
@@ -493,6 +504,7 @@ character_event = {
 # Heavy Infantry
 character_event = {
 	id = rdu_events.40
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.40"
 
 	hide_from = yes
@@ -639,6 +651,7 @@ character_event = {
 # Light Infantry
 character_event = {
 	id = rdu_events.41
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.41"
 
 	hide_from = yes
@@ -785,6 +798,7 @@ character_event = {
 # Archers
 character_event = {
 	id = rdu_events.42
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.42"
 
 	hide_from = yes
@@ -931,6 +945,7 @@ character_event = {
 # Pikemen
 character_event = {
 	id = rdu_events.43
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.43"
 
 	hide_from = yes
@@ -1077,6 +1092,7 @@ character_event = {
 # Light Cavalry
 character_event = {
 	id = rdu_events.44
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.44"
 
 	hide_from = yes
@@ -1223,6 +1239,7 @@ character_event = {
 # Heavy Cavalry
 character_event = {
 	id = rdu_events.45
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.45"
 
 	hide_from = yes
@@ -1369,6 +1386,7 @@ character_event = {
 # Horse Archers
 character_event = {
 	id = rdu_events.46
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.46"
 
 	hide_from = yes
@@ -1515,6 +1533,7 @@ character_event = {
 # Camel Cavalry
 character_event = {
 	id = rdu_events.47
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.47"
 
 	hide_from = yes
@@ -1661,6 +1680,7 @@ character_event = {
 # War Elephants
 character_event = {
 	id = rdu_events.48
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.48"
 
 	hide_from = yes
@@ -1806,6 +1826,7 @@ character_event = {
 
 character_event = {
 	id = rdu_events.12
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.12"
 	
 	is_triggered_only = yes
@@ -1853,6 +1874,7 @@ character_event = {
 #More than human
 character_event = {
 	id = rdu_events.16
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.16"
 	
 	hide_from = yes
@@ -1883,6 +1905,7 @@ character_event = {
 #Remove RDU More Options
 character_event = {
 	id = rdu_events.17
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.17"
 	
 	hide_from = yes
@@ -1905,6 +1928,7 @@ character_event = {
 #Beast Options 1
 character_event = {
 	id = rdu_events.18
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.18"
 	
 	hide_from = yes
@@ -1938,6 +1962,7 @@ character_event = {
 #Beast Options 2
 character_event = {
 	id = rdu_events.19
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.18"
 	
 	hide_from = yes
@@ -1972,6 +1997,7 @@ character_event = {
 #Beast Options 3
 character_event = {
 	id = rdu_events.20
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.18"
 	
 	hide_from = yes
@@ -2006,6 +2032,7 @@ character_event = {
 #Beast Options 4
 character_event = {
 	id = rdu_events.21
+	picture = GFX_evt_council
 	desc = "EVTDESCrdu_events.18"
 	
 	hide_from = yes

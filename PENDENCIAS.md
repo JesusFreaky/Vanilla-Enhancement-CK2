@@ -135,4 +135,26 @@ Avisos do registro que podem ficar: capacetes 3D que nao existem em nenhum dos m
 ## Sem texto ou sem icone (ja era assim no VE)
 
 - VIETmisc.9045 a 9052 nao tem texto e nao aparecem mais.
-- 42 decisoes das ordens de cavaleiros e do RDU nao tem icone proprio.
+
+## Identidade visual (2026-12-24)
+
+- Logo 2C: V ocre de iluminura em quadro azul e vermelho, nome em letra gotica (Old English Text MT). Scripts, SVG, PNG e as telas antigas em `Ferramentas\Identidade VE` (`node telas.js <pasta temporaria>` refaz tudo a partir de `originais`; versoes recusadas em `descartado`).
+- 25 telas refeitas: a primeira e a logo em pergaminho; as outras 24 sao as pinturas que o VE ja usava, com a logo clara. `ve_logo.jpg` e a imagem do launcher.
+- Conferir no jogo: posicao da logo nas telas e no fundo do menu, e a imagem no launcher.
+
+## Arte do conteudo novo (2026-12-24)
+
+- Icones proprios no molde do CK2, desenhados em `Ferramentas\Icones VE` (`python -B grava.py`, com o Pillow no PYTHONPATH, refaz e registra tudo; arquivos trocados ficam em `originais`).
+- 64 imagens para 72 decisoes, 12 ambicoes refeitas, 10 tracos (marcas de idade e bau do Ruler Designer, Jew), 37 obras-primas das Great Works, 17 linhagens e simbolo proprio para as ligas do sul, do norte e do leste. Sprites novos em `interface/ve_art.gfx`.
+- As 6 acoes de foco e o guia de tracos tinham perdido o registro do icone; corrigido.
+- Os outros tracos novos (Roll Community Traits e ordens de cavaleiros) ja tinham imagem propria no molde do jogo e ficaram como estavam.
+- Conferir no jogo: icones nas decisoes de assentamento e de titulo, janela da Great Work, janela da linhagem e as quatro ligas.
+
+## Teste de 2026-12-24, primeiro log
+
+- Corrigido na Oficina por `ve_log1.py` (reexecutavel; ANTES=copia de antes do corte da India): sementes de tecnologia do Tibete, Nepal, Caxemira e Pamir, que tinham saido com a India; `vassal_limit` (so vale em leis) virou opiniao de vassalo em linhagens e Great Works; opinioes sunita, dinamarquesa e hedonista definidas; +2 postos das republicas passou para o palacio da familia (fp_mansion_2); a Graca da Concordia da opiniao da dinastia.
+- No log e sem efeito: predios do historico sem o pre-requisito do Techmod, eventos sem imagem e modelos de tropa que ja faltavam.
+- 11 anos em modo observador (769 a 780, save de 780): sem travar e sem erro novo no log depois do inicio. Ouro estavel (mediana de duque 114 em 778 e 132 em 780), 32 guerras, todas as sociedades novas com membros. As janelas nao foram vistas por um jogador.
+- 133 governantes em calote: a IA pequena pegava 300 de ouro sem renda para pagar. Agora so pega com renda de 8 por mes, e so da calote quando nao tem nem os 75 da multa (`ve_log1.py`).
+- Janelas de escolha do Ruler Designer (27 em `rdu_events.txt`) ganharam imagem. Os outros eventos "sem imagem" do log escolhem a imagem pelo texto e estao certos; os capacetes 3D que faltam sao invisiveis de proposito.
+- Corrigido, instalado e publicado como 2.2 em 2026-12-24. A 2.2 em si ainda nao rodou no jogo; precisa de campanha nova para a tecnologia do Tibete.

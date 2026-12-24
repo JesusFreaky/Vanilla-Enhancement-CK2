@@ -12,7 +12,7 @@ ve_faith_concord = {
 	icon = 33
 	diplomacy = 1
 	vassal_opinion = 5
-	spouse_opinion = 10
+	dynasty_opinion = 10
 }
 ve_faith_wisdom = {
 	icon = 33

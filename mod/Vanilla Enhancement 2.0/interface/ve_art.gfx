@@ -1,0 +1,513 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_bloodline_ve_abbasid"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_abbasid.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_byzantine_iconoclasm"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_byzantine_iconoclasm.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_charlemagne"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_charlemagne.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_eastern_champion_bloodline"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_eastern_champion_bloodline.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_female_champion_bloodline"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_female_champion_bloodline.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_generic_champion_bloodline"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_generic_champion_bloodline.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_great_knud"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_great_knud.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_li_tang_bloodline_01"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_li_tang_bloodline_01.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_li_tang_bloodline_02"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_li_tang_bloodline_02.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_northern_champion_bloodline"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_northern_champion_bloodline.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_risk_champion_bloodline"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_risk_champion_bloodline.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_southern_champion_bloodline"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_southern_champion_bloodline.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_umayyad"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_umayyad.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_western_champion_bloodline"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_western_champion_bloodline.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_yuanhao"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_yuanhao.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_zhao_song_bloodline_01"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_zhao_song_bloodline_01.dds"
+	}
+	spriteType = {
+		name = "GFX_bloodline_ve_zhao_song_bloodline_02"
+		texturefile = "gfx\\interface\\bloodlines\\bloodline_ve_zhao_song_bloodline_02.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_archers_dec_1"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_archers_1.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_archers_dec_2"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_archers_2.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_archers_dec_3"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_archers_3.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_archers_dec_down"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_archers_down.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_heavy_infantry_dec_1"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_heavy_infantry_1.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_heavy_infantry_dec_2"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_heavy_infantry_2.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_heavy_infantry_dec_3"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_heavy_infantry_3.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_heavy_infantry_dec_down"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_heavy_infantry_down.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_knights_dec_1"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_knights_1.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_knights_dec_2"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_knights_2.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_knights_dec_3"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_knights_3.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_knights_dec_down"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_knights_down.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_light_cavalry_dec_1"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_light_cavalry_1.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_light_cavalry_dec_2"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_light_cavalry_2.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_light_cavalry_dec_3"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_light_cavalry_3.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_light_cavalry_dec_down"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_light_cavalry_down.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_light_infantry_dec_1"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_light_infantry_1.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_light_infantry_dec_2"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_light_infantry_2.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_light_infantry_dec_3"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_light_infantry_3.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_light_infantry_dec_down"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_light_infantry_down.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_pikemen_dec_1"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_pikemen_1.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_pikemen_dec_2"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_pikemen_2.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_pikemen_dec_3"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_pikemen_3.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_pikemen_dec_down"
+		texturefile = "gfx\\interface\\decision_icon_ve_arena_pikemen_down.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_power_arena_AI"
+		texturefile = "gfx\\interface\\decision_icon_ve_torneio.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_power_arena_champ_dummy"
+		texturefile = "gfx\\interface\\decision_icon_ve_campeonato.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_power_arena_dummy"
+		texturefile = "gfx\\interface\\decision_icon_ve_torneio.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_power_holy_castle_province"
+		texturefile = "gfx\\interface\\decision_icon_ve_oferta_castelo.dds"
+	}
+	spriteType = {
+		name = "GFX_chivalry_power_squire_dummy"
+		texturefile = "gfx\\interface\\decision_icon_ve_escudeiro.dds"
+	}
+	spriteType = {
+		name = "GFX_claim_cheap_county"
+		texturefile = "gfx\\interface\\decision_icon_ve_pretensao_condado.dds"
+	}
+	spriteType = {
+		name = "GFX_claim_cheap_duchy"
+		texturefile = "gfx\\interface\\decision_icon_ve_pretensao_ducado.dds"
+	}
+	spriteType = {
+		name = "GFX_claim_cheap_kingdom"
+		texturefile = "gfx\\interface\\decision_icon_ve_pretensao_reino.dds"
+	}
+	spriteType = {
+		name = "GFX_claim_expensive_county"
+		texturefile = "gfx\\interface\\decision_icon_ve_pretensao_condado.dds"
+	}
+	spriteType = {
+		name = "GFX_claim_expensive_duchy"
+		texturefile = "gfx\\interface\\decision_icon_ve_pretensao_ducado.dds"
+	}
+	spriteType = {
+		name = "GFX_claim_expensive_kingdom"
+		texturefile = "gfx\\interface\\decision_icon_ve_pretensao_reino.dds"
+	}
+	spriteType = {
+		name = "GFX_claim_moderate_county"
+		texturefile = "gfx\\interface\\decision_icon_ve_pretensao_condado.dds"
+	}
+	spriteType = {
+		name = "GFX_claim_moderate_duchy"
+		texturefile = "gfx\\interface\\decision_icon_ve_pretensao_ducado.dds"
+	}
+	spriteType = {
+		name = "GFX_claim_moderate_kingdom"
+		texturefile = "gfx\\interface\\decision_icon_ve_pretensao_reino.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_chivalry_hide_rank_up"
+		texturefile = "gfx\\interface\\decision_icon_ve_alerta.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_chivalry_holy_society_one"
+		texturefile = "gfx\\interface\\decision_icon_ve_ordem_nova.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_chivalry_holy_society_one_feminist"
+		texturefile = "gfx\\interface\\decision_icon_ve_ordem_nova_mulheres.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_chivalry_remove_bounty"
+		texturefile = "gfx\\interface\\decision_icon_ve_recompensa_tirar.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_chivalry_remove_bounty_target"
+		texturefile = "gfx\\interface\\decision_icon_ve_recompensa_tirar.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_chivalry_set_bounty"
+		texturefile = "gfx\\interface\\decision_icon_ve_recompensa.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_mission_chivalry_helpwar"
+		texturefile = "gfx\\interface\\decision_icon_ve_missao_guerra.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_mission_chivalry_hunt"
+		texturefile = "gfx\\interface\\decision_icon_ve_missao_caca.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_mission_chivalry_training"
+		texturefile = "gfx\\interface\\decision_icon_ve_missao_treino.dds"
+	}
+	spriteType = {
+		name = "GFX_rdu_more_options"
+		texturefile = "gfx\\interface\\decision_icon_ve_rdu_mais.dds"
+	}
+	spriteType = {
+		name = "GFX_remove_rdu_more_options"
+		texturefile = "gfx\\interface\\decision_icon_ve_rdu_tirar.dds"
+	}
+	spriteType = {
+		name = "GFX_request_to_rank_up_within_fighter_societies"
+		texturefile = "gfx\\interface\\decision_icon_ve_subir_guilda.dds"
+	}
+	spriteType = {
+		name = "GFX_request_to_rank_up_within_holyorder_societies"
+		texturefile = "gfx\\interface\\decision_icon_ve_subir_ordem.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_age_10"
+		texturefile = "gfx\\traits\\ve_age_10.dds"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_trait_age_100"
+		texturefile = "gfx\\traits\\ve_age_100.dds"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_trait_age_1000"
+		texturefile = "gfx\\traits\\ve_age_1000.dds"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_trait_age_15"
+		texturefile = "gfx\\traits\\ve_age_15.dds"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_trait_age_2"
+		texturefile = "gfx\\traits\\ve_age_2.dds"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_trait_age_25"
+		texturefile = "gfx\\traits\\ve_age_25.dds"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_trait_age_5"
+		texturefile = "gfx\\traits\\ve_age_5.dds"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_trait_age_50"
+		texturefile = "gfx\\traits\\ve_age_50.dds"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_trait_rdu_more_options"
+		texturefile = "gfx\\traits\\ve_rdu_more_options.dds"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_alazhar"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_alazhar.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_apostolic_palace"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_apostolic_palace.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_buddhas_bamiyan"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_buddhas_bamiyan.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_cathedral_aachen"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_cathedral_aachen.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_cathedral_hagia_sophia"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_cathedral_hagia_sophia.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_cathedral_kiev"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_cathedral_kiev.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_cathedral_lalibela"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_cathedral_lalibela.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_cathedral_notre_dame"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_cathedral_notre_dame.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_cathedral_pisa"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_cathedral_pisa.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_cathedral_san_marco"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_cathedral_san_marco.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_cathedral_santiago"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_cathedral_santiago.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_cathedral_westminster"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_cathedral_westminster.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_caves_mogao"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_caves_mogao.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_fortress_krak"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_fortress_krak.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_house_of_wisdom"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_house_of_wisdom.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_lighthouse_alexandria"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_lighthouse_alexandria.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_mausoleum_halicarnassus"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_mausoleum_halicarnassus.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_mosque_cordoba"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_mosque_cordoba.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_mosque_damascus"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_mosque_damascus.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_mosque_djenne"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_mosque_djenne.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_mosque_kairouan"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_mosque_kairouan.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_mosque_mecca"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_mosque_mecca.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_mosque_samarra"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_mosque_samarra.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_pagan_stones_stonehenge"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_pagan_stones_stonehenge.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_palace_alhambra"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_palace_alhambra.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_palace_persepolis"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_palace_persepolis.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_parthenon"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_parthenon.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_pyramid_giza"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_pyramid_giza.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_qarawiyyin"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_qarawiyyin.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_stones_tara"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_stones_tara.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_temple_hindu_konark"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_temple_hindu_konark.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_temple_jokhang"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_temple_jokhang.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_temple_mount_jerusalem"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_temple_mount_jerusalem.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_temple_uppsala"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_temple_uppsala.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_underground_city_petra"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_underground_city_petra.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_wall_gorgan"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_wall_gorgan.dds"
+	}
+	spriteType = {
+		name = "GFX_upgrade_icon_ve_wall_hadrian"
+		texturefile = "gfx\\interface\\wonder_interface\\wonder_upgrades\\wonder_upgrade_ve_wall_hadrian.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_trait_guide"
+		texturefile = "gfx\\interface\\decision_icon_ve_guia.dds"
+	}
+	spriteType = {
+		name = "GFX_vfoc_beast"
+		texturefile = "gfx\\interface\\decision_icon_ve_fera.dds"
+	}
+	spriteType = {
+		name = "GFX_vfoc_caravan"
+		texturefile = "gfx\\interface\\decision_icon_ve_caravana.dds"
+	}
+	spriteType = {
+		name = "GFX_vfoc_court"
+		texturefile = "gfx\\interface\\decision_icon_ve_corte.dds"
+	}
+	spriteType = {
+		name = "GFX_vfoc_gathering"
+		texturefile = "gfx\\interface\\decision_icon_ve_familia.dds"
+	}
+	spriteType = {
+		name = "GFX_vfoc_network"
+		texturefile = "gfx\\interface\\decision_icon_ve_rede.dds"
+	}
+	spriteType = {
+		name = "GFX_vfoc_vision"
+		texturefile = "gfx\\interface\\decision_icon_ve_visao.dds"
+	}
+}

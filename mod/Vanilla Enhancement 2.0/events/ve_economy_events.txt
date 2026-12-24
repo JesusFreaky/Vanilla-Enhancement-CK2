@@ -43,6 +43,12 @@ character_event = {
 			years = 10
 			inherit = yes
 		}
-		ai_chance = { factor = 5 }
+		ai_chance = {
+			factor = 5
+			modifier = {
+				factor = 0
+				wealth >= 75
+			}
+		}
 	}
 }

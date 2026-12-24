@@ -100,18 +100,18 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_ve_faith_devotion"
-		textureFile = "gfx\\interface\\decision_icon_do_penance.dds"
+		textureFile = "gfx\\interface\\decision_icon_ve_graca.dds"
 	}
 	spriteType = {
 		name = "GFX_ve_faith_open_doors"
-		textureFile = "gfx\\interface\\decision_icon_sadaqah_saddka.dds"
+		textureFile = "gfx\\interface\\decision_icon_ve_portas.dds"
 	}
 	spriteType = {
 		name = "GFX_ve_faith_blessing"
-		textureFile = "gfx\\interface\\decision_icon_coronation_ceremony.dds"
+		textureFile = "gfx\\interface\\decision_icon_ve_bencao.dds"
 	}
 	spriteType = {
 		name = "GFX_ve_faith_care_for_sick"
-		textureFile = "gfx\\interface\\decision_icon_seek_treatment.dds"
+		textureFile = "gfx\\interface\\decision_icon_ve_doentes.dds"
 	}
 }

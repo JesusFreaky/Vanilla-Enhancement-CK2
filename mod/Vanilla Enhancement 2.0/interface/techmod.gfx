@@ -6,7 +6,7 @@ spriteTypes = {
 
 	spriteType = {
 		name = "GFX_trait_jude"
-		texturefile = "gfx/traits/jude.tga"
+		texturefile = "gfx\\traits\\ve_jewish_faith.dds"
 		noOfFrames = 1
 		norefcount = yes
 		effectFile = "gfx/FX/buttonstate.lua"

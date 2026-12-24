@@ -10,11 +10,10 @@ charlemagne = {
 	catholic_opinion = 10
 	frankish_opinion = 10
 	central_germanic_opinion = 10
-	vassal_opinion = 3
-	vassal_limit = 5
+	vassal_opinion = 5
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_bloodlines_symbol_carolingian
+	picture = GFX_bloodline_ve_charlemagne
 	flags = { historical_bloodline bloodline_heroes }
 }
 
@@ -30,7 +29,7 @@ great_knud = {
 	global_tax_modifier = 0.03
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_bloodlines_symbol_war
+	picture = GFX_bloodline_ve_great_knud
 	flags = { historical_bloodline bloodline_historical_norse }
 }
 
@@ -49,7 +48,7 @@ byzantine_iconoclasm = {
 	}
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_bloodlines_symbol_cross_orthodox
+	picture = GFX_bloodline_ve_byzantine_iconoclasm
 	flags = { historical_bloodline bloodline_heroes}
 }
 
@@ -65,7 +64,7 @@ abbasid = {
 	tech_growth_modifier = 0.05
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_bloodlines_symbol_sunni
+	picture = GFX_bloodline_ve_abbasid
 	flags = { historical_bloodline bloodline_heroes }
 }
 
@@ -78,10 +77,10 @@ umayyad = {
 	sunni_opinion = 5
 	bedouin_opinion = 10
 	andalusian_opinion = 15
-	vassal_limit = 5
+	vassal_opinion = 2
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_bloodlines_symbol_sunni
+	picture = GFX_bloodline_ve_umayyad
 	flags = { historical_bloodline bloodline_heroes }
 }
 
@@ -97,6 +96,6 @@ yuanhao = {
 	}
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_bloodlines_symbol_buddhist
+	picture = GFX_bloodline_ve_yuanhao
 	flags = { historical_bloodline }
 }

@@ -11,6 +11,5 @@ ve_merchant_republic_trade = {
 	icon = 18
 
 	global_tradevalue_mult = 0.3
-	max_tradeposts = 2
 	town_opinion = 5
 }

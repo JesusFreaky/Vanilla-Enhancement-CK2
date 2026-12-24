@@ -260,3 +260,6 @@ trait_effect_capture_commanders;§GIncreased chance of capturing enemy commanders
 
 # Unused, meant for bloodlines with 'monastic_saintly_bloodline'-flag?
 monastic_saintly_bloodline_currency_gain;Monastic Saintly Bloodline;Sainte lignée monastique;Monastische Heilige Blutlinie;;Linaje santo monástico;;;;;;;;;x
+sunni_opinion;[sunni.GetName] Opinion;;;;;;;;;;;;;x
+danish_opinion;[danish.GetName] Opinion;;;;;;;;;;;;;x
+hedonist_opinion;Hedonist Opinion;;;;;;;;;;;;;x

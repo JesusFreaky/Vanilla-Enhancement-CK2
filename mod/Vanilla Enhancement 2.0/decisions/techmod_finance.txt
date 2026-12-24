@@ -109,6 +109,10 @@ decisions = {
 			factor = 1
 			modifier = {
 				factor = 0
+				NOT = { yearly_income = 96 }
+			}
+			modifier = {
+				factor = 0
 				wealth >= 0
 				war = no
 			}

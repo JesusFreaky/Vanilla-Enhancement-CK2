@@ -1,1 +1,140 @@
-# Vazio de proposito: a India e inacessivel neste mod. Este arquivo esconde o do jogo original.
+# So o que continua no mapa: Tibete, Nepal, Caxemira, Pamir. O resto da India e inacessivel.
+technology = {
+	titles = {
+		## k_yarlung
+		d_bhutan
+		c_bumthang
+		c_paro
+
+		d_lhasa
+		c_lhasa
+		c_lhunzhub
+		c_kunggar
+
+		d_nagchu
+		c_nagchu
+		c_nyima
+		c_xainza
+
+		d_shigatse
+		c_gyesar
+		c_gyantse
+		c_lhatse
+		c_mangyul
+		c_sakya
+		c_shigatse
+
+		d_sumparu
+		c_amdo
+		c_arjin
+		c_samtho
+		c_qangtang
+
+		d_yarlung
+		c_lhunze
+		c_nedong
+		c_taktse
+
+		## k_guge
+		d_ladakh
+		c_diskit
+		c_leh
+		c_pangong
+
+		d_ngari
+		c_coqen
+		c_gar
+		c_gerze
+		c_kunlun
+		c_rutog
+		c_tsakha
+
+		d_purang
+		c_gegyai
+		c_kyunglung
+		c_purang
+		c_tsaparang
+		c_zhongba
+
+		## k_kham
+		d_dege
+		c_dege
+		c_lhatok
+		c_markam
+
+		d_nyingchi
+		c_medog
+		c_mainling
+		c_nyingchi
+
+		d_qamdo
+		c_banbar
+		c_bome
+		c_qamdo
+
+		## k_nepal
+		d_gorkha
+		c_doti
+		c_jumla
+		c_lumbini
+		c_mustang
+		c_pokhara
+
+		d_kathmandu
+		c_janakpur
+		c_kathmandu
+		c_limbuwan
+
+		## k_kashmir
+		d_kashmir
+		c_gilgit
+		c_kasmira
+		c_skardu
+
+		d_pamir
+		c_pamir
+		c_tashkurgan
+
+		d_uttaranchal
+		c_garhwal
+		c_kangra
+		c_kurmanchal
+
+		## k_xixia - wiothout d_jiuquan
+		d_nagormo
+		c_nagormo
+		c_lenghu
+		c_qaidam
+		c_tanggula
+
+		d_nangqen
+		c_lingtsang
+		c_nangqen
+		c_zadoi
+
+		d_qinghai
+		c_delingha
+		c_dulan
+		c_fuqi
+	}
+
+	769 = {
+		military = 1.2
+		economy = 1.7
+		culture = 2.7
+
+		TECH_FORTIFICATIONS_CONSTRUCTION = 1.2
+		TECH_CASTLE_CONSTRUCTION = 1.2
+		TECH_CONSTRUCTION = 1.2
+		TECH_LIGHT_INFANTRY = 1.2
+		TECH_HEAVY_INFANTRY = 1.2
+		TECH_MELEE = 1.2
+		TECH_SIEGE_EQUIPMENT = 1.2
+	}
+
+	1337 = {
+		military = 4.7
+		economy = 5.7
+		culture = 7.7
+	}
+}

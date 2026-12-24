@@ -12,7 +12,7 @@ western_champion_bloodline = {
 	bloodline_effect_chivalry_champion = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_chivalry_champion_bloodline
+	picture = GFX_bloodline_ve_western_champion_bloodline
 	flags = { chivalry champion }
 }
 southern_champion_bloodline = {
@@ -29,7 +29,7 @@ southern_champion_bloodline = {
 	bloodline_effect_chivalry_champion = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_chivalry_champion_bloodline
+	picture = GFX_bloodline_ve_southern_champion_bloodline
 	flags = { chivalry champion }
 }
 northern_champion_bloodline = {
@@ -46,7 +46,7 @@ northern_champion_bloodline = {
 	bloodline_effect_chivalry_champion = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_chivalry_champion_bloodline
+	picture = GFX_bloodline_ve_northern_champion_bloodline
 	flags = { chivalry champion }
 }
 eastern_champion_bloodline = {
@@ -64,7 +64,7 @@ eastern_champion_bloodline = {
 	bloodline_effect_chivalry_champion = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_chivalry_champion_bloodline
+	picture = GFX_bloodline_ve_eastern_champion_bloodline
 	flags = { chivalry champion }
 }
 generic_champion_bloodline = {
@@ -81,7 +81,7 @@ generic_champion_bloodline = {
 	bloodline_effect_chivalry_champion = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_chivalry_champion_bloodline
+	picture = GFX_bloodline_ve_generic_champion_bloodline
 	flags = { chivalry champion }
 }
 risk_champion_bloodline = {
@@ -97,7 +97,7 @@ risk_champion_bloodline = {
 	bloodline_effect_chivalry_champion = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	picture = GFX_chivalry_champion_bloodline
+	picture = GFX_bloodline_ve_risk_champion_bloodline
 	flags = { chivalry champion }
 }
 female_champion_bloodline = {
@@ -115,6 +115,6 @@ female_champion_bloodline = {
 	bloodline_effect_chivalry_champion = 1
 	inheritance = matrilineal
 	allow_bastards = yes
-	picture = GFX_chivalry_champion_bloodline
+	picture = GFX_bloodline_ve_female_champion_bloodline
 	flags = { chivalry champion }
 }

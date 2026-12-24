@@ -295,9 +295,8 @@ wonder_palace = {
 			retinuesize_perc = 0.1
 			monthly_character_prestige = 0.6
 			court_size_maintenance_cost_modifier = -0.05
-			vassal_opinion = 3
+			vassal_opinion = 5
 			land_morale = 0.03
-			vassal_limit = 5
 			diplomacy = 1
 		}
 	}
