@@ -1969,7 +1969,7 @@ murder_bloodline_check_effect = {
 		limit = { has_ambition = obj_forge_bloodline }
 
 		if = { # First check for pure Murder Bloodline
-			limit = {
+			limit = { owns_murder_path_trigger = no 
 				check_variable = {
 					which = bloodline_murdered_people
 					value >= 30
@@ -1985,7 +1985,7 @@ murder_bloodline_check_effect = {
 			}
 		}
 		else_if = { # Then check for Murder War Hybrid
-			limit = {
+			limit = { owns_murder_path_trigger = no owns_war_path_trigger = no 
 				check_variable = {
 					which = bloodline_murdered_people
 					value >= 20
@@ -2006,7 +2006,7 @@ murder_bloodline_check_effect = {
 			}
 		}
 		else_if = { # Then check for Murder Peace Hybrid
-			limit = {
+			limit = { owns_murder_path_trigger = no owns_peace_path_trigger = no 
 				check_variable = {
 					which = bloodline_murdered_people
 					value >= 20
@@ -2027,7 +2027,7 @@ murder_bloodline_check_effect = {
 			}
 		}
 		else_if = { # Then check for Murder Builder Hybrid
-			limit = {
+			limit = { owns_murder_path_trigger = no owns_builder_path_trigger = no 
 				check_variable = {
 					which = bloodline_murdered_people
 					value >= 20

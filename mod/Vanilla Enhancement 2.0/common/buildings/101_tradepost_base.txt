@@ -11,10 +11,10 @@ trade_post = {
 			TECH_TRADE_PRACTICES >= 0
 			trading_post_building_allow = yes
 		}
-		gold_cost = 50
+		gold_cost = 100
 		build_time = 182
 		ai_creation_factor = 95
-		tradevalue = 5
+		tradevalue = 10
 		extra_tech_building_start = 10.0
 		economy_techpoints = 0.015
 		tech_growth_modifier = 0.01
@@ -29,7 +29,7 @@ trade_post = {
 			TECH_TRADE_PRACTICES >= 0
 			trading_post_building_allow = yes
 		}
-		gold_cost = 70
+		gold_cost = 150
 		build_time = 274
 		upgrades_from = tr_port_1
 		ai_creation_factor = 94
@@ -48,7 +48,7 @@ trade_post = {
 			TECH_TRADE_PRACTICES >= 0
 			trading_post_building_allow = yes
 		}
-		gold_cost = 100
+		gold_cost = 200
 		build_time = 365
 		upgrades_from = tr_port_2
 		ai_creation_factor = 93
@@ -69,7 +69,7 @@ trade_post = {
 			TECH_TRADE_PRACTICES >= 0
 			trading_post_building_allow = yes
 		}
-		gold_cost = 50
+		gold_cost = 100
 		build_time = 182
 		ai_creation_factor = 90
 		tax_income = 1
@@ -86,7 +86,7 @@ trade_post = {
 			TECH_TRADE_PRACTICES >= 0
 			trading_post_building_allow = yes
 		}
-		gold_cost = 75
+		gold_cost = 150
 		build_time = 274
 		upgrades_from = tr_enclave_1
 		ai_creation_factor = 89
@@ -104,7 +104,7 @@ trade_post = {
 			TECH_TRADE_PRACTICES >= 0
 			trading_post_building_allow = yes
 		}
-		gold_cost = 100
+		gold_cost = 200
 		build_time = 365
 		upgrades_from = tr_enclave_2
 		ai_creation_factor = 88
@@ -125,7 +125,7 @@ trade_post = {
 			TECH_TRADE_PRACTICES >= 0
 			trading_post_building_allow = yes
 		}
-		gold_cost = 50
+		gold_cost = 100
 		build_time = 182
 		ai_creation_factor = 91
 		retinuesize = 20
@@ -144,7 +144,7 @@ trade_post = {
 			TECH_TRADE_PRACTICES >= 0
 			trading_post_building_allow = yes
 		}
-		gold_cost = 75
+		gold_cost = 150
 		build_time = 274
 		upgrades_from = tr_garrison_1
 		ai_creation_factor = 90
@@ -164,7 +164,7 @@ trade_post = {
 			TECH_TRADE_PRACTICES >= 0
 			trading_post_building_allow = yes
 		}
-		gold_cost = 100
+		gold_cost = 200
 		build_time = 365
 		upgrades_from = tr_garrison_2
 		ai_creation_factor = 89

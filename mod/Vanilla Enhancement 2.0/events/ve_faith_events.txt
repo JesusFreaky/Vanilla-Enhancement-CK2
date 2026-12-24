@@ -1,0 +1,114 @@
+namespace = VFE
+# Poderes de bom fiel das ordens religiosas
+
+# VFE.1 - Devocao: escolhe o que pedir
+character_event = {
+	id = VFE.1
+	title = EVTNAME_VFE.1
+	desc = EVTDESC_VFE.1
+	picture = GFX_evt_secluded_in_prayer
+	border = GFX_event_normal_frame_religion
+
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_VFE.1
+		add_character_modifier = { name = ve_faith_peace years = 3 }
+		ai_chance = {
+			factor = 1
+			mult_modifier = { factor = 3 is_ill = yes }
+		}
+	}
+	option = {
+		name = EVTOPTB_VFE.1
+		add_character_modifier = { name = ve_faith_concord years = 3 }
+		ai_chance = {
+			factor = 1
+			mult_modifier = { factor = 2 is_ruler = yes }
+		}
+	}
+	option = {
+		name = EVTOPTC_VFE.1
+		add_character_modifier = { name = ve_faith_wisdom years = 3 }
+		ai_chance = { factor = 1 }
+	}
+}
+
+# VFE.2 - Cuidar dos doentes: resultado escondido
+character_event = {
+	id = VFE.2
+
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		event_target:ve_faith_patient = { is_alive = yes }
+	}
+
+	immediate = {
+		random_list = {
+			60 = {
+				mult_modifier = {
+					factor = 1.5
+					OR = {
+						learning >= 20
+						trait = physician
+					}
+				}
+				character_event = { id = VFE.3 }
+			}
+			40 = { character_event = { id = VFE.4 } }
+		}
+	}
+}
+
+# VFE.3 - O doente melhora
+character_event = {
+	id = VFE.3
+	title = EVTNAME_VFE.3
+	desc = {
+		text = EVTDESCA_VFE.3
+		trigger = { NOT = { event_target:ve_faith_patient = { character = ROOT } } }
+	}
+	desc = {
+		text = EVTDESCB_VFE.3
+		trigger = { event_target:ve_faith_patient = { character = ROOT } }
+	}
+	picture = GFX_evt_recovery
+	border = GFX_event_normal_frame_religion
+	portrait = event_target:ve_faith_patient
+
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_VFE.3
+		piety = 50
+		event_target:ve_faith_patient = {
+			ve_cure_disease_effect = yes
+			if = {
+				limit = { NOT = { character = ROOT } }
+				opinion = {
+					name = opinion_ve_cared_for_me
+					who = ROOT
+				}
+			}
+		}
+	}
+}
+
+# VFE.4 - Nada muda
+character_event = {
+	id = VFE.4
+	title = EVTNAME_VFE.4
+	desc = EVTDESC_VFE.4
+	picture = GFX_evt_illness
+	border = GFX_event_normal_frame_religion
+	portrait = event_target:ve_faith_patient
+
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_VFE.4
+		piety = 25
+	}
+}

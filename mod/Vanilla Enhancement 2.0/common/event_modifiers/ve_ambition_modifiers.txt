@@ -1,0 +1,81 @@
+# Vanilla Enhancement: recompensas das ambicoes
+vamb_fame = {
+	monthly_character_prestige = 0.3
+	general_opinion = 3
+	icon = 10
+}
+
+vamb_drive = {
+	martial = 1
+	combat_rating = 3
+	icon = 115
+}
+
+vamb_calm = {
+	health = 0.25
+	monthly_character_piety = 0.2
+	icon = 63
+}
+
+vamb_command = {
+	land_morale = 0.05
+	levy_size = 0.05
+	icon = 25
+}
+
+vamb_wealth = {
+	global_tax_modifier = 0.05
+	icon = 7
+}
+
+vamb_respect = {
+	vassal_opinion = 5
+	monthly_character_prestige = 0.3
+	icon = 28
+}
+
+vamb_wisdom = {
+	learning = 1
+	monthly_character_piety = 0.3
+	icon = 33
+}
+
+vamb_legacy = {
+	vassal_opinion = 10
+	dynasty_opinion = 10
+	monthly_character_prestige = 0.5
+	icon = 19
+}
+
+vamb_imperial = {
+	vassal_opinion = 5
+	global_tax_modifier = 0.05
+	monthly_character_prestige = 1
+	icon = 10
+}
+
+vamb_crowns = {
+	global_levy_size = 0.1
+	monthly_character_prestige = 1
+	icon = 10
+}
+
+vamb_exalted = {
+	diplomacy = 1
+	monthly_character_prestige = 1
+	general_opinion = 5
+	icon = 10
+}
+
+vamb_driven = {
+	martial = 1
+	stewardship = 1
+	monthly_character_prestige = 0.5
+	health = -0.25
+	icon = 26
+}
+
+vamb_trust = {
+	vassal_opinion = 5
+	icon = 28
+}

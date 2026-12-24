@@ -6669,7 +6669,7 @@ character_event = {
 	is_triggered_only = yes # increase_duel_exp_modifier_effect
 
 	trigger = {
-		lifestyle_traits < 1
+		can_gain_lifestyle_duelist_trigger = yes
 		NOT = { has_character_flag = denied_duelist_trait }
 
 		any_kill_list_character = {
@@ -6707,7 +6707,7 @@ character_event = {
 	is_triggered_only = yes # increase_battle_experience_effect
 
 	trigger = {
-		lifestyle_traits < 1
+		can_gain_lifestyle_strategist_trigger = yes
 		NOT = { has_character_flag = denied_strategist_trait }
 	}
 

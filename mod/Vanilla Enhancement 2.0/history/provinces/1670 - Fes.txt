@@ -30,3 +30,13 @@ b_izerhan = temple
 }
 
 947.1.1 = { religion = sunni }
+
+# VE great work: inicio
+859.1.1 = {
+	build_wonder = wonder_qarawiyyin
+	set_wonder_stage = 2
+}
+1135.1.1 = {
+	set_wonder_stage = 3
+}
+# VE great work: fim

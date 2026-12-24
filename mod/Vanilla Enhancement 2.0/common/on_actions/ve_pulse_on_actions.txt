@@ -8,7 +8,18 @@ on_startup = {
 
 on_yearly_pulse = {
 	events = {
+		VAI.1 # IA: investe o ouro parado e cuida do conselho
+		VETR.1 # eventos das rotas de comercio
+		VEW.1 # eventos das Great Works
+		VEC.1 # vencimento dos emprestimos
 		vepulse.1
 		VESUC.1
+	}
+}
+
+on_wonder_stage_finish = {
+	events = {
+		VEW.40
+		VEW.41
 	}
 }

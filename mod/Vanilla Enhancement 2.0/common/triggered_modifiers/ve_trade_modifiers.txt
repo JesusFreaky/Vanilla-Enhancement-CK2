@@ -1,0 +1,16 @@
+# Bonus das familias das republicas mercantes (ve_comercio.py)
+ve_merchant_republic_trade = {
+	potential = {
+		is_patrician = yes
+	}
+
+	trigger = {
+		is_patrician = yes
+	}
+
+	icon = 18
+
+	global_tradevalue_mult = 0.3
+	max_tradeposts = 2
+	town_opinion = 5
+}

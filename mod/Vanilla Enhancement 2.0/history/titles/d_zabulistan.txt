@@ -128,12 +128,12 @@
 }
 
 1186.1.1 = {
-	liege = k_sindh
+	liege = 0
 }
 
 1203.1.1 = {
 	holder = 144142
-	liege = e_rajastan
+	liege = 0
 }
 
 1206.3.15 = {

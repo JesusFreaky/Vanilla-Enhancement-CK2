@@ -80,6 +80,7 @@ decisions = {
 				has_character_modifier = borrowed_from_lender_3
 				has_character_modifier = borrowed_from_lender_4
 				has_character_modifier = borrowed_from_lender_5
+				has_character_modifier = ve_loan_defaulted
 			}
 		}
 		allow = {
@@ -98,69 +99,11 @@ decisions = {
 				duration = -1
 				inherit = yes
 			}
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				factor = 0
-				wealth >= 0
-				war = no
-			}
-			modifier = {
-				factor = 0
-				wealth >= 200
-				war = yes
-			}
-			modifier = {
-				factor = 20
-				wealth >= 10
-				war = yes
-			}
-			modifier = { factor = 0.03 }
-		}
-	}
-	borrow_money_merc_2 = {
-		potential = {
-			is_landed = yes
-			OR = {
-				ai = no
-				NOT = { wealth >= 0 }
-				AND = {
-					war = yes
-					NOT = { wealth >= 200 }
-				}
-			}
-			NOT = {
-				has_game_rule = {
-					name = flogis_mod_INVEST
-					value = vanilla_INVEST
-				}
-			}
-			has_character_modifier = borrowed_from_lender_1
-			NOR = {
-				has_character_modifier = borrowed_from_lender_2
-				has_character_modifier = borrowed_from_lender_3
-				has_character_modifier = borrowed_from_lender_4
-				has_character_modifier = borrowed_from_lender_5
-			}
-		}
-		allow = {
-			age >= 16
-			is_landed = yes
-			any_playable_ruler = {
-				trait = money_lender
-				wealth >= 50
-			}
-		}
-		effect = {
-			wealth = 300
-			prestige = -50
 			add_character_modifier = {
-				name = borrowed_from_lender_2
-				duration = -1
+				name = ve_loan_term
+				duration = 1825
 				inherit = yes
 			}
-			remove_character_modifier = borrowed_from_lender_1
 		}
 		ai_will_do = {
 			factor = 1
@@ -182,195 +125,7 @@ decisions = {
 			modifier = { factor = 0.03 }
 		}
 	}
-	borrow_money_merc_3 = {
-		potential = {
-			is_landed = yes
-			OR = {
-				ai = no
-				NOT = { wealth >= 0 }
-				AND = {
-					war = yes
-					NOT = { wealth >= 200 }
-				}
-			}
-			NOT = {
-				has_game_rule = {
-					name = flogis_mod_INVEST
-					value = vanilla_INVEST
-				}
-			}
-			has_character_modifier = borrowed_from_lender_2
-			NOR = {
-				has_character_modifier = borrowed_from_lender_1
-				has_character_modifier = borrowed_from_lender_3
-				has_character_modifier = borrowed_from_lender_4
-				has_character_modifier = borrowed_from_lender_5
-			}
-		}
-		allow = {
-			age >= 16
-			is_landed = yes
-			any_playable_ruler = {
-				trait = money_lender
-				wealth >= 50
-			}
-		}
-		effect = {
-			wealth = 300
-			prestige = -50
-			add_character_modifier = {
-				name = borrowed_from_lender_3
-				duration = -1
-				inherit = yes
-			}
-			remove_character_modifier = borrowed_from_lender_2
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				factor = 0
-				wealth >= 0
-				war = no
-			}
-			modifier = {
-				factor = 0
-				wealth >= 200
-				war = yes
-			}
-			modifier = {
-				factor = 20
-				wealth >= 10
-				war = yes
-			}
-			modifier = { factor = 0.03 }
-		}
-	}
-	borrow_money_merc_4 = {
-		potential = {
-			is_landed = yes
-			OR = {
-				ai = no
-				NOT = { wealth >= 0 }
-				AND = {
-					war = yes
-					NOT = { wealth >= 200 }
-				}
-			}
-			NOT = {
-				has_game_rule = {
-					name = flogis_mod_INVEST
-					value = vanilla_INVEST
-				}
-			}
-			has_character_modifier = borrowed_from_lender_3
-			NOR = {
-				has_character_modifier = borrowed_from_lender_1
-				has_character_modifier = borrowed_from_lender_2
-				has_character_modifier = borrowed_from_lender_4
-				has_character_modifier = borrowed_from_lender_5
-			}
-		}
-		allow = {
-			age >= 16
-			is_landed = yes
-			any_playable_ruler = {
-				trait = money_lender
-				wealth >= 50
-			}
-		}
-		effect = {
-			wealth = 300
-			prestige = -50
-			add_character_modifier = {
-				name = borrowed_from_lender_4
-				duration = -1
-				inherit = yes
-			}
-			remove_character_modifier = borrowed_from_lender_3
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				factor = 0
-				wealth >= 0
-				war = no
-			}
-			modifier = {
-				factor = 0
-				wealth >= 200
-				war = yes
-			}
-			modifier = {
-				factor = 20
-				wealth >= 10
-				war = yes
-			}
-			modifier = { factor = 0.03 }
-		}
-	}
-	borrow_money_merc_5 = {
-		potential = {
-			is_landed = yes
-			OR = {
-				ai = no
-				NOT = { wealth >= 0 }
-				AND = {
-					war = yes
-					NOT = { wealth >= 200 }
-				}
-			}
-			NOT = {
-				has_game_rule = {
-					name = flogis_mod_INVEST
-					value = vanilla_INVEST
-				}
-			}
-			has_character_modifier = borrowed_from_lender_4
-			NOR = {
-				has_character_modifier = borrowed_from_lender_1
-				has_character_modifier = borrowed_from_lender_2
-				has_character_modifier = borrowed_from_lender_3
-				has_character_modifier = borrowed_from_lender_5
-			}
-		}
-		allow = {
-			age >= 16
-			is_landed = yes
-			any_playable_ruler = {
-				trait = money_lender
-				wealth >= 50
-			}
-		}
-		effect = {
-			wealth = 300
-			prestige = -50
-			add_character_modifier = {
-				name = borrowed_from_lender_5
-				duration = -1
-				inherit = yes
-			}
-			remove_character_modifier = borrowed_from_lender_4
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				factor = 0
-				wealth >= 0
-				war = no
-			}
-			modifier = {
-				factor = 0
-				wealth >= 200
-				war = yes
-			}
-			modifier = {
-				factor = 20
-				wealth >= 10
-				war = yes
-			}
-			modifier = { factor = 0.03 }
-		}
-	}
+
 	repay_money_merc_1 = {
 		potential = { has_character_modifier = borrowed_from_lender_1 }
 		allow = {

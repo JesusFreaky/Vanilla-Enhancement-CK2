@@ -52,11 +52,11 @@ upgrade_naval_spectacle = { # Naval Spectacle
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_tax_modifier = 0.025
+		local_tax_modifier = 0.1
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.1
+		monthly_character_prestige = 0.3
 	}
 }
 
@@ -86,8 +86,8 @@ upgrade_animal_cages = { # Animal Cages
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.1
-		hunter_opinion = 5
+		monthly_character_prestige = 0.3
+		hunter_opinion = 10
 	}
 }
 
@@ -118,8 +118,10 @@ upgrade_hippodrome = { # Hippodrome/Circus
 
 	owner_modifier = {
 		command_modifier = {
-			cavalry = 0.05
+			cavalry = 0.1
 		}
+		monthly_character_prestige = 0.2
+		town_opinion = 3
 	}
 }
 
@@ -150,6 +152,8 @@ upgrade_training_academy = { # Training Academy
 
 	owner_modifier = {
 		custom_modifier_text = recruit_gladiator_modifier_tt #Allows you to summon a warrior every year or so
+		martial = 1
+		land_morale = 0.03
 	}
 }
 
@@ -178,8 +182,8 @@ upgrade_theater_stage = { # Theater Stage
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.05
-		poet_opinion = 5
+		monthly_character_prestige = 0.2
+		poet_opinion = 10
 	}
 }
 
@@ -210,6 +214,8 @@ upgrade_master_of_the_games = {
 
 	owner_modifier = {
 		custom_modifier_text = game_master_custom_modifier_tt
+		monthly_character_prestige = 0.3
+		vassal_opinion = 3
 	}
 }
 
@@ -245,7 +251,8 @@ upgrade_throne_fancy = { # Fancy Throne Room
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.05
+		monthly_character_prestige = 0.2
+		vassal_opinion = 3
 	}
 }
 
@@ -276,8 +283,9 @@ upgrade_trap_door = { # Trap Door
 	}
 
 	owner_modifier = {
-		arrest_chance_modifier = 0.1
+		arrest_chance_modifier = 0.15
 		court_size_maintenance_cost_modifier = -0.01
+		plot_discovery_chance = 0.05
 	}
 
 	ai_will_do = {
@@ -318,7 +326,7 @@ upgrade_royal_bedchamber = { # royal bed chamber
 	}
 
 	owner_modifier = {
-		fertility = 0.05
+		fertility = 0.1
 		custom_modifier_text = private_talk_possible_modifier_tt
 		court_size_modifier = 2
 	}
@@ -363,7 +371,8 @@ upgrade_skull_throne = { # a throne made of skulls
 	}
 
 	owner_modifier = {
-		cruel_opinion = 20
+		cruel_opinion = 30
+		global_revolt_risk = -0.01
 	}
 
 	ai_will_do = {
@@ -404,7 +413,7 @@ upgrade_golden_throne = { # a throne made of gold
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 1
+		monthly_character_prestige = 1.5
 	}
 }
 
@@ -438,7 +447,7 @@ upgrade_automata_throne = { # Automata Throne
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 2
+		monthly_character_prestige = 2.5
 	}
 }
 
@@ -469,6 +478,8 @@ upgrade_royal_custodian = {
 
 	owner_modifier = {
 		custom_modifier_text = royal_custodian_custom_modifier_tt
+		stewardship = 1
+		vassal_opinion = 2
 	}
 }
 
@@ -501,8 +512,8 @@ upgrade_fountains = {
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.05
-		poet_opinion = 5
+		monthly_character_prestige = 0.2
+		poet_opinion = 10
 	}
 }
 
@@ -540,6 +551,7 @@ upgrade_fountain_of_youth = {
 
 	owner_modifier = {
 		custom_modifier_text = fountain_of_youth_custom_modifier_tt
+		health = 0.25
 	}
 }
 
@@ -568,8 +580,8 @@ upgrade_hanging_gardens = {
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.1
-		gardener_opinion = 5
+		monthly_character_prestige = 0.3
+		gardener_opinion = 10
 	}
 }
 
@@ -600,7 +612,7 @@ upgrade_secluded_groves = {
 	}
 
 	owner_modifier = {
-		fertility = 0.05
+		fertility = 0.1
 		custom_modifier_text = private_talk_possible_modifier_tt
 	}
 }
@@ -631,8 +643,8 @@ upgrade_hidden_burial = { # Hidden Burial Area
 	}
 
 	owner_modifier = {
-		defensive_plot_power_modifier = 0.05
-		plot_power_modifier = 0.05
+		defensive_plot_power_modifier = 0.1
+		plot_power_modifier = 0.1
 	}
 }
 
@@ -661,7 +673,7 @@ upgrade_poisonous_flowers = {
 	}
 
 	owner_modifier = {
-		plot_power_modifier = 0.05
+		plot_power_modifier = 0.1
 	}
 }
 
@@ -689,7 +701,7 @@ upgrade_herb_garden = {
 	}
 
 	owner_modifier = {
-		health = 0.1
+		health = 0.25
 		custom_modifier_text = herb_event_modifier_tt #Periodically gives you herbs (Hermetic artifact)
 	}
 }
@@ -720,8 +732,8 @@ upgrade_statues_garden = {
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.05
-		defensive_plot_power_modifier = 0.05
+		monthly_character_prestige = 0.2
+		defensive_plot_power_modifier = 0.1
 	}
 }
 
@@ -750,6 +762,6 @@ upgrade_pet_graveyard = {
 	}
 
 	owner_modifier = {
-		child_opinion = 5
+		child_opinion = 10
 	}
 }

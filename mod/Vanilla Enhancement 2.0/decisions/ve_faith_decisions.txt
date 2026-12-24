@@ -1,0 +1,161 @@
+# Poderes de bom fiel, comuns a todas as ordens religiosas
+society_decisions = {
+	# Posto 1: escolhe a graca pedida
+	ve_faith_devotion = {
+		ai_check_interval = 24
+
+		potential = {
+			has_dlc = "Mystics"
+			is_monastic_member_trigger = yes
+		}
+
+		allow = {
+			prisoner = no
+			is_incapable = no
+			has_society_currency_minor_trigger = yes
+			custom_tooltip = {
+				text = ve_faith_devotion_cd_tt
+				NOT = { has_character_modifier = ve_faith_devotion_cd }
+			}
+		}
+
+		effect = {
+			detract_society_currency_minor_effect = yes
+			add_character_modifier = { name = ve_faith_devotion_cd years = 3 hidden = yes }
+			character_event = { id = VFE.1 }
+		}
+
+		ai_will_do = { factor = 0.5 }
+	}
+
+	# Posto 2: a ordem cuida do povo da capital
+	ve_faith_open_doors = {
+		ai_check_interval = 36
+		only_playable = yes
+
+		potential = {
+			has_dlc = "Mystics"
+			is_monastic_member_trigger = yes
+			society_rank >= 2
+			is_landed = yes
+		}
+
+		allow = {
+			prisoner = no
+			is_incapable = no
+			has_society_currency_medium_trigger = yes
+			custom_tooltip = {
+				text = ve_faith_open_doors_cd_tt
+				NOT = { has_character_modifier = ve_faith_open_doors_cd }
+			}
+		}
+
+		effect = {
+			detract_society_currency_medium_effect = yes
+			add_character_modifier = { name = ve_faith_open_doors_cd years = 5 hidden = yes }
+			capital_scope = {
+				add_province_modifier = { name = ve_faith_open_doors_mod years = 5 }
+			}
+			piety = 50
+		}
+
+		ai_will_do = { factor = 0.3 }
+	}
+
+	# Posto 4: a ordem abencoa o reino
+	ve_faith_blessing = {
+		ai_check_interval = 60
+		only_playable = yes
+
+		potential = {
+			has_dlc = "Mystics"
+			is_monastic_member_trigger = yes
+			society_rank == 4
+			is_landed = yes
+		}
+
+		allow = {
+			prisoner = no
+			is_incapable = no
+			has_society_currency_major_trigger = yes
+			custom_tooltip = {
+				text = ve_faith_blessing_cd_tt
+				NOT = { has_character_modifier = ve_faith_blessing_cd }
+			}
+		}
+
+		effect = {
+			detract_society_currency_major_effect = yes
+			add_character_modifier = { name = ve_faith_blessing_cd years = 10 hidden = yes }
+			add_character_modifier = { name = ve_faith_blessing_mod years = 5 }
+			piety = 100
+		}
+
+		ai_will_do = { factor = 0.5 }
+	}
+}
+
+targeted_decisions = {
+	# Posto 3: cura um doente
+	ve_faith_care_for_sick = {
+		ai_target_filter = realm
+		ai_check_interval = 12
+
+		is_in_society = yes
+
+		from_potential = {
+			has_dlc = "Mystics"
+			is_monastic_member_trigger = yes
+			society_rank >= 3
+			is_incapable = no
+			prisoner = no
+		}
+
+		potential = {
+			ve_curable_disease_trigger = yes
+
+			OR = {
+				character = FROM
+				is_close_relative = FROM
+				same_society_as = FROM
+				host = { character = FROM }
+				vassal_of = FROM
+				liege = { character = FROM }
+			}
+
+			trigger_if = {
+				limit = { FROM = { ai = yes } }
+				OR = {
+					character = FROM
+					is_close_relative = FROM
+				}
+			}
+		}
+
+		allow = {
+			FROM = {
+				has_society_currency_medium_trigger = yes
+				custom_tooltip = {
+					text = ve_faith_care_for_sick_cd_tt
+					NOT = { has_character_modifier = ve_faith_care_for_sick_cd }
+				}
+			}
+			is_within_diplo_range = FROM
+		}
+
+		effect = {
+			save_event_target_as = ve_faith_patient
+			FROM = {
+				show_scope_change = no
+				detract_society_currency_medium_effect = yes
+				add_character_modifier = { name = ve_faith_care_for_sick_cd years = 3 hidden = yes }
+				custom_tooltip = {
+					text = ve_faith_care_for_sick_effect_tt
+					character_event = { id = VFE.2 days = 10 random = 10 }
+				}
+			}
+		}
+
+		ai_will_do = { factor = 1 }
+	}
+}

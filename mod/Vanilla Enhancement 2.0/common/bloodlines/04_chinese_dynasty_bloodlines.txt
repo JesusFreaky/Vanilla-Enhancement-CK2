@@ -1,51 +1,61 @@
 li_tang_bloodline_01 = {
-	picture = GFX_bloodlines_symbol_taoist
+	martial = 1
+	stewardship = 1
+	combat_rating = 5
+	monthly_character_prestige = 0.6
+	taoist_opinion = 10
+	chinese_group_opinion = 10
+	tech_growth_modifier = 0.05
 	inheritance = patrilineal
 	allow_bastards = yes
-	combat_rating = 5	
-	taoist_opinion = 5
-	tech_growth_modifier_culture = 0.02
-	monthly_character_prestige = 0.5
+	picture = GFX_bloodlines_symbol_taoist
 	flags = { historical_bloodline }
 }
 
 li_tang_bloodline_02 = {
-	picture = GFX_bloodlines_symbol_horse
-	inheritance = patrilineal
-	allow_bastards = yes
+	martial = 2
+	diplomacy = 1
+	combat_rating = 10
+	monthly_character_prestige = 0.8
 	taoist_opinion = 10
-	dynasty_opinion = -5
+	chinese_group_opinion = 10
 	mongol_opinion = -5
 	turkish_opinion = -5
-	combat_rating = 8
+	levy_reinforce_rate = 0.05
 	command_modifier = {
 		morale_offence = 0.05
-	}	
-	levy_reinforce_rate = 0.05
-	monthly_character_prestige = 0.5
+	}
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_horse
 	flags = { historical_bloodline }
 }
 
 zhao_song_bloodline_01 = {
-	picture = GFX_bloodlines_symbol_taoist
+	stewardship = 1
+	martial = 1
+	combat_rating = 5
+	monthly_character_prestige = 0.6
+	taoist_opinion = 10
+	chinese_group_opinion = 10
+	levy_reinforce_rate = 0.1
+	global_tax_modifier = 0.03
 	inheritance = patrilineal
 	allow_bastards = yes
-	taoist_opinion = 5
-	combat_rating = 5
-	levy_reinforce_rate = 0.1
-	monthly_character_prestige = 0.5
+	picture = GFX_bloodlines_symbol_taoist
 	flags = { historical_bloodline }
 }
 
 zhao_song_bloodline_02 = {
-	picture = GFX_bloodlines_symbol_taoist
+	learning = 2
+	stewardship = 1
+	monthly_character_prestige = 0.6
+	taoist_opinion = 10
+	han_opinion = 10
+	chinese_group_opinion = 10
+	tech_growth_modifier = 0.1
 	inheritance = patrilineal
 	allow_bastards = yes
-	taoist_opinion = 10
-	han_opinion = 5
-	chinese_group_opinion = 5
-	levy_reinforce_rate = -0.05
-	tech_growth_modifier_culture = 0.05
-	monthly_character_prestige = 0.5
+	picture = GFX_bloodlines_symbol_taoist
 	flags = { historical_bloodline }
 }

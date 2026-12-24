@@ -1,0 +1,9 @@
+# Membro de uma das ligas de mercadores
+is_ve_merchant_trigger = {
+	OR = {
+		society_member_of = ve_merchants_west
+		society_member_of = ve_merchants_south
+		society_member_of = ve_merchants_north
+		society_member_of = ve_merchants_east
+	}
+}

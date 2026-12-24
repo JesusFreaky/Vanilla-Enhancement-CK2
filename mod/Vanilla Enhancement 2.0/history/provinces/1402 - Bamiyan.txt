@@ -16,3 +16,13 @@ b_istalif = city
 # b_shilif					# Fictional
 
 # History
+
+# VE great work: inicio
+570.1.1 = {
+	build_wonder = wonder_buddhas_bamiyan
+	set_wonder_stage = 3
+}
+618.1.1 = {
+	set_wonder_stage = 4
+}
+# VE great work: fim

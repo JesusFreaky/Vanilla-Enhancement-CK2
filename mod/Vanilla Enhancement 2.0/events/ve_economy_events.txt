@@ -1,0 +1,48 @@
+# Vanilla Enhancement: vencimento dos emprestimos
+namespace = VEC
+
+# VEC.1 - O prazo de 5 anos acabou e a divida continua
+character_event = {
+	id = VEC.1
+	desc = EVTDESC_VEC.1
+	picture = GFX_evt_council
+	border = GFX_event_normal_frame_economy
+
+	is_triggered_only = yes
+	only_rulers = yes
+
+	trigger = {
+		has_character_modifier = borrowed_from_lender_1
+		NOT = { has_character_modifier = ve_loan_term }
+	}
+
+	option = { # Paga com juros
+		name = EVTOPTA_VEC.1
+		trigger = { wealth >= 450 }
+		wealth = -450
+		remove_character_modifier = borrowed_from_lender_1
+		ai_chance = { factor = 100 }
+	}
+	option = { # Mais um ano, com multa
+		name = EVTOPTB_VEC.1
+		trigger = { wealth >= 75 }
+		wealth = -75
+		add_character_modifier = {
+			name = ve_loan_term
+			duration = 365
+			inherit = yes
+		}
+		ai_chance = { factor = 30 }
+	}
+	option = { # Calote
+		name = EVTOPTC_VEC.1
+		prestige = -200
+		remove_character_modifier = borrowed_from_lender_1
+		add_character_modifier = {
+			name = ve_loan_defaulted
+			years = 10
+			inherit = yes
+		}
+		ai_chance = { factor = 5 }
+	}
+}

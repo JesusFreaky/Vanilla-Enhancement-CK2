@@ -1,0 +1,671 @@
+# Ordens de fieis para muculmanos e judeus
+
+ve_sufi = {
+	primary_attribute = learning
+	opinion_to_other_members = +10
+	opinion_per_rank_above = +5
+	sound = monastic_orders_interface
+	society_ranks_gfx = monk_ranks
+
+	indestructible = yes
+	is_religious = yes
+	society_influence = no
+
+	non_interference = {
+		always = yes
+	}
+
+	active = {
+		has_dlc = "Mystics"
+	}
+
+	show_society = {
+		trigger_if = {
+			limit = {
+				NOT = { society_member_of = ve_sufi }
+			}
+
+			religion_group = muslim
+			is_heretic = no
+		}
+	}
+
+	can_join_society = {
+		trigger_if = {
+			limit = { ai = yes }
+
+			NOT = {
+				is_society_rank_full = {
+					society = ve_sufi
+					rank = 1
+				}
+			}
+		}
+
+		trigger_if = {
+			limit = { has_character_flag = betrayed_ve_sufi }
+
+			custom_tooltip = {
+				text = did_not_betray_society
+
+				NOT = { has_character_flag = betrayed_ve_sufi }
+			}
+		}
+		trigger_else_if = {
+			limit = { has_character_flag = society_join_block }
+			always = no
+		}
+		trigger_else = {
+			religion_group = muslim
+			is_adult = yes
+			prisoner = no
+			is_heretic = no
+			scaled_wealth >= 0.25
+		}
+	}
+
+	potential = { # To remain in society
+		religion_group = muslim
+		is_heretic = no
+	}
+
+	society_rank = {
+		level = 1
+		limit = 50
+		startup_limit = 10
+
+		modifier = {
+			monthly_character_piety = 0.1
+			learning = 1
+		}
+
+		custom_tooltip = monastic_order_education_power_tt
+
+		decisions = {
+			ve_faith_devotion
+		}
+	}
+
+	society_rank = {
+		level = 2
+		limit = 20
+		startup_limit = 6
+
+		modifier = {
+			monthly_character_piety = 0.2
+			church_opinion = 5
+			learning = 2
+			build_cost_temple_modifier = -0.1
+		}
+
+		decisions = {
+			ve_faith_open_doors
+			monastic_orders_spiritual_guidance
+		}
+	}
+
+	society_rank = {
+		level = 3
+		limit = 10
+		startup_limit = 3
+
+		modifier = {
+			monthly_character_piety = 0.4
+			church_opinion = 10
+			health = 0.25
+			learning = 3
+			build_cost_temple_modifier = -0.25
+			diplomacy = 1
+			muslim_opinion = 5
+		}
+
+		decisions = {
+			ve_faith_care_for_sick
+			monastic_orders_invite_ascetic
+			monastic_orders_teach_virtue
+		}
+	}
+
+	society_rank = {
+		level = 4
+		limit = 5
+		startup_limit = 1
+
+		modifier = {
+			monthly_character_piety = 0.75
+			church_opinion = 15
+			health = 0.5
+			learning = 4
+			build_cost_temple_modifier = -0.5
+			diplomacy = 2
+			muslim_opinion = 10
+		}
+
+		decisions = {
+			ve_faith_blessing
+			monastic_order_convert_county
+		}
+	}
+
+	monthly_currency_gain = {
+		name = currency_name_ve_sufi
+
+		per_attribute = {
+			name = learning
+			value = 0.5
+		}
+
+		has_trait = {
+			trait = scholar
+			value = 3
+		}
+
+		has_trait = {
+			trait = theologian
+			value = 3
+		}
+
+		has_trait = {
+			trait = diligent
+			value = 1
+		}
+
+		has_trait = {
+			trait = chaste
+			value = 1
+		}
+
+		has_trait = {
+			trait = temperate
+			value = 1
+		}
+
+		has_trait = {
+			trait = charitable
+			value = 1
+		}
+
+		has_trait = {
+			trait = kind
+			value = 1
+		}
+
+		has_trait = {
+			trait = patient
+			value = 1
+		}
+
+		has_trait = {
+			trait = humble
+			value = 1
+		}
+
+		has_trait = {
+			trait = honest
+			value = 1
+		}
+
+		has_trait = {
+			trait = erudite
+			value = 1
+		}
+
+		has_trait = {
+			trait = zealous
+			value = 1
+		}
+
+		has_trait = {
+			trait = hajjaj
+			value = 2
+		}
+
+		has_trait = {
+			trait = faqih
+			value = 3
+		}
+
+		has_trait = {
+			trait = hafiz
+			value = 3
+		}
+
+		has_trait = {
+			trait = mystic
+			value = 2
+		}
+
+		society_rank = {
+			rank = 4
+			value = 10
+		}
+
+	}
+
+	member_score_per_attribute = 3
+	member_score_per_rank = 100
+
+	member_score = {
+		value = 10
+
+		mult_modifier = {
+			factor = 10
+			is_priest = yes
+		}
+
+		mult_modifier = {
+			factor = 1.3
+			trait = scholar
+		}
+
+		mult_modifier = {
+			factor = 1.3
+			trait = theologian
+		}
+
+		mult_modifier = {
+			factor = 1.2
+			trait = diligent
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = chaste
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = temperate
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = charitable
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = kind
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = patient
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = humble
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = honest
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = erudite
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = zealous
+		}
+	}
+
+	startup_populate = {
+		trigger = {
+			religion_group = muslim
+			is_adult = yes
+			lower_real_tier_than = KING
+			ai = yes
+			is_heretic = no
+			controls_religion = no
+			holy_order = no
+			mercenary = no
+			has_secret_religion = no
+			is_in_society = no
+
+			OR = {
+				trait = zealous
+				trait = scholar
+				trait = theologian
+				learning >= 16
+				is_priest = yes
+			}
+
+			NOR = {
+				trait = cynical
+			}
+		}
+	}
+}
+
+ve_hasidim = {
+	primary_attribute = learning
+	opinion_to_other_members = +10
+	opinion_per_rank_above = +5
+	sound = monastic_orders_interface
+	society_ranks_gfx = monk_ranks
+
+	indestructible = yes
+	is_religious = yes
+	society_influence = no
+
+	non_interference = {
+		always = yes
+	}
+
+	active = {
+		has_dlc = "Mystics"
+	}
+
+	show_society = {
+		trigger_if = {
+			limit = {
+				NOT = { society_member_of = ve_hasidim }
+			}
+
+			religion_group = jewish_group
+		}
+	}
+
+	can_join_society = {
+		trigger_if = {
+			limit = { ai = yes }
+
+			NOT = {
+				is_society_rank_full = {
+					society = ve_hasidim
+					rank = 1
+				}
+			}
+		}
+
+		trigger_if = {
+			limit = { has_character_flag = betrayed_ve_hasidim }
+
+			custom_tooltip = {
+				text = did_not_betray_society
+
+				NOT = { has_character_flag = betrayed_ve_hasidim }
+			}
+		}
+		trigger_else_if = {
+			limit = { has_character_flag = society_join_block }
+			always = no
+		}
+		trigger_else = {
+			religion_group = jewish_group
+			is_adult = yes
+			prisoner = no
+			scaled_wealth >= 0.25
+		}
+	}
+
+	potential = { # To remain in society
+		religion_group = jewish_group
+	}
+
+	society_rank = {
+		level = 1
+		limit = 50
+		startup_limit = 10
+
+		modifier = {
+			monthly_character_piety = 0.1
+			learning = 1
+		}
+
+		custom_tooltip = monastic_order_education_power_tt
+
+		decisions = {
+			ve_faith_devotion
+		}
+	}
+
+	society_rank = {
+		level = 2
+		limit = 20
+		startup_limit = 6
+
+		modifier = {
+			monthly_character_piety = 0.2
+			church_opinion = 5
+			learning = 2
+			build_cost_temple_modifier = -0.1
+		}
+
+		decisions = {
+			ve_faith_open_doors
+			monastic_orders_spiritual_guidance
+		}
+	}
+
+	society_rank = {
+		level = 3
+		limit = 10
+		startup_limit = 3
+
+		modifier = {
+			monthly_character_piety = 0.4
+			church_opinion = 10
+			health = 0.25
+			learning = 3
+			build_cost_temple_modifier = -0.25
+			stewardship = 1
+			tech_growth_modifier = 0.05
+		}
+
+		decisions = {
+			ve_faith_care_for_sick
+			monastic_orders_invite_ascetic
+			monastic_orders_teach_virtue
+		}
+	}
+
+	society_rank = {
+		level = 4
+		limit = 5
+		startup_limit = 1
+
+		modifier = {
+			monthly_character_piety = 0.75
+			church_opinion = 15
+			health = 0.5
+			learning = 4
+			build_cost_temple_modifier = -0.5
+			stewardship = 2
+			tech_growth_modifier = 0.1
+		}
+
+		decisions = {
+			ve_faith_blessing
+			monastic_order_convert_county
+		}
+	}
+
+	monthly_currency_gain = {
+		name = currency_name_ve_hasidim
+
+		per_attribute = {
+			name = learning
+			value = 0.5
+		}
+
+		has_trait = {
+			trait = scholar
+			value = 3
+		}
+
+		has_trait = {
+			trait = theologian
+			value = 3
+		}
+
+		has_trait = {
+			trait = diligent
+			value = 1
+		}
+
+		has_trait = {
+			trait = chaste
+			value = 1
+		}
+
+		has_trait = {
+			trait = temperate
+			value = 1
+		}
+
+		has_trait = {
+			trait = charitable
+			value = 1
+		}
+
+		has_trait = {
+			trait = kind
+			value = 1
+		}
+
+		has_trait = {
+			trait = patient
+			value = 1
+		}
+
+		has_trait = {
+			trait = humble
+			value = 1
+		}
+
+		has_trait = {
+			trait = honest
+			value = 1
+		}
+
+		has_trait = {
+			trait = erudite
+			value = 1
+		}
+
+		has_trait = {
+			trait = zealous
+			value = 1
+		}
+
+		has_trait = {
+			trait = just
+			value = 1
+		}
+
+		has_trait = {
+			trait = mystic
+			value = 2
+		}
+
+		society_rank = {
+			rank = 4
+			value = 10
+		}
+
+	}
+
+	member_score_per_attribute = 3
+	member_score_per_rank = 100
+
+	member_score = {
+		value = 10
+
+		mult_modifier = {
+			factor = 10
+			is_priest = yes
+		}
+
+		mult_modifier = {
+			factor = 1.3
+			trait = scholar
+		}
+
+		mult_modifier = {
+			factor = 1.3
+			trait = theologian
+		}
+
+		mult_modifier = {
+			factor = 1.2
+			trait = diligent
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = chaste
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = temperate
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = charitable
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = kind
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = patient
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = humble
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = honest
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = erudite
+		}
+
+		mult_modifier = {
+			factor = 1.1
+			trait = zealous
+		}
+	}
+
+	startup_populate = {
+		trigger = {
+			religion_group = jewish_group
+			is_adult = yes
+			lower_real_tier_than = KING
+			ai = yes
+			controls_religion = no
+			holy_order = no
+			mercenary = no
+			has_secret_religion = no
+			is_in_society = no
+
+			OR = {
+				trait = zealous
+				trait = scholar
+				trait = theologian
+				learning >= 16
+				is_priest = yes
+			}
+
+			NOR = {
+				trait = cynical
+			}
+		}
+	}
+}

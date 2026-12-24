@@ -835,12 +835,12 @@ CHIVALRY_RULE_HOLY_DEFAULT_DESC;Holy Order societies will appear when their orde
 CHIVALRY_RULE_HOLY_NONE;None;;;;;;;;;;;;;x
 CHIVALRY_RULE_HOLY_NONE_DESC;The Holy Order societies will not appear.\nYou can still manually assign a society to a Holy Order.\n;;;;;;;;;;;;;x
 CHIVALRY_RULE_FIGHT_NAME;Fighters Guilds;;;;;;;;;;;;;x
-CHIVALRY_RULE_FIGHT_EUROPE;European Map;;;;;;;;;;;;;x
-CHIVALRY_RULE_FIGHT_EUROPE_DESC;The Fighters Guilds will be available to people of the right european culture.\nHIP's and CK2Plus' cultures are supported.\n;;;;;;;;;;;;;x
-CHIVALRY_RULE_FIGHT_EUROPEXTRA;Europe With Extras;;;;;;;;;;;;;x
-CHIVALRY_RULE_FIGHT_EUROPEXTRA_DESC;The Fighters Guilds will be available to people of the right european culture, alongside three generic societies.\nThis many societies could feel crowded.\n;;;;;;;;;;;;;x
-CHIVALRY_RULE_FIGHT_EXTRA;Non European map;;;;;;;;;;;;;x
-CHIVALRY_RULE_FIGHT_EXTRA_DESC;The game will only spawn the extra societies.\nMade for total conversion mods, but can be used in the normal map.\n;;;;;;;;;;;;;x
+CHIVALRY_RULE_FIGHT_EUROPE;Regional Guilds;;;;;;;;;;;;;x
+CHIVALRY_RULE_FIGHT_EUROPE_DESC;One guild for each part of the world: The Round Table, The Sandpit, The Ring of Honor, and The Wheel of Life and Death.\n;;;;;;;;;;;;;x
+CHIVALRY_RULE_FIGHT_EUROPEXTRA;All Guilds;;;;;;;;;;;;;x
+CHIVALRY_RULE_FIGHT_EUROPEXTRA_DESC;The regional guilds and the central ones together.\nThis many societies could feel crowded.\n;;;;;;;;;;;;;x
+CHIVALRY_RULE_FIGHT_EXTRA;One Central Guild;;;;;;;;;;;;;x
+CHIVALRY_RULE_FIGHT_EXTRA_DESC;A single Warriors Guild for the whole world, alongside the Berserkers, who gain more and risk their lives, and the Amazons, for women only.\n;;;;;;;;;;;;;x
 CHIVALRY_RULE_FIGHT_NONE;None;;;;;;;;;;;;;x
 CHIVALRY_RULE_FIGHT_NONE_DESC;No Fighters Guilds societies will appear.\n;;;;;;;;;;;;;x
 CHIVALRY_RULE_BOUNTY_NAME;Bounty Hunting;;;;;;;;;;;;;x
@@ -864,28 +864,28 @@ chivalry_flesh_wound_tooltip;Was wounded in a duel;;;;;;;;;;;;;x
 chivalry_resting_tooltip;Is not Avoiding Combat or Resting;;;;;;;;;;;;;x
 chivalry_power_weapon;Buy a Weapon;;;;;;;;;;;;;x
 chivalry_power_weapon_desc;Contact members of [Root.Society.GetName] in order to buy one of their spare weapon.;;;;;;;;;;;;;x
-chivalry_power_weapon_power_desc;§PIntrigue Decision§! Contact a fellow society member and spend §Y[From.GetMaalSocietyCurrency]§! to buy one of his spares weapons.;;;;;;;;;;;;;x
+chivalry_power_weapon_power_desc;§PGuild Hall§! Contact a fellow society member and spend §Y[From.GetMaalSocietyCurrency]§! to buy one of his spares weapons.;;;;;;;;;;;;;x
 chivalry_weapon_available;Any member has a spare weapon available;;;;;;;;;;;;;x
 chivalry_power_training;Request Military Training;;;;;;;;;;;;;x
 chivalry_power_training_desc;Make yourself available to receive training from a fellow member of [Root.Society.GetName].;;;;;;;;;;;;;x
-chivalry_power_training_power_desc;§PIntrigue Decision§! Spend some of your §Y[From.GetMaalSocietyCurrency]§! to receive military training. A free member of [From.Society.GetName] will contact you once one is available.;;;;;;;;;;;;;x
+chivalry_power_training_power_desc;§PGuild Hall§! Spend some of your §Y[From.GetMaalSocietyCurrency]§! to receive military training. A free member of [From.Society.GetName] will contact you once one is available.;;;;;;;;;;;;;x
 chivalry_timer_training_tooltip;Cannot request training more than once per two years;;;;;;;;;;;;;x
 chivalry_power_commander_fighter;Hire a Warrior Commander;;;;;;;;;;;;;x
 chivalry_power_commander_fighter_desc;Hire a member of [Root.Society.GetName] to command your armies.;;;;;;;;;;;;;x
-chivalry_power_commander_fighter_power_desc;§PIntrigue Decision§! Spend §Y[From.GetMaalSocietyCurrency]§! to hire a commander from [From.Society.GetName] with an improved leadership trait.;;;;;;;;;;;;;x
+chivalry_power_commander_fighter_power_desc;§PGuild Hall§! Spend §Y[From.GetMaalSocietyCurrency]§! to hire a commander from [From.Society.GetName] with an improved leadership trait.;;;;;;;;;;;;;x
 chivalry_power_commander_holy;Hire a Holy Commander;;;;;;;;;;;;;x
 chivalry_power_commander_holy_desc;Hire a member of [Root.Society.GetName] to command your armies.;;;;;;;;;;;;;x
-chivalry_power_commander_holy_power_desc;§PIntrigue Decision§! Spend §Y[From.GetMaalSocietyCurrency]§! to hire a commander from [From.Society.GetName] with a leadership trait specialized against infidels.;;;;;;;;;;;;;;x
+chivalry_power_commander_holy_power_desc;§PGuild Hall§! Spend §Y[From.GetMaalSocietyCurrency]§! to hire a commander from [From.Society.GetName] with a leadership trait specialized against infidels.;;;;;;;;;;;;;;x
 chivalry_power_commander_fighter_upgrade;Go on a Warrior Pilgrimage;;;;;;;;;;;;;x
 chivalry_power_commander_fighter_upgrade_desc;Leave your court for around a year to train and improve your martial and leadership skills.;;;;;;;;;;;;;x
-chivalry_power_commander_fighter_upgrade_power_desc;§PIntrigue Decision§! Spend §Y[From.GetMaalSocietyCurrency]§! to go on a Warrior Pilgrimage to improve your martial and leadership skills.;;;;;;;;;;;;;x
+chivalry_power_commander_fighter_upgrade_power_desc;§PGuild Hall§! Spend §Y[From.GetMaalSocietyCurrency]§! to go on a Warrior Pilgrimage to improve your martial and leadership skills.;;;;;;;;;;;;;x
 chivalry_power_commander_holy_upgrade;Go on a Warrior Pilgrimage;;;;;;;;;;;;;x
 chivalry_power_commander_holy_upgrade_desc;Leave your court for around a year to train and improve your martial and leadership skills.;;;;;;;;;;;;;x
-chivalry_power_commander_holy_upgrade_power_desc;§PIntrigue Decision§! Spend §Y[From.GetMaalSocietyCurrency]§! to go on a Warrior Pilgrimage to improve your martial and leadership skills.;;;;;;;;;;;;;;x
+chivalry_power_commander_holy_upgrade_power_desc;§PGuild Hall§! Spend §Y[From.GetMaalSocietyCurrency]§! to go on a Warrior Pilgrimage to improve your martial and leadership skills.;;;;;;;;;;;;;;x
 chivalry_leader_upgrade_tooltip;Has a basic leadership trait;;;;;;;;;;;;;;x
 chivalry_power_vote_law;Organize a Vote;;;;;;;;;;;;;x
 chivalry_power_vote_law_desc;Propose a change of Law for [Root.Society.GetName] or request a boon, success isn't guarantee.;;;;;;;;;;;;;x
-chivalry_power_vote_law_power_desc;§PIntrigue Decision§! Start a vote by spending your §Y[From.GetMaalSocietyCurrency]§!. All rank 3 members of [From.Society.GetName] will vote on your proposed change of law or boon request..;;;;;;;;;;;;;x
+chivalry_power_vote_law_power_desc;§PGuild Hall§! Start a vote by spending your §Y[From.GetMaalSocietyCurrency]§!. All rank 3 members of [From.Society.GetName] will vote on your proposed change of law or boon request..;;;;;;;;;;;;;x
 chivalry_power_law_timer_tooltip;Need to wait five years between each attempts;;;;;;;;;;;;;x
 chivalry_power_squire_dummy;Name a Squire;;;;;;;;;;;;;x
 chivalry_power_squire_dummy_desc;Take a young courtier as your §Ysquire§! and train them.;;;;;;;;;;;;;x
@@ -971,11 +971,11 @@ chivalry_decision_merge_trophy_tooltip;Has 10 trophies of the same kind;;;;;;;;;
 chivalry_power_holy_governement_break;Dismantle your Holy Order or Mercenary band;;;;;;;;;;;;;x
 chivalry_power_holy_governement_break_desc;Destroy the Holy Order/Mercenary title and abandon the Holy Order/Mercenary government type.\nYou have a chance to change your mind.;;;;;;;;;;;;;x
 chivalry_power_holy_governement;Found a Holy Order;;;;;;;;;;;;;x
-chivalry_power_holy_governement_desc;Name yourself the leader of a new Holy Order.;;;;;;;;;;;;;x
-chivalry_power_holy_governement_power_desc;§PIntrigue Decision§! For a large amount of §Y[From.GetMaalSocietyCurrency]§! and §Y[From.Religion.GetPietyName]§!, counts and dukes can become a new special Holy Order.\n-You will adopt the §YHoly Order Government§!.\n-You will stay a member of your current society.\n-Your succession will become elective.\n-This Holy Order will not have troops for you to hire, YOU are for hire.;;;;;;;;;;;;;x
+chivalry_power_holy_governement_desc;Found your own §YHoly Order§! and lead it.\n§YNeeds:§! rank 3 in a holy society, a duke or a large count, at peace, §Y2000§! society currency, §Y500 piety§! and §Y250 prestige§!.;;;;;;;;;;;;;x
+chivalry_power_holy_governement_power_desc;§PGuild Hall§! For a large amount of §Y[From.GetMaalSocietyCurrency]§! and §Y[From.Religion.GetPietyName]§!, counts and dukes can become a new special Holy Order.\n-You will adopt the §YHoly Order Government§!.\n-You will stay a member of your current society.\n-Your succession will become elective.\n-This Holy Order will not have troops for you to hire, YOU are for hire.;;;;;;;;;;;;;x
 chivalry_power_merc_governement;Found a Mercenary Band;;;;;;;;;;;;;x
-chivalry_power_merc_governement_desc;Name yourself the leader of a new Mercenary Band.;;;;;;;;;;;;;x
-chivalry_power_merc_governement_power_desc;§PIntrigue Decision§! For a large amount of §Y[From.GetMaalSocietyCurrency]§! and §YPrestige§!, counts and dukes can become a special Mercenary Band.\n-You will adopt the §YMercenary Band Government§!.\n-You will stay a member of your current society.\n-Your succession will become elective.\n-This Mercenary Band will not have troops for you to hire, YOU are for hire.;;;;;;;;;;;;;x
+chivalry_power_merc_governement_desc;Found your own §YMercenary Band§! and lead it.\n§YNeeds:§! rank 3 in a fighter society, a duke or a large count, at peace, §Y2000§! society currency and §Y750 prestige§!.;;;;;;;;;;;;;x
+chivalry_power_merc_governement_power_desc;§PGuild Hall§! For a large amount of §Y[From.GetMaalSocietyCurrency]§! and §YPrestige§!, counts and dukes can become a special Mercenary Band.\n-You will adopt the §YMercenary Band Government§!.\n-You will stay a member of your current society.\n-Your succession will become elective.\n-This Mercenary Band will not have troops for you to hire, YOU are for hire.;;;;;;;;;;;;;x
 chivalry_holy_governement;Transition into a Holy Order;;;;;;;;;;;;;x
 chivalry_holy_governement_desc;Change your government to that of a Holy Order.;;;;;;;;;;;;;x
 chivalry_merc_governement;Transition into a Mercenary Band;;;;;;;;;;;;;x

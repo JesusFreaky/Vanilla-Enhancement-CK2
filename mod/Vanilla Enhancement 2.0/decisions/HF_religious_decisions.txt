@@ -197,12 +197,7 @@ targeted_decisions = {
 							is_close_relative = ROOT
 							higher_real_tier_than = COUNT
 
-							NOT = {
-								any_owned_bloodline = {
-									has_bloodline_flag = created_bloodline
-									bloodline_is_active_for = PREV
-								}
-							}
+							can_gain_family_path_trigger = yes
 						}
 
 						if = {
@@ -236,12 +231,7 @@ targeted_decisions = {
 								NOT = { character = PREV }
 							}
 
-							NOT = {
-								any_owned_bloodline = {
-									has_bloodline_flag = created_bloodline
-									bloodline_is_active_for = PREV
-								}
-							}
+							can_gain_rule_path_trigger = yes
 						}
 
 						if = {

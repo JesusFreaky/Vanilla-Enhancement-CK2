@@ -1,0 +1,30 @@
+# Ordens de fieis do VE: muculmanos e judeus
+is_ve_pious_order_trigger = {
+	OR = {
+		society_member_of = ve_sufi
+		society_member_of = ve_hasidim
+	}
+}
+
+# Doencas que os curandeiros sabem tratar
+ve_curable_disease_trigger = {
+	OR = {
+		trait = flu
+		trait = food_poisoning
+		trait = gout
+		trait = scurvy
+		trait = ill
+		trait = pneumonic
+		trait = leper
+		trait = cancer
+		trait = great_pox
+		trait = measles
+		trait = consumption
+		trait = smallpox
+		trait = aztec_disease
+		trait = bubonic_plague
+		trait = camp_fever
+		trait = slow_fever
+		trait = dysentery
+	}
+}

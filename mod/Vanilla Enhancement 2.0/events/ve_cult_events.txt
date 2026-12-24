@@ -1,0 +1,53 @@
+namespace = VSEI
+# Falhas dos poderes das seitas
+
+# VSEI.1 - Tainted Touch falhou
+character_event = {
+	id = VSEI.1
+	title = EVTNAME_VSEI.1
+	desc = EVTDESC_VSEI.1
+	picture = GFX_evt_dark_prayer
+	border = GFX_event_normal_frame_intrigue
+
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_VSEI.1
+		hidden_effect = {
+			increase_visibility_effect = yes
+			minor_soul_corruption_effect = yes
+		}
+	}
+}
+
+# VSEI.2 - Dark Divorce falhou
+character_event = {
+	id = VSEI.2
+	title = EVTNAME_VSEI.2
+	desc = EVTDESC_VSEI.2
+	picture = GFX_evt_dark_prayer
+	border = GFX_event_normal_frame_intrigue
+	portrait = event_target:dark_divorce_target
+
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_VSEI.2
+		reverse_opinion = {
+			name = opinion_ve_survived_dark_divorce
+			who = event_target:dark_divorce_target
+		}
+		hidden_effect = {
+			increase_visibility_effect = yes
+			minor_soul_corruption_effect = yes
+			event_target:dark_divorce_target = {
+				clr_character_flag = supernatural_death_fear
+				clr_character_flag = supernatural_death_lightning
+				clr_character_flag = supernatural_death_combustion
+				clr_character_flag = supernatural_death_crows
+				clr_character_flag = supernatural_death_suicide
+				clr_character_flag = being_dark_divorced
+			}
+		}
+	}
+}

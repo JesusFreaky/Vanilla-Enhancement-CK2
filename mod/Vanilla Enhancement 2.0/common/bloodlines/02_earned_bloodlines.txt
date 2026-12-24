@@ -1,57 +1,77 @@
 samrat_chakravartin_bloodline = {
-	hindu_opinion = 5
-	jain_opinion = 5
-	buddhist_opinion = 5
-	monthly_character_piety = 0.25
-	global_revolt_risk = -0.01
+	diplomacy = 2
+	stewardship = 1
+	monthly_character_prestige = 0.5
+	monthly_character_piety = 0.4
+	hindu_opinion = 10
+	jain_opinion = 10
+	buddhist_opinion = 10
+	vassal_opinion = 5
+	global_revolt_risk = -0.02
 	inheritance = patrilineal
 	allow_bastards = yes
-	flags = { created_bloodline samrat_chakravartin_bloodline }
 	active = {
 		has_dharmic_religion_trigger = yes
 	}
+	flags = { created_bloodline samrat_chakravartin_bloodline }
 }
 
 saoshyant_bloodline = {
+	learning = 2
+	diplomacy = 1
+	health = 0.25
+	monthly_character_prestige = 0.3
 	monthly_character_piety = 1
-	church_opinion = 10
+	zoroastrian_opinion = 15
+	church_opinion = 15
 	command_modifier = {
 		religious_enemy = 0.3
 	}
 	inheritance = patrilineal
 	allow_bastards = yes
 	picture = GFX_bloodlines_symbol_zoroastrian
-	flags = { created_bloodline }
 	active = {
 		religion_group = zoroastrian_group
 		NOT = { religion = manichaean }
 	}
+	flags = { created_bloodline }
 }
 
 israel_bloodline = {
-	bloodline_effect_israel_loans = 1
+	stewardship = 1
+	learning = 1
+	monthly_character_prestige = 0.4
+	monthly_character_piety = 0.4
+	jewish_group_opinion = 15
 	church_opinion = 10
+	global_tax_modifier = 0.03
 	command_modifier = {
 		religious_enemy = 0.3
 	}
+	bloodline_effect_israel_loans = 1
 	inheritance = patrilineal
 	allow_bastards = yes
 	picture = GFX_bloodlines_symbol_jewish
-	flags = { jewish_loans created_bloodline }
 	active = {
 		religion_group = jewish_group
 	}
+	flags = { jewish_loans created_bloodline }
 }
 
 roman_emperor_bloodline = {
-	monthly_character_prestige = 0.25
-	bloodline_effect_roman_culture = 1
+	diplomacy = 1
+	martial = 1
+	stewardship = 1
+	monthly_character_prestige = 0.8
 	christian_opinion = 5
-	hellenic_pagan_opinion = 5
-	hellenic_pagan_reformed_opinion = 5
+	hellenic_pagan_opinion = 10
+	hellenic_pagan_reformed_opinion = 10
+	vassal_opinion = 5
+	vassal_limit = 10
+	land_organisation = 0.1
+	bloodline_effect_roman_culture = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	flags = { bloodline_faster_roman created_bloodline }
 	picture = GFX_bloodlines_symbol_roman
 	active = {
 		OR = {
@@ -59,17 +79,23 @@ roman_emperor_bloodline = {
 			religion_openly_hellenic_or_reformed_trigger = yes
 		}
 	}
+	flags = { bloodline_faster_roman created_bloodline }
 }
 
 phalaris_bloodline = {
-	bloodline_effect_brazen_bull = 1
+	intrigue = 2
+	monthly_character_prestige = 0.4
+	cruel_opinion = 15
 	christian_opinion = -10
 	muslim_opinion = -10
 	jewish_group_opinion = -10
+	arrest_chance_modifier = 0.1
+	plot_discovery_chance = 0.1
+	global_revolt_risk = -0.02
+	bloodline_effect_brazen_bull = 1
 	inheritance = patrilineal
-	matrilineal_override = no #Only through boys.
+	matrilineal_override = no
 	allow_bastards = no
-	flags = { bloodline_brazen_bull created_bloodline }
 	picture = GFX_bloodlines_symbol_bull
 	active = {
 		OR = {
@@ -78,18 +104,23 @@ phalaris_bloodline = {
 			religion_openly_hellenic_or_reformed_trigger = yes
 		}
 	}
+	flags = { bloodline_brazen_bull created_bloodline }
 }
 
 teuta_bloodline = {
-	sea_queen_opinion = 10
-	south_slavic_opinion = 10
+	martial = 1
+	intrigue = 1
+	combat_rating = 5
+	monthly_character_prestige = 0.4
+	sea_queen_opinion = 15
+	south_slavic_opinion = 15
 	greek_opinion = -10
 	roman_opinion = -10
+	levy_reinforce_rate = 0.05
 	bloodline_effect_teuta_ships = 1
 	inheritance = matrilineal
 	matrilineal_override = yes
 	allow_bastards = yes
-	flags = { bloodline_spawned_ships teuta_bloodline created_bloodline }
 	picture = GFX_bloodlines_symbol_longship
 	active = {
 		OR = {
@@ -102,28 +133,40 @@ teuta_bloodline = {
 			religion_openly_hellenic_or_reformed_trigger = yes
 		}
 	}
+	flags = { bloodline_spawned_ships teuta_bloodline created_bloodline }
 }
 
 child_of_destiny_bloodline = {
+	martial = 2
+	diplomacy = 1
+	combat_rating = 12
+	monthly_character_prestige = 0.6
 	vassal_opinion = 5
-	combat_rating = 10
+	land_morale = 0.05
 	command_modifier = {
 		damage = 0.1
 	}
 	bloodline_effect_ambition = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	flags = { created_bloodline founder_invasions bloodline_ambition }
 	picture = GFX_bloodlines_symbol_generic_hero
+	flags = { created_bloodline founder_invasions bloodline_ambition }
 }
 
-sea_king_bloodline = { #Spawned tribal raider troops are more numerous.
-	combat_rating = 3
-	sea_king_opinion = 5
-	sea_queen_opinion = 5
+sea_king_bloodline = {
+	martial = 1
+	combat_rating = 10
+	monthly_character_prestige = 0.4
+	sea_king_opinion = 10
+	sea_queen_opinion = 10
+	pirate_opinion = 10
+	levy_reinforce_rate = 0.05
+	command_modifier = {
+		light_infantry = 0.1
+	}
+	bloodline_effect_more_raiders = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	bloodline_effect_more_raiders = 1
 	picture = GFX_bloodlines_symbol_midgard
 	active = {
 		religion_same_as_bloodline_founder_trigger = yes
@@ -132,12 +175,19 @@ sea_king_bloodline = { #Spawned tribal raider troops are more numerous.
 }
 
 sea_queen_bloodline = {
-	combat_rating = 3
-	sea_king_opinion = 5
-	sea_queen_opinion = 5
+	martial = 1
+	combat_rating = 10
+	monthly_character_prestige = 0.4
+	sea_king_opinion = 10
+	sea_queen_opinion = 10
+	pirate_opinion = 10
+	levy_reinforce_rate = 0.05
+	command_modifier = {
+		light_infantry = 0.1
+	}
+	bloodline_effect_more_raiders = 1
 	inheritance = matrilineal
 	allow_bastards = yes
-	bloodline_effect_more_raiders = 1
 	picture = GFX_bloodlines_symbol_midgard
 	active = {
 		religion_same_as_bloodline_founder_trigger = yes
@@ -146,13 +196,20 @@ sea_queen_bloodline = {
 }
 
 bloodthirsty_bloodline = {
-	bloodthirsty_gods_1_opinion = 5
-	bloodthirsty_gods_2_opinion = 5
-	bloodthirsty_gods_3_opinion = 5
+	martial = 1
+	combat_rating = 8
+	monthly_character_prestige = 0.2
+	monthly_character_piety = 0.5
+	bloodthirsty_gods_1_opinion = 10
+	bloodthirsty_gods_2_opinion = 10
+	bloodthirsty_gods_3_opinion = 10
+	command_modifier = {
+		morale_offence = 0.05
+		religious_enemy = 0.1
+	}
+	bloodline_effect_prestige_sacrifice = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	bloodline_effect_prestige_sacrifice = 1 #Gain prestige on top of piety when sacrificing people to the gods by decision.
-	monthly_character_piety = 0.3
 	picture = GFX_bloodlines_symbol_bloodthirsty
 	active = {
 		religion_has_ritual_sacrifice_trigger = yes
@@ -161,13 +218,16 @@ bloodthirsty_bloodline = {
 }
 
 duelist_bloodline = {
-	monthly_character_prestige = 0.1
-	combat_rating = 20
-	bloodline_effect_duel = 1
+	martial = 1
+	combat_rating = 25
+	monthly_character_prestige = 0.3
+	brave_opinion = 10
+	duelist_opinion = 10
 	command_modifier = {
-		morale_offence = 0.015
-		morale_defence = 0.015
+		morale_offence = 0.05
+		morale_defence = 0.05
 	}
+	bloodline_effect_duel = 1
 	inheritance = patrilineal
 	allow_bastards = yes
 	picture = GFX_bloodlines_placeholder_symbol
@@ -175,10 +235,13 @@ duelist_bloodline = {
 }
 
 lcr_bloodline = {
-	monthly_character_prestige = 0.1
+	diplomacy = 2
 	combat_rating = 5
-	east_slavic_opinion = 5
-	west_slavic_opinion = 5
+	monthly_character_prestige = 0.4
+	east_slavic_opinion = 10
+	west_slavic_opinion = 10
+	vassal_opinion = 3
+	global_levy_size = 0.05
 	inheritance = patrilineal
 	allow_bastards = yes
 	picture = GFX_bloodlines_placeholder_symbol_2
@@ -187,9 +250,15 @@ lcr_bloodline = {
 
 ## Crusade related Bloodlines ##
 grand_crusader_bloodline = {
-	monthly_character_prestige = 0.2
-	christian_opinion = 5
-	combat_rating = 5
+	martial = 2
+	combat_rating = 10
+	monthly_character_prestige = 0.4
+	monthly_character_piety = 0.3
+	christian_opinion = 10
+	land_morale = 0.05
+	command_modifier = {
+		religious_enemy = 0.15
+	}
 	bloodline_effect_grand_crusader = 1
 	inheritance = patrilineal
 	allow_bastards = yes
@@ -201,8 +270,15 @@ grand_crusader_bloodline = {
 }
 
 crusader_commander_bloodline = {
-	monthly_character_prestige = 0.2
-	combat_rating = 10
+	martial = 2
+	combat_rating = 12
+	monthly_character_prestige = 0.4
+	monthly_character_piety = 0.1
+	land_morale = 0.05
+	command_modifier = {
+		religious_enemy = 0.1
+		morale_defence = 0.05
+	}
 	bloodline_effect_battle_survivor = 1
 	inheritance = patrilineal
 	allow_bastards = yes
@@ -214,9 +290,16 @@ crusader_commander_bloodline = {
 }
 
 crusade_lord_bloodline = {
-	monthly_character_prestige = 0.1
-	christian_opinion = 5
-	combat_rating = 5
+	stewardship = 1
+	diplomacy = 1
+	combat_rating = 8
+	monthly_character_prestige = 0.3
+	monthly_character_piety = 0.3
+	christian_opinion = 10
+	garrison_size = 0.15
+	command_modifier = {
+		religious_enemy = 0.1
+	}
 	bloodline_effect_crusade_lord = 1
 	inheritance = patrilineal
 	allow_bastards = yes
@@ -228,12 +311,14 @@ crusade_lord_bloodline = {
 }
 
 lord_of_outremer_bloodline = {
-	monthly_character_prestige = 0.3
-	combat_rating = 10
+	martial = 2
+	combat_rating = 12
+	monthly_character_prestige = 0.5
+	monthly_character_piety = 0.3
+	christian_opinion = 10
 	command_modifier = {
 		religious_enemy = 0.2
 	}
-	christian_opinion = 5
 	bloodline_effect_inquisitional = 1
 	inheritance = patrilineal
 	allow_bastards = yes
@@ -245,9 +330,15 @@ lord_of_outremer_bloodline = {
 }
 
 crusader_kid_bloodline = {
-	monthly_character_piety = 0.15
+	diplomacy = 1
+	health = 0.25
 	combat_rating = 5
-	christian_opinion = 5
+	monthly_character_prestige = 0.2
+	monthly_character_piety = 0.5
+	christian_opinion = 10
+	command_modifier = {
+		religious_enemy = 0.1
+	}
 	bloodline_effect_crusade_lord = 1
 	inheritance = patrilineal
 	allow_bastards = yes
@@ -259,11 +350,15 @@ crusader_kid_bloodline = {
 }
 
 destroyer_of_byzantium_bloodline = {
-	monthly_character_prestige = 0.2
-	latin_opinion = 5
-	west_germanic_opinion = 5
-	central_germanic_opinion = 5
-	byzantine_opinion = -5
+	martial = 1
+	stewardship = 1
+	combat_rating = 8
+	monthly_character_prestige = 0.5
+	latin_opinion = 10
+	west_germanic_opinion = 10
+	central_germanic_opinion = 10
+	byzantine_opinion = -10
+	siege_speed = 0.15
 	bloodline_effect_castration = 1
 	bloodline_effect_blinding = 1
 	inheritance = patrilineal
@@ -273,9 +368,15 @@ destroyer_of_byzantium_bloodline = {
 }
 
 northern_crusade_bloodline = {
-	monthly_character_prestige = 0.2
+	martial = 1
+	stewardship = 1
+	combat_rating = 8
+	monthly_character_prestige = 0.4
+	monthly_character_piety = 0.2
+	german_opinion = 5
 	command_modifier = {
-		religious_enemy = 0.1
+		religious_enemy = 0.15
+		winter_combat = 0.1
 	}
 	bloodline_effect_teutonic_vassals = 1
 	bloodline_effect_teutonic_guards = 1
@@ -290,12 +391,18 @@ northern_crusade_bloodline = {
 }
 
 reconquista_bloodline = {
-	picture = GFX_bloodlines_symbol_war
-	inheritance = patrilineal
-	iberian_opinion = 5
-	monthly_character_piety = 0.1
-	monthly_character_prestige = 0.2
+	martial = 1
+	diplomacy = 1
+	combat_rating = 5
+	monthly_character_prestige = 0.4
+	monthly_character_piety = 0.2
+	iberian_opinion = 15
+	command_modifier = {
+		religious_enemy = 0.1
+	}
 	bloodline_effect_cheap_reconquista = 1
+	inheritance = patrilineal
+	picture = GFX_bloodlines_symbol_war
 	active = {
 		culture_group = iberian
 		religion_group = christian
@@ -304,16 +411,18 @@ reconquista_bloodline = {
 }
 
 reconquista_cid_bloodline = {
-	picture = GFX_bloodlines_symbol_war_knight
+	martial = 2
+	combat_rating = 12
+	monthly_character_prestige = 0.4
+	iberian_opinion = 10
+	andalusian_opinion = 10
+	command_modifier = {
+		morale_offence = 0.05
+		morale_defence = 0.05
+	}
 	inheritance = patrilineal
 	allow_bastards = yes
-	iberian_opinion = 5
-	andalusian_opinion = 5
-	monthly_character_prestige = 0.2
-	command_modifier = {
-		morale_offence = 0.03
-		morale_defence = 0.03
-	}
+	picture = GFX_bloodlines_symbol_war_knight
 	active = {
 		OR = {
 			culture_group = iberian
@@ -325,10 +434,14 @@ reconquista_cid_bloodline = {
 
 #earned by a female celtic ruler who successfully gains e_britannia
 boudica_bloodline = {
-	combat_rating = 5
-	celtic_opinion = 5
-	light_infantry_morale = 0.05
-	monthly_character_prestige = 0.1
+	martial = 1
+	combat_rating = 10
+	monthly_character_prestige = 0.3
+	celtic_opinion = 15
+	light_infantry_morale = 0.1
+	command_modifier = {
+		morale_offence = 0.05
+	}
 	inheritance = matrilineal
 	allow_bastards = yes
 	picture = GFX_bloodlines_symbol_generic_pagan
@@ -338,557 +451,730 @@ boudica_bloodline = {
 #Forged Bloodlines
 #Pure Murder
 pure_murder_bloodline_01 = {
-	picture = GFX_bloodlines_symbol_murder_child
+	intrigue = 2
+	monthly_character_prestige = 0.2
+	plot_power_modifier = 0.2
+	vassal_opinion = -3
+	bloodline_effect_murder_child = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	plot_power_modifier = 0.15
-	vassal_opinion = -4
-	bloodline_effect_murder_child = 1
-	flags = { created_bloodline bloodline_murder_child bloodline_murderous }
+	picture = GFX_bloodlines_symbol_murder_child
+	flags = { path_murder created_bloodline bloodline_murder_child bloodline_murderous }
 }
 
 pure_murder_bloodline_02 = {
-	picture = GFX_bloodlines_symbol_murder_jester
+	intrigue = 2
+	monthly_character_prestige = 0.2
+	defensive_plot_power_modifier = 0.2
+	plot_discovery_chance = 0.1
+	vassal_opinion = -4
+	bloodline_effect_macabre_banquet = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	defensive_plot_power_modifier = 0.1
-	vassal_opinion = -6
-	bloodline_effect_macabre_banquet = 1
-	flags = { created_bloodline bloodline_macabre_banquet bloodline_murderous }
+	picture = GFX_bloodlines_symbol_murder_jester
+	flags = { path_murder created_bloodline bloodline_macabre_banquet bloodline_murderous }
 }
 
 pure_murder_bloodline_03 = {
-	picture = GFX_bloodlines_symbol_murder_rose
-	inheritance = patrilineal
+	intrigue = 2
+	monthly_character_prestige = 0.2
 	arrest_chance_modifier = 0.1
-	allow_bastards = yes
+	plot_discovery_chance = 0.15
+	defensive_plot_power_modifier = 0.1
 	bloodline_effect_murder_deflection = 1
-	flags = { created_bloodline bloodline_murder_deflection bloodline_murderous }
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_murder_rose
+	flags = { path_murder created_bloodline bloodline_murder_deflection bloodline_murderous }
 }
 
 pure_murder_bloodline_04 = {
-	picture = GFX_bloodlines_symbol_murder
+	intrigue = 2
+	monthly_character_prestige = 0.2
+	plot_power_modifier = 0.15
+	murder_plot_power_modifier = 0.1
+	vassal_opinion = -3
+	bloodline_effect_murder_stalk = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	plot_power_modifier = 0.1
-	vassal_opinion = -4
-	bloodline_effect_murder_stalk = 1
-	flags = { created_bloodline bloodline_murder_stalk bloodline_murderous }
+	picture = GFX_bloodlines_symbol_murder
+	flags = { path_murder created_bloodline bloodline_murder_stalk bloodline_murderous }
 }
 
 pure_murder_bloodline_05 = {
-	picture = GFX_bloodlines_symbol_ruthless
+	intrigue = 1
+	martial = 1
+	monthly_character_prestige = 0.3
+	arrest_chance_modifier = 0.15
+	global_revolt_risk = -0.02
+	vassal_opinion = -3
+	bloodline_effect_murder_burn = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	arrest_chance_modifier = 0.1
-	vassal_opinion = -4
-	bloodline_effect_murder_burn = 1
-	flags = { created_bloodline bloodline_murder_burn bloodline_murderous bloodline_dragon }
+	picture = GFX_bloodlines_symbol_ruthless
+	flags = { path_murder created_bloodline bloodline_murder_burn bloodline_murderous bloodline_dragon }
 }
 
 #Pure War
 pure_war_bloodline_01 = {
-	picture = GFX_bloodlines_symbol_war_child
-	inheritance = patrilineal
-	allow_bastards = yes
-	bloodline_effect_great_heroes_appear = 1
-	combat_rating = 6
+	martial = 2
+	combat_rating = 8
+	monthly_character_prestige = 0.3
+	land_morale = 0.05
 	command_modifier = {
 		morale_offence = 0.05
 		morale_defence = 0.05
 	}
-	flags = { created_bloodline bloodline_heroes }
+	bloodline_effect_great_heroes_appear = 1
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_war_child
+	flags = { path_war created_bloodline bloodline_heroes }
 }
 
 pure_war_bloodline_02 = {
-	picture = GFX_bloodlines_symbol_war_knight
-	inheritance = patrilineal
-	allow_bastards = yes
-	combat_rating = 4
-	monthly_character_piety = 0.05
+	martial = 1
+	diplomacy = 1
+	combat_rating = 10
+	monthly_character_prestige = 0.4
+	monthly_character_piety = 0.1
+	brave_opinion = 5
 	command_modifier = {
-		cavalry = 0.10
+		cavalry = 0.15
 	}
 	bloodline_effect_knights = 1
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_war_knight
 	active = {
 		religion_group = christian
 	}
-	flags = { created_bloodline bloodline_knights }
+	flags = { path_war created_bloodline bloodline_knights }
 }
 
 pure_war_bloodline_03 = {
-	picture = GFX_bloodlines_symbol_war
-	inheritance = patrilineal
-	allow_bastards = yes
-	combat_rating = 5
-	levy_reinforce_rate = 0.05
+	martial = 2
+	combat_rating = 10
+	monthly_character_prestige = 0.2
+	levy_reinforce_rate = 0.1
+	siege_speed = 0.1
 	command_modifier = {
-		center = 0.05
+		center = 0.1
 	}
 	bloodline_effect_reaver = 1
-	flags = { created_bloodline bloodline_reaver }
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_war
+	flags = { path_war created_bloodline bloodline_reaver }
 }
 
 pure_war_bloodline_04 = {
-	picture = GFX_bloodlines_placeholder_symbol
-	inheritance = patrilineal
-	allow_bastards = yes
-	combat_rating = 3
+	martial = 1
+	learning = 1
+	combat_rating = 5
+	monthly_character_prestige = 0.2
+	land_organisation = 0.1
 	command_modifier = {
 		speed = 0.15
-		retreat = 0.05
+		retreat = 0.1
 	}
 	bloodline_effect_drill = 1
-	flags = { created_bloodline bloodline_drill }
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_placeholder_symbol
+	flags = { path_war created_bloodline bloodline_drill }
 }
 
 #Pure Peace
 pure_peace_bloodline_01 = {
-	picture = GFX_bloodlines_symbol_blessed_child
-	inheritance = patrilineal
-	allow_bastards = yes
-	monthly_character_piety = 0.25
-	vassal_opinion = 4
+	diplomacy = 1
+	learning = 1
+	monthly_character_prestige = 0.2
+	monthly_character_piety = 0.3
+	vassal_opinion = 5
 	global_revolt_risk = -0.02
 	bloodline_effect_less_factions = 1
-	flags = { created_bloodline bloodline_less_factions }
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_blessed_child
+	flags = { path_peace created_bloodline bloodline_less_factions }
 }
 pure_peace_bloodline_02 = {
-	picture = GFX_bloodlines_symbol_peace
-	inheritance = patrilineal
-	allow_bastards = yes
-	monthly_character_piety = 0.1
-	vassal_opinion = 4
+	diplomacy = 2
+	monthly_character_prestige = 0.2
+	monthly_character_piety = 0.2
+	vassal_opinion = 6
 	global_revolt_risk = -0.02
 	bloodline_effect_less_factions = 1
-	flags = { created_bloodline bloodline_less_factions }
-}
-pure_peace_bloodline_03 = {
-	picture = GFX_bloodlines_symbol_munificent
 	inheritance = patrilineal
 	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_peace
+	flags = { path_peace created_bloodline bloodline_less_factions }
+}
+pure_peace_bloodline_03 = {
+	stewardship = 2
+	monthly_character_prestige = 0.2
 	global_tax_modifier = 0.05
 	vassal_opinion = 4
 	global_revolt_risk = -0.02
 	bloodline_effect_endearing = 1
-	flags = { created_bloodline bloodline_endearing }
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_munificent
+	flags = { path_peace created_bloodline bloodline_endearing }
 }
 
 #Pure building
 pure_architect_bloodline = {
-	picture = GFX_bloodlines_symbol_architect
+	stewardship = 2
+	monthly_character_prestige = 0.3
+	town_opinion = 10
+	city_vassal_tax_modifier = 0.1
+	build_time_modifier = -0.1
+	bloodline_effect_architect = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	town_opinion = 6
-	city_vassal_tax_modifier = 0.05
-	bloodline_effect_architect = 1
+	picture = GFX_bloodlines_symbol_architect
 	active = {
 		is_nomadic = no
 		is_tribal = no
 	}
-	flags = { created_bloodline bloodline_architect }
+	flags = { path_builder created_bloodline bloodline_architect }
 }
 pure_castellan_bloodline = {
-	picture = GFX_bloodlines_symbol_castellan
+	stewardship = 1
+	martial = 1
+	monthly_character_prestige = 0.3
+	castle_opinion = 8
+	castle_vassal_tax_modifier = 0.1
+	garrison_size = 0.15
+	build_time_modifier = -0.05
+	bloodline_effect_castellan = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	castle_opinion = 4
-	castle_vassal_tax_modifier = 0.05
-	bloodline_effect_castellan = 1
+	picture = GFX_bloodlines_symbol_castellan
 	active = {
 		NOR = {
 			is_nomadic = yes
 			is_tribal = yes
 		}
 	}
-	flags = { created_bloodline bloodline_castellan }
+	flags = { path_builder created_bloodline bloodline_castellan }
 }
 pure_monumental_bloodline = {
-	picture = GFX_bloodlines_symbol_monumental
+	stewardship = 1
+	learning = 1
+	monthly_character_prestige = 0.3
+	monthly_character_piety = 0.2
+	church_opinion = 8
+	temple_vassal_tax_modifier = 0.1
+	wonder_build_cost_modifier = -0.1
+	wonder_build_time_modifier = -0.1
+	bloodline_effect_monumental = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	church_opinion = 4
-	temple_vassal_tax_modifier = 0.05
-	bloodline_effect_monumental = 1
+	picture = GFX_bloodlines_symbol_monumental
 	active = {
 		is_nomadic = no
 		is_tribal = no
 	}
-	flags = { created_bloodline bloodline_monumental }
+	flags = { path_builder created_bloodline bloodline_monumental }
 }
 
 #Hybrids
 #Murder War Hybrid
 hybrid_murder_war_bloodline = {
-	picture = GFX_bloodlines_symbol_murder_war
-	inheritance = patrilineal
-	allow_bastards = yes
-	plot_power_modifier = 0.05
-	combat_rating = 3
-	levy_reinforce_rate = 0.02
+	martial = 1
+	intrigue = 1
+	combat_rating = 8
+	monthly_character_prestige = 0.2
+	plot_power_modifier = 0.1
+	levy_reinforce_rate = 0.05
+	siege_speed = 0.1
 	bloodline_effect_faster_claims = 1
 	bloodline_effect_faster_dissent = 1
-	flags = { created_bloodline bloodline_faster_claims bloodline_faster_dissent }
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_murder_war
+	flags = { path_war path_murder created_bloodline bloodline_faster_claims bloodline_faster_dissent }
 }
 
 #Murder Peace Hybrid
 hybrid_murder_peace_bloodline = {
-	picture = GFX_bloodlines_symbol_murder_peace
+	intrigue = 1
+	diplomacy = 1
+	monthly_character_prestige = 0.2
+	arrest_chance_modifier = 0.1
+	plot_discovery_chance = 0.1
+	global_revolt_risk = -0.02
+	bloodline_effect_dismantle_factions = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	arrest_chance_modifier = 0.05
-	global_revolt_risk = -0.01
-	bloodline_effect_dismantle_factions = 1
-	flags = { created_bloodline bloodline_dismantle_factions }
+	picture = GFX_bloodlines_symbol_murder_peace
+	flags = { path_peace path_murder created_bloodline bloodline_dismantle_factions }
 }
 
 #Builder Combo Hybrid
 hybrid_builder_bloodline = {
-	picture = GFX_bloodlines_symbol_builder
+	stewardship = 2
+	monthly_character_prestige = 0.3
+	global_tax_modifier = 0.03
+	build_cost_modifier = -0.1
+	build_time_modifier = -0.2
+	wonder_build_cost_modifier = -0.1
 	inheritance = patrilineal
 	allow_bastards = yes
-	global_tax_modifier = 0.02
-	build_cost_modifier = -0.2
-	build_time_modifier = -0.2
+	picture = GFX_bloodlines_symbol_builder
 	active = {
 		is_nomadic = no
 		is_tribal = no
 	}
-	flags = { created_bloodline }
+	flags = { path_builder created_bloodline }
 }
 
 #Murder Builder Hybrid
 hybrid_murder_builder_bloodline = {
-	picture = GFX_bloodlines_symbol_murder_builder
+	stewardship = 1
+	intrigue = 1
+	monthly_character_prestige = 0.2
+	global_tax_modifier = 0.03
+	global_revolt_risk = -0.01
+	build_time_modifier = -0.15
+	bloodline_effect_blood_building = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	global_tax_modifier = 0.01
-	global_revolt_risk = -0.01
-	bloodline_effect_blood_building = 1
+	picture = GFX_bloodlines_symbol_murder_builder
 	active = {
 		is_nomadic = no
 		is_tribal = no
 	}
-	flags = { created_bloodline bloodline_blood_building }
+	flags = { path_builder path_murder created_bloodline bloodline_blood_building }
 }
 
 #Peace Architect Hybrid
 hybrid_peace_architect_bloodline = {
-	picture = GFX_bloodlines_symbol_peace_builder
-	inheritance = patrilineal
-	allow_bastards = yes
-	monthly_character_piety = 0.05
-	town_opinion = 5
-	city_tax_modifier = 0.03
+	stewardship = 1
+	diplomacy = 1
+	monthly_character_prestige = 0.2
+	monthly_character_piety = 0.1
+	town_opinion = 8
+	city_tax_modifier = 0.05
+	build_time_modifier = -0.1
 	bloodline_effect_architect = 1
 	bloodline_effect_peace_prosperity = 1
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_peace_builder
 	active = {
 		is_nomadic = no
 		is_tribal = no
 	}
-	flags = { created_bloodline bloodline_architect bloodline_peace_prosperity }
+	flags = { path_builder path_peace created_bloodline bloodline_architect bloodline_peace_prosperity }
 }
 
 #Peace Castellan Hybrid
 hybrid_peace_castellan_bloodline = {
-	picture = GFX_bloodlines_symbol_peace_builder
-	inheritance = patrilineal
-	allow_bastards = yes
-	monthly_character_piety = 0.05
-	castle_opinion = 5
-	castle_tax_modifier = 0.03
+	stewardship = 1
+	diplomacy = 1
+	monthly_character_prestige = 0.2
+	monthly_character_piety = 0.1
+	castle_opinion = 8
+	castle_tax_modifier = 0.05
+	garrison_size = 0.1
 	bloodline_effect_castellan = 1
 	bloodline_effect_peace_prosperity = 1
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_peace_builder
 	active = {
 		is_nomadic = no
 		is_tribal = no
 	}
-	flags = { created_bloodline bloodline_castellan bloodline_peace_prosperity }
+	flags = { path_builder path_peace created_bloodline bloodline_castellan bloodline_peace_prosperity }
 }
 
 #Peace Monumental Hybrid
 hybrid_peace_monumental_bloodline = {
-	picture = GFX_bloodlines_symbol_peace_builder
-	inheritance = patrilineal
-	allow_bastards = yes
-	monthly_character_piety = 0.05
-	church_opinion = 5
-	temple_tax_modifier = 0.03
+	learning = 1
+	diplomacy = 1
+	monthly_character_prestige = 0.2
+	monthly_character_piety = 0.2
+	church_opinion = 8
+	temple_tax_modifier = 0.05
+	wonder_build_cost_modifier = -0.1
 	bloodline_effect_monumental = 1
 	bloodline_effect_peace_prosperity = 1
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_peace_builder
 	active = {
 		is_nomadic = no
 		is_tribal = no
 	}
-	flags = { created_bloodline bloodline_monumental bloodline_peace_prosperity }
+	flags = { path_builder path_peace created_bloodline bloodline_monumental bloodline_peace_prosperity }
 }
 
 #Event-based Bloodlines
 family_bloodline = {
-	picture = GFX_bloodlines_symbol_family
+	diplomacy = 1
+	fertility = 0.15
+	health = 0.25
+	monthly_character_prestige = 0.4
+	dynasty_opinion = 10
+	child_opinion = 5
+	bloodline_effect_dynastic_meddling = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	dynasty_opinion = 5
-	monthly_character_prestige = 0.2
-	bloodline_effect_dynastic_meddling = 1
-	flags = { created_bloodline bloodline_dynastic_meddling }
+	picture = GFX_bloodlines_symbol_family
+	flags = { path_family created_bloodline bloodline_dynastic_meddling }
 }
 technology_bloodline = {
-	picture = GFX_bloodlines_symbol_technology
-	inheritance = patrilineal
-	allow_bastards = yes
-	poet_opinion = 10
-	build_time_modifier = -0.15
-	tech_growth_modifier = 0.15
+	learning = 2
+	monthly_character_prestige = 0.3
+	poet_opinion = 15
+	scholar_opinion = 10
+	build_time_modifier = -0.1
+	tech_growth_modifier = 0.1
 	bloodline_effect_more_philosophers = 1
 	bloodline_effect_wandering_artists = 1
-	flags = { created_bloodline bloodline_more_philosophers bloodline_wandering_artists }
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_technology
+	flags = { path_technology created_bloodline bloodline_more_philosophers bloodline_wandering_artists }
 }
 benevolent_bloodline = {
-	picture = GFX_bloodlines_symbol_benevolent
+	diplomacy = 2
+	monthly_character_prestige = 0.4
+	monthly_character_piety = 0.2
+	just_opinion = 25
+	kind_opinion = 20
+	vassal_opinion = 5
+	global_revolt_risk = -0.01
 	inheritance = patrilineal
 	allow_bastards = yes
-	just_opinion = 25
-	kind_opinion = 10
-	monthly_character_prestige = 0.2
-	monthly_character_piety = 0.05
-	flags = { created_bloodline }
+	picture = GFX_bloodlines_symbol_benevolent
+	flags = { path_rule created_bloodline }
 }
 ruthless_bloodline = {
-	picture = GFX_bloodlines_symbol_ruthless
+	intrigue = 1
+	martial = 1
+	monthly_character_prestige = 0.3
+	vassal_opinion = -8
+	arrest_chance_modifier = 0.2
+	cruel_opinion = 15
+	global_tax_modifier = 0.05
+	plot_discovery_chance = 0.1
+	bloodline_effect_revocation_plot = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	vassal_opinion = -10
-	arrest_chance_modifier = 0.15
-	global_revolt_risk = 0.02
-	bloodline_effect_revocation_plot = 1
-	flags = { created_bloodline bloodline_revocation_plot }
+	picture = GFX_bloodlines_symbol_ruthless
+	flags = { path_rule created_bloodline bloodline_revocation_plot }
 }
 
 #Event-based religious Bloodlines (multiple versions for different icons based on religion)
 
 ##Peace
 peaceful_bloodline_christian = {
-	picture = GFX_bloodlines_symbol_cross_2 #Christian
+	learning = 2
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.3
+	tech_growth_modifier = 0.05
+	tech_growth_modifier_culture = 0.1
+	church_opinion = 8
+	scholar_opinion = 10
+	bloodline_effect_more_philosophers = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	monthly_character_piety = 0.1
-	tech_growth_modifier_culture = 0.05
-	church_opinion = 4
-	bloodline_effect_more_philosophers = 1
+	picture = GFX_bloodlines_symbol_cross_2
 	active = {
 		religion_same_as_bloodline_founder_trigger = yes
 	}
-	flags = { created_bloodline bloodline_more_philosophers }
+	flags = { path_faith created_bloodline bloodline_more_philosophers }
 }
 peaceful_bloodline_muslim = {
-	picture = GFX_bloodlines_symbol_sunni #Muslim
+	learning = 2
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.3
+	tech_growth_modifier = 0.05
+	tech_growth_modifier_culture = 0.1
+	church_opinion = 8
+	scholar_opinion = 10
+	bloodline_effect_more_philosophers = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	monthly_character_piety = 0.1
-	tech_growth_modifier_culture = 0.05
-	church_opinion = 4
-	bloodline_effect_more_philosophers = 1
+	picture = GFX_bloodlines_symbol_sunni
 	active = {
 		religion_same_as_bloodline_founder_trigger = yes
 	}
-	flags = { created_bloodline bloodline_more_philosophers }
+	flags = { path_faith created_bloodline bloodline_more_philosophers }
 }
 peaceful_bloodline_jewish = {
-	picture = GFX_bloodlines_symbol_jewish #Jewish
+	learning = 2
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.3
+	tech_growth_modifier = 0.05
+	tech_growth_modifier_culture = 0.1
+	church_opinion = 8
+	scholar_opinion = 10
+	bloodline_effect_more_philosophers = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	monthly_character_piety = 0.1
-	tech_growth_modifier_culture = 0.05
-	church_opinion = 4
-	bloodline_effect_more_philosophers = 1
+	picture = GFX_bloodlines_symbol_jewish
 	active = {
 		religion_same_as_bloodline_founder_trigger = yes
 	}
-	flags = { created_bloodline bloodline_more_philosophers }
+	flags = { path_faith created_bloodline bloodline_more_philosophers }
 }
 peaceful_bloodline_pagan = {
-	picture = GFX_bloodlines_symbol_pagan #Pagan
+	learning = 2
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.3
+	tech_growth_modifier = 0.05
+	tech_growth_modifier_culture = 0.1
+	church_opinion = 8
+	scholar_opinion = 10
+	bloodline_effect_more_philosophers = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	monthly_character_piety = 0.1
-	tech_growth_modifier_culture = 0.05
-	church_opinion = 4
-	bloodline_effect_more_philosophers = 1
+	picture = GFX_bloodlines_symbol_pagan
 	active = {
 		religion_same_as_bloodline_founder_trigger = yes
 	}
-	flags = { created_bloodline bloodline_more_philosophers }
+	flags = { path_faith created_bloodline bloodline_more_philosophers }
 }
 peaceful_bloodline_zoroastrian = {
-	picture = GFX_bloodlines_symbol_zoroastrian #Mazdans
+	learning = 2
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.3
+	tech_growth_modifier = 0.05
+	tech_growth_modifier_culture = 0.1
+	church_opinion = 8
+	scholar_opinion = 10
+	bloodline_effect_more_philosophers = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	monthly_character_piety = 0.1
-	tech_growth_modifier_culture = 0.05
-	church_opinion = 4
-	bloodline_effect_more_philosophers = 1
+	picture = GFX_bloodlines_symbol_zoroastrian
 	active = {
 		religion_same_as_bloodline_founder_trigger = yes
 	}
-	flags = { created_bloodline bloodline_more_philosophers }
+	flags = { path_faith created_bloodline bloodline_more_philosophers }
 }
 peaceful_bloodline_indian = {
-	picture = GFX_bloodlines_symbol_hindu #Dharmic
+	learning = 2
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.3
+	tech_growth_modifier = 0.05
+	tech_growth_modifier_culture = 0.1
+	church_opinion = 8
+	scholar_opinion = 10
+	bloodline_effect_more_philosophers = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	monthly_character_piety = 0.1
-	tech_growth_modifier_culture = 0.05
-	church_opinion = 4
-	bloodline_effect_more_philosophers = 1
+	picture = GFX_bloodlines_symbol_hindu
 	active = {
 		religion_same_as_bloodline_founder_trigger = yes
 	}
-	flags = { created_bloodline bloodline_more_philosophers }
+	flags = { path_faith created_bloodline bloodline_more_philosophers }
 }
 
 ##Aggression
 aggressive_bloodline_christian = {
-	picture = GFX_bloodlines_symbol_cross_2 #Christian
-	inheritance = patrilineal
-	allow_bastards = yes
-	monthly_character_piety = 0.15
-	tech_growth_modifier_culture = -0.03
-	church_opinion = 8
+	learning = 1
+	martial = 1
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.4
+	zealous_opinion = 15
+	church_opinion = 12
+	command_modifier = {
+		religious_enemy = 0.15
+	}
 	bloodline_effect_better_inquisition = 1
 	bloodline_effect_religious_liberation = 1
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_cross_2
 	active = {
 		religion_same_as_bloodline_founder_trigger = yes
 	}
-	flags = { created_bloodline bloodline_better_inquisition bloodline_religious_liberation }
+	flags = { path_faith created_bloodline bloodline_better_inquisition bloodline_religious_liberation }
 }
 aggressive_bloodline_muslim = {
-	picture = GFX_bloodlines_symbol_sunni #Muslim
-	inheritance = patrilineal
-	allow_bastards = yes
-	monthly_character_piety = 0.15
-	tech_growth_modifier_culture = -0.03
-	church_opinion = 8
+	learning = 1
+	martial = 1
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.4
+	zealous_opinion = 15
+	church_opinion = 12
+	command_modifier = {
+		religious_enemy = 0.15
+	}
 	bloodline_effect_better_inquisition = 1
 	bloodline_effect_religious_liberation = 1
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_sunni
 	active = {
 		religion_same_as_bloodline_founder_trigger = yes
 	}
-	flags = { created_bloodline bloodline_better_inquisition bloodline_religious_liberation }
+	flags = { path_faith created_bloodline bloodline_better_inquisition bloodline_religious_liberation }
 }
 aggressive_bloodline_jewish = {
-	picture = GFX_bloodlines_symbol_jewish #Jewish
-	inheritance = patrilineal
-	allow_bastards = yes
-	monthly_character_piety = 0.15
-	tech_growth_modifier_culture = -0.03
-	church_opinion = 8
+	learning = 1
+	martial = 1
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.4
+	zealous_opinion = 15
+	church_opinion = 12
+	command_modifier = {
+		religious_enemy = 0.15
+	}
 	bloodline_effect_better_inquisition = 1
 	bloodline_effect_religious_liberation = 1
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_jewish
 	active = {
 		religion_same_as_bloodline_founder_trigger = yes
 	}
-	flags = { created_bloodline bloodline_better_inquisition bloodline_religious_liberation }
+	flags = { path_faith created_bloodline bloodline_better_inquisition bloodline_religious_liberation }
 }
 aggressive_bloodline_pagan = {
-	picture = GFX_bloodlines_symbol_pagan #Pagan
-	inheritance = patrilineal
-	allow_bastards = yes
-	monthly_character_piety = 0.15
-	tech_growth_modifier_culture = -0.03
-	church_opinion = 8
+	learning = 1
+	martial = 1
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.4
+	zealous_opinion = 15
+	church_opinion = 12
+	command_modifier = {
+		religious_enemy = 0.15
+	}
 	bloodline_effect_better_inquisition = 1
 	bloodline_effect_religious_liberation = 1
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_pagan
 	active = {
 		religion_same_as_bloodline_founder_trigger = yes
 	}
-	flags = { created_bloodline bloodline_better_inquisition bloodline_religious_liberation }
+	flags = { path_faith created_bloodline bloodline_better_inquisition bloodline_religious_liberation }
 }
 aggressive_bloodline_zoroastrian = {
-	picture = GFX_bloodlines_symbol_zoroastrian #Mazdans
-	inheritance = patrilineal
-	allow_bastards = yes
-	monthly_character_piety = 0.15
-	tech_growth_modifier_culture = -0.03
-	church_opinion = 8
+	learning = 1
+	martial = 1
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.4
+	zealous_opinion = 15
+	church_opinion = 12
+	command_modifier = {
+		religious_enemy = 0.15
+	}
 	bloodline_effect_better_inquisition = 1
 	bloodline_effect_religious_liberation = 1
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_zoroastrian
 	active = {
 		religion_same_as_bloodline_founder_trigger = yes
 	}
-	flags = { created_bloodline bloodline_better_inquisition bloodline_religious_liberation }
+	flags = { path_faith created_bloodline bloodline_better_inquisition bloodline_religious_liberation }
 }
 aggressive_bloodline_indian = {
-	picture = GFX_bloodlines_symbol_hindu #Dharmic
-	inheritance = patrilineal
-	allow_bastards = yes
-	monthly_character_piety = 0.15
-	tech_growth_modifier_culture = -0.03
-	church_opinion = 8
+	learning = 1
+	martial = 1
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.4
+	zealous_opinion = 15
+	church_opinion = 12
+	command_modifier = {
+		religious_enemy = 0.15
+	}
 	bloodline_effect_better_inquisition = 1
 	bloodline_effect_religious_liberation = 1
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_hindu
 	active = {
 		religion_same_as_bloodline_founder_trigger = yes
 	}
-	flags = { created_bloodline bloodline_better_inquisition bloodline_religious_liberation }
+	flags = { path_faith created_bloodline bloodline_better_inquisition bloodline_religious_liberation }
 }
 
 #Special earned Bloodlines:
 alexander_bloodline = {
-	picture = GFX_bloodlines_symbol_bucephalus
+	martial = 2
+	combat_rating = 12
+	monthly_character_prestige = 0.6
+	hellenic_pagan_opinion = 15
+	hellenic_pagan_reformed_opinion = 15
+	greek_opinion = 5
+	levy_reinforce_rate = 0.1
+	global_movement_speed = 0.1
+	land_morale = 0.05
+	bloodline_effect_one_invasion = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	hellenic_pagan_opinion = 5
-	hellenic_pagan_reformed_opinion = 5
-	levy_reinforce_rate = 0.15
-	combat_rating = 10
-	monthly_character_prestige = 0.2
-	bloodline_effect_one_invasion = 1
+	picture = GFX_bloodlines_symbol_bucephalus
 	flags = { created_bloodline bloodline_ambition bloodline_great_conquerors bloodline_alexander }
 }
 ashoka_bloodline = {
-	picture = GFX_bloodlines_symbol_ashoka_lion
-	inheritance = patrilineal
-	allow_bastards = yes
-	hindu_opinion = 5
-	jain_opinion = 5
-	buddhist_opinion = 10
-	global_revolt_risk = -0.03
+	diplomacy = 2
+	stewardship = 1
 	combat_rating = 5
-	monthly_character_piety = 0.1
+	monthly_character_prestige = 0.4
+	monthly_character_piety = 0.3
+	hindu_opinion = 10
+	jain_opinion = 10
+	buddhist_opinion = 15
+	global_revolt_risk = -0.03
 	bloodline_effect_one_invasion = 1
 	bloodline_effect_religious_liberation = 1
+	inheritance = patrilineal
+	allow_bastards = yes
+	picture = GFX_bloodlines_symbol_ashoka_lion
 	flags = { created_bloodline bloodline_great_conquerors bloodline_better_inquisition bloodline_religious_liberation bloodline_ashoka }
 }
 
 immortal_bloodline = {
-	picture = GFX_bloodlines_symbol_murder_jester
+	health = 1
+	fertility = 0.1
+	combat_rating = 5
+	monthly_character_prestige = 0.4
+	taoist_opinion = 10
+	disease_defence = 0.05
 	inheritance = patrilineal
 	allow_bastards = yes
-	taoist_opinion = 5
-	health = 1.0
-	monthly_character_prestige = 0.2
-	flags = { created_bloodline bloodline_ambition bloodline_murderous } #Murderous + Ambitious = "There can be only ONE."
+	picture = GFX_bloodlines_symbol_murder_jester
+	flags = { created_bloodline bloodline_ambition bloodline_murderous }
 }
 
 chinese_imperial_bloodline = {
-	picture = GFX_bloodlines_symbol_taoist
+	stewardship = 2
+	learning = 1
+	monthly_character_prestige = 0.5
+	taoist_opinion = 10
+	chinese_group_opinion = 10
+	tech_growth_modifier = 0.05
+	vassal_limit = 5
+	global_tax_modifier = 0.03
 	inheritance = patrilineal
 	allow_bastards = yes
-	taoist_opinion = 5
-	tech_growth_modifier_culture = 0.02
-	monthly_character_prestige = 0.2
-	flags = { created_bloodline }
+	picture = GFX_bloodlines_symbol_taoist
+	flags = { path_china created_bloodline }
 }
 
 matilda_bloodline = {
-	picture = GFX_bloodlines_symbol_virgin
-	religion_head_opinion = 10
+	diplomacy = 1
+	martial = 1
+	monthly_character_prestige = 0.3
+	monthly_character_piety = 0.2
+	religion_head_opinion = 15
+	italian_opinion = 10
+	church_opinion = 5
 	bloodline_effect_easy_vows = 1
-	monthly_character_piety = 0.05
 	inheritance = matrilineal
 	matrilineal_override = yes
 	allow_bastards = no
+	picture = GFX_bloodlines_symbol_virgin
 	active = {
 		religion = catholic
 	}
@@ -896,13 +1182,18 @@ matilda_bloodline = {
 }
 
 matilda_male_bloodline = {
-	picture = GFX_bloodlines_symbol_blessed_child
-	religion_head_opinion = 10
+	diplomacy = 1
+	martial = 1
+	monthly_character_prestige = 0.3
+	monthly_character_piety = 0.2
+	religion_head_opinion = 15
+	italian_opinion = 10
+	church_opinion = 5
 	bloodline_effect_easy_vows = 1
-	monthly_character_piety = 0.05
 	inheritance = patrilineal
 	matrilineal_override = no
 	allow_bastards = no
+	picture = GFX_bloodlines_symbol_blessed_child
 	active = {
 		religion = catholic
 	}
@@ -910,14 +1201,19 @@ matilda_male_bloodline = {
 }
 
 true_matilda_bloodline = {
-	picture = GFX_bloodlines_symbol_fleur_de_lis
-	religion_head_opinion = 5
-	italian_opinion = 5
+	diplomacy = 1
+	martial = 1
+	monthly_character_prestige = 0.4
+	monthly_character_piety = 0.3
+	religion_head_opinion = 20
+	italian_opinion = 10
+	church_opinion = 5
+	castle_vassal_tax_modifier = 0.05
 	bloodline_effect_easy_vows = 1
-	monthly_character_piety = 0.05
 	inheritance = matrilineal
 	matrilineal_override = yes
 	allow_bastards = no
+	picture = GFX_bloodlines_symbol_fleur_de_lis
 	active = {
 		religion = catholic
 	}

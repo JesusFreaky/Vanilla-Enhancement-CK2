@@ -12,3 +12,19 @@ ve_abolished_republic = {
 	opinion = -50
 	years = 30
 }
+opinion_ve_survived_dark_divorce = {
+	opinion = -50
+	years = 10
+}
+opinion_ve_cared_for_me = {
+	opinion = 25
+	years = 10
+}
+opinion_ve_trade_loan = {
+	opinion = 20
+	years = 10
+}
+opinion_ve_trade_embargo = {
+	opinion = -40
+	years = 10
+}

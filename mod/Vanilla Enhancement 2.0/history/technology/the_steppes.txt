@@ -201,18 +201,18 @@ technology = {
 	}
 
 	769 = {
-		military = 0.1
-		economy = 0.1
-		culture = 0.1
+		military = 1
+		economy = 1
+		culture = 1
 
 		TECH_CAVALRY = 2
 		TECH_SKIRMISH = 2
 	}
 
 	1337 = {
-		military = 3.5
-		economy = 3.5
-		culture = 3.5
+		military = 4.2
+		economy = 4.2
+		culture = 4.2
 	}
 }
 
@@ -283,22 +283,22 @@ technology = {
 	}
 
 	769 = {
-		military = 0.5
-		economy = 1.0
-		culture = 2.0
+		military = 1.2
+		economy = 1.7
+		culture = 2.7
 
-		TECH_LIGHT_INFANTRY = 1
+		TECH_LIGHT_INFANTRY = 1.2
 
-		TECH_HEAVY_INFANTRY = 1
-		TECH_CAVALRY = 1
-		TECH_SIEGE_EQUIPMENT = 1
+		TECH_HEAVY_INFANTRY = 1.2
+		TECH_CAVALRY = 1.2
+		TECH_SIEGE_EQUIPMENT = 1.2
 		TECH_TRADE_PRACTICES = 2
 	}
 
 	1337 = {
-		military = 4.0
-		economy = 5.0
-		culture = 7.0
+		military = 4.7
+		economy = 5.7
+		culture = 7.7
 	}
 }
 
@@ -335,18 +335,18 @@ technology = {
 	}
 
 	769 = {
-		military = 1.25
-		economy = 1.1
-		culture = 2.0
+		military = 1.95
+		economy = 1.8
+		culture = 2.7
 
 		TECH_TRADE_PRACTICES = 2
 		TECH_SIEGE_EQUIPMENT = 2.5
 	}
 
 	1337 = {
-		military = 4.5
-		economy = 5.5
-		culture = 7
+		military = 5.2
+		economy = 6.2
+		culture = 7.7
 	}
 }
 
@@ -419,22 +419,22 @@ technology = {
 	}
 
 	769 = {
-		military = 0.5
-		economy = 0.3
-		culture = 0.2
+		military = 1.2
+		economy = 1
+		culture = 1
 
 		TECH_CAVALRY = 1
 	}
 
 	1200 = {
-		military = 3
-		economy = 2.5
-		culture = 2.5
+		military = 3.7
+		economy = 3.2
+		culture = 3.2
 	}
 
 	1337 = {
-		military = 4.0
-		economy = 4.0
-		culture = 4.0
+		military = 4.7
+		economy = 4.7
+		culture = 4.7
 	}
 }

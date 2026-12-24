@@ -1131,7 +1131,7 @@ character_event = {
 			remove_trait = strategist
 		}
 
-		if = { limit = { trait = hunter }
+		else_if = { limit = { trait = hunter }
 			remove_trait = hunter
 		}
 
@@ -1146,7 +1146,7 @@ character_event = {
 			remove_trait = duelist
 		}
 
-		if = { limit = { trait = hunter }
+		else_if = { limit = { trait = hunter }
 			remove_trait = hunter
 		}
 
@@ -1161,7 +1161,7 @@ character_event = {
 			remove_trait = duelist
 		}
 
-		if = { limit = { trait = strategist }
+		else_if = { limit = { trait = strategist }
 			remove_trait = strategist
 		}
 
@@ -1189,6 +1189,7 @@ character_event = {
 	option = { # Choose Dueling
 		name = EVTOPTA_HF_10021
 		show_trait = duelist
+		trigger = { can_gain_lifestyle_duelist_trigger = yes }
 
 		custom_tooltip = { text = EVTOPTA_HF_10021_tt }
 
@@ -1215,6 +1216,7 @@ character_event = {
 	option = { # Choose Strategy
 		name = EVTOPTB_HF_10021
 		show_trait = strategist
+		trigger = { can_gain_lifestyle_strategist_trigger = yes }
 
 		custom_tooltip = { text = EVTOPTB_HF_10021_tt }
 
@@ -1237,6 +1239,7 @@ character_event = {
 	option = { # Choose Hunting
 		name = EVTOPTC_HF_10021
 		show_trait = hunter
+		trigger = { can_gain_lifestyle_hunter_trigger = yes }
 
 		custom_tooltip = { text = EVTOPTC_HF_10021_tt }
 
@@ -1511,14 +1514,26 @@ character_event = {
 			trigger = { has_character_flag = opt_C }
 		}
 
-		hidden_effect = {
+		# So troca se as vagas acabaram nesse meio tempo
+		if = {
+			limit = {
+				lifestyle_traits >= 3
+				NOT = { trait = duelist }
+			}
 			if = {
-				limit = { lifestyle_traits > 0 }
-				remove_lifestyle_trait_effect = yes
+				limit = { trait = hunter }
+				remove_trait = hunter
+			}
+			else_if = {
+				limit = { trait = strategist }
+				remove_trait = strategist
 			}
 		}
 
-		add_trait = duelist
+		if = {
+			limit = { lifestyle_traits < 3 }
+			add_trait = duelist
+		}
 		add_legend_progress_trivial_effect = yes
 		clr_character_flag = choosing_military_aspect
 		clr_character_flag = opt_A
@@ -1606,14 +1621,26 @@ character_event = {
 		name = EVTOPTA_HF_10026
 		custom_tooltip = { text = EVTOPTA_HF_10026_tt }
 
-		hidden_effect = {
+		# So troca se as vagas acabaram nesse meio tempo
+		if = {
+			limit = {
+				lifestyle_traits >= 3
+				NOT = { trait = strategist }
+			}
 			if = {
-				limit = { lifestyle_traits > 0 }
-				remove_lifestyle_trait_effect = yes
+				limit = { trait = duelist }
+				remove_trait = duelist
+			}
+			else_if = {
+				limit = { trait = hunter }
+				remove_trait = hunter
 			}
 		}
 
-		add_trait = strategist
+		if = {
+			limit = { lifestyle_traits < 3 }
+			add_trait = strategist
+		}
 		add_legend_progress_trivial_effect = yes
 		clr_character_flag = choosing_military_aspect
 	}
@@ -1693,10 +1720,19 @@ character_event = {
 	option = {
 		name = EVTOPTA_HF_10031
 
-		hidden_effect = {
+		# So troca se as vagas acabaram nesse meio tempo
+		if = {
+			limit = {
+				lifestyle_traits >= 3
+				NOT = { trait = hunter }
+			}
 			if = {
-				limit = { lifestyle_traits > 0 }
-				remove_lifestyle_trait_effect = yes
+				limit = { trait = duelist }
+				remove_trait = duelist
+			}
+			else_if = {
+				limit = { trait = strategist }
+				remove_trait = strategist
 			}
 		}
 
@@ -1705,7 +1741,10 @@ character_event = {
 			give_nickname = nick_the_hunter
 		}
 
-		add_trait = hunter
+		if = {
+			limit = { lifestyle_traits < 3 }
+			add_trait = hunter
+		}
 		add_legend_progress_trivial_effect = yes
 		clr_character_flag = choosing_military_aspect
 	}

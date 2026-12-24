@@ -1,0 +1,134 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_society_main_background_ve_merchants_west"
+		textureFile = "gfx\\interface\\societies\\society_bg_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_expansion_background_ve_merchants_west"
+		textureFile = "gfx\\interface\\societies\\society_exp_bg_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_icon_small_ve_merchants_west"
+		textureFile = "gfx\\interface\\societies\\symbol_small_ve_merchants.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_society_influence_ve_merchants_west"
+		textureFile = "gfx\\interface\\societies\\society_influence_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_portrait_ring_ve_merchants_west"
+		textureFile = "gfx\\interface\\societies\\portrait_ring_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_portrait_ring_small_ve_merchants_west"
+		textureFile = "gfx\\interface\\societies\\portrait_ring_small_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_currency_ve_merchants_west"
+		textureFile = "gfx\\interface\\societies\\society_currency_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_event_window_society_quest_background_ve_merchants_west"
+		textureFile = "gfx\\interface\\society_quest\\mission_bg_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_main_background_ve_merchants_south"
+		textureFile = "gfx\\interface\\societies\\society_bg_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_expansion_background_ve_merchants_south"
+		textureFile = "gfx\\interface\\societies\\society_exp_bg_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_icon_small_ve_merchants_south"
+		textureFile = "gfx\\interface\\societies\\symbol_small_ve_merchants.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_society_influence_ve_merchants_south"
+		textureFile = "gfx\\interface\\societies\\society_influence_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_portrait_ring_ve_merchants_south"
+		textureFile = "gfx\\interface\\societies\\portrait_ring_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_portrait_ring_small_ve_merchants_south"
+		textureFile = "gfx\\interface\\societies\\portrait_ring_small_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_currency_ve_merchants_south"
+		textureFile = "gfx\\interface\\societies\\society_currency_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_event_window_society_quest_background_ve_merchants_south"
+		textureFile = "gfx\\interface\\society_quest\\mission_bg_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_main_background_ve_merchants_north"
+		textureFile = "gfx\\interface\\societies\\society_bg_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_expansion_background_ve_merchants_north"
+		textureFile = "gfx\\interface\\societies\\society_exp_bg_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_icon_small_ve_merchants_north"
+		textureFile = "gfx\\interface\\societies\\symbol_small_ve_merchants.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_society_influence_ve_merchants_north"
+		textureFile = "gfx\\interface\\societies\\society_influence_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_portrait_ring_ve_merchants_north"
+		textureFile = "gfx\\interface\\societies\\portrait_ring_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_portrait_ring_small_ve_merchants_north"
+		textureFile = "gfx\\interface\\societies\\portrait_ring_small_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_currency_ve_merchants_north"
+		textureFile = "gfx\\interface\\societies\\society_currency_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_event_window_society_quest_background_ve_merchants_north"
+		textureFile = "gfx\\interface\\society_quest\\mission_bg_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_main_background_ve_merchants_east"
+		textureFile = "gfx\\interface\\societies\\society_bg_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_expansion_background_ve_merchants_east"
+		textureFile = "gfx\\interface\\societies\\society_exp_bg_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_icon_small_ve_merchants_east"
+		textureFile = "gfx\\interface\\societies\\symbol_small_ve_merchants.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_society_influence_ve_merchants_east"
+		textureFile = "gfx\\interface\\societies\\society_influence_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_portrait_ring_ve_merchants_east"
+		textureFile = "gfx\\interface\\societies\\portrait_ring_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_portrait_ring_small_ve_merchants_east"
+		textureFile = "gfx\\interface\\societies\\portrait_ring_small_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_society_currency_ve_merchants_east"
+		textureFile = "gfx\\interface\\societies\\society_currency_ve_merchants.dds"
+	}
+	spriteType = {
+		name = "GFX_event_window_society_quest_background_ve_merchants_east"
+		textureFile = "gfx\\interface\\society_quest\\mission_bg_ve_merchants.dds"
+	}
+}

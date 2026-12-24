@@ -1,0 +1,267 @@
+# Poderes da liga de mercadores
+society_decisions = {
+	# Posto 1: investe ouro e espera o navio voltar
+	ve_trade_venture = {
+		ai_check_interval = 24
+		only_playable = yes
+
+		potential = {
+			is_ve_merchant_trigger = yes
+			society_rank >= 1
+			is_landed = yes
+		}
+
+		allow = {
+			prisoner = no
+			is_incapable = no
+			wealth >= 50
+			custom_tooltip = {
+				text = ve_trade_venture_cd_tt
+				NOT = { has_character_modifier = ve_trade_venture_cd }
+			}
+		}
+
+		effect = {
+			add_character_modifier = { name = ve_trade_venture_cd years = 2 hidden = yes }
+			custom_tooltip = {
+				text = ve_trade_venture_effect_tt
+				character_event = { id = VMER.1 }
+			}
+		}
+
+		ai_will_do = { factor = 0.5 }
+	}
+
+	# Posto 2: carta de mercado para a capital
+	ve_trade_charter = {
+		ai_check_interval = 36
+		only_playable = yes
+
+		potential = {
+			is_ve_merchant_trigger = yes
+			society_rank >= 2
+			is_landed = yes
+		}
+
+		allow = {
+			prisoner = no
+			is_incapable = no
+			has_society_currency_medium_trigger = yes
+			custom_tooltip = {
+				text = ve_trade_charter_cd_tt
+				NOT = { has_character_modifier = ve_trade_charter_cd }
+			}
+		}
+
+		effect = {
+			detract_society_currency_medium_effect = yes
+			add_character_modifier = { name = ve_trade_charter_cd years = 5 hidden = yes }
+			capital_scope = {
+				add_province_modifier = { name = ve_trade_charter_mod years = 5 }
+			}
+		}
+
+		ai_will_do = { factor = 0.4 }
+	}
+
+	# Posto 3: moeda da sociedade em ouro
+	ve_trade_call_debts = {
+		ai_check_interval = 24
+		only_playable = yes
+
+		potential = {
+			is_ve_merchant_trigger = yes
+			society_rank >= 3
+			is_landed = yes
+		}
+
+		allow = {
+			prisoner = no
+			is_incapable = no
+			has_society_currency_medium_trigger = yes
+			custom_tooltip = {
+				text = ve_trade_call_debts_cd_tt
+				NOT = { has_character_modifier = ve_trade_call_debts_cd }
+			}
+		}
+
+		effect = {
+			detract_society_currency_medium_effect = yes
+			add_character_modifier = { name = ve_trade_call_debts_cd years = 3 hidden = yes }
+			scaled_wealth = { value = 1 min = 75 max = 300 }
+		}
+
+		ai_will_do = { factor = 0.5 }
+	}
+
+	# Posto 4: monopolio
+	ve_trade_monopoly = {
+		ai_check_interval = 60
+		only_playable = yes
+
+		potential = {
+			is_ve_merchant_trigger = yes
+			society_rank == 4
+			is_landed = yes
+		}
+
+		allow = {
+			prisoner = no
+			is_incapable = no
+			has_society_currency_major_trigger = yes
+			custom_tooltip = {
+				text = ve_trade_monopoly_cd_tt
+				NOT = { has_character_modifier = ve_trade_monopoly_cd }
+			}
+		}
+
+		effect = {
+			detract_society_currency_major_effect = yes
+			add_character_modifier = { name = ve_trade_monopoly_cd years = 10 hidden = yes }
+			add_character_modifier = { name = ve_trade_monopoly_mod years = 5 }
+			prestige = 200
+		}
+
+		ai_will_do = { factor = 0.5 }
+	}
+}
+
+targeted_decisions = {
+	# Posto 2: empresta ouro em troca de um favor
+	ve_trade_loan = {
+		ai_target_filter = realm
+		ai_check_interval = 24
+
+		is_in_society = yes
+		only_playable = yes
+
+		from_potential = {
+			is_ve_merchant_trigger = yes
+			society_rank >= 2
+			is_landed = yes
+			is_incapable = no
+			prisoner = no
+		}
+
+		potential = {
+			is_playable = yes
+			NOT = { character = FROM }
+			is_within_diplo_range = FROM
+			trigger_if = {
+				limit = { FROM = { ai = yes } }
+				OR = {
+					vassal_of = FROM
+					liege = { character = FROM }
+					FROM = { vassal_of = ROOT }
+				}
+				NOT = { war_with = FROM }
+				FROM = { wealth >= 300 }
+			}
+		}
+
+		allow = {
+			prisoner = no
+			NOT = { war_with = FROM }
+			FROM = {
+				wealth >= 100
+				NOT = { holds_favor_on = ROOT }
+				custom_tooltip = {
+					text = ve_trade_loan_cd_tt
+					NOT = { has_character_modifier = ve_trade_loan_cd }
+				}
+			}
+		}
+
+		effect = {
+			wealth = 100
+			opinion = {
+				name = opinion_ve_trade_loan
+				who = FROM
+			}
+			character_event = { id = VMER.21 }
+			FROM = {
+				show_scope_change = no
+				wealth = -100
+				add_character_modifier = { name = ve_trade_loan_cd years = 2 hidden = yes }
+				if = {
+					limit = { has_dlc = "Conclave" }
+					add_favor = ROOT
+				}
+				if = {
+					limit = { has_quest = quest_ve_merchants_loan }
+					clr_quest = quest_ve_merchants_loan
+					add_society_currency_medium_effect = yes
+				}
+				else = {
+					add_society_currency_tiny_effect = yes
+				}
+			}
+		}
+
+		ai_will_do = { factor = 0.1 }
+	}
+
+	# Posto 3: fecha os mercados a um governante
+	ve_trade_embargo = {
+		ai_target_filter = realm
+		ai_check_interval = 24
+
+		is_in_society = yes
+		only_playable = yes
+
+		from_potential = {
+			is_ve_merchant_trigger = yes
+			society_rank >= 3
+			is_landed = yes
+			is_incapable = no
+			prisoner = no
+		}
+
+		potential = {
+			is_playable = yes
+			NOT = { character = FROM }
+			is_landed = yes
+			is_within_diplo_range = FROM
+			trigger_if = {
+				limit = { FROM = { ai = yes } }
+				OR = {
+					war_with = FROM
+					is_rival = FROM
+				}
+			}
+		}
+
+		allow = {
+			custom_tooltip = {
+				text = ve_trade_embargo_target_tt
+				NOR = {
+					has_character_modifier = ve_trade_embargo_mod
+					same_society_as = FROM
+				}
+			}
+			FROM = {
+				has_society_currency_major_trigger = yes
+				custom_tooltip = {
+					text = ve_trade_embargo_cd_tt
+					NOT = { has_character_modifier = ve_trade_embargo_cd }
+				}
+			}
+		}
+
+		effect = {
+			add_character_modifier = { name = ve_trade_embargo_mod years = 3 }
+			opinion = {
+				name = opinion_ve_trade_embargo
+				who = FROM
+			}
+			character_event = { id = VMER.20 }
+			FROM = {
+				show_scope_change = no
+				detract_society_currency_major_effect = yes
+				add_character_modifier = { name = ve_trade_embargo_cd years = 5 hidden = yes }
+			}
+		}
+
+		ai_will_do = { factor = 1 }
+	}
+}

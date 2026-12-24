@@ -49,7 +49,7 @@ upgrade_plating_gold = {
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.3
+		monthly_character_prestige = 0.6
 	}
 }
 
@@ -85,7 +85,7 @@ upgrade_plating_silver = {
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.2
+		monthly_character_prestige = 0.4
 	}
 }
 
@@ -123,7 +123,7 @@ upgrade_plating_bronze = {
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.1
+		monthly_character_prestige = 0.3
 	}
 }
 
@@ -154,7 +154,7 @@ upgrade_statues_family = {
 	}
 
 	owner_modifier = {
-		dynasty_opinion = 3
+		dynasty_opinion = 6
 	}
 }
 
@@ -178,7 +178,7 @@ upgrade_golden_crown = {
 		golden_crown
 	}
 
-	build_time = 575
+	build_time = 36
 	gold_cost_flat = 450
 	gold_cost_ticking = 1
 
@@ -186,7 +186,7 @@ upgrade_golden_crown = {
 	}
 
 	owner_modifier = {
-		vassal_opinion = 3
+		vassal_opinion = 6
 	}
 }
 
@@ -217,6 +217,8 @@ upgrade_watcher_of_giants = {
 
 	owner_modifier = {
 		custom_modifier_text = watcher_of_giants_custom_modifier_tt
+		monthly_character_prestige = 0.3
+		vassal_opinion = 2
 	}
 }
 
@@ -253,9 +255,10 @@ upgrade_stable = { # Grand Stable
 
 	owner_modifier = {
 		command_modifier = {
-			cavalry = 0.05
-			archers = 0.05
+			cavalry = 0.1
+			archers = 0.1
 		}
+		horse_opinion = 5
 	}
 }
 
@@ -286,7 +289,8 @@ upgrade_statues_animals = { # Statues of other animals
 	}
 
 	owner_modifier = {
-		kind_opinion = 5
+		kind_opinion = 10
+		monthly_character_prestige = 0.1
 	}
 }
 
@@ -316,6 +320,7 @@ upgrade_horse_graveyard = { # Put your beloved horses to rest
 	}
 
 	owner_modifier = {
-		horse_opinion = 5
+		horse_opinion = 10
+		monthly_character_prestige = 0.1
 	}
 }

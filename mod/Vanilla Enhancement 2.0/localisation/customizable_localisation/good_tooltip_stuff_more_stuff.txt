@@ -448,7 +448,7 @@ defined_text = {
 	}
 	text = {
 		trigger = {
-			race = lettigallish
+			race = latgalian
 		}
 		localisation_key = Lettigallian
 	}

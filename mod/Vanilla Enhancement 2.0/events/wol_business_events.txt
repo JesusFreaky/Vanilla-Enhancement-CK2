@@ -183,7 +183,7 @@ character_event = {
 			30 = {
 				trigger = {
 					has_character_modifier = trader
-					lifestyle_traits < 1
+					can_gain_lifestyle_architect_trigger = yes
 					is_tribal = no
 					is_nomadic = no
 
@@ -200,7 +200,7 @@ character_event = {
 			30 = {
 				trigger = {
 					has_character_modifier = trader
-					lifestyle_traits < 1
+					can_gain_lifestyle_gardener_trigger = yes
 
 					NOR = {
 						has_character_flag = hedge_maze

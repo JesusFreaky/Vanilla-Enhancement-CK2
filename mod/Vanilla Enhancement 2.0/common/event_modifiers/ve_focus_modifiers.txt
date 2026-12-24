@@ -1,0 +1,180 @@
+# Vanilla Enhancement: eventos dos focos
+vfoc_just_ruler = {
+	vassal_opinion = 5
+	global_revolt_risk = -0.01
+	icon = 28
+}
+
+vfoc_feared_ruler = {
+	global_revolt_risk = -0.02
+	general_opinion = -3
+	icon = 9
+}
+
+vfoc_respected_judge = {
+	monthly_character_prestige = 0.3
+	general_opinion = 2
+	icon = 10
+}
+
+vfoc_tax_order = {
+	global_tax_modifier = 0.05
+	icon = 7
+}
+
+vfoc_soldiers_love = {
+	land_morale = 0.05
+	martial = 1
+	icon = 25
+}
+
+vfoc_trade_contacts = {
+	stewardship = 1
+	town_opinion = 5
+	icon = 7
+}
+
+vfoc_vision_clear = {
+	learning = 1
+	monthly_character_piety = 0.3
+	icon = 19
+}
+
+vfoc_vision_peace = {
+	health = 0.25
+	monthly_character_piety = 0.2
+	icon = 63
+}
+
+vfoc_vision_dark = {
+	intrigue = 2
+	monthly_character_piety = -0.3
+	icon = 50
+}
+
+vfoc_vision_doubt = {
+	learning = 1
+	monthly_character_piety = -0.1
+	icon = 49
+}
+
+vfoc_fasting = {
+	health = -0.5
+	icon = 34
+}
+
+vfoc_hunter_fame = {
+	combat_rating = 3
+	monthly_character_prestige = 0.2
+	icon = 10
+}
+
+vfoc_beast_slayer = {
+	combat_rating = 8
+	martial = 1
+	monthly_character_prestige = 0.5
+	icon = 115
+}
+
+vfoc_wolf_friend = {
+	combat_rating = 5
+	defensive_plot_power_modifier = 0.05
+	icon = 71
+}
+
+vfoc_watchful = {
+	plot_discovery_chance = 0.1
+	defensive_plot_power_modifier = 0.1
+	icon = 50
+}
+
+vfoc_schemer = {
+	intrigue = 1
+	plot_power_modifier = 0.05
+	icon = 50
+}
+
+vfoc_network_1 = {
+	plot_discovery_chance = 0.05
+	intrigue = 1
+	icon = 50
+}
+
+vfoc_network_2 = {
+	plot_discovery_chance = 0.1
+	intrigue = 2
+	plot_power_modifier = 0.05
+	icon = 50
+}
+
+vfoc_network_3 = {
+	plot_discovery_chance = 0.2
+	intrigue = 3
+	plot_power_modifier = 0.1
+	icon = 50
+}
+
+vfoc_family_unity = {
+	dynasty_opinion = 10
+	fertility = 0.1
+	icon = 36
+}
+
+vfoc_family_duty = {
+	dynasty_opinion = 5
+	stewardship = 1
+	icon = 28
+}
+
+vfoc_charm = {
+	diplomacy = 1
+	sex_appeal_opinion = 5
+	icon = 39
+}
+
+vfoc_heartache = {
+	diplomacy = -1
+	health = -0.1
+	icon = 40
+}
+
+vfoc_prov_grateful = {
+	local_revolt_risk = -0.02
+	local_tax_modifier = 0.05
+	icon = 13
+}
+
+vfoc_prov_angry = {
+	local_revolt_risk = 0.03
+	icon = 14
+}
+
+vfoc_prov_trade = {
+	local_tax_modifier = 0.1
+	icon = 7
+}
+
+# Intervalo das acoes de foco
+vfoc_cd_court = {
+	icon = 22
+}
+
+vfoc_cd_caravan = {
+	icon = 22
+}
+
+vfoc_cd_vision = {
+	icon = 22
+}
+
+vfoc_cd_beast = {
+	icon = 22
+}
+
+vfoc_cd_network = {
+	icon = 22
+}
+
+vfoc_cd_gathering = {
+	icon = 22
+}

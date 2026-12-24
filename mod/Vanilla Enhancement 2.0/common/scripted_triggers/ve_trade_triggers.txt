@@ -1,0 +1,131 @@
+# Um posto comercial aceita no maximo dois recursos (ve_comercio.py)
+ve_trade_post_has_good_1_trigger = {
+	OR = {
+		trade_post_has_building = tp_ress_1_1
+		trade_post_has_building = tp_ress_1_2
+		trade_post_has_building = tp_ress_1_3
+		trade_post_has_building = tp_ress_1_4
+	}
+}
+ve_trade_post_has_good_2_trigger = {
+	OR = {
+		trade_post_has_building = tp_ress_2_1
+		trade_post_has_building = tp_ress_2_2
+		trade_post_has_building = tp_ress_2_3
+		trade_post_has_building = tp_ress_2_4
+	}
+}
+ve_trade_post_has_good_3_trigger = {
+	OR = {
+		trade_post_has_building = tp_ress_3_1
+		trade_post_has_building = tp_ress_3_2
+		trade_post_has_building = tp_ress_3_3
+		trade_post_has_building = tp_ress_3_4
+	}
+}
+ve_trade_post_has_good_4_trigger = {
+	OR = {
+		trade_post_has_building = tp_ress_4_1
+		trade_post_has_building = tp_ress_4_2
+		trade_post_has_building = tp_ress_4_3
+		trade_post_has_building = tp_ress_4_4
+	}
+}
+ve_trade_post_has_good_5_trigger = {
+	OR = {
+		trade_post_has_building = tp_ress_5_1
+		trade_post_has_building = tp_ress_5_2
+		trade_post_has_building = tp_ress_5_3
+		trade_post_has_building = tp_ress_5_4
+	}
+}
+ve_trade_post_has_good_6_trigger = {
+	OR = {
+		trade_post_has_building = tp_ress_6_1
+		trade_post_has_building = tp_ress_6_2
+		trade_post_has_building = tp_ress_6_3
+		trade_post_has_building = tp_ress_6_4
+	}
+}
+ve_trade_post_has_good_7_trigger = {
+	OR = {
+		trade_post_has_building = tp_ress_7_1
+		trade_post_has_building = tp_ress_7_2
+		trade_post_has_building = tp_ress_7_3
+		trade_post_has_building = tp_ress_7_4
+	}
+}
+ve_trade_post_has_good_8_trigger = {
+	OR = {
+		trade_post_has_building = tp_ress_8_1
+		trade_post_has_building = tp_ress_8_2
+		trade_post_has_building = tp_ress_8_3
+		trade_post_has_building = tp_ress_8_4
+	}
+}
+ve_trade_post_has_good_9_trigger = {
+	OR = {
+		trade_post_has_building = tp_ress_9_1
+		trade_post_has_building = tp_ress_9_2
+		trade_post_has_building = tp_ress_9_3
+		trade_post_has_building = tp_ress_9_4
+	}
+}
+ve_trade_post_has_good_10_trigger = {
+	OR = {
+		trade_post_has_building = tp_ress_10_1
+		trade_post_has_building = tp_ress_10_2
+		trade_post_has_building = tp_ress_10_3
+		trade_post_has_building = tp_ress_10_4
+	}
+}
+ve_trade_post_has_good_16_trigger = {
+	OR = {
+		trade_post_has_building = tp_ress_16_1
+		trade_post_has_building = tp_ress_16_2
+		trade_post_has_building = tp_ress_16_3
+		trade_post_has_building = tp_ress_16_4
+	}
+}
+ve_trade_post_has_good_20_trigger = {
+	OR = {
+		trade_post_has_building = tp_ress_20_1
+		trade_post_has_building = tp_ress_20_2
+		trade_post_has_building = tp_ress_20_3
+		trade_post_has_building = tp_ress_20_4
+	}
+}
+ve_trade_post_two_goods_trigger = {
+	NOT = {
+		calc_true_if = {
+			amount >= 2
+
+			ve_trade_post_has_good_1_trigger = yes
+			ve_trade_post_has_good_2_trigger = yes
+			ve_trade_post_has_good_3_trigger = yes
+			ve_trade_post_has_good_4_trigger = yes
+			ve_trade_post_has_good_5_trigger = yes
+			ve_trade_post_has_good_6_trigger = yes
+			ve_trade_post_has_good_7_trigger = yes
+			ve_trade_post_has_good_8_trigger = yes
+			ve_trade_post_has_good_9_trigger = yes
+			ve_trade_post_has_good_10_trigger = yes
+			ve_trade_post_has_good_16_trigger = yes
+			ve_trade_post_has_good_20_trigger = yes
+		}
+	}
+}
+
+# Concorrente de um dono de posto comercial. ROOT = quem recebe o evento
+ve_trade_rival_trigger = {
+	NOT = { character = ROOT }
+	num_of_trade_posts > 0
+	is_adult = yes
+	prisoner = no
+	NOR = {
+		war_with = ROOT
+		is_vassal_or_below = ROOT
+		is_liege_or_above = ROOT
+		has_character_modifier = ve_trade_pact
+	}
+}

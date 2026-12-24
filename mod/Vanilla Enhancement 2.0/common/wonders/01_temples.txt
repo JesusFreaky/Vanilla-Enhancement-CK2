@@ -68,21 +68,23 @@ wonder_cathedral = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2000
 		gold_cost_ticking = 3
-		restore_time = 100
+		restore_time = 50
 		loot_time = 6
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.05
-			monthly_character_piety = 0.1
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
 		}
 	}
 
@@ -90,21 +92,23 @@ wonder_cathedral = {
 		allow = {
 		}
 
-		build_time = 375
+		build_time = 187
 		gold_cost_flat = 2200
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.1
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
 		}
 	}
 
@@ -112,21 +116,24 @@ wonder_cathedral = {
 		allow = {
 		}
 
-		build_time = 375
+		build_time = 187
 		gold_cost_flat = 2400
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
+			local_revolt_risk = -0.01
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.2
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.2
+			church_opinion = 5
 		}
 	}
 
@@ -134,21 +141,25 @@ wonder_cathedral = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2600
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 1
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.1
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.2
-			monthly_character_piety = 0.2
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
 		}
 	}
 }
@@ -202,21 +213,23 @@ wonder_mosque = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2000
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 6
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			disease_defence = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.05
-			monthly_character_piety = 0.1
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
 		}
 	}
 
@@ -224,21 +237,23 @@ wonder_mosque = {
 		allow = {
 		}
 
-		build_time = 375
+		build_time = 187
 		gold_cost_flat = 2200
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.1
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
 		}
 	}
 
@@ -246,21 +261,24 @@ wonder_mosque = {
 		allow = {
 		}
 
-		build_time = 375
+		build_time = 187
 		gold_cost_flat = 2400
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
+			disease_defence = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.2
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.2
+			church_opinion = 5
 		}
 	}
 
@@ -268,21 +286,25 @@ wonder_mosque = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2600
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 2
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.1
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.2
-			monthly_character_piety = 0.2
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
 		}
 	}
 }
@@ -334,65 +356,23 @@ wonder_synagogue = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2000
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
-		}
-
-		owner_modifier = {
-			monthly_character_prestige = 0.05
-			monthly_character_piety = 0.1
-		}
-	}
-
-	stage = {
-		allow = {
-		}
-
-		build_time = 375
-		gold_cost_flat = 2200
-		gold_cost_ticking = 5
-		restore_time = 200
-		loot_time = 6
-		restore_cost_flat = 500
-		restore_cost_ticking = 2
-		upgrade_slots = 2
-
-		local_modifier = {
-		}
-
-		owner_modifier = {
-			monthly_character_piety = 0.1
-			monthly_character_prestige = 0.1
-		}
-	}
-
-	stage = {
-		allow = {
-		}
-
-		build_time = 375
-		gold_cost_flat = 2400
-		gold_cost_ticking = 5
-		restore_time = 200
-		loot_time = 6
-		restore_cost_flat = 500
-		restore_cost_ticking = 2
-		upgrade_slots = 2
-
-		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
 			monthly_character_piety = 0.2
 			monthly_character_prestige = 0.1
+			church_opinion = 2
 		}
 	}
 
@@ -400,21 +380,75 @@ wonder_synagogue = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			culture_techpoints = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.2
+			church_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
 		gold_cost_flat = 2600
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 2
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.1
+			culture_techpoints = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_piety = 0.2
-			monthly_character_prestige = 0.2
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
 		}
 	}
 }
@@ -470,20 +504,23 @@ wonder_temple_pagan = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2000
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 6
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_piety = 0.1
+			monthly_character_prestige = 0.2
+			church_opinion = 2
 		}
 	}
 
@@ -491,20 +528,23 @@ wonder_temple_pagan = {
 		allow = {
 		}
 
-		build_time = 375
+		build_time = 187
 		gold_cost_flat = 2200
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.2
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.3
+			church_opinion = 3
 		}
 	}
 
@@ -512,21 +552,23 @@ wonder_temple_pagan = {
 		allow = {
 		}
 
-		build_time = 375
+		build_time = 187
 		gold_cost_flat = 2400
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 3
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.2
-			monthly_character_piety = 0.1
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.3
+			church_opinion = 5
 		}
 	}
 
@@ -534,21 +576,25 @@ wonder_temple_pagan = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2600
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 2
 		restore_cost_flat = 500
 		restore_cost_ticking = 3
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.1
+			levy_size = 0.1
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.3
-			monthly_character_piety = 0.1
+			monthly_character_piety = 0.4
+			monthly_character_prestige = 0.5
+			same_religion_opinion = 5
+			martial = 1
 		}
 	}
 }
@@ -602,21 +648,23 @@ wonder_temple_buddhist = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2000
 		gold_cost_ticking = 5
-		restore_time = 150
+		restore_time = 75
 		loot_time = 12
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			disease_defence = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.5
-			monthly_character_piety = 0.1
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
 		}
 	}
 
@@ -624,21 +672,23 @@ wonder_temple_buddhist = {
 		allow = {
 		}
 
-		build_time = 375
+		build_time = 187
 		gold_cost_flat = 2200
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 12
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.01
 		}
 
 		owner_modifier = {
+			monthly_character_piety = 0.3
 			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.2
+			church_opinion = 3
 		}
 	}
 
@@ -646,21 +696,24 @@ wonder_temple_buddhist = {
 		allow = {
 		}
 
-		build_time = 375
+		build_time = 187
 		gold_cost_flat = 2400
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 12
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			disease_defence = 0.05
+			culture_techpoints = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.2
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.2
+			church_opinion = 5
 		}
 	}
 
@@ -668,21 +721,25 @@ wonder_temple_buddhist = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2600
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 2
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.1
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.3
+			monthly_character_piety = 0.6
+			monthly_character_prestige = 0.3
+			same_religion_opinion = 3
+			indian_group_opinion = 3
+			learning = 1
 		}
 	}
 }
@@ -732,21 +789,23 @@ wonder_temple_hindu = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2000
 		gold_cost_ticking = 5
-		restore_time = 150
+		restore_time = 75
 		loot_time = 12
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.05
-			monthly_character_piety = 0.1
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
 		}
 	}
 
@@ -754,21 +813,23 @@ wonder_temple_hindu = {
 		allow = {
 		}
 
-		build_time = 375
+		build_time = 187
 		gold_cost_flat = 2200
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 12
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
 			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
 		}
 	}
 
@@ -776,21 +837,23 @@ wonder_temple_hindu = {
 		allow = {
 		}
 
-		build_time = 375
+		build_time = 187
 		gold_cost_flat = 2400
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 12
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.2
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.2
+			church_opinion = 5
 		}
 	}
 
@@ -798,21 +861,26 @@ wonder_temple_hindu = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2600
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 2
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.1
+			disease_defence = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.3
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			same_religion_opinion = 3
+			indian_group_opinion = 3
+			stewardship = 1
 		}
 	}
 }

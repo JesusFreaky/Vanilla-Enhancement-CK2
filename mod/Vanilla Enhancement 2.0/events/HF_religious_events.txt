@@ -16386,12 +16386,7 @@ narrative_event = {
 	has_dlc = "Holy Fury"
 
 	trigger = {
-		NOT = {
-			any_owned_bloodline = {
-				has_bloodline_flag = created_bloodline
-				bloodline_is_active_for = PREV
-			}
-		}
+		can_gain_family_path_trigger = yes
 	}
 
 	option = {
@@ -16405,6 +16400,7 @@ narrative_event = {
 				give_nickname = nick_the_grand_patriarch
 			}
 
+			set_character_flag = flag_bloodline_path_forged
 			create_bloodline = { type = family_bloodline }
 		}
 		else = {
@@ -16413,6 +16409,7 @@ narrative_event = {
 				give_nickname = nick_the_grand_matriarch
 			}
 
+			set_character_flag = flag_bloodline_path_forged
 			create_bloodline = {
 				type = family_bloodline
 				inheritance = matrilineal
@@ -16450,12 +16447,7 @@ narrative_event = {
 	has_dlc = "Holy Fury"
 
 	trigger = {
-		NOT = {
-			any_owned_bloodline = {
-				has_bloodline_flag = created_bloodline
-				bloodline_is_active_for = PREV
-			}
-		}
+		can_gain_rule_path_trigger = yes
 	}
 
 	option = {
@@ -16469,11 +16461,13 @@ narrative_event = {
 		if = {
 			limit = { is_female = no }
 
+			set_character_flag = flag_bloodline_path_forged
 			create_bloodline = {
 				type = benevolent_bloodline
 			}
 		}
 		else = {
+			set_character_flag = flag_bloodline_path_forged
 			create_bloodline = {
 				type = benevolent_bloodline
 				inheritance = matrilineal

@@ -473,7 +473,7 @@ character_event = {
 		name = EVTOPTA3020
 
 		trigger = {
-			lifestyle_traits < 1
+			can_gain_lifestyle_celibate_trigger = yes
 			is_married = yes
 		}
 
@@ -17625,7 +17625,10 @@ character_event = {
 		tooltip = {
 			random = {
 				chance = 10
-				add_trait = impaler
+				if = {
+					limit = { can_gain_lifestyle_impaler_trigger = yes }
+					add_trait = impaler
+				}
 			}
 		}
 	}
@@ -17707,7 +17710,10 @@ character_event = {
 
 			random = {
 				chance = 10
-				add_trait = impaler
+				if = {
+					limit = { can_gain_lifestyle_impaler_trigger = yes }
+					add_trait = impaler
+				}
 			}
 		}
 	}

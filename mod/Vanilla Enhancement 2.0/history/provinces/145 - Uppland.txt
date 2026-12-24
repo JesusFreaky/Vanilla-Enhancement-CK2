@@ -39,3 +39,10 @@ b_uppsala = temple
 1187.1.1 = { b_stockholm = city }
 1190.1.1 = { religion = catholic }
 1249.1.1 = { trade_post = b_wittenborg }
+
+# VE great work: inicio
+500.1.1 = {
+	build_wonder = wonder_temple_uppsala
+	set_wonder_stage = 2
+}
+# VE great work: fim

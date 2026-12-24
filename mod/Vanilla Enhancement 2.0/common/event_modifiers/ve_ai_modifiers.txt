@@ -1,0 +1,5 @@
+# Guarda real: decisao ve_raise_royal_guard
+ve_royal_guard = {
+	retinuesize = 1000
+	icon = 25
+}

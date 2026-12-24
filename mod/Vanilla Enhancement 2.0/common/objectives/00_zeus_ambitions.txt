@@ -43,6 +43,14 @@ obj_become_council_member = {
 			who = liege
 			years = 5
 		}
+
+		if = {
+			limit = { NOT = { has_character_flag = vamb_become_council_member } }
+
+			set_character_flag = vamb_become_council_member
+			custom_tooltip = { text = vamb_reward_2 }
+			character_event = { id = VAMB.2 }
+		}
 	}
 
 	abort = {
@@ -184,6 +192,16 @@ obj_land_for_son = {
 		}
 	}
 
+	effect = {
+		if = {
+			limit = { NOT = { has_character_flag = vamb_land_for_son } }
+
+			set_character_flag = vamb_land_for_son
+			custom_tooltip = { text = vamb_reward_2 }
+			character_event = { id = VAMB.2 }
+		}
+	}
+
 	abort = {
 		OR = {
 			is_nomadic = yes
@@ -318,6 +336,16 @@ obj_land_for_daughter = {
 			text = obj_land_for_daughter_success_tooltip
 
 			has_character_flag = land_for_daughter_successful
+		}
+	}
+
+	effect = {
+		if = {
+			limit = { NOT = { has_character_flag = vamb_land_for_daughter } }
+
+			set_character_flag = vamb_land_for_daughter
+			custom_tooltip = { text = vamb_reward_2 }
+			character_event = { id = VAMB.2 }
 		}
 	}
 
@@ -472,6 +500,14 @@ obj_build_a_war_chest = {
 			name = war_chest_timer
 			years = 25
 			hidden = yes
+		}
+
+		if = {
+			limit = { NOT = { has_character_flag = vamb_build_a_war_chest } }
+
+			set_character_flag = vamb_build_a_war_chest
+			custom_tooltip = { text = vamb_reward_2 }
+			character_event = { id = VAMB.2 }
 		}
 	}
 
@@ -709,6 +745,14 @@ obj_groom_an_heir = {
 				}
 			}
 		}
+
+		if = {
+			limit = { NOT = { has_character_flag = vamb_groom_an_heir } }
+
+			set_character_flag = vamb_groom_an_heir
+			custom_tooltip = { text = vamb_reward_2 }
+			character_event = { id = VAMB.2 }
+		}
 	}
 
 	abort = {
@@ -816,6 +860,14 @@ obj_gain_any_title = {
 
 	effect = {
 		prestige = 200
+
+		if = {
+			limit = { NOT = { has_character_flag = vamb_gain_any_title } }
+
+			set_character_flag = vamb_gain_any_title
+			custom_tooltip = { text = vamb_reward_2 }
+			character_event = { id = VAMB.2 }
+		}
 	}
 
 	abort = {

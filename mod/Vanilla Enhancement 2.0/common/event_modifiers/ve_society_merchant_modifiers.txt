@@ -1,0 +1,24 @@
+# Liga de mercadores
+ve_trade_venture_cd = { icon = 1 }
+ve_trade_charter_cd = { icon = 1 }
+ve_trade_loan_cd = { icon = 1 }
+ve_trade_call_debts_cd = { icon = 1 }
+ve_trade_embargo_cd = { icon = 1 }
+ve_trade_monopoly_cd = { icon = 1 }
+ve_trade_monopoly_mod = {
+	icon = 7
+	global_tax_modifier = 0.15
+	stewardship = 2
+	town_opinion = 10
+}
+ve_trade_embargo_mod = {
+	icon = 32
+	global_tax_modifier = -0.2
+	town_opinion = -10
+}
+ve_trade_charter_mod = {
+	icon = 7
+	local_tax_modifier = 0.2
+	city_tax_modifier = 0.1
+	local_build_time_modifier = -0.1
+}

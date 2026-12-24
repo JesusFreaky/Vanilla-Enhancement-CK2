@@ -19,3 +19,19 @@ b_guadix = city
 811.1.1 = { religion = sunni }
 934.1.1 = { culture = andalusian }
 1143.1.1 = { trade_post = b_embriaco }
+
+# VE great work: inicio
+889.1.1 = {
+	build_wonder = wonder_palace_alhambra
+	set_wonder_stage = 1
+}
+1238.1.1 = {
+	set_wonder_stage = 2
+}
+1333.1.1 = {
+	set_wonder_stage = 3
+}
+1370.1.1 = {
+	set_wonder_stage = 4
+}
+# VE great work: fim

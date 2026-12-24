@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ve_raise_royal_guard"
+		textureFile = "gfx\\interface\\decision_icon_chivalry_army.dds"
+	}
+}

@@ -16,3 +16,13 @@ b_sidibouzid = city
 # b_meknassy
 
 # History
+
+# VE great work: inicio
+670.1.1 = {
+	build_wonder = wonder_mosque_kairouan
+	set_wonder_stage = 1
+}
+836.1.1 = {
+	set_wonder_stage = 3
+}
+# VE great work: fim

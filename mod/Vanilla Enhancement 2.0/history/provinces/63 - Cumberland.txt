@@ -30,3 +30,11 @@ b_penrith = city
 1100.11.11 = {
 	culture = english
 }
+
+# VE great work: inicio
+128.1.1 = {
+	build_wonder = wonder_wall_hadrian
+	set_wonder_stage = 2
+	set_wonder_damaged = yes
+}
+# VE great work: fim

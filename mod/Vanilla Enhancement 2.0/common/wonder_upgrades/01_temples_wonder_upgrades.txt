@@ -94,10 +94,10 @@ upgrade_gargoyles = {
 	}
 
 	owner_modifier = {
-		cruel_opinion = 5
+		cruel_opinion = 10
 		custom_modifier_text = execution_possible_modifier_tt
 		custom_modifier_text = intimidation_possible_modifier_tt
-
+		monthly_character_prestige = 0.2
 	}
 }
 
@@ -131,10 +131,11 @@ upgrade_bells = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.1
+		siege_defence = 0.2
 	}
 
 	owner_modifier = {
+		monthly_character_prestige = 0.1
 	}
 }
 
@@ -178,7 +179,7 @@ upgrade_stained_glass_window = {
 	}
 
 	owner_modifier = {
-		church_opinion = 5
+		church_opinion = 10
 	}
 }
 
@@ -236,7 +237,7 @@ upgrade_relic_tomb = {
 	}
 
 	owner_modifier = {
-		monthly_character_piety = 0.25
+		monthly_character_piety = 0.6
 		custom_modifier_text = storing_a_relic_possible_modifier_tt
 	}
 }
@@ -280,7 +281,7 @@ upgrade_grand_basilica = {
 	}
 
 	owner_modifier = {
-		town_opinion = 5
+		town_opinion = 10
 	}
 }
 
@@ -320,11 +321,11 @@ upgrade_catacombs = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.1
+		siege_defence = 0.2
 	}
 
 	owner_modifier = {
-		monthly_character_piety = 0.05
+		monthly_character_piety = 0.25
 	}
 }
 
@@ -368,7 +369,7 @@ upgrade_giant_cross = {
 	}
 
 	owner_modifier = {
-		same_religion_opinion = 2
+		same_religion_opinion = 5
 	}
 }
 
@@ -415,7 +416,7 @@ upgrade_bells_golden = {
 	}
 
 	owner_modifier = {
-		proud_opinion = 5
+		proud_opinion = 10
 	}
 }
 
@@ -451,7 +452,8 @@ upgrade_statue_god = {
 	}
 
 	owner_modifier = {
-		monthly_character_piety = 0.05
+		monthly_character_piety = 0.25
+		church_opinion = 3
 	}
 }
 
@@ -484,6 +486,7 @@ upgrade_temple_guards = {
 	}
 
 	owner_modifier = {
+		church_opinion = 2
 	}
 }
 
@@ -514,7 +517,7 @@ upgrade_sacrificial_altar = {
 	}
 
 	owner_modifier = {
-		zealous_opinion = 5
+		zealous_opinion = 10
 	}
 }
 
@@ -545,11 +548,12 @@ upgrade_sacred_grove = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_revolt_risk = -0.04
+		local_revolt_risk = -0.06
 	}
 
 	owner_modifier = {
 		custom_modifier_text = private_talk_possible_modifier_tt
+		monthly_character_piety = 0.2
 	}
 }
 
@@ -580,7 +584,7 @@ upgrade_prophecy_rooms = {
 	}
 
 	owner_modifier = {
-		zealous_opinion = 5
+		zealous_opinion = 10
 	}
 }
 
@@ -610,7 +614,7 @@ upgrade_temple_precinct = {
 	}
 
 	owner_modifier = {
-		same_religion_opinion = 2
+		same_religion_opinion = 5
 	}
 }
 
@@ -642,7 +646,7 @@ upgrade_inner_sanctuary = {
 	}
 
 	owner_modifier = {
-		diligent_opinion = 5
+		diligent_opinion = 10
 	}
 }
 
@@ -674,6 +678,8 @@ upgrade_custodian_of_temple = {
 
 	owner_modifier = {
 		custom_modifier_text = custodian_of_temple_custom_modifier_tt
+		monthly_character_piety = 0.2
+		church_opinion = 3
 	}
 }
 
@@ -709,7 +715,7 @@ upgrade_minaret = {
 	}
 
 	owner_modifier = {
-		same_religion_opinion = 2
+		same_religion_opinion = 5
 		custom_modifier_text = religious_spread_custom_modifier_tt
 	}
 }
@@ -739,10 +745,11 @@ upgrade_open_courtyard = { # Sahn
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		disease_defence = 0.05
+		disease_defence = 0.1
 	}
 
 	owner_modifier = {
+		monthly_character_piety = 0.1
 	}
 }
 
@@ -773,7 +780,7 @@ upgrade_dome = { # Qubba
 	}
 
 	owner_modifier = {
-		same_religion_opinion = 4
+		same_religion_opinion = 6
 	}
 }
 
@@ -804,7 +811,7 @@ upgrade_lamps_hanging = { # Magnificent Hanging Lamps
 	}
 
 	owner_modifier = {
-		same_religion_opinion = 2
+		same_religion_opinion = 5
 	}
 }
 
@@ -831,12 +838,12 @@ upgrade_soup_kitchen = { #
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_revolt_risk = -0.02
-		disease_defence = 0.025
+		local_revolt_risk = -0.03
+		disease_defence = 0.08
 	}
 
 	owner_modifier = {
-		kind_opinion = 5
+		kind_opinion = 10
 	}
 }
 
@@ -865,12 +872,13 @@ upgrade_school_mosque = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_revolt_risk = -0.01
+		local_revolt_risk = -0.015
 	}
 
 	owner_modifier = {
-		scholar_opinion = 5
+		scholar_opinion = 10
 		custom_modifier_text = culture_convertion_custom_modifier_tt
+		tech_growth_modifier_culture = 0.1
 	}
 }
 
@@ -898,10 +906,11 @@ upgrade_hostel = { # Hostel for travelers (Caravanserai)
 	gold_cost_ticking = 1
 
 	local_modifier = {
+		local_tax_modifier = 0.05
 	}
 
 	owner_modifier = {
-		monthly_character_piety = 0.05
+		monthly_character_piety = 0.25
 	}
 }
 
@@ -933,6 +942,8 @@ upgrade_custodian_of_the_mosque = {
 
 	owner_modifier = {
 		custom_modifier_text = custodian_of_mosque_custom_modifier_tt
+		monthly_character_piety = 0.2
+		church_opinion = 3
 	}
 }
 
@@ -966,8 +977,8 @@ upgrade_tallest_building = {
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.05
-		land_morale = 0.01
+		monthly_character_prestige = 0.2
+		land_morale = 0.05
 	}
 }
 
@@ -999,7 +1010,7 @@ upgrade_garden_outer = { #Outer Wall and Open Garden
 	}
 
 	owner_modifier = {
-		land_organisation = 0.1
+		land_organisation = 0.15
 	}
 }
 upgrade_holy_ark = { # aka the "Torah Ark"
@@ -1028,7 +1039,7 @@ upgrade_holy_ark = { # aka the "Torah Ark"
 	}
 
 	owner_modifier = {
-		church_opinion = 5
+		church_opinion = 10
 	}
 }
 
@@ -1060,7 +1071,7 @@ upgrade_decorations = { # Elaborate Decorations
 	}
 
 	owner_modifier = {
-		same_religion_opinion = 2
+		same_religion_opinion = 5
 	}
 }
 
@@ -1091,8 +1102,8 @@ upgrade_choir_rooms = { # Choir Rooms
 	}
 
 	owner_modifier = {
-		monthly_character_piety = 0.05
-		monthly_character_prestige = 0.05
+		monthly_character_piety = 0.25
+		monthly_character_prestige = 0.2
 	}
 }
 
@@ -1121,12 +1132,13 @@ upgrade_school_synagogue = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_revolt_risk = -0.01
+		local_revolt_risk = -0.015
 	}
 
 	owner_modifier = {
-		scholar_opinion = 5
+		scholar_opinion = 10
 		custom_modifier_text = culture_convertion_custom_modifier_tt
+		tech_growth_modifier_culture = 0.1
 	}
 }
 
@@ -1158,7 +1170,7 @@ upgrade_chaitya-grihas = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_revolt_risk = -0.04
+		local_revolt_risk = -0.06
 	}
 
 	owner_modifier = {
@@ -1189,10 +1201,11 @@ upgrade_gompa = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.10
+		siege_defence = 0.2
 	}
 
 	owner_modifier = {
+		monthly_character_piety = 0.1
 	}
 }
 
@@ -1223,7 +1236,7 @@ upgrade_bodhi_tree = {
 	}
 
 	owner_modifier = {
-		same_religion_opinion = 2
+		same_religion_opinion = 5
 	}
 }
 
@@ -1250,10 +1263,11 @@ upgrade_cave_complex = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.10
+		siege_defence = 0.2
 	}
 
 	owner_modifier = {
+		monthly_character_piety = 0.1
 	}
 }
 
@@ -1280,10 +1294,11 @@ upgrade_vihara = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		disease_defence = 0.05
+		disease_defence = 0.1
 	}
 
 	owner_modifier = {
+		monthly_character_piety = 0.2
 	}
 }
 
@@ -1312,12 +1327,13 @@ upgrade_school_buddhist = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_revolt_risk = -0.02
+		local_revolt_risk = -0.03
 	}
 
 	owner_modifier = {
-		scholar_opinion = 5
+		scholar_opinion = 10
 		custom_modifier_text = culture_convertion_custom_modifier_tt
+		tech_growth_modifier_culture = 0.1
 	}
 }
 
@@ -1363,7 +1379,7 @@ upgrade_relic_stupa = {
 	}
 
 	owner_modifier = {
-		monthly_character_piety = 0.25
+		monthly_character_piety = 0.6
 		custom_modifier_text = storing_a_relic_possible_modifier_tt
 	}
 }
@@ -1394,7 +1410,7 @@ upgrade_commerative_stupa = {
 	}
 
 	owner_modifier = {
-		indian_group_opinion = 2
+		indian_group_opinion = 5
 	}
 }
 
@@ -1424,7 +1440,7 @@ upgrade_symbolic_stupa = {
 	}
 
 	owner_modifier = {
-		buddhist_opinion = 3
+		buddhist_opinion = 6
 	}
 }
 
@@ -1453,10 +1469,11 @@ upgrade_votive_stupa = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_tax_modifier = 0.10
+		local_tax_modifier = 0.15
 	}
 
 	owner_modifier = {
+		monthly_character_piety = 0.1
 	}
 }
 
@@ -1488,11 +1505,11 @@ upgrade_high_gopura = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.10
+		siege_defence = 0.2
 	}
 
 	owner_modifier = {
-		same_religion_opinion = 2
+		same_religion_opinion = 5
 	}
 }
 
@@ -1521,11 +1538,11 @@ upgrade_shikhara = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_revolt_risk = -0.02
+		local_revolt_risk = -0.03
 	}
 
 	owner_modifier = {
-		church_opinion = 3
+		church_opinion = 6
 		custom_modifier_text = religious_spread_custom_modifier_tt
 	}
 }
@@ -1553,11 +1570,11 @@ upgrade_mandapa = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_revolt_risk = -0.02
+		local_revolt_risk = -0.03
 	}
 
 	owner_modifier = {
-		land_organisation = 0.05
+		land_organisation = 0.1
 	}
 }
 
@@ -1586,11 +1603,11 @@ upgrade_temple_complex = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_revolt_risk = -0.02
+		local_revolt_risk = -0.03
 	}
 
 	owner_modifier = {
-		dynasty_opinion = 3
+		dynasty_opinion = 6
 	}
 }
 
@@ -1619,12 +1636,13 @@ upgrade_school_hindu = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_revolt_risk = -0.02
+		local_revolt_risk = -0.03
 	}
 
 	owner_modifier = {
-		scholar_opinion = 5
+		scholar_opinion = 10
 		custom_modifier_text = culture_convertion_custom_modifier_tt
+		tech_growth_modifier_culture = 0.1
 	}
 }
 
@@ -1650,10 +1668,10 @@ upgrade_hospital_hindu = { #
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		disease_defence = 0.05
+		disease_defence = 0.1
 	}
 
 	owner_modifier = {
-		monthly_character_piety = 0.05
+		monthly_character_piety = 0.25
 	}
 }

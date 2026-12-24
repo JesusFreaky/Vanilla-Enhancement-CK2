@@ -80,7 +80,7 @@ decisions = {
 
 					NOT = {
 						any_owned_bloodline = {
-							has_bloodline_flag = created_bloodline
+							has_bloodline_flag = path_china
 						}
 					}
 				}
@@ -993,7 +993,7 @@ decisions = {
 					set_offmap_flag = troop_spawn_india_temp
 				}
 
-				c_samatata = {
+				c_socotra = {
 					location = {
 						save_event_target_as = spawn_province
 

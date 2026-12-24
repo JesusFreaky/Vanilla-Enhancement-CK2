@@ -135,24 +135,6 @@ character_event = {
 				society_quest_event = { id = MNM.4019 }
 			}
 
-			10 = { # Go on indian pilgrimage
-				trigger = {
-					is_playable = yes
-					religion_group = indian_group
-
-					NOR = {
-						trait = indian_pilgrim
-						trait = on_indian_pilgrimage
-
-						has_alternate_start_parameter = {
-							key = religion_names
-							value = random
-						}
-					}
-				}
-
-				society_quest_event = { id = MNM.8095 }
-			}
 
 			10 = { # Build a temple
 				trigger = {
@@ -231,6 +213,10 @@ society_quest_event = {
 		trigger = { is_dharmic_monastic_member_trigger = yes }
 	}
 	desc = {
+		text = EVTDESC_4402_RETREAT
+		trigger = { is_ve_pious_order_trigger = yes }
+	}
+	desc = {
 		text = EVTDESC_4402_DIALOGUE
 		trigger = { society_member_of = monastic_order_stoics }
 	}
@@ -279,6 +265,7 @@ character_event = {
 			trigger = {
 				OR = {
 					is_christian_monastic_member_trigger = yes
+					is_ve_pious_order_trigger = yes
 					society_member_of = monastic_order_hindu
 				}
 			}
@@ -2581,86 +2568,7 @@ letter_event = {
 	}
 }
 
-# MISSION: Dharmic Pilgrimage
-society_quest_event = {
-	id = MNM.8095
-	desc = EVTDESC_MNM_4019
-	border = GFX_event_letter_frame_religion
-	portrait = event_target:monastic_leader
 
-	is_triggered_only = yes
-
-	option = {
-		name = ACCEPT
-
-		set_quest = quest_indian_monastic_order_pilgrimage
-	}
-
-	option = {
-		name = DECLINE
-
-		hidden_effect = {
-			add_character_modifier = {
-				name = quest_cooldown_timer
-				days = 1000
-				hidden = yes
-			}
-		}
-
-		ai_chance = { factor = 0 }
-	}
-}
-
-# Dharmic Pilgrimage completed
-letter_event = {
-	id = MNM.8099
-#	picture = GFX_evt_dharmic_pilgrims
-	border = GFX_event_letter_frame_religion
-
-	desc = {
-		text = EVTDESC_MNM_8099
-		trigger = { event_target:monastic_leader = { always = yes } }
-	}
-	desc = {
-		text = EVTDESC_MNM_4020_fallback
-		trigger = { NOT = { event_target:monastic_leader = { always = yes } } } # Added in case everyone is in prison or something...!
-	}
-
-	is_triggered_only = yes
-
-	trigger = { has_quest = quest_indian_monastic_order_pilgrimage }
-
-	immediate = {
-		society = {
-			if = { # If YOU are not the leader of the society, find the leader (provided they are available)...
-				limit = {
-					ROOT = { is_society_grandmaster = no }
-					leader = { block_general_event_trigger = no }
-				}
-
-				leader = { save_event_target_as = monastic_leader }
-			}
-			else = { # Else, find someone who is...
-				random_society_member = {
-					limit = {
-						NOT = { character = ROOT }
-						block_general_event_trigger = no
-					}
-
-					save_event_target_as = monastic_leader
-				}
-			}
-		}
-	}
-
-	option = {
-		name = EVTOPT_MNM_8099
-
-		clr_quest = quest_indian_monastic_order_pilgrimage
-		sound_effect = monastic_orders_pilgrimage
-		add_society_currency_major_effect = yes
-	}
-}
 
 # MISSION: Build a Temple
 society_quest_event = {
@@ -2907,7 +2815,10 @@ character_event = {
 
 			# Nun/monk traits
 			add_ascetic_trait_effect = yes
-			add_trait = celibate
+			if = {
+				limit = { is_ve_pious_order_trigger = no }
+				add_trait = celibate
+			}
 			remove_trait = cynical
 			add_trait = zealous
 
@@ -6522,7 +6433,11 @@ character_event = {
 	option = { # Go to the monastery/ashram
 		name = {
 			text = EVTOPTA_MNM_4200_CHRISTIAN
-			trigger = { is_dharmic_monastic_member_trigger = no }
+			trigger = { is_dharmic_monastic_member_trigger = no is_ve_pious_order_trigger = no }
+		}
+		name = {
+			text = EVTOPTA_MNM_4200_PIOUS
+			trigger = { is_ve_pious_order_trigger = yes }
 		}
 		name = {
 			text = EVTOPTA_MNM_4200_DHARMIC

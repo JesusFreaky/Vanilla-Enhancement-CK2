@@ -1,0 +1,68 @@
+# Vanilla Enhancement: eventos novos no sorteio anual dos focos
+on_focus_pulse = {
+	random_events = {
+		# Rulership
+		70 = VFOC.101 # The Miller's Thumb
+		70 = VFOC.102 # One Child, Two Mothers
+		70 = VFOC.103 # The Wolf Next Door
+		70 = VFOC.104 # The Generous Lord
+		70 = VFOC.105 # Rain on Credit
+		70 = VFOC.106 # The Dead Pay No Taxes
+		70 = VFOC.108 # Forty Sheep
+		70 = VFOC.109 # The Widow's Field
+		70 = VFOC.110 # The Old Soldier
+
+		# Business
+		120 = VFOC.210 # The Smugglers' Tunnel
+		120 = VFOC.211 # A Vassal in Debt
+		120 = VFOC.212 # The Guild Masters
+		120 = VFOC.213 # A Ship Without a Crew
+		120 = VFOC.214 # False Coins
+		120 = VFOC.215 # The Price of Grain
+
+		# Theology
+		200 = VFOC.310 # The Weeping Statue
+		200 = VFOC.311 # The Two Judges
+		200 = VFOC.312 # The Old Tree
+		200 = VFOC.313 # The Sacred Ember
+		200 = VFOC.314 # The Silent Teacher
+		200 = VFOC.315 # The Forgotten Scroll
+
+		# Hunting
+		120 = VFOC.410 # The Poacher
+		120 = VFOC.412 # The Orphan Cub
+		120 = VFOC.413 # A Bad Arrow
+		120 = VFOC.414 # The Fields Beyond the Wood
+		120 = VFOC.415 # The Winter Pack
+		120 = VFOC.416 # The Hermit's Fire
+		120 = VFOC.417 # A Matter of Honor
+
+		# Intrigue
+		170 = VFOC.510 # Letters Tied with a Ribbon
+		170 = VFOC.511 # The Double Agent
+		170 = VFOC.512 # Poison or Pepper?
+		170 = VFOC.513 # The Night Visitor
+		170 = VFOC.514 # A Wall with Ears
+		170 = VFOC.515 # The Fifth Chair
+		170 = VFOC.516 # The Forger
+		170 = VFOC.517 # A Rival's Weakness
+
+		# Family
+		110 = VFOC.610 # The Wooden Sword
+		110 = VFOC.611 # A Question at Night
+		110 = VFOC.612 # The Small Thief
+		110 = VFOC.613 # The Black Sheep
+		110 = VFOC.614 # An Old Promise
+		110 = VFOC.615 # Whispers about the Will
+		110 = VFOC.616 # The Portrait
+		110 = VFOC.617 # The Matchmaker
+		110 = VFOC.618 # The Cold Side of the Bed
+		110 = VFOC.619 # The Family Crypt
+
+		# Seduction
+		200 = VFOC.710 # The Masked Dance
+		200 = VFOC.711 # Verses under the Door
+		200 = VFOC.712 # A Useful Charm
+		200 = VFOC.713 # What the Night Offers
+	}
+}

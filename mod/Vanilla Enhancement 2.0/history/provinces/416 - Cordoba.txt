@@ -31,3 +31,19 @@ b_belalcazar = castle
 	culture = castilian
 	religion = catholic
 }
+
+# VE great work: inicio
+785.1.1 = {
+	build_wonder = wonder_mosque_cordoba
+	set_wonder_stage = 1
+}
+836.1.1 = {
+	set_wonder_stage = 2
+}
+965.1.1 = {
+	set_wonder_stage = 3
+}
+988.1.1 = {
+	set_wonder_stage = 4
+}
+# VE great work: fim

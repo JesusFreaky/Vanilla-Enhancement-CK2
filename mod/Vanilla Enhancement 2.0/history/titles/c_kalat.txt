@@ -4,7 +4,7 @@
 
 860.1.1 = {
 	holder = 178018
-	liege = k_sindh
+	liege = 0
 }
 
 936.1.1 = {
@@ -56,11 +56,11 @@
 }
 
 1186.1.1 = {
-	liege = k_sindh
+	liege = 0
 }
 
 1203.1.1 = {
-	liege = e_rajastan
+	liege = 0
 }
 
 1206.3.15 = {

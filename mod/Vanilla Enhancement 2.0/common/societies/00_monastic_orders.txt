@@ -75,11 +75,16 @@ monastic_order_benedictine = {
 		startup_limit = 10
 
 		modifier = {
-			monthly_character_piety = 0.05
-			fertility = -0.15
+			monthly_character_piety = 0.1
+			stewardship = 1
+			fertility = -0.05
 		}
 
 		custom_tooltip = monastic_order_education_power_tt
+
+		decisions = {
+			ve_faith_devotion
+		}
 	}
 
 	society_rank = {
@@ -88,12 +93,16 @@ monastic_order_benedictine = {
 		startup_limit = 6
 
 		modifier = {
-			monthly_character_piety = 0.1
-			stewardship = 1
-			fertility = -0.15
+			monthly_character_piety = 0.2
+			church_opinion = 5
+			stewardship = 2
+			build_cost_temple_modifier = -0.1
+			global_tax_modifier = 0.025
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_open_doors
 			monastic_orders_go_celibate # Power: toggle celibacy
 			monastic_orders_stop_celibate
 			monastic_orders_spiritual_guidance
@@ -106,13 +115,17 @@ monastic_order_benedictine = {
 		startup_limit = 3
 
 		modifier = {
-			monthly_character_piety = 0.2
-			stewardship = 2
+			monthly_character_piety = 0.4
+			church_opinion = 10
+			health = 0.25
+			stewardship = 3
 			build_cost_temple_modifier = -0.25
-			fertility = -0.15
+			global_tax_modifier = 0.05
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_care_for_sick
 			monastic_orders_invite_ascetic
 			monastic_orders_teach_virtue
 		}
@@ -124,13 +137,17 @@ monastic_order_benedictine = {
 		startup_limit = 1
 
 		modifier = {
-			monthly_character_piety = 0.5
-			stewardship = 3
+			monthly_character_piety = 0.75
+			church_opinion = 15
+			health = 0.5
+			stewardship = 4
 			build_cost_temple_modifier = -0.5
-			fertility = -0.15
+			global_tax_modifier = 0.1
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_blessing
 			monastic_order_convert_county
 		}
 
@@ -440,11 +457,16 @@ monastic_order_dominican = {
 		startup_limit = 10
 
 		modifier = {
-			monthly_character_piety = 0.05
-			fertility = -0.15
+			monthly_character_piety = 0.1
+			learning = 1
+			fertility = -0.05
 		}
 
 		custom_tooltip = monastic_order_education_power_tt
+
+		decisions = {
+			ve_faith_devotion
+		}
 	}
 
 	society_rank = {
@@ -453,12 +475,15 @@ monastic_order_dominican = {
 		startup_limit = 6
 
 		modifier = {
-			monthly_character_piety = 0.1
-			learning = 1
-			fertility = -0.15
+			monthly_character_piety = 0.2
+			church_opinion = 5
+			learning = 2
+			build_cost_temple_modifier = -0.1
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_open_doors
 			monastic_orders_go_celibate # Power: toggle celibacy
 			monastic_orders_stop_celibate
 			monastic_orders_spiritual_guidance
@@ -471,13 +496,17 @@ monastic_order_dominican = {
 		startup_limit = 3
 
 		modifier = {
-			monthly_character_piety = 0.2
-			learning = 2
+			monthly_character_piety = 0.4
+			church_opinion = 10
+			health = 0.25
+			learning = 3
 			build_cost_temple_modifier = -0.25
-			fertility = -0.15
+			diplomacy = 1
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_care_for_sick
 			monastic_orders_invite_ascetic
 			monastic_orders_teach_virtue
 		}
@@ -489,13 +518,18 @@ monastic_order_dominican = {
 		startup_limit = 1
 
 		modifier = {
-			monthly_character_piety = 0.5
-			learning = 3
+			monthly_character_piety = 0.75
+			church_opinion = 15
+			health = 0.5
+			learning = 4
 			build_cost_temple_modifier = -0.5
-			fertility = -0.15
+			diplomacy = 2
+			same_religion_opinion = 5
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_blessing
 			monastic_order_convert_county
 		}
 	}
@@ -804,11 +838,16 @@ monastic_order_orthodox = {
 		startup_limit = 10
 
 		modifier = {
-			monthly_character_piety = 0.05
-			fertility = -0.15
+			monthly_character_piety = 0.1
+			learning = 1
+			fertility = -0.05
 		}
 
 		custom_tooltip = monastic_order_education_power_tt
+
+		decisions = {
+			ve_faith_devotion
+		}
 	}
 
 	society_rank = {
@@ -817,12 +856,15 @@ monastic_order_orthodox = {
 		startup_limit = 6
 
 		modifier = {
-			monthly_character_piety = 0.1
-			learning = 1
-			fertility = -0.15
+			monthly_character_piety = 0.2
+			church_opinion = 5
+			learning = 2
+			build_cost_temple_modifier = -0.1
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_open_doors
 			monastic_orders_go_celibate # Power: toggle celibacy
 			monastic_orders_stop_celibate
 			monastic_orders_spiritual_guidance
@@ -835,13 +877,17 @@ monastic_order_orthodox = {
 		startup_limit = 3
 
 		modifier = {
-			monthly_character_piety = 0.2
-			learning = 2
+			monthly_character_piety = 0.4
+			church_opinion = 10
+			health = 0.25
+			learning = 3
 			build_cost_temple_modifier = -0.25
-			fertility = -0.15
+			temple_vassal_tax_modifier = 0.1
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_care_for_sick
 			monastic_orders_invite_ascetic
 			monastic_orders_teach_virtue
 		}
@@ -853,14 +899,17 @@ monastic_order_orthodox = {
 		startup_limit = 1
 
 		modifier = {
-			monthly_character_piety = 0.5
-			temple_vassal_tax_modifier = 0.1
-			learning = 3
+			monthly_character_piety = 0.75
+			church_opinion = 15
+			health = 0.5
+			learning = 4
 			build_cost_temple_modifier = -0.5
-			fertility = -0.15
+			temple_vassal_tax_modifier = 0.2
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_blessing
 			monastic_order_convert_county
 		}
 	}
@@ -1170,11 +1219,16 @@ monastic_order_nestorian = {
 		startup_limit = 10
 
 		modifier = {
-			monthly_character_piety = 0.05
-			fertility = -0.15
+			monthly_character_piety = 0.1
+			learning = 1
+			fertility = -0.05
 		}
 
 		custom_tooltip = monastic_order_education_power_tt
+
+		decisions = {
+			ve_faith_devotion
+		}
 	}
 
 	society_rank = {
@@ -1183,12 +1237,15 @@ monastic_order_nestorian = {
 		startup_limit = 6
 
 		modifier = {
-			monthly_character_piety = 0.1
-			learning = 1
-			fertility = -0.15
+			monthly_character_piety = 0.2
+			church_opinion = 5
+			learning = 2
+			build_cost_temple_modifier = -0.1
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_open_doors
 			monastic_orders_go_celibate # Power: toggle celibacy
 			monastic_orders_stop_celibate
 			monastic_orders_spiritual_guidance
@@ -1201,13 +1258,17 @@ monastic_order_nestorian = {
 		startup_limit = 3
 
 		modifier = {
-			monthly_character_piety = 0.2
-			learning = 2
+			monthly_character_piety = 0.4
+			church_opinion = 10
+			health = 0.25
+			learning = 3
 			build_cost_temple_modifier = -0.25
-			fertility = -0.15
+			tech_growth_modifier = 0.05
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_care_for_sick
 			monastic_orders_invite_ascetic
 			monastic_orders_teach_virtue
 		}
@@ -1219,14 +1280,18 @@ monastic_order_nestorian = {
 		startup_limit = 1
 
 		modifier = {
-			monthly_character_piety = 0.5
-			temple_vassal_tax_modifier = 0.1
+			monthly_character_piety = 0.75
+			church_opinion = 15
+			health = 0.5
+			learning = 4
 			build_cost_temple_modifier = -0.5
-			learning = 3
-			fertility = -0.15
+			tech_growth_modifier = 0.1
+			temple_vassal_tax_modifier = 0.1
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_blessing
 			monastic_order_convert_county
 		}
 	}
@@ -1536,11 +1601,16 @@ monastic_order_monophysite = {
 		startup_limit = 10
 
 		modifier = {
-			monthly_character_piety = 0.05
-			fertility = -0.15
+			monthly_character_piety = 0.1
+			learning = 1
+			fertility = -0.05
 		}
 
 		custom_tooltip = monastic_order_education_power_tt
+
+		decisions = {
+			ve_faith_devotion
+		}
 	}
 
 	society_rank = {
@@ -1549,12 +1619,15 @@ monastic_order_monophysite = {
 		startup_limit = 6
 
 		modifier = {
-			monthly_character_piety = 0.1
-			learning = 1
-			fertility = -0.15
+			monthly_character_piety = 0.2
+			church_opinion = 5
+			learning = 2
+			build_cost_temple_modifier = -0.1
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_open_doors
 			monastic_orders_go_celibate # Power: toggle celibacy
 			monastic_orders_stop_celibate
 			monastic_orders_spiritual_guidance
@@ -1567,13 +1640,17 @@ monastic_order_monophysite = {
 		startup_limit = 3
 
 		modifier = {
-			monthly_character_piety = 0.2
-			learning = 2
+			monthly_character_piety = 0.4
+			church_opinion = 10
+			health = 0.25
+			learning = 3
 			build_cost_temple_modifier = -0.25
-			fertility = -0.15
+			global_revolt_risk = -0.02
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_care_for_sick
 			monastic_orders_invite_ascetic
 			monastic_orders_teach_virtue
 		}
@@ -1585,14 +1662,18 @@ monastic_order_monophysite = {
 		startup_limit = 1
 
 		modifier = {
-			monthly_character_piety = 0.5
-			temple_vassal_tax_modifier = 0.1
+			monthly_character_piety = 0.75
+			church_opinion = 15
+			health = 0.5
+			learning = 4
 			build_cost_temple_modifier = -0.5
-			learning = 3
-			fertility = -0.15
+			global_revolt_risk = -0.04
+			temple_vassal_tax_modifier = 0.1
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_blessing
 			monastic_order_convert_county
 		}
 	}
@@ -1904,11 +1985,16 @@ monastic_order_hindu = {
 		startup_limit = 10
 
 		modifier = {
-			monthly_character_piety = 0.05
-			fertility = -0.15
+			monthly_character_piety = 0.1
+			learning = 1
+			fertility = -0.05
 		}
 
 		custom_tooltip = monastic_order_education_power_tt
+
+		decisions = {
+			ve_faith_devotion
+		}
 	}
 
 	society_rank = {
@@ -1917,12 +2003,15 @@ monastic_order_hindu = {
 		startup_limit = 6
 
 		modifier = {
-			monthly_character_piety = 0.1
-			learning = 1
-			fertility = -0.15
+			monthly_character_piety = 0.2
+			church_opinion = 5
+			learning = 2
+			build_cost_temple_modifier = -0.1
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_open_doors
 			monastic_orders_go_celibate # Power: toggle celibacy
 			monastic_orders_stop_celibate
 			monastic_orders_spiritual_guidance
@@ -1935,13 +2024,16 @@ monastic_order_hindu = {
 		startup_limit = 3
 
 		modifier = {
-			monthly_character_piety = 0.2
-			learning = 2
+			monthly_character_piety = 0.4
+			church_opinion = 10
+			health = 0.5
+			learning = 3
 			build_cost_temple_modifier = -0.25
-			fertility = -0.15
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_care_for_sick
 			monastic_orders_invite_ascetic
 			monastic_orders_teach_virtue
 		}
@@ -1953,14 +2045,16 @@ monastic_order_hindu = {
 		startup_limit = 1
 
 		modifier = {
-			monthly_character_piety = 0.5
-			learning = 3
-			build_cost_temple_modifier = -0.5
+			monthly_character_piety = 0.75
+			church_opinion = 15
 			health = 1
-			fertility = -0.15
+			learning = 4
+			build_cost_temple_modifier = -0.5
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_blessing
 			monastic_order_convert_county
 		}
 	}
@@ -2208,11 +2302,16 @@ monastic_order_buddhist = {
 		startup_limit = 10
 
 		modifier = {
-			monthly_character_piety = 0.05
-			fertility = -0.15
+			monthly_character_piety = 0.1
+			diplomacy = 1
+			fertility = -0.05
 		}
 
 		custom_tooltip = dharmic_good_trait_power_tt
+
+		decisions = {
+			ve_faith_devotion
+		}
 	}
 
 	society_rank = {
@@ -2221,12 +2320,15 @@ monastic_order_buddhist = {
 		startup_limit = 6
 
 		modifier = {
-			monthly_character_piety = 0.1
-			diplomacy = 1
-			fertility = -0.15
+			monthly_character_piety = 0.2
+			church_opinion = 5
+			diplomacy = 2
+			build_cost_temple_modifier = -0.1
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_open_doors
 			monastic_orders_go_celibate # Power: toggle celibacy
 			monastic_orders_stop_celibate
 			monastic_orders_spiritual_guidance
@@ -2239,13 +2341,17 @@ monastic_order_buddhist = {
 		startup_limit = 3
 
 		modifier = {
-			monthly_character_piety = 0.2
-			diplomacy = 2
+			monthly_character_piety = 0.4
+			church_opinion = 10
+			health = 0.25
+			diplomacy = 3
 			build_cost_temple_modifier = -0.25
-			fertility = -0.15
+			global_revolt_risk = -0.04
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_care_for_sick
 			monastic_orders_invite_ascetic
 			monastic_orders_teach_virtue
 		}
@@ -2257,14 +2363,17 @@ monastic_order_buddhist = {
 		startup_limit = 1
 
 		modifier = {
-			monthly_character_piety = 0.5
-			diplomacy = 3
+			monthly_character_piety = 0.75
+			church_opinion = 15
+			health = 0.5
+			diplomacy = 4
 			build_cost_temple_modifier = -0.5
 			global_revolt_risk = -0.08
-			fertility = -0.15
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_blessing
 			monastic_order_convert_county
 		}
 	}
@@ -2512,11 +2621,16 @@ monastic_order_jain = {
 		startup_limit = 10
 
 		modifier = {
-			monthly_character_piety = 0.05
-			fertility = -0.15
+			monthly_character_piety = 0.1
+			learning = 1
+			fertility = -0.05
 		}
 
 		custom_tooltip = dharmic_good_trait_power_tt
+
+		decisions = {
+			ve_faith_devotion
+		}
 	}
 
 	society_rank = {
@@ -2525,12 +2639,15 @@ monastic_order_jain = {
 		startup_limit = 6
 
 		modifier = {
-			monthly_character_piety = 0.1
-			learning = 1
-			fertility = -0.15
+			monthly_character_piety = 0.2
+			church_opinion = 5
+			learning = 2
+			build_cost_temple_modifier = -0.1
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_open_doors
 			monastic_orders_go_celibate # Power: toggle celibacy
 			monastic_orders_stop_celibate
 			monastic_orders_spiritual_guidance
@@ -2543,13 +2660,17 @@ monastic_order_jain = {
 		startup_limit = 3
 
 		modifier = {
-			monthly_character_piety = 0.2
-			learning = 2
+			monthly_character_piety = 0.4
+			church_opinion = 10
+			health = 0.25
+			learning = 3
 			build_cost_temple_modifier = -0.25
-			fertility = -0.15
+			same_religion_opinion = 10
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_care_for_sick
 			monastic_orders_invite_ascetic
 			monastic_orders_teach_virtue
 		}
@@ -2561,16 +2682,19 @@ monastic_order_jain = {
 		startup_limit = 1
 
 		modifier = {
-			monthly_character_piety = 0.5
-			learning = 3
+			monthly_character_piety = 0.75
+			church_opinion = 15
+			health = 0.5
+			learning = 4
 			build_cost_temple_modifier = -0.5
 			same_religion_opinion = 30
 			hindu_opinion = 15
 			buddhist_opinion = 15
-			fertility = -0.15
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_blessing
 			monastic_order_convert_county
 		}
 	}
@@ -2867,11 +2991,16 @@ monastic_order_stoics = {
 		startup_limit = 10
 
 		modifier = {
-			monthly_character_piety = 0.05
-			fertility = -0.15
+			monthly_character_piety = 0.1
+			learning = 1
+			fertility = -0.05
 		}
 
 		custom_tooltip = monastic_order_education_power_tt
+
+		decisions = {
+			ve_faith_devotion
+		}
 	}
 
 	society_rank = {
@@ -2880,12 +3009,14 @@ monastic_order_stoics = {
 		startup_limit = 6
 
 		modifier = {
-			monthly_character_piety = 0.1
-			learning = 1
-			fertility = -0.15
+			monthly_character_piety = 0.2
+			learning = 2
+			build_cost_city_modifier = -0.1
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_open_doors
 			monastic_orders_go_celibate # Power: toggle celibacy
 			monastic_orders_stop_celibate
 			monastic_orders_spiritual_guidance
@@ -2898,14 +3029,16 @@ monastic_order_stoics = {
 		startup_limit = 4
 
 		modifier = {
-			monthly_character_piety = 0.2
-			diplomacy = 1
-			learning = 1
+			monthly_character_piety = 0.4
+			health = 0.25
+			learning = 3
 			build_cost_city_modifier = -0.25
-			fertility = -0.15
+			diplomacy = 1
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_care_for_sick
 			monastic_orders_invite_ascetic
 			monastic_orders_teach_virtue
 		}
@@ -2917,14 +3050,16 @@ monastic_order_stoics = {
 		startup_limit = 2
 
 		modifier = {
-			monthly_character_piety = 0.5
-			diplomacy = 1
-			learning = 2
+			monthly_character_piety = 0.75
+			health = 0.5
+			learning = 4
 			build_cost_city_modifier = -0.5
-			fertility = -0.15
+			diplomacy = 2
+			fertility = -0.05
 		}
 
 		decisions = {
+			ve_faith_blessing
 			stoic_order_culture_convert_county
 		}
 	}

@@ -1,0 +1,12 @@
+EVTDESC_VEC.1;Five years have passed since the moneylenders filled my coffers. Their clerk arrives with a small ledger, a long memory and two large cousins. The debt is due today.;;;;;;;;;;;;;x
+EVTOPTA_VEC.1;Pay them, interest included.;;;;;;;;;;;;;x
+EVTOPTB_VEC.1;Something on account. Come back next year.;;;;;;;;;;;;;x
+EVTOPTC_VEC.1;I am the law here. I owe nothing.;;;;;;;;;;;;;x
+ve_loan_term;Loan Running;;;;;;;;;;;;;x
+ve_loan_term_desc;The moneylenders will wait until this runs out. After that, they come to collect;;;;;;;;;;;;;x
+ve_loan_defaulted;Defaulted on a Loan;;;;;;;;;;;;;x
+ve_loan_defaulted_desc;No moneylender will open the door, and merchants ask to be paid in advance;;;;;;;;;;;;;x
+ve_raise_royal_guard;Raise a Royal Guard;;;;;;;;;;;;;x
+ve_raise_royal_guard_desc;Small realms rarely have room for a standing army. For §Y150 gold§!, the palace makes room for one. Your §Gretinue limit rises by 1,000§! for §Y15 years§!, and you still pay for each retinue you hire;;;;;;;;;;;;;x
+ve_royal_guard;Royal Guard;;;;;;;;;;;;;x
+ve_royal_guard_desc;The palace has beds, stables and bad food for a standing army;;;;;;;;;;;;;x

@@ -269,6 +269,7 @@ e_turan = {
 			}
 
 			c_samarkand = {
+				holy_site = nestorian
 				color = { 157 201 100 }
 				color2 = { 255 255 255 }
 
@@ -528,6 +529,8 @@ e_turan = {
 			han = "Yanqi"
 
 			c_kara_khoja = {
+				holy_site = taoist
+				holy_site = manichaean
 				color = { 179 160 0 }
 
 				uyghur = "Qocho"

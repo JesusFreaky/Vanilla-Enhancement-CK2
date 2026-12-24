@@ -1,0 +1,81 @@
+# Cura uma doenca, ao acaso
+ve_cure_disease_effect = {
+	random_list = {
+		10 = {
+			trigger = { trait = flu }
+			remove_trait = flu
+		}
+		10 = {
+			trigger = { trait = food_poisoning }
+			remove_trait = food_poisoning
+		}
+		10 = {
+			trigger = { trait = gout }
+			remove_trait = gout
+		}
+		10 = {
+			trigger = { trait = scurvy }
+			remove_trait = scurvy
+		}
+		10 = {
+			trigger = { trait = ill }
+			remove_trait = ill
+		}
+		10 = {
+			trigger = { trait = pneumonic }
+			remove_trait = pneumonic
+		}
+		3 = {
+			trigger = { trait = leper }
+			remove_trait = leper
+		}
+		3 = {
+			trigger = { trait = cancer }
+			remove_trait = cancer
+		}
+		10 = {
+			trigger = { trait = great_pox }
+			remove_trait = great_pox
+			set_character_flag = immune_syphilis
+		}
+		10 = {
+			trigger = { trait = measles }
+			remove_trait = measles
+			set_character_flag = immune_measles
+		}
+		10 = {
+			trigger = { trait = consumption }
+			remove_trait = consumption
+			set_character_flag = immune_consumption
+		}
+		10 = {
+			trigger = { trait = smallpox }
+			remove_trait = smallpox
+			set_character_flag = immune_smallpox
+		}
+		10 = {
+			trigger = { trait = aztec_disease }
+			remove_trait = aztec_disease
+			set_character_flag = immune_aztec_disease
+		}
+		3 = {
+			trigger = { trait = bubonic_plague }
+			remove_trait = bubonic_plague
+			set_character_flag = immune_bubonic_plague
+		}
+		10 = {
+			trigger = { trait = camp_fever }
+			remove_trait = camp_fever
+			set_character_flag = immune_camp_fever
+		}
+		10 = {
+			trigger = { trait = slow_fever }
+			remove_trait = slow_fever
+			set_character_flag = immune_slow_fever
+		}
+		10 = {
+			trigger = { trait = dysentery }
+			remove_trait = dysentery
+		}
+	}
+}

@@ -1,0 +1,91 @@
+# Vanilla Enhancement: casos que podem aparecer no Hold Court
+
+vfoc_case_101_trigger = {
+	trigger_if = {
+		limit = { has_character_flag = vfoc_101 }
+		had_character_flag = {
+			flag = vfoc_101
+			years >= 5
+		}
+	}
+}
+
+vfoc_case_102_trigger = {
+	trigger_if = {
+		limit = { has_character_flag = vfoc_102 }
+		had_character_flag = {
+			flag = vfoc_102
+			years >= 5
+		}
+	}
+}
+
+vfoc_case_103_trigger = {
+	trigger_if = {
+		limit = { has_character_flag = vfoc_103 }
+		had_character_flag = {
+			flag = vfoc_103
+			years >= 5
+		}
+	}
+}
+
+vfoc_case_104_trigger = {
+	trigger_if = {
+		limit = { has_character_flag = vfoc_104 }
+		had_character_flag = {
+			flag = vfoc_104
+			years >= 5
+		}
+	}
+}
+
+vfoc_case_105_trigger = {
+	trigger_if = {
+		limit = { has_character_flag = vfoc_105 }
+		had_character_flag = {
+			flag = vfoc_105
+			years >= 5
+		}
+	}
+}
+
+vfoc_case_106_trigger = {
+	trigger_if = {
+		limit = { has_character_flag = vfoc_106 }
+		had_character_flag = {
+			flag = vfoc_106
+			years >= 5
+		}
+	}
+}
+
+vfoc_case_108_trigger = {
+	trigger_if = {
+		limit = { has_character_flag = vfoc_108 }
+		had_character_flag = {
+			flag = vfoc_108
+			years >= 5
+		}
+	}
+}
+
+vfoc_case_109_trigger = {
+	trigger_if = {
+		limit = { has_character_flag = vfoc_109 }
+		had_character_flag = {
+			flag = vfoc_109
+			years >= 5
+		}
+	}
+}
+
+vfoc_case_110_trigger = {
+	trigger_if = {
+		limit = { has_character_flag = vfoc_110 }
+		had_character_flag = {
+			flag = vfoc_110
+			years >= 5
+		}
+	}
+}

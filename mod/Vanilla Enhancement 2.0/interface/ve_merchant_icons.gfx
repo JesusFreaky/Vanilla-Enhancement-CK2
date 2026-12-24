@@ -1,0 +1,26 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ve_trade_venture"
+		textureFile = "gfx\\interface\\decision_icon_conscript_merchant_ships.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_trade_charter"
+		textureFile = "gfx\\interface\\decision_icon_create_the_hansa.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_trade_call_debts"
+		textureFile = "gfx\\interface\\decision_icon_repay_loan.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_trade_monopoly"
+		textureFile = "gfx\\interface\\decision_icon_petition_doge_for_tp.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_trade_loan"
+		textureFile = "gfx\\interface\\decision_icon_borrow_money.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_trade_embargo"
+		textureFile = "gfx\\interface\\decision_icon_usurp_tp.dds"
+	}
+}

@@ -1838,6 +1838,15 @@ character_event = {
 		remove_trait_silently_stressed_effect = yes
 		remove_trait_silently_depressed_effect = yes
 	}
+
+	option = {
+		name = EVTOPTB_VFOC_WOL_5210
+		prestige = 25
+		add_character_modifier = {
+			name = vfoc_vision_peace
+			years = 2
+		}
+	}
 }
 
 # Dog makes you popular
@@ -1892,6 +1901,12 @@ character_event = {
 				years = 8
 			}
 		}
+	}
+
+	option = {
+		name = EVTOPTB_VFOC_WOL_5211
+		remove_trait_silently_stressed_effect = yes
+		remove_trait_silently_depressed_effect = yes
 	}
 }
 
@@ -2011,6 +2026,12 @@ character_event = {
 				years = 8
 			}
 		}
+	}
+
+	option = {
+		name = EVTOPTB_VFOC_WOL_5230
+		scaled_wealth = -0.05
+		prestige = -10
 	}
 }
 

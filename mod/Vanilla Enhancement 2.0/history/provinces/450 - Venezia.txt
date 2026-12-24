@@ -50,3 +50,13 @@ b_lido = city
 
 1187.1.1 = { b_murano = city }
 1337.1.1 = { b_torcello = city }
+
+# VE great work: inicio
+832.1.1 = {
+	build_wonder = wonder_cathedral_san_marco
+	set_wonder_stage = 1
+}
+1094.1.1 = {
+	set_wonder_stage = 3
+}
+# VE great work: fim

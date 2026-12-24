@@ -743,10 +743,16 @@ targeted_decisions = {
 
 			OR = {
 				custom_tooltip = {
-					text = does_not_have_a_lifestyle_trait_tt
-					lifestyle_traits < 1
+					text = fewer_than_3_lifestyle_traits_tt
+					has_lifestyle_room_trigger = yes
 				}
 
+				trait = duelist
+				trait = hunter
+				trait = strategist
+			}
+
+			NAND = {
 				trait = duelist
 				trait = hunter
 				trait = strategist
@@ -757,11 +763,11 @@ targeted_decisions = {
 			set_character_flag = choosing_military_aspect
 
 			if = {
-				limit = { lifestyle_traits < 1 }
-				character_event = { id = HF.10021 } # Choose a path to go down...
+				limit = { OR = { can_gain_lifestyle_duelist_trigger = yes can_gain_lifestyle_hunter_trigger = yes can_gain_lifestyle_strategist_trigger = yes } }
+				character_event = { id = HF.10021 } # Ha vaga: ganha mais um
 			}
 			else = {
-				character_event = { id = HF.10020 } # Choose which trait to replace your current with...!
+				character_event = { id = HF.10020 } # Sem vaga: troca um dos tres
 			}
 
 			detract_society_currency_minor_effect = yes
@@ -771,7 +777,7 @@ targeted_decisions = {
 			factor = 1
 
 			trigger = {
-				lifestyle_traits < 1
+				OR = { can_gain_lifestyle_duelist_trigger = yes can_gain_lifestyle_hunter_trigger = yes can_gain_lifestyle_strategist_trigger = yes }
 			}
 		}
 	}

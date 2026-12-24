@@ -1,0 +1,13 @@
+# Vanilla Enhancement: ambicoes que dependem de guerra vencida
+# FROM = atacante, ROOT = defensor
+on_war_ended_victory = {
+	events = {
+		VAMB.90
+	}
+}
+
+on_war_ended_defeat = {
+	events = {
+		VAMB.91
+	}
+}

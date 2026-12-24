@@ -699,6 +699,144 @@ character_event = {
 					}
 
 					100 = {
+						trigger = { can_join_society = ve_merchants_west }
+
+						mult_modifier = {
+							factor = 3
+
+							OR = {
+								is_patrician = yes
+								trait = administrator
+								trait = greedy
+								stewardship >= 16
+							}
+						}
+						mult_modifier = {
+							factor = 2
+							ve_merchants_west = { num_of_society_members < 15 }
+						}
+
+						join_society = ve_merchants_west
+					}
+
+					100 = {
+						trigger = { can_join_society = ve_merchants_south }
+
+						mult_modifier = {
+							factor = 3
+
+							OR = {
+								is_patrician = yes
+								trait = administrator
+								trait = greedy
+								stewardship >= 16
+							}
+						}
+						mult_modifier = {
+							factor = 2
+							ve_merchants_south = { num_of_society_members < 15 }
+						}
+
+						join_society = ve_merchants_south
+					}
+
+					100 = {
+						trigger = { can_join_society = ve_merchants_north }
+
+						mult_modifier = {
+							factor = 3
+
+							OR = {
+								is_patrician = yes
+								trait = administrator
+								trait = greedy
+								stewardship >= 16
+							}
+						}
+						mult_modifier = {
+							factor = 2
+							ve_merchants_north = { num_of_society_members < 15 }
+						}
+
+						join_society = ve_merchants_north
+					}
+
+					100 = {
+						trigger = { can_join_society = ve_merchants_east }
+
+						mult_modifier = {
+							factor = 3
+
+							OR = {
+								is_patrician = yes
+								trait = administrator
+								trait = greedy
+								stewardship >= 16
+							}
+						}
+						mult_modifier = {
+							factor = 2
+							ve_merchants_east = { num_of_society_members < 15 }
+						}
+
+						join_society = ve_merchants_east
+					}
+
+					100 = {
+						trigger = { can_join_society = ve_sufi }
+
+						mult_modifier = {
+							factor = 3
+
+							OR = {
+								trait = zealous
+								trait = scholar
+								trait = theologian
+								trait = gardener
+								learning >= 16
+								is_priest = yes
+							}
+						}
+						mult_modifier = {
+							factor = 2
+							ve_sufi = { num_of_society_members < 15 }
+						}
+						mult_modifier = {
+							factor = 2
+							ve_sufi = { num_of_society_members < 10 }
+						}
+
+						join_society = ve_sufi
+					}
+
+					100 = {
+						trigger = { can_join_society = ve_hasidim }
+
+						mult_modifier = {
+							factor = 3
+
+							OR = {
+								trait = zealous
+								trait = scholar
+								trait = theologian
+								trait = gardener
+								learning >= 16
+								is_priest = yes
+							}
+						}
+						mult_modifier = {
+							factor = 2
+							ve_hasidim = { num_of_society_members < 15 }
+						}
+						mult_modifier = {
+							factor = 2
+							ve_hasidim = { num_of_society_members < 10 }
+						}
+
+						join_society = ve_hasidim
+					}
+
+					100 = {
 						trigger = { can_join_society = monastic_order_monophysite }
 
 						mult_modifier = {
@@ -1364,6 +1502,7 @@ character_event = {
 				society_member_of = the_assassins
 				is_dharmic_monastic_member_trigger = yes
 				is_christian_monastic_member_trigger = yes
+				is_ve_pious_order_trigger = yes
 			}
 		}
 	}
@@ -1391,6 +1530,11 @@ character_event = {
 		text = EVTDESC_MNM_10045
 		picture = GFX_evt_bishop_hindu
 		trigger = { is_dharmic_monastic_member_trigger = yes }
+	}
+	desc = {
+		text = EVTDESC_MNM_10045
+		picture = GFX_evt_council_arabic
+		trigger = { is_ve_pious_order_trigger = yes }
 	}
 	desc = {
 		text = EVTDESC_MNM_10045

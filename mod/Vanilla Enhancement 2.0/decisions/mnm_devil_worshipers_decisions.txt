@@ -68,7 +68,7 @@ targeted_decisions = {
 
 		from_potential = {
 			is_devil_worshiper_trigger = yes
-			society_rank > 1
+			society_rank >= 3
 			is_incapable = no
 			prisoner = no
 
@@ -76,6 +76,7 @@ targeted_decisions = {
 				limit = { ai = yes }
 
 				has_society_currency_major_trigger = yes
+				NOT = { has_character_modifier = ve_recent_curse }
 
 				OR = {
 					war = yes
@@ -127,7 +128,13 @@ targeted_decisions = {
 		}
 
 		allow = {
-			FROM = { has_society_currency_major_trigger = yes }
+			FROM = {
+				has_society_currency_major_trigger = yes
+				custom_tooltip = {
+					text = ve_recent_curse_tt
+					NOT = { has_character_modifier = ve_recent_curse }
+				}
+			}
 
 			trigger_if = {
 				limit = { FROM = { ai = no } }
@@ -171,6 +178,10 @@ targeted_decisions = {
 				save_event_target_as = curser
 				increase_visibility_effect = yes
 				detract_society_currency_major_effect = yes
+				add_character_modifier = {
+					name = ve_recent_curse
+					years = 5
+				}
 			}
 
 			custom_tooltip = {
@@ -282,7 +293,7 @@ targeted_decisions = {
 
 		allow = {
 			FROM = {
-				has_society_currency_minor_trigger = yes
+				has_society_currency_medium_trigger = yes
 				NOT = { has_character_modifier = recently_did_dark_divorce }
 			}
 		}
@@ -299,7 +310,7 @@ targeted_decisions = {
 
 				add_character_modifier = {
 					name = recently_did_dark_divorce
-					years = 2
+					years = 10
 				}
 
 				character_event = {
@@ -405,7 +416,11 @@ targeted_decisions = {
 			FROM = {
 				prisoner = no
 				is_incapable = no
-				has_society_currency_minor_trigger = yes
+				has_society_currency_medium_trigger = yes
+				custom_tooltip = {
+					text = ve_recent_possession_tt
+					NOT = { has_character_modifier = ve_recent_possession }
+				}
 
 				custom_tooltip = {
 					text = is_accessible
@@ -449,7 +464,11 @@ targeted_decisions = {
 				show_scope_change = no
 
 				# save_event_target_as = possess_courtier_spell_caster
-				detract_society_currency_minor_effect = yes
+				detract_society_currency_medium_effect = yes
+				add_character_modifier = {
+					name = ve_recent_possession
+					years = 3
+				}
 
 				if = {
 					limit = { ROOT = { is_quest_target_of = FROM } }
@@ -944,7 +963,13 @@ targeted_decisions = {
 					}
 
 					else = { # No quest so add default
-						add_society_currency_medium_effect = yes
+						if = {
+							limit = { NOT = { has_character_modifier = ve_recent_sacrifice } }
+							add_society_currency_medium_effect = yes
+						}
+						else = {
+							add_society_currency_trivial_effect = yes
+						}
 					}
 				}
 
@@ -999,7 +1024,13 @@ targeted_decisions = {
 					}
 
 					else = { # No quest so add default
-						add_society_currency_minor_effect = yes
+						if = {
+							limit = { NOT = { has_character_modifier = ve_recent_sacrifice } }
+							add_society_currency_minor_effect = yes
+						}
+						else = {
+							add_society_currency_trivial_effect = yes
+						}
 					}
 				}
 
@@ -1040,7 +1071,13 @@ targeted_decisions = {
 					}
 
 					else = { # No quest so add default
-						add_society_currency_minor_effect = yes
+						if = {
+							limit = { NOT = { has_character_modifier = ve_recent_sacrifice } }
+							add_society_currency_minor_effect = yes
+						}
+						else = {
+							add_society_currency_trivial_effect = yes
+						}
 					}
 				}
 
@@ -1081,6 +1118,20 @@ targeted_decisions = {
 
 					else = { # No quest so add default
 						add_society_currency_trivial_effect = yes
+					}
+				}
+			}
+
+			FROM = {
+				show_scope_change = no
+				if = {
+					limit = { has_character_modifier = ve_recent_sacrifice }
+					increase_visibility_effect = yes
+				}
+				else = {
+					add_character_modifier = {
+						name = ve_recent_sacrifice
+						years = 1
 					}
 				}
 			}
@@ -1195,7 +1246,16 @@ targeted_decisions = {
 		}
 
 		allow = {
-			FROM = { has_society_currency_major_trigger = yes }
+			FROM = {
+				has_society_currency_major_trigger = yes
+				custom_tooltip = {
+					text = ve_recent_unholy_birth_tt
+					OR = {
+						NOT = { has_character_modifier = ve_recent_unholy_birth }
+						has_quest = quest_the_devil_worshipers_demonic_impregnation
+					}
+				}
+			}
 			is_female = yes
 			is_pregnant = no
 			is_devil_worshiper_trigger = yes
@@ -1207,6 +1267,10 @@ targeted_decisions = {
 
 				increase_visibility_effect = yes
 				detract_society_currency_major_effect = yes
+				add_character_modifier = {
+					name = ve_recent_unholy_birth
+					years = 10
+				}
 
 				character_event = { id = MNM.7507 }
 			}
@@ -1247,7 +1311,13 @@ targeted_decisions = {
 		}
 
 		allow = {
-			FROM = { has_society_currency_major_trigger = yes }
+			FROM = {
+				has_society_currency_major_trigger = yes
+				custom_tooltip = {
+					text = ve_recent_lifeforce_tt
+					NOT = { has_character_modifier = ve_recent_lifeforce }
+				}
+			}
 		}
 
 		effect = {
@@ -1256,6 +1326,10 @@ targeted_decisions = {
 
 				increase_visibility_effect = yes
 				detract_society_currency_major_effect = yes
+				add_character_modifier = {
+					name = ve_recent_lifeforce
+					years = 10
+				}
 
 				character_event = { id = MNM.7509 }
 			}

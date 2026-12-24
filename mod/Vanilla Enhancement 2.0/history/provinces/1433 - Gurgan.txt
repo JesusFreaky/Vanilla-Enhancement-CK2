@@ -32,3 +32,11 @@ b_komishdepa = temple
 1187.1.1 = {
 	religion = shiite
 }
+
+# VE great work: inicio
+530.1.1 = {
+	build_wonder = wonder_wall_gorgan
+	set_wonder_stage = 3
+	set_wonder_damaged = yes
+}
+# VE great work: fim

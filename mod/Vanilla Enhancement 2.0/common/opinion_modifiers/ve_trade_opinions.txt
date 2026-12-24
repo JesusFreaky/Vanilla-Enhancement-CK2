@@ -1,0 +1,7 @@
+opinion_ve_trade_war = {
+	opinion = -20
+}
+
+opinion_ve_trade_pact = {
+	opinion = 15
+}

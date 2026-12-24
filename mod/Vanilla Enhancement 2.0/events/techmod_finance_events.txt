@@ -34,6 +34,7 @@ character_event = {
 			wealth = -350
 		}
 		remove_character_modifier = borrowed_from_lender_1
+		remove_character_modifier = ve_loan_term
 	}
 	option = {
 		name = EVTNAME6
@@ -65,6 +66,7 @@ character_event = {
 			wealth = -320
 		}
 		remove_character_modifier = borrowed_from_lender_1
+		remove_character_modifier = ve_loan_term
 		random = {
 			chance = 10
 			if = {
@@ -114,6 +116,7 @@ character_event = {
 			wealth = -330
 		}
 		remove_character_modifier = borrowed_from_lender_1
+		remove_character_modifier = ve_loan_term
 		random = {
 			chance = 10
 			if = {
@@ -165,6 +168,7 @@ character_event = {
 			wealth = -330
 		}
 		remove_character_modifier = borrowed_from_lender_1
+		remove_character_modifier = ve_loan_term
 		random = {
 			chance = 10
 			if = {

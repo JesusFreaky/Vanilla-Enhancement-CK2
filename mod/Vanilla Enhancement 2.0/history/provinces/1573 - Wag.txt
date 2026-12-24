@@ -16,3 +16,13 @@ b_lashwa = temple
 # b_liktaba
 
 # History
+
+# VE great work: inicio
+1189.1.1 = {
+	build_wonder = wonder_cathedral_lalibela
+	set_wonder_stage = 2
+}
+1225.1.1 = {
+	set_wonder_stage = 4
+}
+# VE great work: fim

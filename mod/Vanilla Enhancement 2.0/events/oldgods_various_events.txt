@@ -3635,7 +3635,7 @@ character_event = {
 
 		if = {
 			limit = {
-				lifestyle_traits < 1
+				can_gain_lifestyle_hunter_trigger = yes
 				NOT = { has_dlc = "Way of Life" }
 			}
 

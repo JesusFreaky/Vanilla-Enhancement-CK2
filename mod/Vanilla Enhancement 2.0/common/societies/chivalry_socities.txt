@@ -72,6 +72,7 @@ society_knights_templar = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -623,6 +624,7 @@ society_knights_hospitaller = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -1174,6 +1176,7 @@ society_teutonic_order = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -1725,6 +1728,7 @@ society_knights_calatrava = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -2276,6 +2280,7 @@ society_knights_santiago = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -2827,6 +2832,7 @@ society_holy_sepulchre = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -3378,6 +3384,7 @@ society_saint_anthony = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -3929,6 +3936,7 @@ society_saint_addai = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -4482,6 +4490,7 @@ society_bektashi = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -5033,6 +5042,7 @@ society_haruriyyah = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -5584,6 +5594,7 @@ society_zealots = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -6127,6 +6138,7 @@ society_immortals = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -6670,6 +6682,7 @@ society_jomsvikings = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -7284,6 +7297,7 @@ society_sky_lords = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -7851,6 +7865,7 @@ society_spirit_guardians = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -8418,6 +8433,7 @@ society_warriors_perun = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -8985,6 +9001,7 @@ society_chosen_perkunas = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -9552,6 +9569,7 @@ society_sons_kaleva = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -10119,6 +10137,7 @@ society_huitzilopochtli = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -10673,6 +10692,7 @@ society_ashokas_chosen = { #maybe give indians something about their religious s
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -11216,6 +11236,7 @@ society_followers_arjuna = { #maybe give indians something about their religious
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -11759,6 +11780,7 @@ society_bulls_rishabha = { #maybe give indians something about their religious s
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -12302,6 +12324,7 @@ society_zun_warriors = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -12872,6 +12895,7 @@ society_army_light = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -13439,6 +13463,7 @@ society_myrmidons = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -14014,6 +14039,7 @@ society_dralhas_children = { #maybe give indians something about their religious
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -14572,8 +14598,10 @@ society_western_guild = {
 		limit = 60
 		startup_limit = 30
 		modifier = {
+			land_morale = 0.02
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -14587,11 +14615,12 @@ society_western_guild = {
 		level = 2
 		limit = 30
 		startup_limit = 20
-		modifier = { 
-			martial = 1 
+		modifier = {
+			martial = 1
 			combat_rating = 3
 			monthly_character_prestige = 0.25
 			sex_appeal_opinion = 5
+			land_morale = 0.05
 		}
 		decisions = {
 			chivalry_power_commander_fighter
@@ -14609,6 +14638,7 @@ society_western_guild = {
 			combat_rating = 6
 			monthly_character_prestige = 0.5
 			sex_appeal_opinion = 10
+			land_morale = 0.1
 		}
 		decisions = {
 			chivalry_power_merc_governement
@@ -14620,11 +14650,12 @@ society_western_guild = {
 		level = 4
 		limit = 1 
 		startup_limit = 1
-		modifier = { 
+		modifier = {
 			martial = 3
 			combat_rating = 10
 			monthly_character_prestige = 1
 			sex_appeal_opinion = 25
+			land_morale = 0.15
 		}
 		decisions = {
 			chivalry_power_arena_champ_dummy
@@ -15144,8 +15175,10 @@ society_southern_guild = {
 		limit = 60
 		startup_limit = 30
 		modifier = {
+			global_tax_modifier = 0.01
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -15159,11 +15192,12 @@ society_southern_guild = {
 		level = 2
 		limit = 30
 		startup_limit = 20
-		modifier = { 
-			martial = 1 
+		modifier = {
+			martial = 1
 			combat_rating = 3
 			monthly_character_prestige = 0.25
 			sex_appeal_opinion = 5
+			diplomacy = 1
 		}
 		decisions = {
 			chivalry_power_commander_fighter
@@ -15181,6 +15215,7 @@ society_southern_guild = {
 			combat_rating = 6
 			monthly_character_prestige = 0.5
 			sex_appeal_opinion = 10
+			diplomacy = 2
 		}
 		decisions = {
 			chivalry_power_merc_governement
@@ -15192,11 +15227,12 @@ society_southern_guild = {
 		level = 4
 		limit = 1 
 		startup_limit = 1
-		modifier = { 
+		modifier = {
 			martial = 3
 			combat_rating = 10
 			monthly_character_prestige = 1
 			sex_appeal_opinion = 25
+			diplomacy = 3
 		}
 		decisions = {
 			chivalry_power_arena_champ_dummy
@@ -15718,8 +15754,10 @@ society_northern_guild = {
 		limit = 60
 		startup_limit = 30
 		modifier = {
+			combat_rating = 2
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -15733,9 +15771,9 @@ society_northern_guild = {
 		level = 2
 		limit = 30
 		startup_limit = 20
-		modifier = { 
-			martial = 1 
-			combat_rating = 3
+		modifier = {
+			martial = 1
+			combat_rating = 5
 			monthly_character_prestige = 0.25
 			sex_appeal_opinion = 5
 		}
@@ -15752,7 +15790,7 @@ society_northern_guild = {
 		startup_limit = 10
 		modifier = {
 			martial = 2
-			combat_rating = 6
+			combat_rating = 9
 			monthly_character_prestige = 0.5
 			sex_appeal_opinion = 10
 		}
@@ -15766,9 +15804,9 @@ society_northern_guild = {
 		level = 4
 		limit = 1 
 		startup_limit = 1
-		modifier = { 
+		modifier = {
 			martial = 3
-			combat_rating = 10
+			combat_rating = 14
 			monthly_character_prestige = 1
 			sex_appeal_opinion = 25
 		}
@@ -16291,8 +16329,10 @@ society_eastern_guild = {
 		limit = 60
 		startup_limit = 30
 		modifier = {
+			land_organisation = 0.02
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -16306,11 +16346,12 @@ society_eastern_guild = {
 		level = 2
 		limit = 30
 		startup_limit = 20
-		modifier = { 
-			martial = 1 
+		modifier = {
+			martial = 1
 			combat_rating = 3
 			monthly_character_prestige = 0.25
 			sex_appeal_opinion = 5
+			land_organisation = 0.05
 		}
 		decisions = {
 			chivalry_power_commander_fighter
@@ -16328,6 +16369,7 @@ society_eastern_guild = {
 			combat_rating = 6
 			monthly_character_prestige = 0.5
 			sex_appeal_opinion = 10
+			land_organisation = 0.1
 		}
 		decisions = {
 			chivalry_power_merc_governement
@@ -16339,11 +16381,12 @@ society_eastern_guild = {
 		level = 4
 		limit = 1 
 		startup_limit = 1
-		modifier = { 
+		modifier = {
 			martial = 3
 			combat_rating = 10
 			monthly_character_prestige = 1
 			sex_appeal_opinion = 25
+			land_organisation = 0.15
 		}
 		decisions = {
 			chivalry_power_arena_champ_dummy
@@ -16875,6 +16918,7 @@ society_livonian_brothers_of_the_sword = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -17430,6 +17474,7 @@ society_saint_blaise = { #HIP+PLUS
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -17985,6 +18030,7 @@ society_knights_saint_mark = { #HIP+PLUS
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -18540,6 +18586,7 @@ society_army_lucifer = { #HIP+PLUS
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -19092,6 +19139,7 @@ society_arsiyah = { #HIP
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -19644,6 +19692,7 @@ society_saqaliba = { #HIP
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -20196,6 +20245,7 @@ society_devotees_of_the_true_prophet = { #PLUS
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -20748,6 +20798,7 @@ society_ansar = { #PLUS
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -21300,6 +21351,7 @@ society_ghazi_sunni = { #PLUS
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -21852,6 +21904,7 @@ society_ghazi_shiite = { #PLUS
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -22404,6 +22457,7 @@ society_sons_of_judea = { #PLUS
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -22948,6 +23002,7 @@ society_braedralag = { #PLUS
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -23532,6 +23587,7 @@ society_harii = { #PLUS
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -24119,6 +24175,7 @@ society_fianna = { #PLUS / AC
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -24647,6 +24704,7 @@ society_gwydion = { #PLUS / Merc in AC
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -25178,6 +25236,7 @@ society_red_dragons = { #PLUS / AC
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -25709,6 +25768,7 @@ society_anubis = { #PLUS / AC
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -26248,6 +26308,7 @@ society_horus = { #PLUS / AC
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -26784,6 +26845,7 @@ society_herculean = { #PLUS
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -27363,6 +27425,7 @@ society_sacred_band = { #PLUS / AC
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -27939,6 +28002,7 @@ society_great_host = { #PLUS
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -28507,6 +28571,7 @@ society_guardians_of_the_sacred_flame = { #PLUS
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -29075,6 +29140,7 @@ society_disciples_of_the_old_gods = { #PLUS
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -29629,11 +29695,13 @@ society_generic_fighter_guild = {
 	
 	society_rank = { 
 		level = 1 
-		limit = 80
-		startup_limit = 50
+		limit = 120
+		startup_limit = 60
 		modifier = {
+			combat_rating = 1
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -29645,11 +29713,14 @@ society_generic_fighter_guild = {
 	
 	society_rank = {
 		level = 2
-		limit = 40
+		limit = 50
 		startup_limit = 25
-		modifier = { 
-			martial = 1 
+		modifier = {
+			martial = 1
 			combat_rating = 3
+			monthly_character_prestige = 0.25
+			sex_appeal_opinion = 5
+			land_organisation = 0.05
 		}
 		decisions = {
 			chivalry_power_commander_fighter
@@ -29660,13 +29731,14 @@ society_generic_fighter_guild = {
 	
 	society_rank = {
 		level = 3
-		limit = 10
-		startup_limit = 10
+		limit = 15
+		startup_limit = 12
 		modifier = {
 			martial = 2
 			combat_rating = 6
 			monthly_character_prestige = 0.5
 			sex_appeal_opinion = 10
+			land_organisation = 0.1
 		}
 		decisions = {
 			chivalry_power_merc_governement
@@ -29678,11 +29750,12 @@ society_generic_fighter_guild = {
 		level = 4
 		limit = 1 
 		startup_limit = 1
-		modifier = { 
+		modifier = {
 			martial = 3
 			combat_rating = 10
 			monthly_character_prestige = 1
 			sex_appeal_opinion = 25
+			land_organisation = 0.15
 		}
 		decisions = {
 			chivalry_power_arena_champ_dummy
@@ -30192,7 +30265,7 @@ society_risk_fighter_guild = {
 	
 	potential = { 
 		# has_fighter_societies_risk = yes
-		NOT = { has_character_flag = betrayed_generic_fighter_guild }
+		NOT = { has_character_flag = betrayed_risk_fighter_guild }
 		is_incapable = no
 	}
 	
@@ -30203,8 +30276,10 @@ society_risk_fighter_guild = {
 		modifier = {
 			combat_rating = 5
 			monthly_character_prestige = 0.5
+			health = -0.25
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -30218,11 +30293,12 @@ society_risk_fighter_guild = {
 		level = 2
 		limit = 15
 		startup_limit = 10
-		modifier = { 
-			martial = 1 
+		modifier = {
+			martial = 1
 			combat_rating = 10
-			monthly_character_prestige = 1
+			monthly_character_prestige = 0.75
 			sex_appeal_opinion = 5
+			health = -0.25
 		}
 		decisions = {
 			chivalry_power_commander_fighter
@@ -30237,9 +30313,10 @@ society_risk_fighter_guild = {
 		startup_limit = 5
 		modifier = {
 			martial = 2
-			combat_rating = 20
-			monthly_character_prestige = 2
+			combat_rating = 16
+			monthly_character_prestige = 1
 			sex_appeal_opinion = 10
+			health = -0.5
 		}
 		decisions = {
 			chivalry_power_merc_governement
@@ -30251,11 +30328,12 @@ society_risk_fighter_guild = {
 		level = 4
 		limit = 1 
 		startup_limit = 1
-		modifier = { 
+		modifier = {
 			martial = 3
-			combat_rating = 30
-			monthly_character_prestige = 5
+			combat_rating = 22
+			monthly_character_prestige = 2
 			sex_appeal_opinion = 25
+			health = -0.5
 		}
 		decisions = {
 			chivalry_power_arena_champ_dummy
@@ -30271,7 +30349,7 @@ society_risk_fighter_guild = {
     	
     	per_attribute = {
     		name = martial
-    		value = 0.5
+    		value = 0.25
     	}
 		society_rank = {
 			rank = 1
@@ -30771,9 +30849,7 @@ society_female_fighter_guild = {
 		NOT = { has_character_flag = betrayed_female_fighter_guild }
 	}
 
-	show_society = { 
-		always = yes
-	}
+	show_society = { is_female = yes }
 	
 	potential = { 
 		# has_fighter_societies_female = yes
@@ -30786,8 +30862,11 @@ society_female_fighter_guild = {
 		limit = 50
 		startup_limit = 25
 		modifier = {
+			combat_rating = 1
+			health = 0.25
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy
@@ -30801,9 +30880,11 @@ society_female_fighter_guild = {
 		level = 2
 		limit = 30 
 		startup_limit = 20
-		modifier = { 
-			martial = 1 
+		modifier = {
+			martial = 1
 			combat_rating = 3
+			monthly_character_prestige = 0.25
+			health = 0.25
 		}
 		decisions = {
 			chivalry_power_commander_fighter
@@ -30818,9 +30899,10 @@ society_female_fighter_guild = {
 		startup_limit = 10
 		modifier = {
 			martial = 2
-			combat_rating = 6
+			combat_rating = 8
 			monthly_character_prestige = 0.5
 			sex_appeal_opinion = 10
+			health = 0.5
 		}
 		decisions = {
 			chivalry_power_merc_governement
@@ -30832,11 +30914,12 @@ society_female_fighter_guild = {
 		level = 4
 		limit = 1 
 		startup_limit = 1
-		modifier = { 
+		modifier = {
 			martial = 3
-			combat_rating = 10
+			combat_rating = 12
 			monthly_character_prestige = 1
 			sex_appeal_opinion = 25
+			health = 0.5
 		}
 		decisions = {
 			chivalry_power_arena_champ_dummy
@@ -31360,6 +31443,7 @@ society_holy_one = {
 			church_opinion  = 5
 		}
 		decisions = {
+			ve_guild_hall
 			chivalry_power_training
 			chivalry_power_gym
 			chivalry_power_squire_dummy

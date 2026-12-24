@@ -1,10 +1,33 @@
 decisions = {
 
 	employ_soldier = {
-		ai = no
+		ai_check_interval = 12
 
 		potential = {
 			in_seclusion = no
+			# IA: so duque para cima, com ouro sobrando
+			trigger_if = {
+				limit = { ai = yes }
+				higher_tier_than = COUNT
+				wealth >= 75
+				# No maximo uma vez a cada tres anos
+				OR = {
+					NOT = { has_character_flag = ve_ai_hired_soldier }
+					had_character_flag = { flag = ve_ai_hired_soldier days = 1095 }
+				}
+				OR = {
+					higher_tier_than = DUKE
+					independent = yes
+				}
+				NOT = {
+					any_courtier = {
+						count = 2
+						martial >= 14
+						is_adult = yes
+						prisoner = no
+					}
+				}
+			}
 		}
 
 		allow = {
@@ -49,19 +72,40 @@ decisions = {
 			}
 
 			character_event = { id = NE.1 } # Notification event for invited character
+			if = {
+				limit = { ai = yes }
+				hidden_effect = {
+					clr_character_flag = ve_ai_hired_soldier
+					set_character_flag = ve_ai_hired_soldier
+					character_event = { id = VAI.3 days = 2 }
+				}
+			}
 		}
 
 		ai_will_do = {
-			factor = 0
+			factor = 1
 		}
 	}
 
 	employ_priest = {
-		ai = no
+		ai_check_interval = 12
 
 		potential = {
 			in_seclusion = no
 			religion_allows_male_temple_holders = yes
+			# IA: so duque para cima, com ouro sobrando
+			trigger_if = {
+				limit = { ai = yes }
+				higher_tier_than = COUNT
+				wealth >= 75
+				# No maximo uma vez a cada tres anos
+				OR = {
+					NOT = { has_character_flag = ve_ai_hired_spiritual }
+					had_character_flag = { flag = ve_ai_hired_spiritual days = 1095 }
+				}
+				ve_ai_needs_spiritual = yes
+				ve_ai_has_spiritual_candidate = no
+			}
 		}
 
 		allow = {
@@ -137,19 +181,40 @@ decisions = {
 			}
 
 			character_event = { id = NE.1 } # Notification event for invited character
+			if = {
+				limit = { ai = yes }
+				hidden_effect = {
+					clr_character_flag = ve_ai_hired_spiritual
+					set_character_flag = ve_ai_hired_spiritual
+					character_event = { id = VAI.3 days = 2 }
+				}
+			}
 		}
 
 		ai_will_do = {
-			factor = 0
+			factor = 1
 		}
 	}
 
 	employ_priestess = {
-		ai = no
+		ai_check_interval = 12
 
 		potential = {
 			in_seclusion = no
 			religion_allows_female_temple_holders = yes
+			# IA: so duque para cima, com ouro sobrando
+			trigger_if = {
+				limit = { ai = yes }
+				higher_tier_than = COUNT
+				wealth >= 75
+				# No maximo uma vez a cada tres anos
+				OR = {
+					NOT = { has_character_flag = ve_ai_hired_spiritual }
+					had_character_flag = { flag = ve_ai_hired_spiritual days = 1095 }
+				}
+				ve_ai_needs_spiritual = yes
+				ve_ai_has_spiritual_candidate = no
+			}
 		}
 
 		allow = {
@@ -225,15 +290,23 @@ decisions = {
 			}
 
 			character_event = { id = NE.1 } # Notification event for invited character
+			if = {
+				limit = { ai = yes }
+				hidden_effect = {
+					clr_character_flag = ve_ai_hired_spiritual
+					set_character_flag = ve_ai_hired_spiritual
+					character_event = { id = VAI.3 days = 2 }
+				}
+			}
 		}
 
 		ai_will_do = {
-			factor = 0
+			factor = 1
 		}
 	}
 
 	employ_steward = {
-		ai = no
+		ai_check_interval = 12
 
 		potential = {
 			in_seclusion = no
@@ -242,6 +315,19 @@ decisions = {
 				has_law = true_cognatic_succession
 				has_law = cognatic_succession
 				has_law = agnatic_succession
+			}
+			# IA: so duque para cima, com ouro sobrando
+			trigger_if = {
+				limit = { ai = yes }
+				higher_tier_than = COUNT
+				wealth >= 75
+				# No maximo uma vez a cada tres anos
+				OR = {
+					NOT = { has_character_flag = ve_ai_hired_treasurer }
+					had_character_flag = { flag = ve_ai_hired_treasurer days = 1095 }
+				}
+				ve_ai_needs_treasurer = yes
+				ve_ai_has_treasurer_candidate = no
 			}
 		}
 
@@ -294,15 +380,23 @@ decisions = {
 			}
 
 			character_event = { id = NE.1 } # Notification event for invited character
+			if = {
+				limit = { ai = yes }
+				hidden_effect = {
+					clr_character_flag = ve_ai_hired_treasurer
+					set_character_flag = ve_ai_hired_treasurer
+					character_event = { id = VAI.3 days = 2 }
+				}
+			}
 		}
 
 		ai_will_do = {
-			factor = 0
+			factor = 1
 		}
 	}
 
 	employ_stewardess = {
-		ai = no
+		ai_check_interval = 12
 
 		potential = {
 			in_seclusion = no
@@ -313,6 +407,19 @@ decisions = {
 				has_law = enatic_succession
 				gender_equality_trigger = yes
 			}
+			# IA: so duque para cima, com ouro sobrando
+			trigger_if = {
+				limit = { ai = yes }
+				higher_tier_than = COUNT
+				wealth >= 75
+				# No maximo uma vez a cada tres anos
+				OR = {
+					NOT = { has_character_flag = ve_ai_hired_treasurer }
+					had_character_flag = { flag = ve_ai_hired_treasurer days = 1095 }
+				}
+				ve_ai_needs_treasurer = yes
+				ve_ai_has_treasurer_candidate = no
+			}
 		}
 
 		allow = {
@@ -364,15 +471,23 @@ decisions = {
 			}
 
 			character_event = { id = NE.1 } # Notification event for invited character
+			if = {
+				limit = { ai = yes }
+				hidden_effect = {
+					clr_character_flag = ve_ai_hired_treasurer
+					set_character_flag = ve_ai_hired_treasurer
+					character_event = { id = VAI.3 days = 2 }
+				}
+			}
 		}
 
 		ai_will_do = {
-			factor = 0
+			factor = 1
 		}
 	}
 
 	present_debutante = {
-		ai = no
+		ai_check_interval = 12
 
 		potential = {
 			in_seclusion = no
@@ -380,6 +495,22 @@ decisions = {
 			NOR = {
 				has_law = enatic_cognatic_succession
 				has_law = enatic_succession
+			}
+			# IA: so duque para cima, com ouro sobrando
+			trigger_if = {
+				limit = { ai = yes }
+				higher_tier_than = COUNT
+				wealth >= 75
+				# No maximo uma vez a cada tres anos
+				OR = {
+					NOT = { has_character_flag = ve_ai_hired_debutante }
+					had_character_flag = { flag = ve_ai_hired_debutante days = 1095 }
+				}
+				is_female = no
+				age >= 25
+				is_married = no
+				can_marry = yes
+				NOT = { any_courtier = { has_character_flag = debutante is_married = no } }
 			}
 		}
 
@@ -401,10 +532,18 @@ decisions = {
 			}
 
 			character_event = { id = NE.1 } # Notification event for invited character
+			if = {
+				limit = { ai = yes }
+				hidden_effect = {
+					clr_character_flag = ve_ai_hired_debutante
+					set_character_flag = ve_ai_hired_debutante
+					character_event = { id = VAI.4 days = 2 }
+				}
+			}
 		}
 
 		ai_will_do = {
-			factor = 0
+			factor = 1
 		}
 	}
 }

@@ -1,0 +1,4059 @@
+# VE: Great Works historicas novas, geradas por ve_obras.py
+
+wonder_temple_mount_jerusalem = {
+	picture = GFX_wonder_strip_mosque
+	allow_construction = no
+	model = wonder_mosque
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = christian
+				religion_group = muslim
+				religion_group = jewish_group
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		mosque
+	}
+
+	available_upgrades = {
+		upgrade_ve_temple_mount_jerusalem
+		# UNIQUE:
+		upgrade_minaret
+		upgrade_open_courtyard
+		upgrade_dome
+		upgrade_lamps_hanging
+		upgrade_soup_kitchen
+		upgrade_school_mosque
+		upgrade_hostel
+		upgrade_custodian_of_the_mosque
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.7
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			religion_head_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_mosque_mecca = {
+	picture = GFX_wonder_strip_mosque
+	allow_construction = no
+	model = wonder_mosque
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = muslim
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		mosque
+	}
+
+	available_upgrades = {
+		upgrade_ve_mosque_mecca
+		# UNIQUE:
+		upgrade_minaret
+		upgrade_open_courtyard
+		upgrade_dome
+		upgrade_lamps_hanging
+		upgrade_soup_kitchen
+		upgrade_school_mosque
+		upgrade_hostel
+		upgrade_custodian_of_the_mosque
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.8
+			monthly_character_prestige = 0.2
+			church_opinion = 5
+			muslim_opinion = 5
+			religion_head_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_mosque_cordoba = {
+	picture = GFX_wonder_strip_mosque
+	allow_construction = no
+	model = wonder_mosque
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = muslim
+				religion_group = christian
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		mosque
+	}
+
+	available_upgrades = {
+		upgrade_ve_mosque_cordoba
+		# UNIQUE:
+		upgrade_minaret
+		upgrade_open_courtyard
+		upgrade_dome
+		upgrade_lamps_hanging
+		upgrade_soup_kitchen
+		upgrade_school_mosque
+		upgrade_hostel
+		upgrade_custodian_of_the_mosque
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.5
+			church_opinion = 5
+			learning = 1
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_mosque_damascus = {
+	picture = GFX_wonder_strip_mosque
+	allow_construction = no
+	model = wonder_mosque
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = muslim
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		mosque
+	}
+
+	available_upgrades = {
+		upgrade_ve_mosque_damascus
+		# UNIQUE:
+		upgrade_minaret
+		upgrade_open_courtyard
+		upgrade_dome
+		upgrade_lamps_hanging
+		upgrade_soup_kitchen
+		upgrade_school_mosque
+		upgrade_hostel
+		upgrade_custodian_of_the_mosque
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_mosque_samarra = {
+	picture = GFX_wonder_strip_mosque
+	allow_construction = no
+	model = wonder_mosque
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = muslim
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		mosque
+	}
+
+	available_upgrades = {
+		upgrade_ve_mosque_samarra
+		# UNIQUE:
+		upgrade_minaret
+		upgrade_open_courtyard
+		upgrade_dome
+		upgrade_lamps_hanging
+		upgrade_soup_kitchen
+		upgrade_school_mosque
+		upgrade_hostel
+		upgrade_custodian_of_the_mosque
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.6
+			church_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_mosque_kairouan = {
+	picture = GFX_wonder_strip_mosque
+	allow_construction = no
+	model = wonder_mosque
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = muslim
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		mosque
+	}
+
+	available_upgrades = {
+		upgrade_ve_mosque_kairouan
+		# UNIQUE:
+		upgrade_minaret
+		upgrade_open_courtyard
+		upgrade_dome
+		upgrade_lamps_hanging
+		upgrade_soup_kitchen
+		upgrade_school_mosque
+		upgrade_hostel
+		upgrade_custodian_of_the_mosque
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.2
+			church_opinion = 5
+			learning = 1
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_mosque_djenne = {
+	picture = GFX_wonder_strip_mosque
+	allow_construction = no
+	model = wonder_mosque
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = muslim
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		mosque
+	}
+
+	available_upgrades = {
+		upgrade_ve_mosque_djenne
+		# UNIQUE:
+		upgrade_minaret
+		upgrade_open_courtyard
+		upgrade_dome
+		upgrade_lamps_hanging
+		upgrade_soup_kitchen
+		upgrade_school_mosque
+		upgrade_hostel
+		upgrade_custodian_of_the_mosque
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.4
+			monthly_character_prestige = 0.4
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.2
+			church_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_cathedral_aachen = {
+	picture = GFX_wonder_strip_cathedral
+	allow_construction = no
+	model = wonder_cathedral
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = christian
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		gives_artifact
+		gives_artifact_bells
+		cathedral
+	}
+
+	available_upgrades = {
+		upgrade_ve_cathedral_aachen
+		# UNIQUE:
+		upgrade_gargoyles
+		upgrade_bells
+		upgrade_stained_glass_window
+		upgrade_relic_tomb
+		upgrade_grand_basilica
+		upgrade_catacombs
+		upgrade_giant_cross
+		upgrade_bells_golden
+
+		#
+		upgrade_torture_chamber
+		upgrade_historical_mural
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 50
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.6
+			church_opinion = 3
+			vassal_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			local_revolt_risk = -0.01
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.2
+			church_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 1
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_cathedral_santiago = {
+	picture = GFX_wonder_strip_cathedral
+	allow_construction = no
+	model = wonder_cathedral
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = christian
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		gives_artifact
+		gives_artifact_bells
+		cathedral
+	}
+
+	available_upgrades = {
+		upgrade_ve_cathedral_santiago
+		# UNIQUE:
+		upgrade_gargoyles
+		upgrade_bells
+		upgrade_stained_glass_window
+		upgrade_relic_tomb
+		upgrade_grand_basilica
+		upgrade_catacombs
+		upgrade_giant_cross
+		upgrade_bells_golden
+
+		#
+		upgrade_torture_chamber
+		upgrade_historical_mural
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 50
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.2
+			church_opinion = 3
+			christian_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			local_revolt_risk = -0.01
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.2
+			church_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 1
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_cathedral_westminster = {
+	picture = GFX_wonder_strip_cathedral
+	allow_construction = no
+	model = wonder_cathedral
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = christian
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		gives_artifact
+		gives_artifact_bells
+		cathedral
+	}
+
+	available_upgrades = {
+		upgrade_ve_cathedral_westminster
+		# UNIQUE:
+		upgrade_gargoyles
+		upgrade_bells
+		upgrade_stained_glass_window
+		upgrade_relic_tomb
+		upgrade_grand_basilica
+		upgrade_catacombs
+		upgrade_giant_cross
+		upgrade_bells_golden
+
+		#
+		upgrade_torture_chamber
+		upgrade_historical_mural
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 50
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.5
+			church_opinion = 3
+			vassal_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			local_revolt_risk = -0.01
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.2
+			church_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 1
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_cathedral_san_marco = {
+	picture = GFX_wonder_strip_cathedral
+	allow_construction = no
+	model = wonder_cathedral
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = christian
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		gives_artifact
+		gives_artifact_bells
+		cathedral
+	}
+
+	available_upgrades = {
+		upgrade_ve_cathedral_san_marco
+		# UNIQUE:
+		upgrade_gargoyles
+		upgrade_bells
+		upgrade_stained_glass_window
+		upgrade_relic_tomb
+		upgrade_grand_basilica
+		upgrade_catacombs
+		upgrade_giant_cross
+		upgrade_bells_golden
+
+		#
+		upgrade_torture_chamber
+		upgrade_historical_mural
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 50
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.3
+			church_opinion = 2
+			town_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			local_revolt_risk = -0.01
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.2
+			church_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 1
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_cathedral_pisa = {
+	picture = GFX_wonder_strip_cathedral
+	allow_construction = no
+	model = wonder_cathedral
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = christian
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		gives_artifact
+		gives_artifact_bells
+		cathedral
+	}
+
+	available_upgrades = {
+		upgrade_ve_cathedral_pisa
+		# UNIQUE:
+		upgrade_gargoyles
+		upgrade_bells
+		upgrade_stained_glass_window
+		upgrade_relic_tomb
+		upgrade_grand_basilica
+		upgrade_catacombs
+		upgrade_giant_cross
+		upgrade_bells_golden
+
+		#
+		upgrade_torture_chamber
+		upgrade_historical_mural
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 50
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			local_revolt_risk = -0.01
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			town_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 1
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_cathedral_kiev = {
+	picture = GFX_wonder_strip_cathedral
+	allow_construction = no
+	model = wonder_cathedral
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = christian
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		gives_artifact
+		gives_artifact_bells
+		cathedral
+	}
+
+	available_upgrades = {
+		upgrade_ve_cathedral_kiev
+		# UNIQUE:
+		upgrade_gargoyles
+		upgrade_bells
+		upgrade_stained_glass_window
+		upgrade_relic_tomb
+		upgrade_grand_basilica
+		upgrade_catacombs
+		upgrade_giant_cross
+		upgrade_bells_golden
+
+		#
+		upgrade_torture_chamber
+		upgrade_historical_mural
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 50
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			local_revolt_risk = -0.01
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.5
+			church_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 1
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_cathedral_lalibela = {
+	picture = GFX_wonder_strip_cathedral
+	allow_construction = no
+	model = wonder_cathedral
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = christian
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		gives_artifact
+		gives_artifact_bells
+		cathedral
+	}
+
+	available_upgrades = {
+		upgrade_ve_cathedral_lalibela
+		# UNIQUE:
+		upgrade_gargoyles
+		upgrade_bells
+		upgrade_stained_glass_window
+		upgrade_relic_tomb
+		upgrade_grand_basilica
+		upgrade_catacombs
+		upgrade_giant_cross
+		upgrade_bells_golden
+
+		#
+		upgrade_torture_chamber
+		upgrade_historical_mural
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 50
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+			local_revolt_risk = -0.01
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.2
+			church_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 1
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_palace_alhambra = {
+	# allow_coastal = yes
+	picture = GFX_wonder_strip_royalpalace
+	allow_construction = no
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = muslim
+				religion_group = christian
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		inspires_relaxing
+		inspires_contentedness
+		cost_medium
+		royal_palace
+		ocean_background_coastal
+	}
+
+	available_upgrades = {
+		upgrade_ve_palace_alhambra
+		# UNIQUE:
+		upgrade_throne_fancy
+		upgrade_trap_door
+		upgrade_royal_bedchamber
+		upgrade_skull_throne
+		upgrade_golden_throne
+		upgrade_royal_custodian
+		upgrade_automata_throne
+
+		#
+		upgrade_torture_chamber
+		upgrade_brewery
+		upgrade_historical_mural
+		upgrade_dueling_room
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 157
+		gold_cost_flat = 2600
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 100
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			retinuesize = 250
+			monthly_character_prestige = 0.2
+			court_size_modifier = 5
+			vassal_opinion = 1
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 157
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 100
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			retinuesize = 250
+			monthly_character_prestige = 0.5
+			court_size_maintenance_cost_modifier = -0.05
+			vassal_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 157
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			retinuesize = 250
+			monthly_character_prestige = 0.3
+			court_size_modifier = 5
+			vassal_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 100
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			retinuesize_perc = 0.1
+			monthly_character_prestige = 0.6
+			court_size_maintenance_cost_modifier = -0.05
+			vassal_opinion = 3
+			land_morale = 0.03
+			vassal_limit = 5
+			diplomacy = 1
+		}
+	}
+}
+
+wonder_palace_persepolis = {
+	# allow_coastal = yes
+	picture = GFX_wonder_strip_royalpalace
+	allow_construction = no
+
+	potential = { always = no }
+
+	active = {
+	}
+
+	flags = {
+		is_historical
+		inspires_relaxing
+		inspires_contentedness
+		cost_medium
+		royal_palace
+		ocean_background_coastal
+	}
+
+	available_upgrades = {
+		upgrade_ve_palace_persepolis
+		# UNIQUE:
+		upgrade_throne_fancy
+		upgrade_trap_door
+		upgrade_royal_bedchamber
+		upgrade_skull_throne
+		upgrade_golden_throne
+		upgrade_royal_custodian
+		upgrade_automata_throne
+
+		#
+		upgrade_torture_chamber
+		upgrade_brewery
+		upgrade_historical_mural
+		upgrade_dueling_room
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 157
+		gold_cost_flat = 2600
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 100
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			retinuesize = 250
+			monthly_character_prestige = 0.2
+			court_size_modifier = 5
+			vassal_opinion = 1
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 157
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 100
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			retinuesize = 250
+			monthly_character_prestige = 0.2
+			court_size_maintenance_cost_modifier = -0.05
+			vassal_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 157
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			retinuesize = 250
+			monthly_character_prestige = 0.3
+			court_size_modifier = 5
+			vassal_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 100
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			retinuesize_perc = 0.1
+			monthly_character_prestige = 1
+			court_size_maintenance_cost_modifier = -0.05
+			vassal_opinion = 3
+			land_morale = 0.03
+			vassal_limit = 5
+			diplomacy = 1
+			persian_opinion = 5
+		}
+	}
+}
+
+wonder_fortress_krak = {
+	allow_coastal = yes
+	picture = GFX_wonder_strip_grandfortress
+	allow_construction = no
+
+	potential = { always = no }
+
+	active = {
+	}
+
+	flags = {
+		is_historical
+		defensive
+		is_destructible
+		cost_medium
+		grand_fortress
+		ocean_background_coastal
+	}
+
+	available_upgrades = {
+		upgrade_ve_fortress_krak
+		# UNIQUE:
+		upgrade_armory
+		upgrade_watch_tower
+		upgrade_vault
+		upgrade_moat_pit
+		upgrade_moat_spike
+		upgrade_moat_water
+		upgrade_moat_bones
+		upgrade_hidden_passageways
+		upgrade_garden_inner
+		upgrade_dueling_room
+
+		#
+		upgrade_torture_chamber
+		upgrade_historical_mural
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 200
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			fort_level = 0.5
+			garrison_size = 0.15
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.1
+			court_size_maintenance_cost_modifier = -0.05
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 200
+		gold_cost_flat = 2100
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 200
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			fort_level = 0.5
+			garrison_size = 0.15
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.2
+			court_size_modifier = 5
+			castle_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 250
+		gold_cost_flat = 2200
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			fort_level = 0.5
+			siege_defence = 0.1
+			levy_size = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.2
+			court_size_maintenance_cost_modifier = -0.05
+			castle_opinion = 3
+			martial = 1
+			global_levy_size = 0.05
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 300
+		gold_cost_flat = 2300
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			fort_level = 1
+			siege_defence = 0.1
+			levy_size = 0.15
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.4
+			court_size_modifier = 5
+			castle_opinion = 5
+			global_levy_size = 0.05
+			martial = 1
+		}
+	}
+}
+
+wonder_wall_hadrian = {
+	#Constructing massive city walls for your capital.
+	picture = GFX_wonder_strip_grand_walls
+	allow_construction = no
+	show_model = no
+
+	potential = { always = no }
+
+	active = {
+	}
+
+	flags = {
+		is_historical
+		defensive
+		is_destructible
+		cost_high
+		great_walls
+	}
+
+	available_upgrades = {
+		upgrade_ve_wall_hadrian
+		# UNIQUE:
+		upgrade_walls_sea
+		upgrade_studded_bastions
+		upgrade_strategic_exclaves
+		upgrade_soaring_fortresses
+		upgrade_hidden_gates
+		upgrade_gatehouse_forts
+		upgrade_killing_fields
+		upgrade_deep_defense_architecture
+		upgrade_artificial_islands
+		upgrade_wall_walker
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 200
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			fort_level = 0.5
+			siege_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.1
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 200
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			fort_level = 0.5
+			siege_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.4
+			vassal_opinion = 1
+			martial = 1
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			fort_level = 0.5
+			siege_defence = 0.1
+			garrison_size = 0.2
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.2
+			vassal_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			fort_level = 1
+			siege_defence = 0.15
+			garrison_size = 0.3
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.4
+			vassal_opinion = 2
+			land_organisation = 0.05
+			stewardship = 1
+		}
+	}
+}
+
+wonder_wall_gorgan = {
+	#Constructing massive city walls for your capital.
+	picture = GFX_wonder_strip_grand_walls
+	allow_construction = no
+	show_model = no
+
+	potential = { always = no }
+
+	active = {
+	}
+
+	flags = {
+		is_historical
+		defensive
+		is_destructible
+		cost_high
+		great_walls
+	}
+
+	available_upgrades = {
+		upgrade_ve_wall_gorgan
+		# UNIQUE:
+		upgrade_walls_sea
+		upgrade_studded_bastions
+		upgrade_strategic_exclaves
+		upgrade_soaring_fortresses
+		upgrade_hidden_gates
+		upgrade_gatehouse_forts
+		upgrade_killing_fields
+		upgrade_deep_defense_architecture
+		upgrade_artificial_islands
+		upgrade_wall_walker
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 200
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			fort_level = 0.5
+			siege_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.1
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 200
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			fort_level = 0.5
+			siege_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.2
+			vassal_opinion = 1
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			fort_level = 0.5
+			siege_defence = 0.1
+			garrison_size = 0.2
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.4
+			vassal_opinion = 2
+			martial = 1
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			fort_level = 1
+			siege_defence = 0.15
+			garrison_size = 0.3
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.4
+			vassal_opinion = 2
+			land_organisation = 0.05
+			stewardship = 1
+		}
+	}
+}
+
+wonder_parthenon = {
+	picture = GFX_wonder_strip_temple
+	allow_construction = no
+	model = wonder_temple
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = pagan_group
+				religion_group = christian
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		burial_ground
+		is_destructible
+		cost_medium
+		temple_pagan
+	}
+
+	available_upgrades = {
+		upgrade_ve_parthenon
+		# UNIQUE:
+		upgrade_statue_god
+		upgrade_temple_guards
+		upgrade_sacrificial_altar
+		upgrade_sacred_grove
+		upgrade_prophecy_rooms
+		upgrade_temple_precinct
+		upgrade_inner_sanctuary
+		upgrade_custodian_of_temple
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.1
+			monthly_character_prestige = 0.2
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.3
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 3
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.3
+			church_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 3
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+			levy_size = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.4
+			monthly_character_prestige = 1
+			same_religion_opinion = 5
+			martial = 1
+			greek_opinion = 5
+			learning = 1
+		}
+	}
+}
+
+wonder_temple_uppsala = {
+	picture = GFX_wonder_strip_temple
+	allow_construction = no
+	model = wonder_temple
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = pagan_group
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		burial_ground
+		is_destructible
+		cost_medium
+		temple_pagan
+	}
+
+	available_upgrades = {
+		upgrade_ve_temple_uppsala
+		# UNIQUE:
+		upgrade_statue_god
+		upgrade_temple_guards
+		upgrade_sacrificial_altar
+		upgrade_sacred_grove
+		upgrade_prophecy_rooms
+		upgrade_temple_precinct
+		upgrade_inner_sanctuary
+		upgrade_custodian_of_temple
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 6
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.1
+			monthly_character_prestige = 0.2
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.4
+			monthly_character_prestige = 0.6
+			church_opinion = 3
+			norse_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 3
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.3
+			church_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 3
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+			levy_size = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.4
+			monthly_character_prestige = 0.5
+			same_religion_opinion = 5
+			martial = 1
+		}
+	}
+}
+
+wonder_stones_tara = {
+	picture = GFX_wonder_strip_pagan_stones
+	allow_construction = no
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = pagan_group
+				religion_group = christian
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		is_destructible
+		cost_medium
+		pagan_stones
+	}
+
+	available_upgrades = {
+		upgrade_ve_stones_tara
+		# UNIQUE:
+		upgrade_runestones
+		upgrade_stone_custodian
+		upgrade_more_stones
+		upgrade_sacrificial_altar
+		upgrade_sacred_grove
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 140
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 20
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1100
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.5
+			same_religion_opinion = 2
+			celtic_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 160
+		gold_cost_flat = 1200
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.2
+			health = 0.25
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 170
+		gold_cost_flat = 1300
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			same_religion_opinion = 4
+			church_opinion = 5
+			learning = 1
+		}
+	}
+}
+
+wonder_temple_jokhang = {
+	picture = GFX_wonder_strip_buddhist_temple
+	allow_construction = no
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = indian_group
+				religion_group = pagan_group
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		holy_building
+		inspires_piety
+		is_destructible
+		cost_medium
+		temple_buddhist
+	}
+
+	available_upgrades = {
+		upgrade_ve_temple_jokhang
+		# UNIQUE:
+		upgrade_chaitya-grihas
+		upgrade_gompa
+		upgrade_bodhi_tree
+		upgrade_cave_complex
+		upgrade_vihara
+		upgrade_school_buddhist
+		upgrade_relic_stupa
+		upgrade_commerative_stupa
+		upgrade_symbolic_stupa
+		upgrade_votive_stupa
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2000
+		gold_cost_ticking = 5
+		restore_time = 75
+		loot_time = 12
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			disease_defence = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2200
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 12
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.01
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.3
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 187
+		gold_cost_flat = 2400
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 12
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			disease_defence = 0.05
+			culture_techpoints = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.3
+			monthly_character_prestige = 0.2
+			church_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 162
+		gold_cost_flat = 2600
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.6
+			monthly_character_prestige = 0.3
+			same_religion_opinion = 3
+			indian_group_opinion = 3
+			learning = 1
+		}
+	}
+}
+
+wonder_buddhas_bamiyan = {
+	allow_coastal = yes
+
+	picture = GFX_wonder_strip_ruler_statue
+	allow_construction = no
+	model = wonder_statue
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = indian_group
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		statue
+		inspires_greatness
+		is_destructible
+		cost_low
+		statue_ruler
+		ocean_background_coastal
+	}
+
+	available_upgrades = {
+		upgrade_ve_buddhas_bamiyan
+		# UNIQUE:
+		upgrade_plating_bronze
+		upgrade_plating_silver
+		upgrade_plating_gold
+		upgrade_statues_family
+		upgrade_watcher_of_giants
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_golden_crown
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 50
+		gold_cost_flat = 1500
+		gold_cost_ticking = 4
+		restore_time = 75
+		loot_time = 20
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 100
+		gold_cost_flat = 1700
+		gold_cost_ticking = 4
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.3
+			vassal_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1900
+		gold_cost_ticking = 4
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.4
+			vassal_opinion = 2
+			monthly_character_piety = 0.3
+			buddhist_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 200
+		gold_cost_flat = 2100
+		gold_cost_ticking = 4
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.01
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.8
+			vassal_opinion = 4
+			general_opinion = 3
+			short_reign_length = -1
+			diplomacy = 1
+		}
+	}
+}
+
+wonder_caves_mogao = {
+	picture = GFX_wonder_strip_undergroundcity
+	allow_construction = no
+	show_model = no
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = indian_group
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		defensive
+		cost_medium
+		underground_city
+	}
+
+	available_upgrades = {
+		upgrade_ve_caves_mogao
+		# UNIQUE:
+		upgrade_caves_natural
+		upgrade_tunnels_travel
+		upgrade_metal_mine_precious
+		upgrade_dungeon
+		upgrade_guardian_of_the_deep
+
+		#
+		upgrade_torture_chamber
+		upgrade_historical_mural
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_spikes
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 100
+		gold_cost_flat = 2000
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 200
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			siege_defence = 0.1
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.1
+			defensive_plot_power_modifier = 0.05
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 2050
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 200
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			siege_defence = 0.1
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.2
+			defensive_plot_power_modifier = 0.05
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 200
+		gold_cost_flat = 2100
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			siege_defence = 0.1
+			supply_limit = 1
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.2
+			plot_discovery_chance = 0.05
+			monthly_character_piety = 0.3
+			learning = 1
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 250
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			fort_level = 1
+			local_tax_modifier = 0.1
+			disease_defence = 0.1
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.4
+			defensive_plot_power_modifier = 0.1
+			intrigue = 1
+			health = 0.25
+		}
+	}
+}
+
+wonder_alazhar = {
+	picture = GFX_wonder_strip_university
+	allow_construction = no
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = muslim
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		inspires_learning
+		cost_high
+		gives_artifact
+		gives_artifact_book
+		grand_university
+	}
+
+	available_upgrades = {
+		upgrade_ve_alazhar
+		# UNIQUE:
+		upgrade_great_seminars
+		upgrade_wing_of_diplomacy
+		upgrade_wing_of_martial
+		upgrade_wing_of_stewardship
+		upgrade_wing_of_intrigue
+		upgrade_wing_of_learning
+		upgrade_guardian_of_knowledge
+
+		upgrade_historical_mural
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 175
+		gold_cost_flat = 1500
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 20
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			culture_techpoints = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.1
+			scholar_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			culture_techpoints = 0.05
+			economy_techpoints = 0.03
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.2
+			scholar_opinion = 3
+			tech_growth_modifier = 0.05
+			learning = 1
+			monthly_character_piety = 0.2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			culture_techpoints = 0.05
+			military_techpoints = 0.03
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.2
+			scholar_opinion = 4
+			tech_growth_modifier = 0.05
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			culture_techpoints = 0.1
+			military_techpoints = 0.05
+			economy_techpoints = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.4
+			town_opinion = 5
+			tech_growth_modifier = 0.1
+			learning = 2
+		}
+	}
+}
+
+wonder_qarawiyyin = {
+	picture = GFX_wonder_strip_university
+	allow_construction = no
+
+	potential = { always = no }
+
+	active = {
+		ROOT = {
+			OR = {
+				religion_group = muslim
+			}
+		}
+	}
+
+	flags = {
+		is_historical
+		inspires_learning
+		cost_high
+		gives_artifact
+		gives_artifact_book
+		grand_university
+	}
+
+	available_upgrades = {
+		upgrade_ve_qarawiyyin
+		# UNIQUE:
+		upgrade_great_seminars
+		upgrade_wing_of_diplomacy
+		upgrade_wing_of_martial
+		upgrade_wing_of_stewardship
+		upgrade_wing_of_intrigue
+		upgrade_wing_of_learning
+		upgrade_guardian_of_knowledge
+
+		upgrade_historical_mural
+
+		# OTHER:
+		upgrade_roads
+		upgrade_watchtower_network
+		upgrade_tower
+		upgrade_hypocausts
+		upgrade_heating_pipes
+		upgrade_retinue
+		upgrade_road_tolls
+		upgrade_tavern
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 175
+		gold_cost_flat = 1500
+		gold_cost_ticking = 3
+		restore_time = 75
+		loot_time = 20
+		restore_cost_flat = 400
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			culture_techpoints = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.1
+			scholar_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			culture_techpoints = 0.05
+			economy_techpoints = 0.03
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.4
+			scholar_opinion = 3
+			tech_growth_modifier = 0.05
+			learning = 1
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			culture_techpoints = 0.05
+			military_techpoints = 0.03
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.2
+			scholar_opinion = 4
+			tech_growth_modifier = 0.05
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 2
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			culture_techpoints = 0.1
+			military_techpoints = 0.05
+			economy_techpoints = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.4
+			town_opinion = 5
+			tech_growth_modifier = 0.1
+			learning = 2
+		}
+	}
+}

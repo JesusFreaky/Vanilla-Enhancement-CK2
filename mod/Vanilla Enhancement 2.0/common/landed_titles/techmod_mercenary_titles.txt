@@ -803,7 +803,7 @@ d_pirates_10 = {
 d_pirates_11 = {
 	color = { 130 173 70 }
 	color2 = { 255 255 255 }
-	capital = 1371
+	capital = 1549
 	mercenary = yes
 	title = "CAPTAIN"
 	foa = "CAPTAIN_FOA"
@@ -817,7 +817,7 @@ d_pirates_11 = {
 d_pirates_12 = {
 	color = { 130 173 70 }
 	color2 = { 255 255 255 }
-	capital = 1266
+	capital = 1559
 	mercenary = yes
 	title = "CAPTAIN"
 	foa = "CAPTAIN_FOA"
@@ -828,290 +828,24 @@ d_pirates_12 = {
 	mercenary_type = pirates_12_composition
 }
 
-d_indian_1 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1237
-	culture = telugu
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_1_composition
-}
 
-d_indian_2 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1250
-	culture = telugu
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_2_composition
-}
 
-d_indian_3 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1258
-	culture = tamil
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_3_composition
-}
 
-d_indian_4 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1225
-	culture = oriya
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_4_composition
-}
 
-d_indian_5 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1220
-	culture = oriya
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_5_composition
-}
 
-d_indian_6 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1327
-	culture = hindustani
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_6_composition
-}
 
-d_indian_7 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1316
-	culture = hindustani
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_7_composition
-}
 
-d_indian_8 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1179
-	culture = assamese
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_8_composition
-}
 
-d_indian_9 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1175
-	culture = assamese
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_9_composition
-}
 
-d_indian_10 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1395
-	culture = panjabi
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_10_composition
-}
 
-d_indian_11 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1389
-	culture = panjabi
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_11_composition
-}
 
-d_indian_12 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1381
-	culture = sindhi
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_12_composition
-}
 
-d_indian_13 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1372
-	culture = sindhi
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_13_composition
-}
 
-d_indian_14 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1261
-	culture = sinhala
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_14_composition
-}
 
-d_indian_15 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1264
-	culture = sinhala
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_15_composition
-}
 
-d_indian_16 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1371
-	culture = gujarati
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_16_composition
-}
 
-d_indian_17 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1362
-	culture = gujarati
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_17_composition
-}
 
-d_indian_18 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1315
-	culture = hindustani
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_18_composition
-}
 
-d_indian_19 = {
-	color = { 110 60 30 }
-	color2 = { 255 255 255 }
-	capital = 1189
-	culture = bengali
-	mercenary = yes
-	title = "CAPTAIN"
-	foa = "CAPTAIN_FOA"
-	landless = yes
-	primary = yes
-	independent = yes
-	strength_growth_per_century = 1.0
-	mercenary_type = d_indian_19_composition
-}
 
 d_indian_20 = {
 	color = { 110 60 30 }

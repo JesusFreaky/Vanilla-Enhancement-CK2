@@ -33,3 +33,19 @@ b_tuy = temple
 926.1.1 = { culture = portuguese }
 1126.3.8 = { capital = b_santiago }
 1161.1.1 = { trade_post = b_spinola }
+
+# VE great work: inicio
+829.1.1 = {
+	build_wonder = wonder_cathedral_santiago
+	set_wonder_stage = 1
+}
+899.1.1 = {
+	set_wonder_stage = 2
+}
+1128.1.1 = {
+	set_wonder_stage = 3
+}
+1211.1.1 = {
+	set_wonder_stage = 4
+}
+# VE great work: fim

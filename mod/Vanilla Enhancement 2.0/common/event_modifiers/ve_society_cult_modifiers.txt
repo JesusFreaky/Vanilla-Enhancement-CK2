@@ -1,0 +1,31 @@
+# Seitas: intervalo entre poderes
+ve_recent_curse = {
+	is_visible = {
+		character = FROM
+	}
+	icon = 76
+}
+ve_recent_possession = {
+	is_visible = {
+		character = FROM
+	}
+	icon = 76
+}
+ve_recent_lifeforce = {
+	is_visible = {
+		character = FROM
+	}
+	icon = 76
+}
+ve_recent_unholy_birth = {
+	is_visible = {
+		character = FROM
+	}
+	icon = 76
+}
+ve_recent_sacrifice = {
+	is_visible = {
+		character = FROM
+	}
+	icon = 76
+}

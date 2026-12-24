@@ -50,3 +50,10 @@ b_zhytomyr = temple		# 884
 
 1032.1.1 = { b_yuriev = castle }
 1078.1.1 = { b_kaniv = castle }
+
+# VE great work: inicio
+1037.1.1 = {
+	build_wonder = wonder_cathedral_kiev
+	set_wonder_stage = 3
+}
+# VE great work: fim

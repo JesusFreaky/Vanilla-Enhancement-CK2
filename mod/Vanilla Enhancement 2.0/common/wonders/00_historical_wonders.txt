@@ -47,6 +47,7 @@ wonder_pyramid_giza = {
 	}
 
 	available_upgrades = {
+		upgrade_ve_pyramid_giza
 		# UNIQUE:
 		upgrade_extra_pyramids
 		upgrade_mythological_beast
@@ -69,20 +70,21 @@ wonder_pyramid_giza = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 3000
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 200
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.3
 		}
 	}
 
@@ -90,20 +92,22 @@ wonder_pyramid_giza = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 3000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 200
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.4
+			dynasty_opinion = 3
 		}
 	}
 
@@ -111,20 +115,23 @@ wonder_pyramid_giza = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 20
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.01
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.8
+			same_religion_opinion = 2
+			vassal_opinion = 2
 		}
 	}
 
@@ -132,20 +139,26 @@ wonder_pyramid_giza = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 20
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.1
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 1
+			same_religion_opinion = 4
+			dynasty_opinion = 5
+			vassal_opinion = 4
+			stewardship = 1
+			short_reign_length = -2
 		}
 	}
 }
@@ -159,7 +172,14 @@ wonder_pagan_stones_stonehenge = {
 
 	active = {
 		ROOT = {
-			religion_group = pagan_group
+			OR = {
+				religion_group = pagan_group
+				culture_group = celtic
+				culture = english
+				culture = anglo_saxon
+				trait = mystic
+				trait = lunatic
+			}
 		}
 	}
 
@@ -171,6 +191,7 @@ wonder_pagan_stones_stonehenge = {
 	}
 
 	available_upgrades = {
+		upgrade_ve_pagan_stones_stonehenge
 		# UNIQUE:
 		upgrade_runestones
 		upgrade_stone_custodian
@@ -190,19 +211,21 @@ wonder_pagan_stones_stonehenge = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 20
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
+			monthly_character_piety = 0.2
 			monthly_character_prestige = 0.1
 		}
 	}
@@ -211,20 +234,23 @@ wonder_pagan_stones_stonehenge = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 20
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			same_religion_opinion = 2
 		}
 	}
 
@@ -232,20 +258,24 @@ wonder_pagan_stones_stonehenge = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			disease_defence = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			health = 0.5
+			celtic_opinion = 5
 		}
 	}
 
@@ -253,20 +283,25 @@ wonder_pagan_stones_stonehenge = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 2
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			same_religion_opinion = 4
+			church_opinion = 5
+			learning = 1
 		}
 	}
 }
@@ -289,6 +324,7 @@ wonder_mausoleum_halicarnassus = {
 	}
 
 	available_upgrades = {
+		upgrade_ve_mausoleum_halicarnassus
 		# UNIQUE:
 		upgrade_statues_dead
 		upgrade_eternal_flame
@@ -313,20 +349,22 @@ wonder_mausoleum_halicarnassus = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 2000
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 200
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.2
+			dynasty_opinion = 2
 		}
 	}
 
@@ -334,41 +372,22 @@ wonder_mausoleum_halicarnassus = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 200
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
-		}
-
-		owner_modifier = {
-			monthly_character_prestige = 0.2
-		}
-	}
-
-	stage = {
-		allow = {
-		}
-
-		build_time = 300
-		gold_cost_flat = 1000
-		gold_cost_ticking = 3
-		restore_time = 200
-		loot_time = 20
-		restore_cost_flat = 500
-		restore_cost_ticking = 2
-		upgrade_slots = 2
-
-		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
 			monthly_character_prestige = 0.3
+			dynasty_opinion = 3
 		}
 	}
 
@@ -376,20 +395,49 @@ wonder_mausoleum_halicarnassus = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 20
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
 			monthly_character_prestige = 0.4
+			dynasty_opinion = 6
+			vassal_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_revolt_risk = -0.005
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.8
+			dynasty_opinion = 5
+			vassal_opinion = 3
+			short_reign_length = -1
 		}
 	}
 }
@@ -416,6 +464,7 @@ wonder_lighthouse_alexandria = {
 	}
 
 	available_upgrades = {
+		upgrade_ve_lighthouse_alexandria
 		# UNIQUE:
 		upgrade_treasure_chamber
 		upgrade_giant_banners
@@ -439,59 +488,18 @@ wonder_lighthouse_alexandria = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 2500
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 20
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
-		}
-
-		owner_modifier = {
-			monthly_character_prestige = 0.1
-		}
-	}
-
-	stage = {
-		allow = {
-		}
-
-		build_time = 300
-		gold_cost_flat = 1000
-		gold_cost_ticking = 3
-		restore_time = 200
-		loot_time = 20
-		restore_cost_flat = 500
-		restore_cost_ticking = 2
-		upgrade_slots = 2
-
-		local_modifier = {
-		}
-
-		owner_modifier = {
-			monthly_character_prestige = 0.1
-		}
-	}
-
-	stage = {
-		allow = {
-		}
-
-		build_time = 300
-		gold_cost_flat = 1000
-		gold_cost_ticking = 3
-		restore_time = 200
-		loot_time = 6
-		restore_cost_flat = 500
-		restore_cost_ticking = 2
-		upgrade_slots = 2
-
-		local_modifier = {
-			local_tax_modifier = 0.05
+			tradevalue = 20
+			local_tax_modifier = 0.03
 		}
 
 		owner_modifier = {
@@ -503,22 +511,73 @@ wonder_lighthouse_alexandria = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
+		loot_time = 20
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			tradevalue = 30
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.2
+			town_opinion = 2
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
+		loot_time = 6
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			tradevalue = 40
+			local_tax_modifier = 0.07
+		}
+
+		owner_modifier = {
+			monthly_character_prestige = 0.3
+			town_opinion = 6
+			global_tax_modifier = 0.02
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 150
+		gold_cost_flat = 1000
+		gold_cost_ticking = 3
+		restore_time = 100
 		loot_time = 2
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			tradevalue = 60
 			local_tax_modifier = 0.1
-			trade_route_value = 0.1
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.3
+			monthly_character_prestige = 0.5
+			town_opinion = 5
+			diplomacy = 1
 		}
 	}
 }
@@ -546,6 +605,7 @@ wonder_temple_hindu_konark = {
 	}
 
 	available_upgrades = {
+		upgrade_ve_temple_hindu_konark
 		# UNIQUE:
 		upgrade_high_gopura
 		upgrade_shikhara
@@ -567,65 +627,23 @@ wonder_temple_hindu_konark = {
 		allow = {
 		}
 
-		build_time = 500
+		build_time = 250
 		gold_cost_flat = 2000
 		gold_cost_ticking = 5
-		restore_time = 150
+		restore_time = 75
 		loot_time = 12
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.05
-			monthly_character_piety = 0.1
-		}
-	}
-
-	stage = {
-		allow = {
-		}
-
-		build_time = 500
-		gold_cost_flat = 2000
-		gold_cost_ticking = 5
-		restore_time = 200
-		loot_time = 12
-		restore_cost_flat = 500
-		restore_cost_ticking = 2
-		upgrade_slots = 2
-
-		local_modifier = {
-		}
-
-		owner_modifier = {
-			monthly_character_prestige = 0.05
 			monthly_character_piety = 0.2
-		}
-	}
-
-	stage = {
-		allow = {
-		}
-
-		build_time = 500
-		gold_cost_flat = 2000
-		gold_cost_ticking = 5
-		restore_time = 200
-		loot_time = 12
-		restore_cost_flat = 500
-		restore_cost_ticking = 2
-		upgrade_slots = 2
-
-		local_modifier = {
-		}
-
-		owner_modifier = {
 			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.2
+			church_opinion = 2
 		}
 	}
 
@@ -633,21 +651,75 @@ wonder_temple_hindu_konark = {
 		allow = {
 		}
 
-		build_time = 500
+		build_time = 250
 		gold_cost_flat = 2000
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
+		loot_time = 12
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 250
+		gold_cost_flat = 2000
+		gold_cost_ticking = 5
+		restore_time = 100
+		loot_time = 12
+		restore_cost_flat = 500
+		restore_cost_ticking = 2
+		upgrade_slots = 2
+
+		local_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		owner_modifier = {
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.2
+			church_opinion = 5
+			hindu_opinion = 5
+		}
+	}
+
+	stage = {
+		allow = {
+		}
+
+		build_time = 250
+		gold_cost_flat = 2000
+		gold_cost_ticking = 5
+		restore_time = 100
 		loot_time = 2
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.1
+			disease_defence = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.3
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			same_religion_opinion = 3
+			indian_group_opinion = 3
+			stewardship = 1
 		}
 	}
 }
@@ -667,10 +739,18 @@ wonder_apostolic_palace = {
 		inspires_relaxing
 		inspires_contentedness
 		cost_medium
+		holy_building
+		inspires_piety
 		royal_palace
 	}
 
 	available_upgrades = {
+		upgrade_ve_apostolic_palace
+		upgrade_relic_tomb
+		upgrade_catacombs
+		upgrade_grand_basilica
+		upgrade_giant_cross
+		upgrade_bells_golden
 		# UNIQUE:
 		upgrade_throne_fancy
 		upgrade_trap_door
@@ -701,20 +781,24 @@ wonder_apostolic_palace = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 2500
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 100
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			retinuesize = 250
+			monthly_character_prestige = 0.2
+			court_size_modifier = 5
+			vassal_opinion = 1
 		}
 	}
 
@@ -722,20 +806,28 @@ wonder_apostolic_palace = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 100
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			retinuesize = 250
+			monthly_character_prestige = 0.2
+			court_size_maintenance_cost_modifier = -0.05
+			vassal_opinion = 2
+			monthly_character_piety = 0.3
+			religion_head_opinion = 10
+			church_opinion = 5
+			christian_opinion = 3
 		}
 	}
 
@@ -743,20 +835,24 @@ wonder_apostolic_palace = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 20
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			retinuesize = 250
+			monthly_character_prestige = 0.3
+			court_size_modifier = 5
+			vassal_opinion = 2
 		}
 	}
 
@@ -764,20 +860,27 @@ wonder_apostolic_palace = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 2
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.1
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			retinuesize_perc = 0.1
+			monthly_character_prestige = 0.6
+			court_size_maintenance_cost_modifier = -0.05
+			vassal_opinion = 3
+			land_morale = 0.03
+			vassal_limit = 5
+			diplomacy = 1
 		}
 	}
 }
@@ -806,6 +909,7 @@ wonder_house_of_wisdom = {
 	}
 
 	available_upgrades = {
+		upgrade_ve_house_of_wisdom
 		# UNIQUE:
 		upgrade_collection_drama
 		upgrade_collection_architecture
@@ -833,10 +937,10 @@ wonder_house_of_wisdom = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 2000
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 20
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
@@ -848,6 +952,7 @@ wonder_house_of_wisdom = {
 
 		owner_modifier = {
 			monthly_character_prestige = 0.1
+			scholar_opinion = 3
 		}
 	}
 
@@ -855,10 +960,10 @@ wonder_house_of_wisdom = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 20
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
@@ -869,7 +974,9 @@ wonder_house_of_wisdom = {
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.2
+			scholar_opinion = 3
+			tech_growth_modifier_culture = 0.05
 		}
 	}
 
@@ -877,10 +984,10 @@ wonder_house_of_wisdom = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
@@ -888,10 +995,14 @@ wonder_house_of_wisdom = {
 
 		local_modifier = {
 			culture_techpoints = 0.05
+			economy_techpoints = 0.03
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.3
+			scholar_opinion = 4
+			tech_growth_modifier = 0.1
+			sunni_opinion = 3
 		}
 	}
 
@@ -899,21 +1010,26 @@ wonder_house_of_wisdom = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 2
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
-			culture_techpoints = 0.05
+			culture_techpoints = 0.1
+			military_techpoints = 0.03
+			economy_techpoints = 0.03
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.5
+			tech_growth_modifier = 0.1
+			learning = 1
+			diplomacy = 1
 		}
 	}
 }
@@ -936,6 +1052,7 @@ wonder_underground_city_petra = {
 	}
 
 	available_upgrades = {
+		upgrade_ve_underground_city_petra
 		# UNIQUE:
 		upgrade_caves_natural
 		upgrade_tunnels_travel
@@ -961,20 +1078,23 @@ wonder_underground_city_petra = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 2000
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 200
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			siege_defence = 0.1
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
 			monthly_character_prestige = 0.1
+			defensive_plot_power_modifier = 0.05
 		}
 	}
 
@@ -982,20 +1102,23 @@ wonder_underground_city_petra = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 200
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			siege_defence = 0.1
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.2
+			defensive_plot_power_modifier = 0.05
 		}
 	}
 
@@ -1003,20 +1126,24 @@ wonder_underground_city_petra = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 20
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			siege_defence = 0.1
+			supply_limit = 1
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.2
+			plot_discovery_chance = 0.05
+			global_tax_modifier = 0.02
 		}
 	}
 
@@ -1024,20 +1151,26 @@ wonder_underground_city_petra = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 20
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			fort_level = 1
+			local_tax_modifier = 0.1
+			disease_defence = 0.1
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.4
+			defensive_plot_power_modifier = 0.1
+			intrigue = 1
+			health = 0.25
 		}
 	}
 }
@@ -1082,6 +1215,7 @@ wonder_cathedral_hagia_sophia = {
 	}
 
 	available_upgrades = {
+		upgrade_ve_cathedral_hagia_sophia
 		# UNIQUE:
 		upgrade_bells
 		upgrade_stained_glass_window
@@ -1111,21 +1245,23 @@ wonder_cathedral_hagia_sophia = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2000
 		gold_cost_ticking = 3
-		restore_time = 100
+		restore_time = 50
 		loot_time = 6
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.05
-			monthly_character_piety = 0.1
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
 		}
 	}
 
@@ -1133,21 +1269,23 @@ wonder_cathedral_hagia_sophia = {
 		allow = {
 		}
 
-		build_time = 375
+		build_time = 187
 		gold_cost_flat = 2200
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.1
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
 		}
 	}
 
@@ -1155,21 +1293,25 @@ wonder_cathedral_hagia_sophia = {
 		allow = {
 		}
 
-		build_time = 375
+		build_time = 187
 		gold_cost_flat = 2400
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
+			local_revolt_risk = -0.01
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.2
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.5
+			church_opinion = 5
+			diplomacy = 1
 		}
 	}
 
@@ -1177,21 +1319,25 @@ wonder_cathedral_hagia_sophia = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2600
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 1
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.1
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.2
-			monthly_character_piety = 0.2
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
 		}
 	}
 }
@@ -1224,6 +1370,7 @@ wonder_cathedral_notre_dame = {
 	}
 
 	available_upgrades = {
+		upgrade_ve_cathedral_notre_dame
 		# UNIQUE:
 		upgrade_gargoyles
 		upgrade_bells
@@ -1253,21 +1400,23 @@ wonder_cathedral_notre_dame = {
 	stage = {
 		allow = {}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2000
 		gold_cost_ticking = 3
-		restore_time = 100
+		restore_time = 50
 		loot_time = 6
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_revolt_risk = -0.005
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.05
-			monthly_character_piety = 0.1
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.1
+			church_opinion = 2
 		}
 	}
 
@@ -1275,21 +1424,23 @@ wonder_cathedral_notre_dame = {
 		allow = {
 		}
 
-		build_time = 375
+		build_time = 187
 		gold_cost_flat = 2200
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.1
+			monthly_character_piety = 0.2
+			monthly_character_prestige = 0.2
+			church_opinion = 3
 		}
 	}
 
@@ -1297,21 +1448,24 @@ wonder_cathedral_notre_dame = {
 		allow = {
 		}
 
-		build_time = 375
+		build_time = 187
 		gold_cost_flat = 2400
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
+			local_revolt_risk = -0.01
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			monthly_character_piety = 0.2
+			monthly_character_piety = 0.4
+			monthly_character_prestige = 0.4
+			church_opinion = 5
 		}
 	}
 
@@ -1319,21 +1473,25 @@ wonder_cathedral_notre_dame = {
 		allow = {
 		}
 
-		build_time = 325
+		build_time = 162
 		gold_cost_flat = 2600
 		gold_cost_ticking = 5
-		restore_time = 200
+		restore_time = 100
 		loot_time = 1
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.1
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.2
-			monthly_character_piety = 0.2
+			monthly_character_piety = 0.5
+			monthly_character_prestige = 0.4
+			church_opinion = 5
+			same_religion_opinion = 3
+			learning = 1
 		}
 	}
 }

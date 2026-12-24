@@ -1,0 +1,591 @@
+#CODE;ENGLISH;FRENCH;GERMAN;;SPANISH;;;;;;;;;x
+EVTNAME_VAMB.1;A Small Victory;;;;;;;;;;;;;x
+EVTDESC_VAMB.1;I set myself a goal and I reached it. It will not change the world, but it has changed my mood, and people have noticed.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.1;Everyone should hear of it.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.1;I am content, and that is enough.;;;;;;;;;;;;;x
+EVTNAME_VAMB.2;A Goal Achieved;;;;;;;;;;;;;x
+EVTDESC_VAMB.2;It took years, patience and more than one sleepless night. Today I can look at what I wanted and say that it is done. The realm is stronger for it.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.2;My word now carries more weight.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.2;Time to profit from this work.;;;;;;;;;;;;;x
+EVTNAME_VAMB.3;The Ambition of a Lifetime;;;;;;;;;;;;;x
+EVTDESC_VAMB.3;Most people die still speaking of what they would do one day. I have done it. Whatever comes next, this can't be taken from me.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.3;My name will live forever.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.3;What matters is what I leave behind.;;;;;;;;;;;;;x
+obj_vamb_win_a_duel;Win a Duel;;;;;;;;;;;;;x
+obj_vamb_win_a_duel_title;Light: Win a Duel;;;;;;;;;;;;;x
+obj_vamb_win_a_duel_desc;[This.GetTitledFirstName] wants to defeat an opponent in single combat.\n\n§YReward, choose one:§!\n§Y-§! 150 prestige, §YTalk of the Realm§! (+0.3 prestige a month, +3 opinion of everyone) for 5 years\n§Y-§! 150 prestige, §YDriven by Success§! (+1 Martial, +3 combat skill) for 5 years;;;;;;;;;;;;;x
+obj_vamb_win_a_duel_tt;Win a duel.;;;;;;;;;;;;;x
+EVTNAME_VAMB.10;The Dust Settles;;;;;;;;;;;;;x
+EVTDESC_VAMB.10;My opponent is beaten and I am still standing. The onlookers were silent for a heartbeat, then they shouted my name. Tonight they will tell the story, and tomorrow it will have grown.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.10;Let them tell it everywhere.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.10;Back to training. There will be others.;;;;;;;;;;;;;x
+obj_vamb_host_a_feast;Host a Great Feast;;;;;;;;;;;;;x
+obj_vamb_host_a_feast_title;Light: Host a Great Feast;;;;;;;;;;;;;x
+obj_vamb_host_a_feast_desc;[This.GetTitledFirstName] wants to gather friends, vassals and rivals around one table.\n\n§YReward, choose one:§!\n§Y-§! 150 prestige, §YTalk of the Realm§! (+0.3 prestige a month, +3 opinion of everyone) for 5 years\n§Y-§! 75 prestige, 75 piety, §YAt Peace with Oneself§! (+0.25 health, +0.2 piety a month) for 5 years;;;;;;;;;;;;;x
+obj_vamb_host_a_feast_tt;Host a great feast, a summer fair or the great festival of your faith.;;;;;;;;;;;;;x
+EVTNAME_VAMB.11;A Table to Remember;;;;;;;;;;;;;x
+EVTDESC_VAMB.11;The halls are full, the cups are never empty, and even those who came to complain are laughing. For years people will measure other feasts against mine.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.11;My generosity will be famous.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.11;It was good to rest among friends.;;;;;;;;;;;;;x
+obj_vamb_learn_to_command;Learn to Command;;;;;;;;;;;;;x
+obj_vamb_learn_to_command_title;Light: Learn to Command;;;;;;;;;;;;;x
+obj_vamb_learn_to_command_desc;[This.GetTitledFirstName] wants to become a commander that soldiers trust.\n\n§YReward, choose one:§!\n§Y-§! 150 prestige, §YDriven by Success§! (+1 Martial, +3 combat skill) for 5 years\n§Y-§! 150 prestige, §YTalk of the Realm§! (+0.3 prestige a month, +3 opinion of everyone) for 5 years;;;;;;;;;;;;;x
+obj_vamb_learn_to_command_tt;Gain a commander trait.;;;;;;;;;;;;;x
+EVTNAME_VAMB.12;They Follow My Voice;;;;;;;;;;;;;x
+EVTDESC_VAMB.12;At first they obeyed because of my title. Now they turn to me before I speak. I have learned how to lead soldiers, and they know it.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.12;I will lead from the front.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.12;Songs will be written about this.;;;;;;;;;;;;;x
+obj_vamb_bury_the_hatchet;Bury the Hatchet;;;;;;;;;;;;;x
+obj_vamb_bury_the_hatchet_title;Light: Bury the Hatchet;;;;;;;;;;;;;x
+obj_vamb_bury_the_hatchet_desc;[This.GetTitledFirstName] is tired of old hatreds and wants to live without rivals.\n\n§YReward, choose one:§!\n§Y-§! 75 prestige, 75 piety, §YAt Peace with Oneself§! (+0.25 health, +0.2 piety a month) for 5 years\n§Y-§! 150 prestige, §YTalk of the Realm§! (+0.3 prestige a month, +3 opinion of everyone) for 5 years;;;;;;;;;;;;;x
+obj_vamb_bury_the_hatchet_tt;Have no rivals left, by peace or by other means.;;;;;;;;;;;;;x
+EVTNAME_VAMB.13;No One Left to Hate;;;;;;;;;;;;;x
+EVTDESC_VAMB.13;I looked for an old anger this morning and could not find it. No name makes my jaw tighten anymore. It is a strange and light feeling.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.13;Peace suits me.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.13;Others should learn from my example.;;;;;;;;;;;;;x
+obj_vamb_own_a_relic;Own a Relic;;;;;;;;;;;;;x
+obj_vamb_own_a_relic_title;Light: Own a Relic;;;;;;;;;;;;;x
+obj_vamb_own_a_relic_desc;[This.GetTitledFirstName] dreams of holding an object that legends speak of.\n\n§YReward, choose one:§!\n§Y-§! 150 prestige, §YTalk of the Realm§! (+0.3 prestige a month, +3 opinion of everyone) for 5 years\n§Y-§! 75 prestige, 75 piety, §YAt Peace with Oneself§! (+0.25 health, +0.2 piety a month) for 5 years;;;;;;;;;;;;;x
+obj_vamb_own_a_relic_tt;Own an artifact of quality §Y4§! or higher.;;;;;;;;;;;;;x
+EVTNAME_VAMB.14;It Is Mine;;;;;;;;;;;;;x
+EVTDESC_VAMB.14;I have sent the servants away to be alone with it. Hands long dead made this, and other hands killed for it. Now it rests in mine.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.14;Show it to every guest.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.14;Keep it close and study it.;;;;;;;;;;;;;x
+obj_vamb_win_three_wars;Win Three Wars;;;;;;;;;;;;;x
+obj_vamb_win_three_wars_title;Medium: Win Three Wars;;;;;;;;;;;;;x
+obj_vamb_win_three_wars_desc;[This.GetTitledFirstName] wants to be known as a conqueror, with three victories in wars of their own making.\n\n§YReward, choose one:§!\n§Y-§! 400 prestige, +1 Martial, §YProven Conqueror§! (+5% morale, +5% levies) for 10 years\n§Y-§! 400 prestige, +1 Stewardship, §YWell-Ordered Lands§! (+5% taxes) for 10 years;;;;;;;;;;;;;x
+obj_vamb_win_three_wars_tt;Win §Y3§! wars that you started.;;;;;;;;;;;;;x
+EVTNAME_VAMB.15;Three Banners Taken;;;;;;;;;;;;;x
+EVTDESC_VAMB.15;Three times I marched and three times I came home victorious. The banners of the defeated hang in my hall. My neighbors now count my soldiers before they count my insults.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.15;My army is my pride.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.15;Now let the conquered land pay.;;;;;;;;;;;;;x
+obj_vamb_rise_in_the_order;Rise in the Order;;;;;;;;;;;;;x
+obj_vamb_rise_in_the_order_title;Medium: Rise in the Order;;;;;;;;;;;;;x
+obj_vamb_rise_in_the_order_desc;[This.GetTitledFirstName] wants a high seat in their society.\n\n§YReward, choose one:§!\n§Y-§! 400 prestige, +1 Diplomacy, §YRespected by All§! (+5 vassal opinion, +0.3 prestige a month) for 10 years\n§Y-§! 400 prestige, +1 Learning, §YKeeper of Secrets§! (+1 Learning, +0.3 piety a month) for 10 years;;;;;;;;;;;;;x
+obj_vamb_rise_in_the_order_tt;Reach rank §Y3§! in your society.;;;;;;;;;;;;;x
+EVTNAME_VAMB.16;Among the Few;;;;;;;;;;;;;x
+EVTDESC_VAMB.16;The doors that were closed to me now open before I knock. I know the names, the signs and the secrets. The younger members lower their eyes when I pass.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.16;Use these connections.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.16;Wisdom is the real reward.;;;;;;;;;;;;;x
+obj_vamb_master_of_the_duchy;Master of the Duchy;;;;;;;;;;;;;x
+obj_vamb_master_of_the_duchy_title;Medium: Master of the Duchy;;;;;;;;;;;;;x
+obj_vamb_master_of_the_duchy_desc;[This.GetTitledFirstName] wants every county of the capital duchy under one rule.\n\n§YReward, choose one:§!\n§Y-§! 400 prestige, +1 Stewardship, §YWell-Ordered Lands§! (+5% taxes) for 10 years\n§Y-§! 400 prestige, +1 Diplomacy, §YRespected by All§! (+5 vassal opinion, +0.3 prestige a month) for 10 years;;;;;;;;;;;;;x
+obj_vamb_master_of_the_duchy_tt;Your realm holds every county of your capital duchy.;;;;;;;;;;;;;x
+EVTNAME_VAMB.17;One Duchy, One Rule;;;;;;;;;;;;;x
+EVTDESC_VAMB.17;The last border stone inside my duchy has been pulled out of the ground. From the first village to the last, the same law is spoken: mine.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.17;Bring order to the taxes.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.17;Bring order to the vassals.;;;;;;;;;;;;;x
+obj_vamb_royal_marriage;A Royal Marriage;;;;;;;;;;;;;x
+obj_vamb_royal_marriage_title;Medium: A Royal Marriage;;;;;;;;;;;;;x
+obj_vamb_royal_marriage_desc;[This.GetTitledFirstName] wants a child of the family to marry into a royal house.\n\n§YReward, choose one:§!\n§Y-§! 400 prestige, +1 Diplomacy, §YRespected by All§! (+5 vassal opinion, +0.3 prestige a month) for 10 years\n§Y-§! 400 prestige, +1 Stewardship, §YWell-Ordered Lands§! (+5% taxes) for 10 years;;;;;;;;;;;;;x
+obj_vamb_royal_marriage_tt;One of your children is married to a king, a queen, or the child or sibling of one.;;;;;;;;;;;;;x
+EVTNAME_VAMB.18;Blood and Crowns;;;;;;;;;;;;;x
+EVTDESC_VAMB.18;I saw my child stand beside royalty and not look away. Our blood is now tied to a crown. Those who once kept us waiting at the door have begun to write letters.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.18;Our house will be respected.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.18;Such alliances fill the treasury.;;;;;;;;;;;;;x
+obj_vamb_conquer_my_rival;Conquer My Rival;;;;;;;;;;;;;x
+obj_vamb_conquer_my_rival_title;Medium: Conquer My Rival;;;;;;;;;;;;;x
+obj_vamb_conquer_my_rival_desc;[This.GetTitledFirstName] wants to see a hated rival defeated in war.\n\n§YReward, choose one:§!\n§Y-§! 400 prestige, +1 Martial, §YProven Conqueror§! (+5% morale, +5% levies) for 10 years\n§Y-§! 400 prestige, +1 Diplomacy, §YRespected by All§! (+5 vassal opinion, +0.3 prestige a month) for 10 years;;;;;;;;;;;;;x
+obj_vamb_conquer_my_rival_tt;Defeat one of your rivals in a war, as the leader of your side.;;;;;;;;;;;;;x
+EVTNAME_VAMB.19;On Their Knees;;;;;;;;;;;;;x
+EVTDESC_VAMB.19;I imagined this day so many times that it felt like a memory. My rival signed the terms with a shaking hand and could not look at me.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.19;Let all enemies see this.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.19;It is over. I can finally rest.;;;;;;;;;;;;;x
+obj_vamb_imperial_crown;Wear the Imperial Crown;;;;;;;;;;;;;x
+obj_vamb_imperial_crown_title;Great: Wear the Imperial Crown;;;;;;;;;;;;;x
+obj_vamb_imperial_crown_desc;[This.GetTitledFirstName] is no longer satisfied with a kingdom.\n\n§YReward, choose one:§!\n§Y-§! 1500 prestige, §YImperial Majesty§! (+5 vassal opinion, +5% taxes, +1 prestige a month) for life\n§Y-§! 1500 prestige, §YA Lasting Legacy§! (+10 vassal opinion, +10 dynasty opinion, +0.5 prestige a month) for life\nAlso the nickname §Ythe Imperial§!.;;;;;;;;;;;;;x
+obj_vamb_imperial_crown_tt;Become an emperor or empress.;;;;;;;;;;;;;x
+EVTNAME_VAMB.20;The Weight of Empire;;;;;;;;;;;;;x
+EVTDESC_VAMB.20;Kings knelt today, and I was the one they knelt to. The crown is heavier than I expected. I would not take it off for anything in this world.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.20;I rule by right.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.20;I will build a lasting peace.;;;;;;;;;;;;;x
+obj_vamb_three_crowns;Lord of Three Crowns;;;;;;;;;;;;;x
+obj_vamb_three_crowns_title;Great: Lord of Three Crowns;;;;;;;;;;;;;x
+obj_vamb_three_crowns_desc;[This.GetTitledFirstName] wants to hold three kingdoms at once.\n\n§YReward, choose one:§!\n§Y-§! 1500 prestige, §YLord of Three Crowns§! (+10% levies, +1 prestige a month) for life\n§Y-§! 1500 prestige, §YA Lasting Legacy§! (+10 vassal opinion, +10 dynasty opinion, +0.5 prestige a month) for life\nAlso the nickname §Yof the Three Crowns§!.;;;;;;;;;;;;;x
+obj_vamb_three_crowns_tt;Hold §Y3§! kingdoms at the same time.;;;;;;;;;;;;;x
+EVTNAME_VAMB.21;Three Crowns, One Head;;;;;;;;;;;;;x
+EVTDESC_VAMB.21;Three peoples, three laws, three crowns on the same table. My advisors say that no one can rule them all. I asked them who has been doing it until now.;;;;;;;;;;;;;x
+EVTOPTA_VAMB.21;One realm, one army.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.21;Three peoples, one family.;;;;;;;;;;;;;x
+EVTDESC_VAMB.200_1;The throne is close enough to dream about and too far to touch. Every noble who smiles at me is measuring how much my crown would be worth to them.;;;;;;;;;;;;;x
+EVTDESC_VAMB.200_2;I heard a singer in the yard today. The song was about someone else. I paid him, and then I asked myself how many years I still have.;;;;;;;;;;;;;x
+EVTDESC_VAMB.200_3;A beggar kissed my hand and called me holy. I could not sleep that night. I know my own heart, and it still has a long road ahead.;;;;;;;;;;;;;x
+EVTDESC_VAMB.200_4;I sat in silence until the candle died. For one breath I wanted nothing. Then I wanted it to happen again, and laughed at myself.;;;;;;;;;;;;;x
+EVTDESC_VAMB.200_5;The plans cover the whole table. The builders speak of stone and years, and I can only see the finished work when I close my eyes.;;;;;;;;;;;;;x
+EVTDESC_VAMB.200_6;My tailor asked for my measure for a new cloak. I told him to make it purple. He turned pale, and by evening the whole court had heard.;;;;;;;;;;;;;x
+EVTDESC_VAMB.200_7;The envoys argued about whose laws should come first. I listened for an hour and understood that conquest is the easy part.;;;;;;;;;;;;;x
+EVTNAME_VAMB.200;The Long Road;;;;;;;;;;;;;x
+EVTOPTA_VAMB.200;I will not rest until it is done.;;;;;;;;;;;;;x
+EVTOPTB_VAMB.200;I can't do this alone.;;;;;;;;;;;;;x
+vamb_fame;Talk of the Realm;;;;;;;;;;;;;x
+vamb_drive;Driven by Success;;;;;;;;;;;;;x
+vamb_calm;At Peace with Oneself;;;;;;;;;;;;;x
+vamb_command;Proven Conqueror;;;;;;;;;;;;;x
+vamb_wealth;Well-Ordered Lands;;;;;;;;;;;;;x
+vamb_respect;Respected by All;;;;;;;;;;;;;x
+vamb_wisdom;Keeper of Secrets;;;;;;;;;;;;;x
+vamb_legacy;A Lasting Legacy;;;;;;;;;;;;;x
+vamb_imperial;Imperial Majesty;;;;;;;;;;;;;x
+vamb_crowns;Lord of Three Crowns;;;;;;;;;;;;;x
+vamb_exalted;A Name for the Ages;;;;;;;;;;;;;x
+vamb_driven;Consumed by Ambition;;;;;;;;;;;;;x
+vamb_trust;Trust in One's People;;;;;;;;;;;;;x
+nick_vamb_imperial;the Imperial;;;;;;;;;;;;;x
+nick_vamb_three_crowns;of the Three Crowns;;;;;;;;;;;;;x
+nick_vamb_exalted;the Exalted;;;;;;;;;;;;;x
+vamb_reward_1;§YReward, choose one:§!\n§Y-§! 150 prestige, §YTalk of the Realm§! (+0.3 prestige a month, +3 opinion of everyone) for 5 years\n§Y-§! 75 prestige, 75 piety, §YAt Peace with Oneself§! (+0.25 health, +0.2 piety a month) for 5 years\n;;;;;;;;;;;;;x
+vamb_reward_2;§YReward, choose one:§!\n§Y-§! 400 prestige, +1 Diplomacy, §YRespected by All§! (+5 vassal opinion, +0.3 prestige a month) for 10 years\n§Y-§! 400 prestige, +1 Stewardship, §YWell-Ordered Lands§! (+5% taxes) for 10 years\n;;;;;;;;;;;;;x
+vamb_reward_3;§YReward, choose one:§!\n§Y-§! 1500 prestige, §YA Name for the Ages§! (+1 Diplomacy, +1 prestige a month, +5 opinion of everyone) for life\n§Y-§! 1500 prestige, §YA Lasting Legacy§! (+10 vassal opinion, +10 dynasty opinion, +0.5 prestige a month) for life\nAlso the nickname §Ythe Exalted§!.\n;;;;;;;;;;;;;x
+vamb_reward_10;§YReward, choose one:§!\n§Y-§! 150 prestige, §YTalk of the Realm§! (+0.3 prestige a month, +3 opinion of everyone) for 5 years\n§Y-§! 150 prestige, §YDriven by Success§! (+1 Martial, +3 combat skill) for 5 years\n;;;;;;;;;;;;;x
+vamb_reward_11;§YReward, choose one:§!\n§Y-§! 150 prestige, §YTalk of the Realm§! (+0.3 prestige a month, +3 opinion of everyone) for 5 years\n§Y-§! 75 prestige, 75 piety, §YAt Peace with Oneself§! (+0.25 health, +0.2 piety a month) for 5 years\n;;;;;;;;;;;;;x
+vamb_reward_12;§YReward, choose one:§!\n§Y-§! 150 prestige, §YDriven by Success§! (+1 Martial, +3 combat skill) for 5 years\n§Y-§! 150 prestige, §YTalk of the Realm§! (+0.3 prestige a month, +3 opinion of everyone) for 5 years\n;;;;;;;;;;;;;x
+vamb_reward_13;§YReward, choose one:§!\n§Y-§! 75 prestige, 75 piety, §YAt Peace with Oneself§! (+0.25 health, +0.2 piety a month) for 5 years\n§Y-§! 150 prestige, §YTalk of the Realm§! (+0.3 prestige a month, +3 opinion of everyone) for 5 years\n;;;;;;;;;;;;;x
+vamb_reward_14;§YReward, choose one:§!\n§Y-§! 150 prestige, §YTalk of the Realm§! (+0.3 prestige a month, +3 opinion of everyone) for 5 years\n§Y-§! 75 prestige, 75 piety, §YAt Peace with Oneself§! (+0.25 health, +0.2 piety a month) for 5 years\n;;;;;;;;;;;;;x
+vamb_reward_15;§YReward, choose one:§!\n§Y-§! 400 prestige, +1 Martial, §YProven Conqueror§! (+5% morale, +5% levies) for 10 years\n§Y-§! 400 prestige, +1 Stewardship, §YWell-Ordered Lands§! (+5% taxes) for 10 years\n;;;;;;;;;;;;;x
+vamb_reward_16;§YReward, choose one:§!\n§Y-§! 400 prestige, +1 Diplomacy, §YRespected by All§! (+5 vassal opinion, +0.3 prestige a month) for 10 years\n§Y-§! 400 prestige, +1 Learning, §YKeeper of Secrets§! (+1 Learning, +0.3 piety a month) for 10 years\n;;;;;;;;;;;;;x
+vamb_reward_17;§YReward, choose one:§!\n§Y-§! 400 prestige, +1 Stewardship, §YWell-Ordered Lands§! (+5% taxes) for 10 years\n§Y-§! 400 prestige, +1 Diplomacy, §YRespected by All§! (+5 vassal opinion, +0.3 prestige a month) for 10 years\n;;;;;;;;;;;;;x
+vamb_reward_18;§YReward, choose one:§!\n§Y-§! 400 prestige, +1 Diplomacy, §YRespected by All§! (+5 vassal opinion, +0.3 prestige a month) for 10 years\n§Y-§! 400 prestige, +1 Stewardship, §YWell-Ordered Lands§! (+5% taxes) for 10 years\n;;;;;;;;;;;;;x
+vamb_reward_19;§YReward, choose one:§!\n§Y-§! 400 prestige, +1 Martial, §YProven Conqueror§! (+5% morale, +5% levies) for 10 years\n§Y-§! 400 prestige, +1 Diplomacy, §YRespected by All§! (+5 vassal opinion, +0.3 prestige a month) for 10 years\n;;;;;;;;;;;;;x
+vamb_reward_20;§YReward, choose one:§!\n§Y-§! 1500 prestige, §YImperial Majesty§! (+5 vassal opinion, +5% taxes, +1 prestige a month) for life\n§Y-§! 1500 prestige, §YA Lasting Legacy§! (+10 vassal opinion, +10 dynasty opinion, +0.5 prestige a month) for life\nAlso the nickname §Ythe Imperial§!.\n;;;;;;;;;;;;;x
+vamb_reward_21;§YReward, choose one:§!\n§Y-§! 1500 prestige, §YLord of Three Crowns§! (+10% levies, +1 prestige a month) for life\n§Y-§! 1500 prestige, §YA Lasting Legacy§! (+10 vassal opinion, +10 dynasty opinion, +0.5 prestige a month) for life\nAlso the nickname §Yof the Three Crowns§!.\n;;;;;;;;;;;;;x
+EVTNAME_VFOC.100;Hold Court;;;;;;;;;;;;;x
+EVTDESC_VFOC.100;The doors are open. Peasants, merchants and nobles stand in the same line, and all of them look at the throne. I will hear three cases today. What I say here will be repeated in every village.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.100;Let the first one speak.;;;;;;;;;;;;;x
+EVTNAME_VFOC.101;The Miller's Thumb;;;;;;;;;;;;;x
+EVTDESC_VFOC.101;A miller is accused of pressing his thumb on the scale. He swears that his thumb is simply heavy. Half the village has come to watch, and all of them have brought their flour.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.101;He pays back every sack.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.101;Take the fine for the treasury.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.101;Let him grind for free for a year.;;;;;;;;;;;;;x
+EVTNAME_VFOC.102;One Child, Two Mothers;;;;;;;;;;;;;x
+EVTDESC_VFOC.102;Two women claim the same small boy. Both weep, both know his birthmark, and the boy himself hides behind my chair. My advisors whisper about an old story with a sword.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.102;Ask for a sword, and watch their faces.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.102;Raise the boy at my court.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.102;Let the village elders decide.;;;;;;;;;;;;;x
+EVTNAME_VFOC.103;The Wolf Next Door;;;;;;;;;;;;;x
+EVTDESC_VFOC.103;A shepherd says that his neighbor turns into a wolf when the moon is full. The neighbor says that the shepherd is a drunk. There are tooth marks on the fence, and half the village has already chosen a side.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.103;Lock him up until the next full moon.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.103;Pay for the sheep and end this.;;;;;;;;;;;;;x
+EVTNAME_VFOC.104;The Generous Lord;;;;;;;;;;;;;x
+EVTDESC_VFOC.104;The peasants of a minor lord are thin and tired. He takes twice what the law allows, and none of them dares to complain. A priest demands an inquiry. The lord offers a gift for the good health of my reign.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.104;Accept the gift. Nobody is complaining.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.104;No one robs my people.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.104;Set limits: only what the law allows.;;;;;;;;;;;;;x
+EVTNAME_VFOC.105;Rain on Credit;;;;;;;;;;;;;x
+EVTDESC_VFOC.105;A traveling wise man sold rain to three villages. It did rain, but only on the fourth, which had paid nothing. All four are now shouting in my hall, and the wise man is looking for the door.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.105;Return the coins, all of them.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.105;The fourth village pays its share.;;;;;;;;;;;;;x
+EVTNAME_VFOC.106;The Dead Pay No Taxes;;;;;;;;;;;;;x
+EVTDESC_VFOC.106;A farmer was mourned in spring and came back in autumn, tired but alive. Another man already works his field. My tax collector wants to know if he owes the grain of the months when he was dead. His widow wants to know if she is still a widow.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.106;The living pay, and so did the dead.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.106;Have a mass said, and return his field.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.106;Let the family decide.;;;;;;;;;;;;;x
+EVTNAME_VFOC.108;Forty Sheep;;;;;;;;;;;;;x
+EVTDESC_VFOC.108;Forty sheep are gone. The shepherd saw torches, heard the song of my own soldiers and then smelled roast mutton. He does not ask for revenge. He only wants to know who pays for the hunger of an army.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.108;The crown pays, this time.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.108;Soldiers must eat.;;;;;;;;;;;;;x
+EVTNAME_VFOC.109;The Widow's Field;;;;;;;;;;;;;x
+EVTDESC_VFOC.109;A widow plowed her field alone for two years. Now her husband's brother has found an old parchment that says the land is his. The ink on the old parchment is still a little wet.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.109;The field belongs to the one who works it.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.109;The law favors the brother.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.109;He forged a deed. Fine him.;;;;;;;;;;;;;x
+EVTNAME_VFOC.110;The Old Soldier;;;;;;;;;;;;;x
+EVTDESC_VFOC.110;He lost an arm in one of my wars, or perhaps in one of my father's. He never received his pay. He does not beg. He stands straight, says the number of his company and waits.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.110;Pay him, and find the others.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.110;Give him work at the gate.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.110;The debts of old wars are not mine.;;;;;;;;;;;;;x
+EVTNAME_VFOC.121;The Doors Close;;;;;;;;;;;;;x
+EVTDESC_VFOC.121;The last one bows and leaves. The hall smells of wet wool and candle smoke, and my back hurts. I gave my word today, over and over. By tomorrow the whole realm will know what it is worth.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.121;They will remember me as just.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.121;They will remember who rules.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.121;I need to rest.;;;;;;;;;;;;;x
+EVTNAME_VFOC.200;Send a Caravan;;;;;;;;;;;;;x
+EVTDESC_VFOC.200;The mules are loaded and the guide has spread three maps on my table. The roads are different, and so are the graves beside them. Where does my gold go?;;;;;;;;;;;;;x
+EVTOPTA_VFOC.200;To the nearby markets.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.200;To the far cities, across the borders.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.200;Through lands that no map shows.;;;;;;;;;;;;;x
+EVTOPTD_VFOC.200;Not this year.;;;;;;;;;;;;;x
+EVTNAME_VFOC.201;A Good Trade;;;;;;;;;;;;;x
+EVTDESC_VFOC.201;The caravan is back. Nothing remarkable happened, which is what every merchant prays for. The bags are heavier than when they left.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.201;Put it in the treasury.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.201;Share some of it with the men.;;;;;;;;;;;;;x
+EVTNAME_VFOC.202;Goods from Afar;;;;;;;;;;;;;x
+EVTDESC_VFOC.202;They returned thin, sunburned and laughing. They have spices, glass and stories that contradict each other. The accounts, however, are perfectly clear, and I like them very much.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.202;Sell everything.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.202;Keep the finest pieces for the court.;;;;;;;;;;;;;x
+EVTNAME_VFOC.203;Empty Saddles;;;;;;;;;;;;;x
+EVTDESC_VFOC.203;Two mules came home alone. A week later the guide arrived on foot. Bandits, he said, or a storm, or something with too many teeth. He has changed the story three times and has not slept.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.203;Such is trade.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.203;Pay the families of the lost.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.203;Find out who did this.;;;;;;;;;;;;;x
+EVTNAME_VFOC.204;News from the Road;;;;;;;;;;;;;x
+EVTDESC_VFOC.204;A rider brings a letter from my caravan. A stranger at the crossroads offers them protection for the rest of the journey. He asks for little, and he knows the name of every bandit on the road.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.204;Refuse. Trust the guards.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.204;Pay him. A strange friend is still a friend.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.204;Send more men instead.;;;;;;;;;;;;;x
+EVTNAME_VFOC.205;Beyond the Maps;;;;;;;;;;;;;x
+EVTDESC_VFOC.205;They bought everything. The people of the mountains wanted salt, their chiefs wanted velvet, and an old man paid for a mirror with a crown that no kingdom remembers. My merchants want to go again.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.205;Melt the old gold.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.205;Display it. Let people wonder.;;;;;;;;;;;;;x
+EVTNAME_VFOC.210;The Smugglers' Tunnel;;;;;;;;;;;;;x
+EVTDESC_VFOC.210;My men found a tunnel under the city wall. It is dry, well built and better kept than my roads. The smugglers left in a hurry and forgot their account book. It is also better kept than mine.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.210;Close it. The law is the law.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.210;Let them work, for a third.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.210;Hire the one who wrote this book.;;;;;;;;;;;;;x
+EVTNAME_VFOC.211;A Vassal in Debt;;;;;;;;;;;;;x
+EVTDESC_VFOC.211;[vfoc_debtor.GetTitledFirstName] asked to speak in private, talked about the weather for a long time and finally said the word: gold. The moneylenders are losing their patience.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.211;Pay the debt. We are bound now.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.211;Lend it, with interest.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.211;This is not my problem.;;;;;;;;;;;;;x
+EVTNAME_VFOC.212;The Guild Masters;;;;;;;;;;;;;x
+EVTDESC_VFOC.212;The guild masters want a closed market: no foreign cloth, no foreign wine, no foreign faces. They have prepared a speech about tradition. They have also prepared a small chest.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.212;Close the market.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.212;The market stays open.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.212;Take the chest and keep it open.;;;;;;;;;;;;;x
+EVTNAME_VFOC.213;A Ship Without a Crew;;;;;;;;;;;;;x
+EVTDESC_VFOC.213;A trading ship drifted into port with full sails and nobody on board. The cargo is untouched and the soup was still warm. No sailor in the city wants to go near it.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.213;Unload it. Cargo is cargo.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.213;Burn it on the water.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.213;Buy it cheap and paint a new name.;;;;;;;;;;;;;x
+EVTNAME_VFOC.214;False Coins;;;;;;;;;;;;;x
+EVTDESC_VFOC.214;One coin in ten is false. It is good work: the right weight, the right sound, even my nose is better than on the real ones. Someone in my own mint is an artist.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.214;Hang the artist.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.214;Hire the artist.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.214;Spend the false ones first, abroad.;;;;;;;;;;;;;x
+EVTNAME_VFOC.215;The Price of Grain;;;;;;;;;;;;;x
+EVTDESC_VFOC.215;The harvest was poor beyond the border and rich on my side. The price of grain doubles every week. My granaries are full, and hungry people have started to arrive at my gates.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.215;Sell at the highest price.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.215;Sell at a fair price.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.215;Open the granaries.;;;;;;;;;;;;;x
+EVTNAME_VFOC.300;Seek a Vision;;;;;;;;;;;;;x
+EVTDESC_VFOC.300;I have left my rings, my guards and my name outside. Here there is a stone floor, a candle and whatever listens. The deeper I go, the more I may see, and the harder it will be to come back.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.300;Fast and pray for seven days.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.300;Do not sleep until something answers.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.300;Drink what the old hermit brews.;;;;;;;;;;;;;x
+EVTNAME_VFOC.301;The Veil Opens;;;;;;;;;;;;;x
+EVTDESC_VFOC.301;It was not a dream. I saw my own life from above, like a road through dark woods, and I saw where it turns. When I opened my eyes the candle was still burning. It had not grown any shorter.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.301;I will tell everyone what I saw.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.301;This was meant for me alone.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.301;Write it down before it fades.;;;;;;;;;;;;;x
+EVTNAME_VFOC.302;Something Else Answered;;;;;;;;;;;;;x
+EVTDESC_VFOC.302;A voice spoke to me, and it knew my name, my sins and the hour of my death. It was very kind. I am almost sure that it was not the voice I was praying to.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.302;Forget it. Never speak of it.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.302;Confess everything to the priests.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.302;Ask it one more question.;;;;;;;;;;;;;x
+EVTNAME_VFOC.303;Only Silence;;;;;;;;;;;;;x
+EVTDESC_VFOC.303;I prayed. My knees hurt. A mouse visited me on the third day and left disappointed. Nothing spoke, nothing shone. And yet I slept last night as I have not slept in years.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.303;Silence is also an answer.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.303;Next time I will go further.;;;;;;;;;;;;;x
+EVTNAME_VFOC.310;The Weeping Statue;;;;;;;;;;;;;x
+EVTDESC_VFOC.310;A statue in a village church has started to weep. Pilgrims are coming, and so are sellers of small bottles. My priest asks me to look at the roof above the statue before I say anything.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.310;Kneel before it with the people.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.310;Fix the roof, quietly.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.310;Sell bottles too.;;;;;;;;;;;;;x
+EVTNAME_VFOC.311;The Two Judges;;;;;;;;;;;;;x
+EVTDESC_VFOC.311;Two respected scholars have given opposite answers to the same question, and both quote the same line. Their students have stopped greeting each other. They ask me to say who is right.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.311;The stricter reading.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.311;The gentler reading.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.311;Invite both to debate at my court.;;;;;;;;;;;;;x
+EVTNAME_VFOC.312;The Old Tree;;;;;;;;;;;;;x
+EVTDESC_VFOC.312;The oldest tree in the grove was struck by lightning and did not fall. One half is black and the other has flowers, although it is winter. The people have left bread, beer and one very nervous goat.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.312;A sign. Make the offering.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.312;Carve the burned half into a throne.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.312;Spend the night under it.;;;;;;;;;;;;;x
+EVTNAME_VFOC.313;The Sacred Ember;;;;;;;;;;;;;x
+EVTDESC_VFOC.313;The sacred fire burned low and one ember rolled to my feet. The keepers say that this happens once in a hundred years. They also say that it is waiting for something, and they look at me.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.313;Feed the fire with sandalwood until dawn.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.313;Return it to the fire with my own hand.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.313;Keep it in my chamber.;;;;;;;;;;;;;x
+EVTNAME_VFOC.314;The Silent Teacher;;;;;;;;;;;;;x
+EVTDESC_VFOC.314;A teacher has sat at my gate for nine days without a word. The guards bring him water. The children bring him questions. This morning he opened his eyes, looked at me and smiled as if we were old friends.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.314;Sit beside him.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.314;Offer him a place at court.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.314;Ask him to move. He blocks the carts.;;;;;;;;;;;;;x
+EVTNAME_VFOC.315;The Forgotten Scroll;;;;;;;;;;;;;x
+EVTDESC_VFOC.315;In the wall of an old house of prayer the masons found a clay jar, and in the jar a scroll. Our scribes can read most of it. The part that they can't read is the part that they do not want to talk about.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.315;Have it copied and studied.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.315;Seal it again.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.315;Read the last part myself.;;;;;;;;;;;;;x
+EVTNAME_VFOC.400;Track a Beast;;;;;;;;;;;;;x
+EVTDESC_VFOC.400;The huntsmen lay three things on the table: a broken tusk, a claw as long as my finger, and a tuft of white hair that seems to shine. Three trails, and light enough for only one.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.400;The tusk. A great boar.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.400;The claw. The old bear of the cliffs.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.400;The white hair. The stag from the songs.;;;;;;;;;;;;;x
+EVTNAME_VFOC.401;Fresh Mud;;;;;;;;;;;;;x
+EVTDESC_VFOC.401;The prints are deep and the mud in them is still soft. It is close, it is large and it knows that we are here. The dogs have stopped barking.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.401;Wait. Let it come to the spears.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.401;Take the spear and go in alone.;;;;;;;;;;;;;x
+EVTOPTB_VFOC_401_TT;§Y55%§! chance to kill it. Martial of 12 or 20 and the Hunter trait help. If you fail, you are wounded;;;;;;;;;;;;;x
+EVTOPTC_VFOC.401;Turn back.;;;;;;;;;;;;;x
+EVTNAME_VFOC.402;The Den in the Cliff;;;;;;;;;;;;;x
+EVTDESC_VFOC.402;The tracks led us to a cliff full of bones. Some of them are cattle and some wear boots. In the dark of the cave something shifts its weight, and small stones roll down to our feet.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.402;Set a trap with an ox.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.402;Climb up and go in.;;;;;;;;;;;;;x
+EVTOPTB_VFOC_402_TT;§Y40%§! chance to win, with the greatest glory. Martial of 12 or 20 and the Hunter trait help. If you fail, you may be §Rmaimed§!;;;;;;;;;;;;;x
+EVTOPTC_VFOC.402;I know when to leave.;;;;;;;;;;;;;x
+EVTNAME_VFOC.403;Between the Birches;;;;;;;;;;;;;x
+EVTDESC_VFOC.403;There it is. White as milk, with a crown of antlers, drinking from a stream that my huntsmen swear was not here yesterday. It raises its head and looks at me without fear.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.403;Shoot.;;;;;;;;;;;;;x
+EVTOPTA_VFOC_403_TT;§Y45%§! chance to hit it. Martial of 12 or 20 and the Hunter trait help. If you miss, you go home with nothing;;;;;;;;;;;;;x
+EVTOPTB_VFOC.403;Lower the bow.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.403;Follow it.;;;;;;;;;;;;;x
+EVTNAME_VFOC.404;The Boar Falls;;;;;;;;;;;;;x
+EVTDESC_VFOC.404;It took three spears and the last one was mine. The beast is as long as two men, and there will be meat for the entire castle. The youngest huntsman is still shaking. I tell him that I am too.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.404;Hang the head in the hall.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.404;Give the meat to the villages.;;;;;;;;;;;;;x
+EVTNAME_VFOC.405;Tusk and Blood;;;;;;;;;;;;;x
+EVTDESC_VFOC.405;I remember the noise, then the sky, then many faces asking if I could hear them. The boar is gone. A piece of my leg went with it.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.405;Next year.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.405;Nobody speaks of this.;;;;;;;;;;;;;x
+EVTNAME_VFOC.406;The Old Bear;;;;;;;;;;;;;x
+EVTDESC_VFOC.406;It stood up, and it was taller than a man on a horse. Then it was silent. We stood around it for a long time. There were five old arrowheads under the skin, and one of them was from my grandfather's time.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.406;Take the claws. Let them see.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.406;Sell the hide. Kings will pay.;;;;;;;;;;;;;x
+EVTNAME_VFOC.407;The Hunter Hunted;;;;;;;;;;;;;x
+EVTDESC_VFOC.407;It was faster than anything that large should be. I was lifted, shaken and dropped. Two of my men did not come down from the cliff. I did, but not all of me agrees.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.407;Bring me home.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.407;Mourn the dead and pay their families.;;;;;;;;;;;;;x
+EVTNAME_VFOC.408;The White Stag;;;;;;;;;;;;;x
+EVTDESC_VFOC.408;The arrow flew as if someone else had aimed it. The stag knelt before it fell. No one cheered. We carried it home through the snow, and behind us the stream was gone.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.408;A cloak from the white hide.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.408;What have I done?;;;;;;;;;;;;;x
+EVTNAME_VFOC.409;Only Snow;;;;;;;;;;;;;x
+EVTDESC_VFOC.409;The arrow stands in the snow. There are no tracks around it, not even ours. One of the men says that we should go home now. It is the best idea that I have heard all day.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.409;Go home.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.409;Tell a better version at dinner.;;;;;;;;;;;;;x
+EVTNAME_VFOC.410;The Poacher;;;;;;;;;;;;;x
+EVTDESC_VFOC.410;We caught a poacher with two hares and a crossbow made from a chair leg. He has five children. He is also, according to my huntsmen, the best shot that they have ever seen.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.410;The law must be respected.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.410;Hire him.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.410;Give him the hares and a warning.;;;;;;;;;;;;;x
+EVTNAME_VFOC.412;The Orphan Cub;;;;;;;;;;;;;x
+EVTDESC_VFOC.412;Beside a dead she-wolf there was a single cub, too small to run and too proud to cry. It bit my glove and refused to let go. The huntsmen are looking at me.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.412;I will raise it.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.412;Leave it to the forest.;;;;;;;;;;;;;x
+EVTNAME_VFOC.413;A Bad Arrow;;;;;;;;;;;;;x
+EVTDESC_VFOC.413;An arrow passed a hand away from my neck and struck a tree. [vfoc_companion.GetFirstName] is holding an empty bow and turning very pale. There was no deer there. There was only me.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.413;Laugh about it.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.413;Never ride behind me again.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.413;Have it investigated.;;;;;;;;;;;;;x
+EVTNAME_VFOC.414;The Fields Beyond the Wood;;;;;;;;;;;;;x
+EVTDESC_VFOC.414;The deer broke cover and ran across a field of ripe wheat. The dogs are already in it and the riders are behind them. An old farmer stands in the middle with his arms open.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.414;Ride on!;;;;;;;;;;;;;x
+EVTOPTB_VFOC.414;Stop the hunt.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.414;Ride on, then pay for the field.;;;;;;;;;;;;;x
+EVTNAME_VFOC.415;The Winter Pack;;;;;;;;;;;;;x
+EVTDESC_VFOC.415;A pack has come down from the mountains. It takes sheep, then dogs, and last night it scratched at a cradle. The villages ask for hunters, and they are asking their ruler first.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.415;I will lead the hunt myself.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.415;Pay a bounty for each skin.;;;;;;;;;;;;;x
+EVTNAME_VFOC.416;The Hermit's Fire;;;;;;;;;;;;;x
+EVTDESC_VFOC.416;The rain caught us far from home. A hermit shared his fire and a stew without naming the meat. He looked at my hand for a long time and told me two things. One of them has already happened.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.416;Ask about the other one.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.416;Thank him and leave a coin.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.416;Ask about the meat.;;;;;;;;;;;;;x
+EVTNAME_VFOC.417;A Matter of Honor;;;;;;;;;;;;;x
+EVTDESC_VFOC.417;Two arrows in the same deer. One is mine and the other belongs to [vfoc_guest.GetTitledFirstName], who insists, very politely, on being the first. The whole party is studying the clouds.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.417;Give up the trophy.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.417;It is mine, of course.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.417;Let us share it at the same table.;;;;;;;;;;;;;x
+EVTNAME_VFOC.500;Build a Network;;;;;;;;;;;;;x
+EVTDESC_VFOC.500;A secret costs less than a sword and cuts deeper. I need eyes in the rooms where I can't sit. The question is who those eyes should belong to.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.500;Servants. No one looks at them.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.500;Merchants. They go everywhere.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.500;Priests. People tell them everything.;;;;;;;;;;;;;x
+EVTNAME_VFOC.501;The Web Grows;;;;;;;;;;;;;x
+EVTDESC_VFOC.501;The first letters have arrived. They speak of debts, of lovers and of a duke who is afraid of cats. It is little and it is everything. Someone, somewhere, is now listening for me.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.501;Excellent.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.501;Good. Now make them listen for profit.;;;;;;;;;;;;;x
+EVTNAME_VFOC.502;A Face at the Window;;;;;;;;;;;;;x
+EVTDESC_VFOC.502;One of my people was caught with an ear against the wrong door. She has said nothing so far. They have not asked very nicely yet.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.502;Pay for her silence and her freedom.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.502;I have never seen that woman.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.502;Admit it, and smile.;;;;;;;;;;;;;x
+EVTNAME_VFOC.510;Letters Tied with a Ribbon;;;;;;;;;;;;;x
+EVTDESC_VFOC.510;A small bundle of letters has reached my desk. They were written by [vfoc_mark.GetTitledFirstName] to someone who should never receive such letters. The poetry is bad. The secret is excellent.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.510;Remind them that I am discreet.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.510;Ask for gold.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.510;Return the letters unopened.;;;;;;;;;;;;;x
+EVTNAME_VFOC.511;The Double Agent;;;;;;;;;;;;;x
+EVTDESC_VFOC.511;My best informant has been selling the same secrets to two masters. I know this because my second best informant told me. I am now thinking about the second one.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.511;Feed them false secrets.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.511;End the arrangement. Permanently.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.511;Pay more than the other side.;;;;;;;;;;;;;x
+EVTNAME_VFOC.512;Poison or Pepper?;;;;;;;;;;;;;x
+EVTDESC_VFOC.512;My taster sneezed, turned red and fell off the chair. He says that it is only pepper. [vfoc_suspect.GetFirstName] left the kitchen in a hurry a moment before.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.512;Throw them in a cell and ask later.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.512;Watch, and say nothing.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.512;Finish the soup.;;;;;;;;;;;;;x
+EVTNAME_VFOC.513;The Night Visitor;;;;;;;;;;;;;x
+EVTDESC_VFOC.513;A visitor waits on the balcony of the third floor, which has no stairs. He knows what is said in every bedroom of the realm, and he does not want gold. He wants an open window, and no questions.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.513;Agree.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.513;Refuse, politely.;;;;;;;;;;;;;x
+EVTNAME_VFOC.514;A Wall with Ears;;;;;;;;;;;;;x
+EVTDESC_VFOC.514;Behind the tapestry in my council room there is a hole, and behind the hole there is a stool. The stool is still warm. It has a cushion. Someone has been comfortable here for a long time.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.514;Brick it up.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.514;Leave it, and choose my words with care.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.514;Put my own man on the stool.;;;;;;;;;;;;;x
+EVTNAME_VFOC.515;The Fifth Chair;;;;;;;;;;;;;x
+EVTDESC_VFOC.515;Four people met last night in a cellar and left an empty chair for the one who leads them. My man under the stairs recognized the ring on the table. It belongs to [vfoc_plotter.GetTitledFirstName].;;;;;;;;;;;;;x
+EVTOPTA_VFOC.515;Send them the chair as a gift.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.515;Go to the next meeting and sit on it.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.515;Wait. I want all the names.;;;;;;;;;;;;;x
+EVTNAME_VFOC.516;The Forger;;;;;;;;;;;;;x
+EVTDESC_VFOC.516;She can copy any seal, any hand and any signature. To prove it, she shows me an order for her own release, signed by me. I do not remember signing it. I am not completely sure that I did not.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.516;Put her to work.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.516;Break her tools and let her go.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.516;One forged receipt, then we are done.;;;;;;;;;;;;;x
+EVTNAME_VFOC.517;A Rival's Weakness;;;;;;;;;;;;;x
+EVTDESC_VFOC.517;Every wall has a loose stone. After a year of listening, we have found the one that holds [vfoc_enemy.GetTitledFirstName] up: a debt, a doctor and a name that is never spoken aloud.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.517;Let the whole world know.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.517;Sell my silence.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.517;Offer peace instead.;;;;;;;;;;;;;x
+EVTNAME_VFOC.600;Family Gathering;;;;;;;;;;;;;x
+EVTDESC_VFOC.600;They are all coming: the loud ones, the quiet ones and the one who still talks about the stolen horse. For three days this castle will be full of my own blood. What should these days be about?;;;;;;;;;;;;;x
+EVTOPTA_VFOC.600;Food, music and no politics.;;;;;;;;;;;;;x
+EVTOPTA_VFOC_600_TT;A happy evening: a united family, or closer relatives;;;;;;;;;;;;;x
+EVTOPTB_VFOC.600;Old wounds. It is time to heal them.;;;;;;;;;;;;;x
+EVTOPTB_VFOC_600_TT;You try to end the quarrels. It can bring love, or make them worse;;;;;;;;;;;;;x
+EVTOPTC_VFOC.600;The young. They must learn who we are.;;;;;;;;;;;;;x
+EVTOPTC_VFOC_600_TT;You choose what the young learn: duty, love or courage;;;;;;;;;;;;;x
+EVTNAME_VFOC.601;Three Loud Days;;;;;;;;;;;;;x
+EVTDESC_VFOC.601;Someone sang, someone fell in the well and was pulled out laughing, and two cousins who can't stand each other danced until dawn. No one spoke of thrones or borders. I had forgotten that it was possible.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.601;We should do this more often.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.601;A toast to those who are gone.;;;;;;;;;;;;;x
+EVTNAME_VFOC.602;The Table of Wounds;;;;;;;;;;;;;x
+EVTDESC_VFOC.602;It began with shouting, as expected. A plate was broken. Then my oldest relative stood up and asked, very quietly, how many of us must die before we apologize. After that people started to speak.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.602;I will apologize first.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.602;I will be the judge.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.602;Let them shout. It is healthy.;;;;;;;;;;;;;x
+EVTNAME_VFOC.603;Stories for the Young;;;;;;;;;;;;;x
+EVTDESC_VFOC.603;The children sat on the floor and I told them about the first of us, the hard winter and the bad king. A small voice asked if the story was true. I said that the important parts were.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.603;Teach them duty.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.603;Teach them love for each other.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.603;Tell the scary one about the dark forest.;;;;;;;;;;;;;x
+EVTNAME_VFOC.610;The Wooden Sword;;;;;;;;;;;;;x
+EVTDESC_VFOC.610;[vfoc_child.GetFirstName] was fighting an army of chairs in the great hall and has won. The oldest chair of the castle is among the fallen. The victor looks at me, waiting for the reward or the punishment.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.610;Fight me next!;;;;;;;;;;;;;x
+EVTOPTB_VFOC.610;A ruler repairs what is broken.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.610;Find a teacher with a real sword.;;;;;;;;;;;;;x
+EVTNAME_VFOC.611;A Question at Night;;;;;;;;;;;;;x
+EVTDESC_VFOC.611;[vfoc_child.GetFirstName] can't sleep and stands at my door with a blanket. The question is simple: is it true that monsters are real, and that some of them come to dinner?;;;;;;;;;;;;;x
+EVTOPTA_VFOC.611;Tell the truth.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.611;There are no monsters. Sleep.;;;;;;;;;;;;;x
+EVTNAME_VFOC.612;The Small Thief;;;;;;;;;;;;;x
+EVTDESC_VFOC.612;Silver spoons have been disappearing for a month. This morning they were found under the bed of [vfoc_child.GetFirstName], arranged by size, with a very accurate list of who had been blamed.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.612;Return them and apologize to each one.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.612;Such talent should not be wasted.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.612;Pretend that I saw nothing.;;;;;;;;;;;;;x
+EVTNAME_VFOC.613;The Black Sheep;;;;;;;;;;;;;x
+EVTDESC_VFOC.613;[vfoc_kin.GetFirstName] has arrived at my gate without a horse, without a coat and with a long bill from an inn. We share the same blood, and tonight we also share the smell of cheap wine.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.613;Pay the bill. Family is family.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.613;Work until it is paid.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.613;Close the gate.;;;;;;;;;;;;;x
+EVTNAME_VFOC.614;An Old Promise;;;;;;;;;;;;;x
+EVTDESC_VFOC.614;[vfoc_kin.GetFirstName] reminds me of a promise. We were young, there was a roof, there were stolen apples, and I said: one day, when I rule, ask me for anything. That day is today.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.614;A promise is a promise.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.614;Offer apples.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.614;I don't remember any roof.;;;;;;;;;;;;;x
+EVTNAME_VFOC.615;Whispers about the Will;;;;;;;;;;;;;x
+EVTDESC_VFOC.615;[vfoc_kin.GetFirstName] has been asking the scribes about my health, my age and my last will, in that order. The scribes are worried. I am mostly curious.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.615;Talk about it openly.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.615;Start a false rumor about a new will.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.615;Look as healthy as possible.;;;;;;;;;;;;;x
+EVTNAME_VFOC.616;The Portrait;;;;;;;;;;;;;x
+EVTDESC_VFOC.616;The painter has finished. We all look noble, calm and very much alike, which proves that he was paid well. There is an empty space on the left side. No one will say who asked for it.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.616;Hang it in the great hall.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.616;Paint the one we lost.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.616;Leave the space empty.;;;;;;;;;;;;;x
+EVTNAME_VFOC.617;The Matchmaker;;;;;;;;;;;;;x
+EVTDESC_VFOC.617;An aunt, or a woman who claims to be an aunt, has a list of every unmarried person within a week's ride. She has already written to some of them. She has already received answers.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.617;Let her continue.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.617;Burn the list.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.617;Pay her to work for me alone.;;;;;;;;;;;;;x
+EVTNAME_VFOC.618;The Cold Side of the Bed;;;;;;;;;;;;;x
+EVTDESC_VFOC.618;[vfoc_spouse.GetFirstName] asked how many evenings I have spent at home this year. I started to count, then I saw that it was not a question about numbers.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.618;Close the doors. This week is ours.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.618;Give something that shines.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.618;The realm comes first.;;;;;;;;;;;;;x
+EVTNAME_VFOC.619;The Family Crypt;;;;;;;;;;;;;x
+EVTDESC_VFOC.619;A stone in the crypt has moved. The guard says that it was the wind, but there is no wind below the ground. On the dust someone has drawn our coat of arms, correctly, with a finger. The children of the castle deny everything.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.619;Hold a vigil for the ancestors.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.619;Go down alone and talk to them.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.619;Put a heavier stone on it.;;;;;;;;;;;;;x
+EVTNAME_VFOC.710;The Masked Dance;;;;;;;;;;;;;x
+EVTDESC_VFOC.710;Everyone wears a mask tonight, and everyone pretends not to know who is who. A hand takes mine. I know that laugh. It belongs to [vfoc_beloved.GetFirstName], who holds on a little longer than the music does.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.710;Dance until the candles die.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.710;One dance, one bow, no names.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.710;Remove the mask.;;;;;;;;;;;;;x
+EVTNAME_VFOC.711;Verses under the Door;;;;;;;;;;;;;x
+EVTDESC_VFOC.711;Someone has been leaving verses under my door for a week. Tonight I waited in the dark and caught the poet: [vfoc_beloved.GetFirstName], with ink on every finger and no good explanation.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.711;Correct the rhyme together.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.711;Be kind, and say no.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.711;Read the worst one aloud at dinner.;;;;;;;;;;;;;x
+EVTNAME_VFOC.712;A Useful Charm;;;;;;;;;;;;;x
+EVTDESC_VFOC.712;[vfoc_beloved.GetTitledFirstName] came to complain about taxes. An hour later we were speaking about poetry. I notice that the complaint is still on the table, and that both of us are avoiding it.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.712;Let charm do the work of law.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.712;Ask for a promise.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.712;Go back to the taxes.;;;;;;;;;;;;;x
+EVTNAME_VFOC.713;What the Night Offers;;;;;;;;;;;;;x
+EVTDESC_VFOC.713;The stranger at the edge of the garden is beautiful, and nobody can tell me who invited them. I am offered one secret or one kiss. The smile tells me that both have a price.;;;;;;;;;;;;;x
+EVTOPTA_VFOC.713;The kiss.;;;;;;;;;;;;;x
+EVTOPTB_VFOC.713;The secret.;;;;;;;;;;;;;x
+EVTOPTC_VFOC.713;Good night.;;;;;;;;;;;;;x
+vfoc_just_ruler;A Just Ruler;;;;;;;;;;;;;x
+vfoc_feared_ruler;A Feared Ruler;;;;;;;;;;;;;x
+vfoc_respected_judge;Respected Judge;;;;;;;;;;;;;x
+vfoc_tax_order;Orderly Accounts;;;;;;;;;;;;;x
+vfoc_soldiers_love;Loved by the Soldiers;;;;;;;;;;;;;x
+vfoc_trade_contacts;Merchant Contacts;;;;;;;;;;;;;x
+vfoc_vision_clear;A Clear Vision;;;;;;;;;;;;;x
+vfoc_vision_peace;Inner Peace;;;;;;;;;;;;;x
+vfoc_vision_dark;A Whisper from Below;;;;;;;;;;;;;x
+vfoc_vision_doubt;An Honest Doubt;;;;;;;;;;;;;x
+vfoc_fasting;Weak from Fasting;;;;;;;;;;;;;x
+vfoc_hunter_fame;A Hunter's Fame;;;;;;;;;;;;;x
+vfoc_beast_slayer;Slayer of Beasts;;;;;;;;;;;;;x
+vfoc_wolf_friend;A Wolf at My Side;;;;;;;;;;;;;x
+vfoc_watchful;Watchful;;;;;;;;;;;;;x
+vfoc_schemer;Friends in the Dark;;;;;;;;;;;;;x
+vfoc_network_1;Spy Network: Whispers;;;;;;;;;;;;;x
+vfoc_network_2;Spy Network: Web;;;;;;;;;;;;;x
+vfoc_network_3;Spy Network: Eyes Everywhere;;;;;;;;;;;;;x
+vfoc_family_unity;A United Family;;;;;;;;;;;;;x
+vfoc_family_duty;Duty to the Name;;;;;;;;;;;;;x
+vfoc_charm;Charming;;;;;;;;;;;;;x
+vfoc_heartache;Heartache;;;;;;;;;;;;;x
+vfoc_prov_grateful;Grateful People;;;;;;;;;;;;;x
+vfoc_prov_angry;Resentful People;;;;;;;;;;;;;x
+vfoc_prov_trade;Busy Roads;;;;;;;;;;;;;x
+vfoc_court;Hold Court;;;;;;;;;;;;;x
+vfoc_court_desc;Hear three cases from your people on the throne. Fair answers make you a §YJust Ruler§!.;;;;;;;;;;;;;x
+vfoc_caravan;Send a Caravan;;;;;;;;;;;;;x
+vfoc_caravan_desc;Invest gold in a trade journey. The further it goes, the greater the risk and the profit.;;;;;;;;;;;;;x
+vfoc_vision;Seek a Vision;;;;;;;;;;;;;x
+vfoc_vision_desc;Leave the court for a few days of fasting and prayer. You may find wisdom, silence or something worse.;;;;;;;;;;;;;x
+vfoc_beast;Track a Beast;;;;;;;;;;;;;x
+vfoc_beast_desc;Choose a trail and hunt a rare beast. Available all year. You can be §Rwounded§! or §Rmaimed§!.;;;;;;;;;;;;;x
+vfoc_network;Build a Network;;;;;;;;;;;;;x
+vfoc_network_desc;Pay informants to listen for you. Each success raises your §YSpy Network§!, up to level 3.;;;;;;;;;;;;;x
+vfoc_gathering;Family Gathering;;;;;;;;;;;;;x
+vfoc_gathering_desc;Bring the family together for three days: to celebrate, to end old quarrels or to teach the young.;;;;;;;;;;;;;x
+vfoc_cd_1_tt;Has not done this in the last §Yyear§!;;;;;;;;;;;;;x
+vfoc_cd_2_tt;Has not done this in the last §Y2 years§!;;;;;;;;;;;;;x
+vfoc_caravan_1_tt;Low risk: about §G75%§! return with a small profit;;;;;;;;;;;;;x
+vfoc_caravan_2_tt;Medium risk: about §Y55%§! return with a good profit;;;;;;;;;;;;;x
+vfoc_caravan_3_tt;High risk: about §R35%§! return with a fortune\nStewardship of 12 or 18 improves the chances;;;;;;;;;;;;;x
+vfoc_vision_1_tt;Safe, but you may find only silence;;;;;;;;;;;;;x
+vfoc_vision_2_tt;A better chance of a vision, and a worse one of what answers;;;;;;;;;;;;;x
+vfoc_vision_3_tt;Something will almost certainly answer;;;;;;;;;;;;;x
+vfoc_hunt_1_tt;Dangerous, but honest prey;;;;;;;;;;;;;x
+vfoc_hunt_2_tt;§RVery dangerous§!, with the greatest glory;;;;;;;;;;;;;x
+vfoc_hunt_3_tt;A strange and holy animal. Nobody knows how it ends;;;;;;;;;;;;;x
+vfoc_careful_tt;The safer way. Martial of 12 or 20 and the Hunter trait help;;;;;;;;;;;;;x
+vfoc_network_tt;About §Y55%§! chance to raise your §YSpy Network§! by one level. Intrigue of 12 or 18 helps;;;;;;;;;;;;;x
+EVTOPTB_VFOC_WOL_3010;A gift says it better than I can.;;;;;;;;;;;;;x
+EVTOPTB_VFOC_WOL_3022;Remind them that I rule here.;;;;;;;;;;;;;x
+EVTOPTB_VFOC_WOL_3032;Ask for advice about ruling.;;;;;;;;;;;;;x
+EVTOPTB_VFOC_WOL_3042;Teach, before anything else.;;;;;;;;;;;;;x
+EVTOPTB_VFOC_WOL_3050;Let them settle it. I only bring the wine.;;;;;;;;;;;;;x
+EVTOPTB_VFOC_WOL_3060;A little rivalry makes them strong.;;;;;;;;;;;;;x
+EVTOPTB_VFOC_WOL_5210;Take him out and run until dark.;;;;;;;;;;;;;x
+EVTOPTB_VFOC_WOL_5211;He sleeps in my room tonight.;;;;;;;;;;;;;x
+EVTOPTB_VFOC_WOL_5230;Pay for the other dog, and train mine better.;;;;;;;;;;;;;x

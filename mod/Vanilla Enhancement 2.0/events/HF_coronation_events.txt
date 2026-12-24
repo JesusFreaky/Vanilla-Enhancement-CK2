@@ -5994,7 +5994,7 @@ character_event = {
 				}
 
 				30 = { # Become Hedonist
-					trigger = { lifestyle_traits < 1 }
+					trigger = { can_gain_lifestyle_hedonist_trigger = yes }
 
 					mult_modifier = {
 						factor = 1.5
@@ -6130,7 +6130,10 @@ character_event = {
 	option = {
 		name = EVTOPTAHF20238
 
-		add_trait = hedonist
+		if = {
+			limit = { can_gain_lifestyle_hedonist_trigger = yes }
+			add_trait = hedonist
+		}
 		character_event = { id = HF.20239 } # Proceed with the coronation
 	}
 }
@@ -8146,7 +8149,7 @@ character_event = {
 				}
 			}
 
-			character_event = { id = HF.20325 }
+			long_character_event = { id = HF.20325 }
 		}
 	}
 
@@ -8160,11 +8163,11 @@ character_event = {
 }
 
 # Coronation guest: coronation_priest is impressed by the feast
-character_event = {
+long_character_event = {
 	id = HF.20325
 	desc = EVTDESCHFA20325
 	picture = GFX_evt_church_council
-	border = GFX_event_normal_frame_diplomacy
+	border = GFX_event_long_frame_diplomacy
 
 	is_triggered_only = yes
 	hide_new = yes

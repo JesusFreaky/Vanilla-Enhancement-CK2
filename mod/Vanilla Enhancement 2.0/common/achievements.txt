@@ -1425,7 +1425,7 @@ GO_WEST_YOUNG_MONGOL = {
 			independent = yes
 			higher_real_tier_than = DUKE
 			primary_title = {
-				region = world_europe_west_brittania
+				region = world_europe_west_british_isles
 			}
 		}
 	}
@@ -2080,18 +2080,18 @@ WHITE_HUN = {
 	possible = {
 		is_ironman = yes
 		is_alternate_start = no
-		character = c_191920
+		always = no # personagem da India
 	}
 
 	happened = {
 		higher_real_tier_than = DUKE
 		independent = yes
-		completely_controls = k_rajputana
-		completely_controls = k_delhi
+		always = no
+		always = no
 		completely_controls = k_kashmir
 		completely_controls = k_transoxiana
 		completely_controls = k_khotan
-		completely_controls = k_punjab
+		always = no
 	}
 }
 

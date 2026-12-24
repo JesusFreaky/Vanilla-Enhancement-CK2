@@ -18,3 +18,13 @@ b_prum = temple
 
 # History
 790.1.1 = { culture = german }
+
+# VE great work: inicio
+805.1.1 = {
+	build_wonder = wonder_cathedral_aachen
+	set_wonder_stage = 2
+}
+1414.1.1 = {
+	set_wonder_stage = 4
+}
+# VE great work: fim

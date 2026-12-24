@@ -1,0 +1,324 @@
+hermetics_transmutation;Transmutation;;;;;;;;;;;;;x
+hermetics_transmutation_desc;Turn §YEsoteric Knowledge§! into gold: about §Yone year of income§!, from 75 to 300. Can be done every §Y3 years§!.;;;;;;;;;;;;;x
+hermetics_transmutation_power_desc;Unlocks a decision in the §YIntrigue§! menu: turn §YEsoteric Knowledge§! into gold worth about one year of income. Every 3 years.\n;;;;;;;;;;;;;x
+hermes_transmutation_cooldown_tt;Has not used Transmutation in the last 3 years\n;;;;;;;;;;;;;x
+hermetics_forge_invention;Forge Invention;;;;;;;;;;;;;x
+hermetics_forge_invention_desc;Build one of the five great Hermetic inventions and keep it as an artifact. Can be done every §Y10 years§!.;;;;;;;;;;;;;x
+hermetics_forge_invention_power_desc;Unlocks a decision in the §YIntrigue§! menu: choose one of five inventions, such as the §YHandgun§! or the §YCompass§!. Every 10 years.\n;;;;;;;;;;;;;x
+hermes_forge_cooldown_tt;Has not forged an invention in the last 10 years\n;;;;;;;;;;;;;x
+hermes_forge_all_tt;Does NOT already own all five inventions\n;;;;;;;;;;;;;x
+hermes_forge_effect_tt;You choose which invention to build\n;;;;;;;;;;;;;x
+hermes_opus_wait_tt;The book will be ready in one year\n;;;;;;;;;;;;;x
+hermetics_seek_mission;Seek a Hermetic Mission;;;;;;;;;;;;;x
+hermetics_seek_mission_desc;Ask your fellow Hermetics for a mission now, instead of waiting for one. Missions reward §YEsoteric Knowledge§!. Can be done §Yonce a year§!.;;;;;;;;;;;;;x
+hermes_mission_cooldown_tt;Has not asked for a mission in the last year\n;;;;;;;;;;;;;x
+hermes_mission_giver_tt;A free Hermetic in diplomatic range does not dislike you\n;;;;;;;;;;;;;x
+hermes_mission_effect_tt;A fellow Hermetic offers you a mission\n;;;;;;;;;;;;;x
+hermes_lab_start_tt;You choose the size and the price of the laboratory\n;;;;;;;;;;;;;x
+hermes_lab_cheap_tt;Ready in 6 months: §G+1§! learning\n;;;;;;;;;;;;;x
+hermes_lab_good_tt;Ready in 6 months: §G+3§! learning\n;;;;;;;;;;;;;x
+hermes_lab_best_tt;Ready in 6 months: §G+5§! learning\n;;;;;;;;;;;;;x
+hermes_vision_war;Vision of War;;;;;;;;;;;;;x
+hermes_vision_war_desc;The water showed the battles to come.;;;;;;;;;;;;;x
+hermes_vision_family;Vision of Family;;;;;;;;;;;;;x
+hermes_vision_family_desc;The water showed the future of this bloodline.;;;;;;;;;;;;;x
+hermes_vision_power;Vision of Power;;;;;;;;;;;;;x
+hermes_vision_power_desc;The water showed who will betray and who will obey.;;;;;;;;;;;;;x
+EVTNAME_HERMES.10;The Verdict on My Paper;;;;;;;;;;;;;x
+EVTOPTA_HERMES.10;I will do better next time.;;;;;;;;;;;;;x
+EVTOPTB_HERMES.10;A fair result.;;;;;;;;;;;;;x
+EVTOPTC_HERMES.10;They could not refute a single line.;;;;;;;;;;;;;x
+EVTOPTD_HERMES.10;This will change everything!;;;;;;;;;;;;;x
+EVTDESCA_HERMES.10;My fellow Hermetics found my paper simple. Still, I learned something from writing it.;;;;;;;;;;;;;x
+EVTDESCB_HERMES.10;My paper was accepted. It is solid work, and my fellow Hermetics thanked me for it.;;;;;;;;;;;;;x
+EVTDESCC_HERMES.10;My paper was praised by everyone who read it. Letters keep arriving with questions.;;;;;;;;;;;;;x
+EVTDESCD_HERMES.10;My paper is a revolution. Scholars far from here are copying it, and my own realm is already using what I found.;;;;;;;;;;;;;x
+EVTNAME_HERMES.20;The Water Is Still;;;;;;;;;;;;;x
+EVTDESC_HERMES.20;The candles burn low and the water stops moving. I can ask it one question. What do I want to see?;;;;;;;;;;;;;x
+EVTOPTA_HERMES.20;Show me the §Ybattles§! to come.;;;;;;;;;;;;;x
+EVTOPTB_HERMES.20;Show me the future of my §Yfamily§!.;;;;;;;;;;;;;x
+EVTOPTC_HERMES.20;Show me who holds §Ypower§!.;;;;;;;;;;;;;x
+EVTNAME_HERMES.30;Written in the Stars;;;;;;;;;;;;;x
+EVTDESC_HERMES.30;I have drawn the sky as it was on the night my child was born. The stars leave one choice to me.;;;;;;;;;;;;;x
+EVTOPTA_HERMES.30;A great §Ycommander§!.;;;;;;;;;;;;;x
+EVTOPTB_HERMES.30;A voice that §Ykings§! obey.;;;;;;;;;;;;;x
+EVTOPTC_HERMES.30;A keeper of §Ygold§!.;;;;;;;;;;;;;x
+EVTOPTD_HERMES.30;A master of §Ysecrets§!.;;;;;;;;;;;;;x
+EVTOPTE_HERMES.30;A great §Yscholar§!.;;;;;;;;;;;;;x
+EVTNAME_HERMES.50;The Work of a Lifetime;;;;;;;;;;;;;x
+EVTDESC_HERMES.50;The drawings are ready and so is the forge. I can build only one of them now.;;;;;;;;;;;;;x
+EVTOPTA_HERMES.50;The §YHandgun§!.;;;;;;;;;;;;;x
+EVTOPTB_HERMES.50;The §YCompass§!.;;;;;;;;;;;;;x
+EVTOPTC_HERMES.50;The §YCypher Machine§!.;;;;;;;;;;;;;x
+EVTOPTD_HERMES.50;The §YPlate Armor§!.;;;;;;;;;;;;;x
+EVTOPTE_HERMES.50;The §YGlasses§!, for older eyes.;;;;;;;;;;;;;x
+EVTNAME_HERMES.60;Magnum Opus;;;;;;;;;;;;;x
+EVTDESC_HERMES.60;It is time to write down all that I know. What will my great book be about?;;;;;;;;;;;;;x
+EVTOPTA_HERMES.60;Theurgy: the §Yrituals§!.;;;;;;;;;;;;;x
+EVTOPTB_HERMES.60;Theurgy: §Ycontemplation§!.;;;;;;;;;;;;;x
+EVTOPTC_HERMES.60;Astrology: the §Ystars§!.;;;;;;;;;;;;;x
+EVTOPTD_HERMES.60;Astrology: the §Yplanets§!.;;;;;;;;;;;;;x
+EVTOPTE_HERMES.60;Alchemy: the §Ypanacea§!.;;;;;;;;;;;;;x
+EVTOPTF_HERMES.60;Alchemy: §Ytransmutation§!.;;;;;;;;;;;;;x
+EVTNAME_HERMES.70;Plans for a Laboratory;;;;;;;;;;;;;x
+EVTDESC_HERMES.70;I need a place to work in peace. How much am I ready to spend on it?;;;;;;;;;;;;;x
+EVTOPTA_HERMES.70;A small room is enough.;;;;;;;;;;;;;x
+EVTOPTB_HERMES.70;A proper laboratory.;;;;;;;;;;;;;x
+EVTOPTC_HERMES.70;The best in the world!;;;;;;;;;;;;;x
+EVTOPTD_HERMES.70;Not now.;;;;;;;;;;;;;x
+EVTNAME_HERMES.71;The Laboratory Is Ready;;;;;;;;;;;;;x
+EVTDESC_HERMES.71;The last furnace is in place and the first flask is already boiling. The laboratory is ready.;;;;;;;;;;;;;x
+EVTOPTA_HERMES.71;Small, but mine.;;;;;;;;;;;;;x
+EVTOPTB_HERMES.71;Now the real work begins.;;;;;;;;;;;;;x
+EVTOPTC_HERMES.71;There is nothing like it anywhere.;;;;;;;;;;;;;x
+ve_recent_curse;Drained by a Curse;;;;;;;;;;;;;x
+ve_recent_curse_desc;The last curse took a toll on this character.;;;;;;;;;;;;;x
+ve_recent_curse_tt;§Y[From.GetTitledFirstName]§! has not cursed anyone in the last 5 years;;;;;;;;;;;;;x
+ve_recent_possession;Demons at Rest;;;;;;;;;;;;;x
+ve_recent_possession_desc;The last summoning still weighs on this character.;;;;;;;;;;;;;x
+ve_recent_possession_tt;§Y[From.GetTitledFirstName]§! has not tried to possess anyone in the last 3 years;;;;;;;;;;;;;x
+ve_recent_lifeforce;Stolen Years;;;;;;;;;;;;;x
+ve_recent_lifeforce_desc;This body cannot absorb another life so soon.;;;;;;;;;;;;;x
+ve_recent_lifeforce_tt;§Y[From.GetTitledFirstName]§! has not absorbed a life in the last 10 years;;;;;;;;;;;;;x
+ve_recent_unholy_birth;Unholy Ritual;;;;;;;;;;;;;x
+ve_recent_unholy_birth_desc;Such a ritual cannot be repeated so soon.;;;;;;;;;;;;;x
+ve_recent_unholy_birth_tt;§Y[From.GetTitledFirstName]§! has not performed this ritual in the last 10 years, or has a mission for it;;;;;;;;;;;;;x
+ve_recent_sacrifice;Recent Sacrifice;;;;;;;;;;;;;x
+ve_recent_sacrifice_desc;Another sacrifice this year would please no one, and somebody may notice.;;;;;;;;;;;;;x
+opinion_ve_survived_dark_divorce;Survived a Dark Ritual;;;;;;;;;;;;;x
+EVTNAME_VSEI.1;The Curse Fades;;;;;;;;;;;;;x
+EVTDESC_VSEI.1;Days have passed and my victim is still in good health. The curse found nothing to hold on to, and somebody saw the candles burning in my chamber.;;;;;;;;;;;;;x
+EVTOPTA_VSEI.1;I will have to wait.;;;;;;;;;;;;;x
+EVTNAME_VSEI.2;The Ritual Fails;;;;;;;;;;;;;x
+EVTDESC_VSEI.2;I spoke every word, and nothing came. [dark_divorce_target.GetFirstName] is still alive, and now looks at me as if [dark_divorce_target.GetSheHe] knew what I tried to do.;;;;;;;;;;;;;x
+EVTOPTA_VSEI.2;Smile, and say nothing.;;;;;;;;;;;;;x
+ve_sufi;The Sufi Path;;;;;;;;;;;;;x
+ve_sufi_desc;The Sufis seek God through remembrance, poverty and love, and not only through the law. A seeker follows a master, serves the poor, and learns to rule the self before ruling others.;;;;;;;;;;;;;x
+ve_sufi_leader_desc;[GetSocietyLeaderDesc];;;;;;;;;;;;;x
+currency_name_ve_sufi;Devotion;;;;;;;;;;;;;x
+ve_sufi_rank_1_male;Murid;;;;;;;;;;;;;x
+ve_sufi_rank_1_female;Murid;;;;;;;;;;;;;x
+ve_sufi_rank_2_male;Salik;;;;;;;;;;;;;x
+ve_sufi_rank_2_female;Salik;;;;;;;;;;;;;x
+ve_sufi_rank_3_male;Khalifa;;;;;;;;;;;;;x
+ve_sufi_rank_3_female;Khalifa;;;;;;;;;;;;;x
+ve_sufi_rank_4_male;Shaykh;;;;;;;;;;;;;x
+ve_sufi_rank_4_female;Shaykha;;;;;;;;;;;;;x
+ve_hasidim;The Hasidim;;;;;;;;;;;;;x
+ve_hasidim_desc;The Hasidim, the pious ones, do more than the Law asks of them. They study together, give in secret, pray slowly, and keep the communities of Israel united wherever they live.;;;;;;;;;;;;;x
+ve_hasidim_leader_desc;[GetSocietyLeaderDesc];;;;;;;;;;;;;x
+currency_name_ve_hasidim;Devotion;;;;;;;;;;;;;x
+ve_hasidim_rank_1_male;Talmid;;;;;;;;;;;;;x
+ve_hasidim_rank_1_female;Talmid;;;;;;;;;;;;;x
+ve_hasidim_rank_2_male;Haver;;;;;;;;;;;;;x
+ve_hasidim_rank_2_female;Haver;;;;;;;;;;;;;x
+ve_hasidim_rank_3_male;Hakham;;;;;;;;;;;;;x
+ve_hasidim_rank_3_female;Hakham;;;;;;;;;;;;;x
+ve_hasidim_rank_4_male;Gaon;;;;;;;;;;;;;x
+ve_hasidim_rank_4_female;Gaon;;;;;;;;;;;;;x
+String_ve_Rabia;Rabia of Basra;;;;;;;;;;;;;x
+String_ve_Hillel;Hillel the Elder;;;;;;;;;;;;;x
+String_ve_lodge;lodge;;;;;;;;;;;;;x
+String_ve_study_house;house of study;;;;;;;;;;;;;x
+String_ve_the_Path;the Path;;;;;;;;;;;;;x
+String_ve_the_Torah;the Torah;;;;;;;;;;;;;x
+String_ve_in_retreat;in retreat;;;;;;;;;;;;;x
+EVTDESC_4402_RETREAT;[Root.GetMOGreeting], [Root.GetSocietyRank] [Root.GetFirstName]\n\nA ruler hears many voices and seldom has silence. I ask you to leave the court for a while and spend your days in prayer, study and fasting. You will come back a better [Root.GetManWoman].\n\n[Root.GetMOFarewell],\nSigned, [monastic_leader.GetSocietyRank] [monastic_leader.GetFirstName];;;;;;;;;;;;;x
+EVTOPTA_MNM_4200_PIOUS;Fascinating! I shall visit the garden where this feat has been accomplished.;;;;;;;;;;;;;x
+ve_faith_devotion;Ask for a Grace;;;;;;;;;;;;;x
+ve_faith_devotion_desc;Spend some days in prayer and silence, and ask for one thing: §YPeace§!, §YConcord§! or §YWisdom§!. The grace lasts §Y3 years§!.;;;;;;;;;;;;;x
+ve_faith_devotion_power_desc;Unlocks a decision in the §YIntrigue§! menu: choose a grace of §YPeace§! (health and piety), §YConcord§! (vassals and family) or §YWisdom§! (learning and stewardship). Lasts 3 years.\n;;;;;;;;;;;;;x
+ve_faith_open_doors;Open the Doors to the Poor;;;;;;;;;;;;;x
+ve_faith_open_doors_desc;The brethren of [Root.Society.GetName] feed the poor and care for the sick in your capital for §Y5 years§!.;;;;;;;;;;;;;x
+ve_faith_open_doors_power_desc;Unlocks a decision in the §YIntrigue§! menu: for 5 years your capital has §Gless revolt risk§!, §Gmore tax§! and §Gbetter defence against disease§!.\n;;;;;;;;;;;;;x
+ve_faith_blessing;Blessing of the Realm;;;;;;;;;;;;;x
+ve_faith_blessing_desc;The whole of [Root.Society.GetName] prays for you and your realm. The blessing lasts §Y5 years§!, and can be asked for every §Y10 years§!.;;;;;;;;;;;;;x
+ve_faith_blessing_power_desc;Unlocks a decision in the §YIntrigue§! menu: for 5 years, §G+10§! vassal opinion, better morale, less revolt risk and more piety. Every 10 years.\n;;;;;;;;;;;;;x
+ve_faith_care_for_sick;Care for the Sick;;;;;;;;;;;;;x
+ve_faith_care_for_sick_desc;Ask the healers of [From.Society.GetName] to care for §Y[Root.GetTitledFirstName]§!.;;;;;;;;;;;;;x
+ve_faith_care_for_sick_power_desc;Enables §Gright-clicking§! yourself, relatives, courtiers, vassals, your liege or fellow members who are ill, to try to heal a disease. It works about §Y6 times in 10§!. Every 3 years.;;;;;;;;;;;;;x
+ve_faith_care_for_sick_effect_tt;The healers will try to cure §Y[ve_faith_patient.GetTitledFirstName]§!\n;;;;;;;;;;;;;x
+ve_faith_devotion_cd_tt;Has not asked for a grace in the last 3 years\n;;;;;;;;;;;;;x
+ve_faith_open_doors_cd_tt;Has not opened the doors to the poor in the last 5 years\n;;;;;;;;;;;;;x
+ve_faith_blessing_cd_tt;Has not received the blessing in the last 10 years\n;;;;;;;;;;;;;x
+ve_faith_care_for_sick_cd_tt;Has not called the healers in the last 3 years\n;;;;;;;;;;;;;x
+ve_faith_peace;Grace of Peace;;;;;;;;;;;;;x
+ve_faith_peace_desc;This character sleeps well and fears little.;;;;;;;;;;;;;x
+ve_faith_concord;Grace of Concord;;;;;;;;;;;;;x
+ve_faith_concord_desc;This character listens before speaking.;;;;;;;;;;;;;x
+ve_faith_wisdom;Grace of Wisdom;;;;;;;;;;;;;x
+ve_faith_wisdom_desc;This character thinks before deciding.;;;;;;;;;;;;;x
+ve_faith_blessing_mod;Blessing of the Realm;;;;;;;;;;;;;x
+ve_faith_blessing_mod_desc;The faithful pray for this ruler every day.;;;;;;;;;;;;;x
+ve_faith_open_doors_mod;Doors Open to the Poor;;;;;;;;;;;;;x
+ve_faith_open_doors_mod_desc;The brethren feed the poor and care for the sick here.;;;;;;;;;;;;;x
+opinion_ve_cared_for_me;Cared for Me;;;;;;;;;;;;;x
+EVTNAME_VFE.1;Days of Silence;;;;;;;;;;;;;x
+EVTDESC_VFE.1;I left the letters unopened and the petitioners waiting, and gave these days to prayer and silence. If I could ask for a single thing, what would it be?;;;;;;;;;;;;;x
+EVTOPTA_VFE.1;§YPeace§!, for a tired heart.;;;;;;;;;;;;;x
+EVTOPTB_VFE.1;§YConcord§!, for my house and my vassals.;;;;;;;;;;;;;x
+EVTOPTC_VFE.1;§YWisdom§!, for the days to come.;;;;;;;;;;;;;x
+EVTNAME_VFE.3;The Fever Breaks;;;;;;;;;;;;;x
+EVTDESCA_VFE.3;The healers of [Root.Society.GetName] did not leave the bedside of [ve_faith_patient.GetTitledFirstName] for days. This morning [ve_faith_patient.GetSheHe] sat up and asked for bread.;;;;;;;;;;;;;x
+EVTDESCB_VFE.3;The healers of [Root.Society.GetName] did not leave my bedside for days. This morning I woke up hungry, and they laughed with relief.;;;;;;;;;;;;;x
+EVTOPTA_VFE.3;Thanks be given!;;;;;;;;;;;;;x
+EVTNAME_VFE.4;No Better, No Worse;;;;;;;;;;;;;x
+EVTDESC_VFE.4;The healers of [Root.Society.GetName] did all they knew. The illness is still there, but nobody was left alone with it.;;;;;;;;;;;;;x
+EVTOPTA_VFE.4;They did what they could.;;;;;;;;;;;;;x
+ve_merchants_republic_gain;Patrician of a merchant republic;;;;;;;;;;;;;x
+ve_trade_venture_cd_tt;Has not used this power in the last 2 years\n;;;;;;;;;;;;;x
+ve_trade_charter_cd_tt;Has not used this power in the last 5 years\n;;;;;;;;;;;;;x
+ve_trade_loan_cd_tt;Has not used this power in the last 2 years\n;;;;;;;;;;;;;x
+ve_trade_call_debts_cd_tt;Has not used this power in the last 3 years\n;;;;;;;;;;;;;x
+ve_trade_embargo_cd_tt;Has not used this power in the last 5 years\n;;;;;;;;;;;;;x
+ve_trade_monopoly_cd_tt;Has not used this power in the last 10 years\n;;;;;;;;;;;;;x
+ve_trade_venture;Finance a Trade Venture;;;;;;;;;;;;;x
+ve_trade_venture_desc;Put §Y50§!, §Y150§! or §Y300§! gold into a merchant expedition. The better your §Ystewardship§!, the better the odds. Every §Y2 years§!.;;;;;;;;;;;;;x
+ve_trade_venture_power_desc;Unlocks a decision in the §YIntrigue§! menu: invest 50 to 300 gold in an expedition. After a few months you may §Rlose it all§! or §Gmore than double it§!, and you always gain §YTrade Credit§!. Every 2 years.\n;;;;;;;;;;;;;x
+ve_trade_venture_effect_tt;You choose how much to invest\n;;;;;;;;;;;;;x
+ve_trade_venture_wait_tt;The expedition returns in 8 to 12 months\n;;;;;;;;;;;;;x
+ve_trade_charter;Grant a Market Charter;;;;;;;;;;;;;x
+ve_trade_charter_desc;The League opens its warehouses in your capital for §Y5 years§!, with §G+20%§! local tax and faster construction.;;;;;;;;;;;;;x
+ve_trade_charter_power_desc;Unlocks a decision in the §YIntrigue§! menu: for 5 years your capital has §G+20%§! local tax, more from cities and faster construction.\n;;;;;;;;;;;;;x
+ve_trade_loan;Offer a Loan;;;;;;;;;;;;;x
+ve_trade_loan_desc;Lend §Y100 gold§! to §Y[Root.GetTitledFirstName]§!. The money will not come back, but the debt will be remembered.;;;;;;;;;;;;;x
+ve_trade_loan_power_desc;Enables §Gright-clicking§! a ruler in diplomatic range to lend them §Y100 gold§!. They will like you more and §Gowe you a favor§!. Every 2 years.;;;;;;;;;;;;;x
+ve_trade_call_debts;Call in Debts;;;;;;;;;;;;;x
+ve_trade_call_debts_desc;Turn §YTrade Credit§! into gold: about §Yone year of income§!, from 75 to 300. Every §Y3 years§!.;;;;;;;;;;;;;x
+ve_trade_call_debts_power_desc;Unlocks a decision in the §YIntrigue§! menu: turn §YTrade Credit§! into gold worth about one year of income. Every 3 years.\n;;;;;;;;;;;;;x
+ve_trade_embargo;Declare an Embargo;;;;;;;;;;;;;x
+ve_trade_embargo_desc;The League closes its markets to §Y[Root.GetTitledFirstName]§!, who loses §R20%§! of taxes for §Y3 years§!. It will not be forgotten.;;;;;;;;;;;;;x
+ve_trade_embargo_power_desc;Enables §Gright-clicking§! a ruler in diplomatic range to close the markets to them: §R-20%§! taxes for 3 years. Members of your own League cannot be targeted. Every 5 years.;;;;;;;;;;;;;x
+ve_trade_embargo_target_tt;§Y[Root.GetTitledFirstName]§! is not under an embargo and does not belong to your own League\n;;;;;;;;;;;;;x
+ve_trade_monopoly;Obtain a Monopoly;;;;;;;;;;;;;x
+ve_trade_monopoly_desc;The League gives you the monopoly of salt, silk or spices in your lands for §Y5 years§!. Every §Y10 years§!.;;;;;;;;;;;;;x
+ve_trade_monopoly_power_desc;Unlocks a decision in the §YIntrigue§! menu: for 5 years, §G+15%§! taxes, §G+2§! stewardship and happier mayors. Every 10 years.\n;;;;;;;;;;;;;x
+ve_trade_monopoly_mod;Trade Monopoly;;;;;;;;;;;;;x
+ve_trade_monopoly_mod_desc;Nobody sells in these lands without paying this ruler first.;;;;;;;;;;;;;x
+ve_trade_embargo_mod;Trade Embargo;;;;;;;;;;;;;x
+ve_trade_embargo_mod_desc;The Merchant League has closed its markets to this ruler.;;;;;;;;;;;;;x
+ve_trade_charter_mod;Market Charter;;;;;;;;;;;;;x
+ve_trade_charter_mod_desc;The Merchant League keeps its warehouses here.;;;;;;;;;;;;;x
+opinion_ve_trade_loan;Lent Me Money;;;;;;;;;;;;;x
+opinion_ve_trade_embargo;Closed the Markets to Me;;;;;;;;;;;;;x
+EVTNAME_VMER.1;A New Venture;;;;;;;;;;;;;x
+EVTDESC_VMER.1;The captain spreads the map over the table and puts a finger on a port I have never heard of. The profit could be great, and so could the storm. How much do I put into it?;;;;;;;;;;;;;x
+EVTOPTA_VMER.1;§YA small share§! will do.;;;;;;;;;;;;;x
+EVTOPTB_VMER.1;I will take §Ya fair share§!.;;;;;;;;;;;;;x
+EVTOPTC_VMER.1;Fill §Yevery ship§!!;;;;;;;;;;;;;x
+EVTOPTD_VMER.1;Not this time.;;;;;;;;;;;;;x
+EVTNAME_VMER.3;Nothing Came Back;;;;;;;;;;;;;x
+EVTDESC_VMER.3;The storm took two ships and bandits took the rest. The captain sent a letter with many apologies and no gold. Still, I learned which routes to avoid.;;;;;;;;;;;;;x
+EVTOPTA_VMER.3;Such is trade.;;;;;;;;;;;;;x
+EVTNAME_VMER.4;Neither Rich nor Poor;;;;;;;;;;;;;x
+EVTDESC_VMER.4;The expedition returned, sold everything, and paid its costs. I have my money back, and a few new names in my book.;;;;;;;;;;;;;x
+EVTOPTA_VMER.4;It could have been worse.;;;;;;;;;;;;;x
+EVTNAME_VMER.5;A Good Profit;;;;;;;;;;;;;x
+EVTDESC_VMER.5;The caravans came back lighter than they left, and the chests came back heavier. The buyers are already asking when the next one leaves.;;;;;;;;;;;;;x
+EVTOPTA_VMER.5;Now that is a good trade!;;;;;;;;;;;;;x
+EVTNAME_VMER.6;A Fortune!;;;;;;;;;;;;;x
+EVTDESC_VMER.6;They were the first to arrive, and the whole city wanted to buy. The captain laughs as he empties the last chest on my table, and there are more outside.;;;;;;;;;;;;;x
+EVTOPTA_VMER.6;Count it again!;;;;;;;;;;;;;x
+EVTNAME_VMER.20;The Markets Are Closed;;;;;;;;;;;;;x
+EVTDESC_VMER.20;The merchants packed their stalls overnight and the ships sailed without unloading. By order of [From.GetTitledFirstName], the Merchant League no longer trades in my lands.;;;;;;;;;;;;;x
+EVTOPTA_VMER.20;[From.GetFirstName] will pay for this!;;;;;;;;;;;;;x
+EVTNAME_VMER.21;A Generous Loan;;;;;;;;;;;;;x
+EVTDESC_VMER.21;[From.GetTitledFirstName] sent me a chest with a hundred gold coins and a very polite letter. There is no date for paying it back, and that is what worries me.;;;;;;;;;;;;;x
+EVTOPTA_VMER.21;I will remember it. So will [From.GetSheHe].;;;;;;;;;;;;;x
+EVTNAME_VMER.110;A New Market;;;;;;;;;;;;;x
+EVTDESC_VMER.110;The first stalls opened before the walls were finished. The League has already sent its agents, its scales, and its thanks.;;;;;;;;;;;;;x
+EVTOPTA_VMER.110;Let them come and trade.;;;;;;;;;;;;;x
+EVTDESC_VMER.101;[Root.GetSocietyRank] [Root.GetFirstName],\n\nGold that sleeps in a chest feeds nobody. Our captains have ships and crews, and need partners. Put your name and your money in the next venture.\n\nMay your scales be fair,\n[ve_merchant_leader.GetSocietyRank] [ve_merchant_leader.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_VMER.102;[Root.GetSocietyRank] [Root.GetFirstName],\n\nA ruler in debt is worth more to the League than ten warehouses. Find one who needs gold, and lend it with a smile.\n\nMay your scales be fair,\n[ve_merchant_leader.GetSocietyRank] [ve_merchant_leader.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_VMER.103;[Root.GetSocietyRank] [Root.GetFirstName],\n\nOur caravans pass through your lands and find nowhere to stop. Build a city there, and we will fill its markets.\n\nMay your scales be fair,\n[ve_merchant_leader.GetSocietyRank] [ve_merchant_leader.GetFirstName];;;;;;;;;;;;;x
+quest_ve_merchants_venture;Finance a Venture;;;;;;;;;;;;;x
+quest_ve_merchants_venture_desc;The League wants you to put your own gold into a trade venture.;;;;;;;;;;;;;x
+quest_ve_merchants_venture_tooltip;To complete this mission, use the decision §Y'Finance a Trade Venture'§! and wait for the expedition to return.;;;;;;;;;;;;;x
+quest_ve_merchants_loan;Put a Ruler in Debt;;;;;;;;;;;;;x
+quest_ve_merchants_loan_desc;The League wants a ruler to owe you a favor.;;;;;;;;;;;;;x
+quest_ve_merchants_loan_tooltip;To complete this mission, right-click a ruler and select §Y'Offer a Loan'§!.;;;;;;;;;;;;;x
+quest_ve_merchants_city;Build a City;;;;;;;;;;;;;x
+quest_ve_merchants_city_desc;The League needs a new market in your lands.;;;;;;;;;;;;;x
+quest_ve_merchants_city_tooltip;To complete this mission, build a city holding in a county in your realm.;;;;;;;;;;;;;x
+ve_guild_need_chivalry_power_training;§RNot available now.§! It takes 100 of the society currency, not resting, once every two years\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_power_gym;§RNot available now.§! It takes 100 of the society currency, once every ten months\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_power_commander_fighter_upgrade;§RNot available now.§! It takes 500 of the society currency, not resting, and a leadership trait that can be improved\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_power_commander_holy_upgrade;§RNot available now.§! It takes 500 of the society currency and a leadership trait that can be improved\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_power_weapon;§RNot available now.§! It takes 100 of the society currency and a member with a weapon to spare\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_power_commander_fighter;§RNot available now.§! It takes 500 of the society currency\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_power_commander_holy;§RNot available now.§! It takes 500 of the society currency\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_power_army_fighter;§RNot available now.§! It takes 1000 of the society currency and to be at war, once every two years\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_power_army_holy;§RNot available now.§! It takes to be at war with infidels and 750 of the society currency if defending, or 1000 if attacking, once every two years\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_power_take_bounty;§RNot available now.§! It takes to be healthy, not resting and not in a duel\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_power_holy_castle;§RNot available now.§! It takes 700 of the society currency, a liege of the same religion, and an empty holding slot in the demesne, or much gold to make room for one\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_decision_rest;§RNot available now.§! It takes 100 of the society currency and no duel ahead\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_decision_recovering;§RNot available now.§! It takes a recent wound and no duel ahead\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_decision_merge_trophy;§RNot available now.§! It takes 10 trophies of the same kind\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_power_vote_law;§RNot available now.§! It takes 800 of the society currency, once every five years\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_power_merc_governement;§RNot available now.§! It takes 2000 of the society currency, 750 prestige, peace, and to be a duke or a count with a full demesne under a king or emperor\n;;;;;;;;;;;;;x
+ve_guild_need_chivalry_power_holy_governement;§RNot available now.§! It takes 2000 of the society currency, 500 piety, 250 prestige, peace, and to be a duke or a count with a full demesne under a king or emperor\n;;;;;;;;;;;;;x
+ve_guild_hall;Visit the Hall of [From.Society.GetName];;;;;;;;;;;;;x
+ve_guild_hall_desc;Everything your society offers in one place: training, commanders, armies, bounties and the affairs of the house.;;;;;;;;;;;;;x
+ve_guild_hall_power_desc;§PIntrigue Decision§! Opens the hall of your society, where you use every other power.\n;;;;;;;;;;;;;x
+EVTNAME_VGUILD.1;The Hall;;;;;;;;;;;;;x
+EVTDESC_VGUILD.1;Shields of dead champions hang from the beams, and the living argue under them about who fought best. The steward of the hall raises his head from the book. "What will it be today?";;;;;;;;;;;;;x
+EVTOPTA_VGUILD.1;The §Ytraining yard§!.;;;;;;;;;;;;;x
+EVTOPTB_VGUILD.1;§YSoldiers and contracts§!.;;;;;;;;;;;;;x
+EVTOPTC_VGUILD.1;The §Yaffairs of the house§!.;;;;;;;;;;;;;x
+EVTOPTD_VGUILD.1;Nothing, I was just passing by.;;;;;;;;;;;;;x
+EVTOPTZ_VGUILD;Back to the hall.;;;;;;;;;;;;;x
+EVTNAME_VGUILD.2;The Training Yard;;;;;;;;;;;;;x
+EVTDESC_VGUILD.2;Wood against wood, sweat, and somebody laughing at whoever just fell. There is always room for one more.;;;;;;;;;;;;;x
+EVTNAME_VGUILD.3;Soldiers and Contracts;;;;;;;;;;;;;x
+EVTDESC_VGUILD.3;Maps, lists of names and a board full of wanted men. Here is where steel finds someone to follow.;;;;;;;;;;;;;x
+EVTNAME_VGUILD.4;The Affairs of the House;;;;;;;;;;;;;x
+EVTDESC_VGUILD.4;The door closes and the noise stays outside. Here we speak of rest, of rules, and of those who want a banner of their own.;;;;;;;;;;;;;x
+ve_guild_holy_castle;Offer Land to the Order;;;;;;;;;;;;;x
+ve_merchants_west;The Company of the Golden Scales;;;;;;;;;;;;;x
+ve_merchants_west_desc;From Lisbon to Constantinople, no fair opens without its scales. Its bankers know the debts of every crown in Christendom, and never forget one.\n\nOpen to every faith.;;;;;;;;;;;;;x
+ve_merchants_west_leader_desc;[GetSocietyLeaderDesc];;;;;;;;;;;;;x
+currency_name_ve_merchants_west;Trade Credit;;;;;;;;;;;;;x
+ve_merchants_west_rank_1_male;Trader;;;;;;;;;;;;;x
+ve_merchants_west_rank_1_female;Trader;;;;;;;;;;;;;x
+ve_merchants_west_rank_2_male;Merchant;;;;;;;;;;;;;x
+ve_merchants_west_rank_2_female;Merchant;;;;;;;;;;;;;x
+ve_merchants_west_rank_3_male;Syndic;;;;;;;;;;;;;x
+ve_merchants_west_rank_3_female;Syndic;;;;;;;;;;;;;x
+ve_merchants_west_rank_4_male;Prince of Merchants;;;;;;;;;;;;;x
+ve_merchants_west_rank_4_female;Princess of Merchants;;;;;;;;;;;;;x
+ve_merchants_south;The Karimi Merchants;;;;;;;;;;;;;x
+ve_merchants_south_desc;They carry pepper, gold and salt over the Red Sea and the great deserts. Sultans come and go, but their warehouses stay full.\n\nOpen to every faith.;;;;;;;;;;;;;x
+ve_merchants_south_leader_desc;[GetSocietyLeaderDesc];;;;;;;;;;;;;x
+currency_name_ve_merchants_south;Trade Credit;;;;;;;;;;;;;x
+ve_merchants_south_rank_1_male;Trader;;;;;;;;;;;;;x
+ve_merchants_south_rank_1_female;Trader;;;;;;;;;;;;;x
+ve_merchants_south_rank_2_male;Merchant;;;;;;;;;;;;;x
+ve_merchants_south_rank_2_female;Merchant;;;;;;;;;;;;;x
+ve_merchants_south_rank_3_male;Syndic;;;;;;;;;;;;;x
+ve_merchants_south_rank_3_female;Syndic;;;;;;;;;;;;;x
+ve_merchants_south_rank_4_male;Prince of Merchants;;;;;;;;;;;;;x
+ve_merchants_south_rank_4_female;Princess of Merchants;;;;;;;;;;;;;x
+ve_merchants_north;The Amber Road Company;;;;;;;;;;;;;x
+ve_merchants_north_desc;Furs, amber, wax and silver go down the great rivers in its boats, with an axe under each bench in case the buyer has second thoughts.\n\nOpen to every faith.;;;;;;;;;;;;;x
+ve_merchants_north_leader_desc;[GetSocietyLeaderDesc];;;;;;;;;;;;;x
+currency_name_ve_merchants_north;Trade Credit;;;;;;;;;;;;;x
+ve_merchants_north_rank_1_male;Trader;;;;;;;;;;;;;x
+ve_merchants_north_rank_1_female;Trader;;;;;;;;;;;;;x
+ve_merchants_north_rank_2_male;Merchant;;;;;;;;;;;;;x
+ve_merchants_north_rank_2_female;Merchant;;;;;;;;;;;;;x
+ve_merchants_north_rank_3_male;Syndic;;;;;;;;;;;;;x
+ve_merchants_north_rank_3_female;Syndic;;;;;;;;;;;;;x
+ve_merchants_north_rank_4_male;Prince of Merchants;;;;;;;;;;;;;x
+ve_merchants_north_rank_4_female;Princess of Merchants;;;;;;;;;;;;;x
+ve_merchants_east;The Five Hundred Lords of Trade;;;;;;;;;;;;;x
+ve_merchants_east_desc;Their caravans link the bazaars of Kabul and Samarkand to the markets of Cathay. They bow to every king, and pay none more than what was agreed.\n\nOpen to every faith.;;;;;;;;;;;;;x
+ve_merchants_east_leader_desc;[GetSocietyLeaderDesc];;;;;;;;;;;;;x
+currency_name_ve_merchants_east;Trade Credit;;;;;;;;;;;;;x
+ve_merchants_east_rank_1_male;Trader;;;;;;;;;;;;;x
+ve_merchants_east_rank_1_female;Trader;;;;;;;;;;;;;x
+ve_merchants_east_rank_2_male;Merchant;;;;;;;;;;;;;x
+ve_merchants_east_rank_2_female;Merchant;;;;;;;;;;;;;x
+ve_merchants_east_rank_3_male;Syndic;;;;;;;;;;;;;x
+ve_merchants_east_rank_3_female;Syndic;;;;;;;;;;;;;x
+ve_merchants_east_rank_4_male;Prince of Merchants;;;;;;;;;;;;;x
+ve_merchants_east_rank_4_female;Princess of Merchants;;;;;;;;;;;;;x

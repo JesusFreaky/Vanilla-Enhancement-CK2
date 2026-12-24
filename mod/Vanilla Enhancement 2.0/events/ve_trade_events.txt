@@ -1,0 +1,459 @@
+# VE: eventos das rotas de comercio. Gerado por ve_comercio.py
+namespace = VETR
+
+character_event = {
+	id = VETR.1
+
+	hide_window = yes
+	is_triggered_only = yes # on_yearly_pulse
+
+	only_playable = yes
+	prisoner = no
+
+	trigger = {
+		num_of_trade_posts > 0
+		is_adult = yes
+		is_incapable = no
+		NOT = { has_character_flag = ve_trade_event }
+	}
+
+	immediate = {
+		random = {
+			chance = 35
+
+			set_character_flag = ve_trade_event
+			character_event = { id = VETR.3 days = 1460 }
+			character_event = { id = VETR.2 }
+		}
+	}
+}
+
+character_event = {
+	id = VETR.3
+
+	hide_window = yes
+	is_triggered_only = yes
+
+	immediate = {
+		clr_character_flag = ve_trade_event
+	}
+}
+
+character_event = {
+	id = VETR.2
+
+	hide_window = yes
+	is_triggered_only = yes
+
+	immediate = {
+		random_trade_post = {
+			save_event_target_as = ve_port
+		}
+
+		random_list = {
+			30 = {
+				trigger = {
+					event_target:ve_port = { is_coastal = yes }
+				}
+
+				character_event = { id = VETR.10 }
+			}
+			30 = {
+				trigger = {
+					event_target:ve_port = { is_coastal = no }
+				}
+
+				character_event = { id = VETR.11 }
+			}
+			25 = {
+				character_event = { id = VETR.12 }
+			}
+			40 = {
+				trigger = {
+					any_playable_ruler = {
+						ve_trade_rival_trigger = yes
+					}
+				}
+
+				random_playable_ruler = {
+					limit = { ve_trade_rival_trigger = yes }
+					save_event_target_as = ve_rival
+				}
+				character_event = { id = VETR.13 }
+			}
+			20 = {
+				character_event = { id = VETR.14 }
+			}
+		}
+	}
+}
+
+character_event = {
+	id = VETR.10
+	title = EVTTITLE_VETR_10
+	desc = EVTDESC_VETR_10
+	picture = GFX_evt_merchant_ship_at_sea_republic
+
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_VETR_10
+
+		scaled_wealth = {
+			value = -0.15
+			min = -30
+			max = -400
+		}
+		event_target:ve_port = {
+			add_province_modifier = {
+				name = ve_trade_escort
+				years = 10
+			}
+		}
+
+		ai_chance = {
+			factor = 50
+		}
+	}
+
+	option = {
+		name = EVTOPTB_VETR_10
+
+		random_list = {
+			60 = {
+				prestige = 200
+				scaled_wealth = {
+					value = 0.2
+					min = 30
+					max = 400
+				}
+			}
+			40 = {
+				prestige = -50
+				event_target:ve_port = {
+					add_province_modifier = {
+						name = ve_trade_pirates
+						years = 3
+					}
+				}
+			}
+		}
+
+		ai_chance = {
+			factor = 35
+		}
+	}
+
+	option = {
+		name = EVTOPTC_VETR_10
+
+		event_target:ve_port = {
+			add_province_modifier = {
+				name = ve_trade_pirates
+				years = 3
+			}
+		}
+
+		ai_chance = {
+			factor = 15
+		}
+	}
+}
+
+character_event = {
+	id = VETR.11
+	title = EVTTITLE_VETR_11
+	desc = EVTDESC_VETR_11
+	picture = GFX_evt_merchant_caravan
+
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_VETR_11
+
+		scaled_wealth = {
+			value = -0.2
+			min = -30
+			max = -400
+		}
+		random_list = {
+			55 = {
+				scaled_wealth = {
+					value = 0.5
+					min = 30
+					max = 400
+				}
+			}
+			30 = {
+				scaled_wealth = {
+					value = 0.2
+					min = 30
+					max = 400
+				}
+			}
+			15 = {
+				prestige = 25
+			}
+		}
+
+		ai_chance = {
+			factor = 45
+		}
+	}
+
+	option = {
+		name = EVTOPTB_VETR_11
+
+		scaled_wealth = {
+			value = -0.15
+			min = -30
+			max = -400
+		}
+		event_target:ve_port = {
+			add_province_modifier = {
+				name = ve_trade_inn
+				years = 10
+			}
+		}
+
+		ai_chance = {
+			factor = 45
+		}
+	}
+
+	option = {
+		name = EVTOPTC_VETR_11
+
+		scaled_wealth = {
+			value = 0.25
+			min = 30
+			max = 400
+		}
+		prestige = -100
+
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+character_event = {
+	id = VETR.12
+	title = EVTTITLE_VETR_12
+	desc = EVTDESC_VETR_12
+	picture = GFX_evt_market
+
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_VETR_12
+
+		scaled_wealth = {
+			value = -0.15
+			min = -30
+			max = -400
+		}
+		event_target:ve_port = {
+			add_province_modifier = {
+				name = ve_trade_fair
+				years = 5
+			}
+		}
+		prestige = 100
+
+		ai_chance = {
+			factor = 55
+		}
+	}
+
+	option = {
+		name = EVTOPTB_VETR_12
+
+		scaled_wealth = {
+			value = 0.1
+			min = 30
+			max = 400
+		}
+
+		ai_chance = {
+			factor = 35
+		}
+	}
+
+	option = {
+		name = EVTOPTC_VETR_12
+
+		piety = 25
+
+		ai_chance = {
+			factor = 10
+		}
+	}
+}
+
+character_event = {
+	id = VETR.13
+	title = EVTTITLE_VETR_13
+	desc = EVTDESC_VETR_13
+	picture = GFX_evt_trade_post_republic
+
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_VETR_13
+
+		scaled_wealth = {
+			value = -0.2
+			min = -30
+			max = -400
+		}
+		random_list = {
+			55 = {
+				add_character_modifier = {
+					name = ve_trade_war_won
+					years = 5
+				}
+				event_target:ve_rival = {
+					add_character_modifier = {
+						name = ve_trade_war_lost
+						years = 5
+					}
+				}
+			}
+			45 = {
+				add_character_modifier = {
+					name = ve_trade_war_lost
+					years = 5
+				}
+				event_target:ve_rival = {
+					add_character_modifier = {
+						name = ve_trade_war_won
+						years = 5
+					}
+				}
+			}
+		}
+		event_target:ve_rival = {
+			opinion = {
+				name = opinion_ve_trade_war
+				who = ROOT
+				years = 10
+			}
+		}
+
+		ai_chance = {
+			factor = 30
+		}
+	}
+
+	option = {
+		name = EVTOPTB_VETR_13
+
+		add_character_modifier = {
+			name = ve_trade_pact
+			years = 10
+		}
+		event_target:ve_rival = {
+			add_character_modifier = {
+				name = ve_trade_pact
+				years = 10
+			}
+		}
+		event_target:ve_rival = {
+			opinion = {
+				name = opinion_ve_trade_pact
+				who = ROOT
+				years = 10
+			}
+		}
+
+		ai_chance = {
+			factor = 50
+		}
+	}
+
+	option = {
+		name = EVTOPTC_VETR_13
+
+		if = {
+			limit = { intrigue >= 15 }
+			add_character_modifier = {
+				name = ve_trade_war_won
+				years = 5
+			}
+			event_target:ve_rival = {
+				add_character_modifier = {
+					name = ve_trade_war_lost
+					years = 5
+				}
+			}
+		}
+		else = {
+			prestige = -150
+			event_target:ve_rival = {
+				opinion = {
+					name = opinion_ve_trade_war
+					who = ROOT
+					years = 10
+				}
+			}
+		}
+
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+character_event = {
+	id = VETR.14
+	title = EVTTITLE_VETR_14
+	desc = EVTDESC_VETR_14
+	picture = GFX_evt_trade_post_republic
+
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_VETR_14
+
+		scaled_wealth = {
+			value = 0.3
+			min = 30
+			max = 400
+		}
+		add_character_modifier = {
+			name = ve_trade_monopolist
+			years = 5
+		}
+
+		ai_chance = {
+			factor = 35
+		}
+	}
+
+	option = {
+		name = EVTOPTB_VETR_14
+
+		prestige = 150
+		piety = 50
+		scaled_wealth = {
+			value = 0.1
+			min = 30
+			max = 400
+		}
+
+		ai_chance = {
+			factor = 45
+		}
+	}
+
+	option = {
+		name = EVTOPTC_VETR_14
+
+		piety = 200
+
+		ai_chance = {
+			factor = 20
+		}
+	}
+}

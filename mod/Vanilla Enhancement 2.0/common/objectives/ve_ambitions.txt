@@ -1,0 +1,698 @@
+# Vanilla Enhancement: ambicoes novas em tres niveis (Light, Medium, Great)
+# A recompensa vem do evento de conclusao em events/ve_ambition_events.txt. Cada uma so uma vez por personagem
+
+# Light
+obj_vamb_win_a_duel = {
+	type = character
+
+	potential = {
+		is_playable = yes
+		is_landed = yes
+		is_adult = yes
+		is_incapable = no
+		is_inaccessible_trigger = no
+		NOT = { has_character_modifier = recent_duel_victory }
+		NOT = { trait = craven }
+		NOT = { has_character_flag = vamb_win_a_duel }
+	}
+
+	success = {
+		custom_tooltip = {
+			text = obj_vamb_win_a_duel_tt
+			hidden_tooltip = {
+				has_character_modifier = recent_duel_victory
+			}
+		}
+	}
+
+	effect = {
+		set_character_flag = vamb_win_a_duel
+		custom_tooltip = { text = vamb_reward_10 }
+		character_event = { id = VAMB.10 }
+	}
+
+	abort = {
+		OR = {
+			is_incapable = yes
+			is_playable = no
+			is_landed = no
+			trait = craven
+		}
+	}
+
+	chance = {
+		factor = 90
+
+		mult_modifier = {
+			factor = 2
+			trait = ambitious
+		}
+
+		mult_modifier = {
+			factor = 0.1
+			trait = content
+		}
+	}
+}
+
+# Light
+obj_vamb_host_a_feast = {
+	type = character
+
+	potential = {
+		is_playable = yes
+		is_landed = yes
+		is_adult = yes
+		is_incapable = no
+		is_inaccessible_trigger = no
+		NOR = {
+			has_character_modifier = holding_large_feast
+			has_character_modifier = holding_summer_fair
+			has_character_modifier = holding_diwali_feast
+			has_character_modifier = holding_kali_puja_feast
+			has_character_modifier = holding_zun_feast
+			has_character_modifier = held_sadah_feast_timer
+			has_character_modifier = held_blot_timer
+			has_character_modifier = held_great_tribal_festival_cooldown
+			has_character_modifier = epic_tournament_furusiyya
+		}
+		NOT = { has_character_flag = vamb_host_a_feast }
+	}
+
+	success = {
+		custom_tooltip = {
+			text = obj_vamb_host_a_feast_tt
+			hidden_tooltip = {
+				OR = {
+					has_character_modifier = holding_large_feast
+					has_character_modifier = holding_summer_fair
+					has_character_modifier = holding_diwali_feast
+					has_character_modifier = holding_kali_puja_feast
+					has_character_modifier = holding_zun_feast
+					has_character_modifier = held_sadah_feast_timer
+					has_character_modifier = held_blot_timer
+					has_character_modifier = held_great_tribal_festival_cooldown
+					has_character_modifier = epic_tournament_furusiyya
+				}
+			}
+		}
+	}
+
+	effect = {
+		set_character_flag = vamb_host_a_feast
+		custom_tooltip = { text = vamb_reward_11 }
+		character_event = { id = VAMB.11 }
+	}
+
+	abort = {
+		OR = {
+			is_incapable = yes
+			is_playable = no
+			is_landed = no
+		}
+	}
+
+	chance = {
+		factor = 120
+
+		mult_modifier = {
+			factor = 2
+			trait = ambitious
+		}
+
+		mult_modifier = {
+			factor = 0.1
+			trait = content
+		}
+	}
+}
+
+# Light
+obj_vamb_learn_to_command = {
+	type = character
+
+	potential = {
+		is_playable = yes
+		is_landed = yes
+		is_adult = yes
+		is_incapable = no
+		is_inaccessible_trigger = no
+		vamb_has_commander_trait_trigger = no
+		NOT = { has_character_flag = vamb_learn_to_command }
+	}
+
+	success = {
+		custom_tooltip = {
+			text = obj_vamb_learn_to_command_tt
+			hidden_tooltip = {
+				vamb_has_commander_trait_trigger = yes
+			}
+		}
+	}
+
+	effect = {
+		set_character_flag = vamb_learn_to_command
+		custom_tooltip = { text = vamb_reward_12 }
+		character_event = { id = VAMB.12 }
+	}
+
+	abort = {
+		OR = {
+			is_incapable = yes
+			is_playable = no
+			is_landed = no
+		}
+	}
+
+	chance = {
+		factor = 120
+
+		mult_modifier = {
+			factor = 2
+			trait = ambitious
+		}
+
+		mult_modifier = {
+			factor = 0.1
+			trait = content
+		}
+	}
+}
+
+# Light
+obj_vamb_bury_the_hatchet = {
+	type = character
+
+	potential = {
+		is_playable = yes
+		is_landed = yes
+		is_adult = yes
+		is_incapable = no
+		is_inaccessible_trigger = no
+		num_of_rivals >= 1
+		NOT = { has_character_flag = vamb_bury_the_hatchet }
+	}
+
+	success = {
+		custom_tooltip = {
+			text = obj_vamb_bury_the_hatchet_tt
+			hidden_tooltip = {
+				num_of_rivals < 1
+			}
+		}
+	}
+
+	effect = {
+		set_character_flag = vamb_bury_the_hatchet
+		custom_tooltip = { text = vamb_reward_13 }
+		character_event = { id = VAMB.13 }
+	}
+
+	abort = {
+		OR = {
+			is_incapable = yes
+			is_playable = no
+			is_landed = no
+		}
+	}
+
+	chance = {
+		factor = 45
+
+		mult_modifier = {
+			factor = 2
+			trait = ambitious
+		}
+
+		mult_modifier = {
+			factor = 0.1
+			trait = content
+		}
+	}
+}
+
+# Light
+obj_vamb_own_a_relic = {
+	type = character
+
+	potential = {
+		is_playable = yes
+		is_landed = yes
+		is_adult = yes
+		is_incapable = no
+		is_inaccessible_trigger = no
+		NOT = { any_artifact = { quality >= 4 } }
+		NOT = { has_character_flag = vamb_own_a_relic }
+	}
+
+	success = {
+		custom_tooltip = {
+			text = obj_vamb_own_a_relic_tt
+			hidden_tooltip = {
+				any_artifact = { quality >= 4 }
+			}
+		}
+	}
+
+	effect = {
+		set_character_flag = vamb_own_a_relic
+		custom_tooltip = { text = vamb_reward_14 }
+		character_event = { id = VAMB.14 }
+	}
+
+	abort = {
+		OR = {
+			is_incapable = yes
+			is_playable = no
+			is_landed = no
+		}
+	}
+
+	chance = {
+		factor = 15
+
+		mult_modifier = {
+			factor = 2
+			trait = ambitious
+		}
+
+		mult_modifier = {
+			factor = 0.1
+			trait = content
+		}
+	}
+}
+
+# Medium
+obj_vamb_win_three_wars = {
+	type = character
+
+	potential = {
+		is_playable = yes
+		is_landed = yes
+		is_adult = yes
+		is_incapable = no
+		is_inaccessible_trigger = no
+		higher_real_tier_than = BARON
+		NOT = { has_character_flag = vamb_win_three_wars }
+	}
+
+	creation_effect = {
+		hidden_effect = {
+			set_variable = {
+				which = vamb_wars_won
+				value = 0
+			}
+		}
+	}
+
+	success = {
+		custom_tooltip = {
+			text = obj_vamb_win_three_wars_tt
+			hidden_tooltip = {
+				check_variable = { which = vamb_wars_won value = 3 }
+			}
+		}
+	}
+
+	effect = {
+		set_character_flag = vamb_win_three_wars
+		custom_tooltip = { text = vamb_reward_15 }
+		character_event = { id = VAMB.15 }
+	}
+
+	abort = {
+		OR = {
+			is_incapable = yes
+			is_playable = no
+			is_landed = no
+		}
+	}
+
+	chance = {
+		factor = 120
+
+		mult_modifier = {
+			factor = 2
+			trait = ambitious
+		}
+
+		mult_modifier = {
+			factor = 0.1
+			trait = content
+		}
+	}
+}
+
+# Medium
+obj_vamb_rise_in_the_order = {
+	type = character
+
+	potential = {
+		is_playable = yes
+		is_landed = yes
+		is_adult = yes
+		is_incapable = no
+		is_inaccessible_trigger = no
+		is_in_society = yes
+		society_rank < 3
+		NOT = { has_character_flag = vamb_rise_in_the_order }
+	}
+
+	success = {
+		custom_tooltip = {
+			text = obj_vamb_rise_in_the_order_tt
+			hidden_tooltip = {
+				is_in_society = yes
+				society_rank >= 3
+			}
+		}
+	}
+
+	effect = {
+		set_character_flag = vamb_rise_in_the_order
+		custom_tooltip = { text = vamb_reward_16 }
+		character_event = { id = VAMB.16 }
+	}
+
+	abort = {
+		OR = {
+			is_incapable = yes
+			is_playable = no
+			is_landed = no
+			is_in_society = no
+		}
+	}
+
+	chance = {
+		factor = 120
+
+		mult_modifier = {
+			factor = 2
+			trait = ambitious
+		}
+
+		mult_modifier = {
+			factor = 0.1
+			trait = content
+		}
+	}
+}
+
+# Medium
+obj_vamb_master_of_the_duchy = {
+	type = character
+
+	potential = {
+		is_playable = yes
+		is_landed = yes
+		is_adult = yes
+		is_incapable = no
+		is_inaccessible_trigger = no
+		higher_real_tier_than = COUNT
+		vamb_holds_capital_duchy_trigger = no
+		NOT = { has_character_flag = vamb_master_of_the_duchy }
+	}
+
+	success = {
+		custom_tooltip = {
+			text = obj_vamb_master_of_the_duchy_tt
+			hidden_tooltip = {
+				vamb_holds_capital_duchy_trigger = yes
+			}
+		}
+	}
+
+	effect = {
+		set_character_flag = vamb_master_of_the_duchy
+		custom_tooltip = { text = vamb_reward_17 }
+		character_event = { id = VAMB.17 }
+	}
+
+	abort = {
+		OR = {
+			is_incapable = yes
+			is_playable = no
+			is_landed = no
+		}
+	}
+
+	chance = {
+		factor = 180
+
+		mult_modifier = {
+			factor = 2
+			trait = ambitious
+		}
+
+		mult_modifier = {
+			factor = 0.1
+			trait = content
+		}
+	}
+}
+
+# Medium
+obj_vamb_royal_marriage = {
+	type = character
+
+	potential = {
+		is_playable = yes
+		is_landed = yes
+		is_adult = yes
+		is_incapable = no
+		is_inaccessible_trigger = no
+		has_living_children = yes
+		vamb_child_royal_marriage_trigger = no
+		NOT = { has_character_flag = vamb_royal_marriage }
+	}
+
+	success = {
+		custom_tooltip = {
+			text = obj_vamb_royal_marriage_tt
+			hidden_tooltip = {
+				vamb_child_royal_marriage_trigger = yes
+			}
+		}
+	}
+
+	effect = {
+		set_character_flag = vamb_royal_marriage
+		custom_tooltip = { text = vamb_reward_18 }
+		character_event = { id = VAMB.18 }
+	}
+
+	abort = {
+		OR = {
+			is_incapable = yes
+			is_playable = no
+			is_landed = no
+			has_living_children = no
+		}
+	}
+
+	chance = {
+		factor = 150
+
+		mult_modifier = {
+			factor = 2
+			trait = ambitious
+		}
+
+		mult_modifier = {
+			factor = 0.1
+			trait = content
+		}
+	}
+}
+
+# Medium
+obj_vamb_conquer_my_rival = {
+	type = character
+
+	potential = {
+		is_playable = yes
+		is_landed = yes
+		is_adult = yes
+		is_incapable = no
+		is_inaccessible_trigger = no
+		any_rival = { is_landed = yes }
+		higher_real_tier_than = BARON
+		NOT = { has_character_flag = vamb_conquer_my_rival }
+	}
+
+	creation_effect = {
+		hidden_effect = {
+			clr_character_flag = vamb_beat_rival
+		}
+	}
+
+	success = {
+		custom_tooltip = {
+			text = obj_vamb_conquer_my_rival_tt
+			hidden_tooltip = {
+				has_character_flag = vamb_beat_rival
+			}
+		}
+	}
+
+	effect = {
+		set_character_flag = vamb_conquer_my_rival
+		custom_tooltip = { text = vamb_reward_19 }
+		character_event = { id = VAMB.19 }
+	}
+
+	abort = {
+		OR = {
+			is_incapable = yes
+			is_playable = no
+			is_landed = no
+			AND = {
+				num_of_rivals < 1
+				NOT = { has_character_flag = vamb_beat_rival }
+			}
+		}
+	}
+
+	chance = {
+		factor = 150
+
+		mult_modifier = {
+			factor = 2
+			trait = ambitious
+		}
+
+		mult_modifier = {
+			factor = 0.1
+			trait = content
+		}
+	}
+}
+
+# Great
+obj_vamb_imperial_crown = {
+	type = character
+
+	potential = {
+		is_playable = yes
+		is_landed = yes
+		is_adult = yes
+		is_incapable = no
+		is_inaccessible_trigger = no
+		real_tier = KING
+		independent = yes
+		NOT = { has_character_flag = vamb_imperial_crown }
+	}
+
+	creation_effect = {
+		hidden_effect = {
+			character_event = {
+				id = VAMB.200
+				days = 1000
+				random = 800
+			}
+		}
+	}
+
+	success = {
+		custom_tooltip = {
+			text = obj_vamb_imperial_crown_tt
+			hidden_tooltip = {
+				higher_real_tier_than = KING
+			}
+		}
+	}
+
+	effect = {
+		set_character_flag = vamb_imperial_crown
+		custom_tooltip = { text = vamb_reward_20 }
+		character_event = { id = VAMB.20 }
+	}
+
+	abort = {
+		OR = {
+			is_incapable = yes
+			is_playable = no
+			is_landed = no
+			lower_real_tier_than = KING
+		}
+	}
+
+	chance = {
+		factor = 180
+
+		mult_modifier = {
+			factor = 2
+			trait = ambitious
+		}
+
+		mult_modifier = {
+			factor = 0.1
+			trait = content
+		}
+	}
+}
+
+# Great
+obj_vamb_three_crowns = {
+	type = character
+
+	potential = {
+		is_playable = yes
+		is_landed = yes
+		is_adult = yes
+		is_incapable = no
+		is_inaccessible_trigger = no
+		higher_real_tier_than = DUKE
+		num_of_king_titles < 3
+		NOT = { has_character_flag = vamb_three_crowns }
+	}
+
+	creation_effect = {
+		hidden_effect = {
+			character_event = {
+				id = VAMB.200
+				days = 1000
+				random = 800
+			}
+		}
+	}
+
+	success = {
+		custom_tooltip = {
+			text = obj_vamb_three_crowns_tt
+			hidden_tooltip = {
+				num_of_king_titles >= 3
+			}
+		}
+	}
+
+	effect = {
+		set_character_flag = vamb_three_crowns
+		custom_tooltip = { text = vamb_reward_21 }
+		character_event = { id = VAMB.21 }
+	}
+
+	abort = {
+		OR = {
+			is_incapable = yes
+			is_playable = no
+			is_landed = no
+			lower_real_tier_than = KING
+		}
+	}
+
+	chance = {
+		factor = 120
+
+		mult_modifier = {
+			factor = 2
+			trait = ambitious
+		}
+
+		mult_modifier = {
+			factor = 0.1
+			trait = content
+		}
+	}
+}

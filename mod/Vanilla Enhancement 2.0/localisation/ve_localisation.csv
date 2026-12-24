@@ -31,3 +31,9 @@ convert_tribal_to_temple;Upgrade to Temple;;;;;;;;;;;;;x
 convert_tribal_to_temple_desc;Turn this tribal holding into a §YTemple§!.\n§YNeeds:§! a level 4 hillfort and a county of your faith.\nIf it is the county capital, a §GCastle§! and a §GCity§! are also founded when there is room.;;;;;;;;;;;;;x
 EVTOPTD_CHI_1951;*Skip the Duel Engine*;;;;;;;;;;;;;x
 EVTTOOLTIPHF20329;A foreign guest will take me aside to teach me something.;;;;;;;;;;;;;x
+fewer_than_3_lifestyle_traits_tt;Has room for another lifestyle trait (the limit is 3);;;;;;;;;;;;;x
+chivalry_your_client;Client;;;;;;;;;;;;;x
+chivalry_your_client_desc;This character has recently hired the services of an order or guild.;;;;;;;;;;;;;x
+chivalry_flesh_wound_timer_desc;This character was recently wounded in a duel.;;;;;;;;;;;;;x
+chivalry_gym_timer_desc;This character has recently trained their body.;;;;;;;;;;;;;x
+chivalry_army_timer_desc;This character must wait for the troops to replenish.;;;;;;;;;;;;;x

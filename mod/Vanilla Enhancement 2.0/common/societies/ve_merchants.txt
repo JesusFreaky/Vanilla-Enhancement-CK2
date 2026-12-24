@@ -1,0 +1,1081 @@
+# Ligas de mercadores: uma por grande regiao, abertas a todas as religioes
+
+ve_merchants_west = {
+	primary_attribute = stewardship
+	society_ranks_gfx = generic_ranks
+	opinion_to_other_members = +10
+	opinion_per_rank_above = +5
+	sound = hermetic_society_interface
+
+	indestructible = yes
+	society_influence = no
+
+	non_interference = { always = yes }
+
+	active = { has_dlc = "Mystics" }
+
+	show_society = {
+		has_fighter_societies_western_culture = yes
+		trigger_if = {
+			limit = { NOT = { society_member_of = ve_merchants_west } }
+			is_tribal = no
+			is_nomadic = no
+		}
+	}
+
+	can_join_society = {
+		trigger_if = {
+			limit = { ai = yes }
+			NOT = {
+				is_society_rank_full = {
+					society = ve_merchants_west
+					rank = 1
+				}
+			}
+		}
+		trigger_if = {
+			limit = { has_character_flag = society_join_block }
+			always = no
+		}
+		trigger_else = {
+			has_fighter_societies_western_culture = yes
+			is_adult = yes
+			prisoner = no
+			is_tribal = no
+			is_nomadic = no
+			mercenary = no
+			holy_order = no
+			is_priest = no
+			OR = {
+				stewardship >= 10
+				is_patrician = yes
+				is_merchant_republic = yes
+			}
+			scaled_wealth >= 0.25
+		}
+	}
+
+	potential = { # To remain in society
+		is_nomadic = no
+	}
+
+	society_rank = {
+		level = 1
+		limit = 60
+		startup_limit = 8
+
+		modifier = {
+			stewardship = 1
+			global_tax_modifier = 0.02
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_venture
+		}
+	}
+
+	society_rank = {
+		level = 2
+		limit = 25
+		startup_limit = 5
+
+		modifier = {
+			stewardship = 2
+			global_tax_modifier = 0.03
+			town_opinion = 5
+			build_cost_city_modifier = -0.03
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_charter
+			ve_trade_loan
+		}
+	}
+
+	society_rank = {
+		level = 3
+		limit = 10
+		startup_limit = 3
+
+		modifier = {
+			stewardship = 3
+			diplomacy = 1
+			global_tax_modifier = 0.04
+			town_opinion = 10
+			build_cost_city_modifier = -0.06
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_call_debts
+			ve_trade_embargo
+		}
+	}
+
+	society_rank = {
+		level = 4
+		limit = 1
+		startup_limit = 1
+
+		modifier = {
+			stewardship = 4
+			diplomacy = 2
+			global_tax_modifier = 0.05
+			town_opinion = 15
+			build_cost_city_modifier = -0.1
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_monopoly
+		}
+	}
+
+	monthly_currency_gain = {
+		name = currency_name_ve_merchants_west
+
+		per_attribute = {
+			name = stewardship
+			value = 0.5
+		}
+
+		has_trait = {
+			trait = administrator
+			value = 3
+		}
+
+		has_trait = {
+			trait = diligent
+			value = 1
+		}
+
+		has_trait = {
+			trait = gregarious
+			value = 1
+		}
+
+		has_trait = {
+			trait = ambitious
+			value = 1
+		}
+
+		has_trait = {
+			trait = patient
+			value = 1
+		}
+
+		has_trait = {
+			trait = honest
+			value = 1
+		}
+
+		has_trait = {
+			trait = greedy
+			value = 1
+		}
+
+		has_trait = {
+			trait = genius
+			value = 2
+		}
+
+		has_trait = {
+			trait = quick
+			value = 1
+		}
+
+		has_trait = {
+			trait = shrewd
+			value = 1
+		}
+
+		has_trait = {
+			trait = midas_touched
+			value = 3
+		}
+
+		has_trait = {
+			trait = fortune_builder
+			value = 1
+		}
+
+		society_rank = {
+			rank = 4
+			value = 10
+		}
+
+		triggered_gain = {
+			desc = ve_merchants_republic_gain
+			value = 3
+			trigger = { is_patrician = yes }
+		}
+	}
+
+	member_score_per_attribute = 3
+	member_score_per_rank = 100
+
+	member_score = {
+		value = 10
+
+		mult_modifier = {
+			factor = 3
+			is_patrician = yes
+		}
+		mult_modifier = {
+			factor = 1.5
+			trait = administrator
+		}
+		mult_modifier = {
+			factor = 1.3
+			trait = diligent
+		}
+		mult_modifier = {
+			factor = 1.2
+			trait = greedy
+		}
+	}
+
+	startup_populate = {
+		trigger = {
+			has_fighter_societies_western_culture = yes
+			is_adult = yes
+			ai = yes
+			lower_real_tier_than = KING
+			is_tribal = no
+			is_nomadic = no
+			mercenary = no
+			holy_order = no
+			is_priest = no
+			controls_religion = no
+			is_in_society = no
+			has_secret_religion = no
+
+			OR = {
+				is_patrician = yes
+				stewardship >= 16
+				AND = {
+					stewardship >= 13
+					OR = {
+						trait = administrator
+						trait = greedy
+						trait = genius
+						trait = quick
+						trait = shrewd
+					}
+				}
+			}
+		}
+	}
+}
+
+ve_merchants_south = {
+	primary_attribute = stewardship
+	society_ranks_gfx = generic_ranks
+	opinion_to_other_members = +10
+	opinion_per_rank_above = +5
+	sound = hermetic_society_interface
+
+	indestructible = yes
+	society_influence = no
+
+	non_interference = { always = yes }
+
+	active = { has_dlc = "Mystics" }
+
+	show_society = {
+		has_fighter_societies_southern_culture = yes
+		trigger_if = {
+			limit = { NOT = { society_member_of = ve_merchants_south } }
+			is_tribal = no
+			is_nomadic = no
+		}
+	}
+
+	can_join_society = {
+		trigger_if = {
+			limit = { ai = yes }
+			NOT = {
+				is_society_rank_full = {
+					society = ve_merchants_south
+					rank = 1
+				}
+			}
+		}
+		trigger_if = {
+			limit = { has_character_flag = society_join_block }
+			always = no
+		}
+		trigger_else = {
+			has_fighter_societies_southern_culture = yes
+			is_adult = yes
+			prisoner = no
+			is_tribal = no
+			is_nomadic = no
+			mercenary = no
+			holy_order = no
+			is_priest = no
+			OR = {
+				stewardship >= 10
+				is_patrician = yes
+				is_merchant_republic = yes
+			}
+			scaled_wealth >= 0.25
+		}
+	}
+
+	potential = { # To remain in society
+		is_nomadic = no
+	}
+
+	society_rank = {
+		level = 1
+		limit = 60
+		startup_limit = 8
+
+		modifier = {
+			stewardship = 1
+			global_tax_modifier = 0.02
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_venture
+		}
+	}
+
+	society_rank = {
+		level = 2
+		limit = 25
+		startup_limit = 5
+
+		modifier = {
+			stewardship = 2
+			global_tax_modifier = 0.03
+			town_opinion = 5
+			build_cost_city_modifier = -0.03
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_charter
+			ve_trade_loan
+		}
+	}
+
+	society_rank = {
+		level = 3
+		limit = 10
+		startup_limit = 3
+
+		modifier = {
+			stewardship = 3
+			diplomacy = 1
+			global_tax_modifier = 0.04
+			town_opinion = 10
+			build_cost_city_modifier = -0.06
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_call_debts
+			ve_trade_embargo
+		}
+	}
+
+	society_rank = {
+		level = 4
+		limit = 1
+		startup_limit = 1
+
+		modifier = {
+			stewardship = 4
+			diplomacy = 2
+			global_tax_modifier = 0.05
+			town_opinion = 15
+			build_cost_city_modifier = -0.1
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_monopoly
+		}
+	}
+
+	monthly_currency_gain = {
+		name = currency_name_ve_merchants_south
+
+		per_attribute = {
+			name = stewardship
+			value = 0.5
+		}
+
+		has_trait = {
+			trait = administrator
+			value = 3
+		}
+
+		has_trait = {
+			trait = diligent
+			value = 1
+		}
+
+		has_trait = {
+			trait = gregarious
+			value = 1
+		}
+
+		has_trait = {
+			trait = ambitious
+			value = 1
+		}
+
+		has_trait = {
+			trait = patient
+			value = 1
+		}
+
+		has_trait = {
+			trait = honest
+			value = 1
+		}
+
+		has_trait = {
+			trait = greedy
+			value = 1
+		}
+
+		has_trait = {
+			trait = genius
+			value = 2
+		}
+
+		has_trait = {
+			trait = quick
+			value = 1
+		}
+
+		has_trait = {
+			trait = shrewd
+			value = 1
+		}
+
+		has_trait = {
+			trait = midas_touched
+			value = 3
+		}
+
+		has_trait = {
+			trait = fortune_builder
+			value = 1
+		}
+
+		society_rank = {
+			rank = 4
+			value = 10
+		}
+
+		triggered_gain = {
+			desc = ve_merchants_republic_gain
+			value = 3
+			trigger = { is_patrician = yes }
+		}
+	}
+
+	member_score_per_attribute = 3
+	member_score_per_rank = 100
+
+	member_score = {
+		value = 10
+
+		mult_modifier = {
+			factor = 3
+			is_patrician = yes
+		}
+		mult_modifier = {
+			factor = 1.5
+			trait = administrator
+		}
+		mult_modifier = {
+			factor = 1.3
+			trait = diligent
+		}
+		mult_modifier = {
+			factor = 1.2
+			trait = greedy
+		}
+	}
+
+	startup_populate = {
+		trigger = {
+			has_fighter_societies_southern_culture = yes
+			is_adult = yes
+			ai = yes
+			lower_real_tier_than = KING
+			is_tribal = no
+			is_nomadic = no
+			mercenary = no
+			holy_order = no
+			is_priest = no
+			controls_religion = no
+			is_in_society = no
+			has_secret_religion = no
+
+			OR = {
+				is_patrician = yes
+				stewardship >= 16
+				AND = {
+					stewardship >= 13
+					OR = {
+						trait = administrator
+						trait = greedy
+						trait = genius
+						trait = quick
+						trait = shrewd
+					}
+				}
+			}
+		}
+	}
+}
+
+ve_merchants_north = {
+	primary_attribute = stewardship
+	society_ranks_gfx = generic_ranks
+	opinion_to_other_members = +10
+	opinion_per_rank_above = +5
+	sound = hermetic_society_interface
+
+	indestructible = yes
+	society_influence = no
+
+	non_interference = { always = yes }
+
+	active = { has_dlc = "Mystics" }
+
+	show_society = {
+		has_fighter_societies_northern_culture = yes
+		trigger_if = {
+			limit = { NOT = { society_member_of = ve_merchants_north } }
+			is_tribal = no
+			is_nomadic = no
+		}
+	}
+
+	can_join_society = {
+		trigger_if = {
+			limit = { ai = yes }
+			NOT = {
+				is_society_rank_full = {
+					society = ve_merchants_north
+					rank = 1
+				}
+			}
+		}
+		trigger_if = {
+			limit = { has_character_flag = society_join_block }
+			always = no
+		}
+		trigger_else = {
+			has_fighter_societies_northern_culture = yes
+			is_adult = yes
+			prisoner = no
+			is_tribal = no
+			is_nomadic = no
+			mercenary = no
+			holy_order = no
+			is_priest = no
+			OR = {
+				stewardship >= 10
+				is_patrician = yes
+				is_merchant_republic = yes
+			}
+			scaled_wealth >= 0.25
+		}
+	}
+
+	potential = { # To remain in society
+		is_nomadic = no
+	}
+
+	society_rank = {
+		level = 1
+		limit = 60
+		startup_limit = 8
+
+		modifier = {
+			stewardship = 1
+			global_tax_modifier = 0.02
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_venture
+		}
+	}
+
+	society_rank = {
+		level = 2
+		limit = 25
+		startup_limit = 5
+
+		modifier = {
+			stewardship = 2
+			global_tax_modifier = 0.03
+			town_opinion = 5
+			build_cost_city_modifier = -0.03
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_charter
+			ve_trade_loan
+		}
+	}
+
+	society_rank = {
+		level = 3
+		limit = 10
+		startup_limit = 3
+
+		modifier = {
+			stewardship = 3
+			diplomacy = 1
+			global_tax_modifier = 0.04
+			town_opinion = 10
+			build_cost_city_modifier = -0.06
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_call_debts
+			ve_trade_embargo
+		}
+	}
+
+	society_rank = {
+		level = 4
+		limit = 1
+		startup_limit = 1
+
+		modifier = {
+			stewardship = 4
+			diplomacy = 2
+			global_tax_modifier = 0.05
+			town_opinion = 15
+			build_cost_city_modifier = -0.1
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_monopoly
+		}
+	}
+
+	monthly_currency_gain = {
+		name = currency_name_ve_merchants_north
+
+		per_attribute = {
+			name = stewardship
+			value = 0.5
+		}
+
+		has_trait = {
+			trait = administrator
+			value = 3
+		}
+
+		has_trait = {
+			trait = diligent
+			value = 1
+		}
+
+		has_trait = {
+			trait = gregarious
+			value = 1
+		}
+
+		has_trait = {
+			trait = ambitious
+			value = 1
+		}
+
+		has_trait = {
+			trait = patient
+			value = 1
+		}
+
+		has_trait = {
+			trait = honest
+			value = 1
+		}
+
+		has_trait = {
+			trait = greedy
+			value = 1
+		}
+
+		has_trait = {
+			trait = genius
+			value = 2
+		}
+
+		has_trait = {
+			trait = quick
+			value = 1
+		}
+
+		has_trait = {
+			trait = shrewd
+			value = 1
+		}
+
+		has_trait = {
+			trait = midas_touched
+			value = 3
+		}
+
+		has_trait = {
+			trait = fortune_builder
+			value = 1
+		}
+
+		society_rank = {
+			rank = 4
+			value = 10
+		}
+
+		triggered_gain = {
+			desc = ve_merchants_republic_gain
+			value = 3
+			trigger = { is_patrician = yes }
+		}
+	}
+
+	member_score_per_attribute = 3
+	member_score_per_rank = 100
+
+	member_score = {
+		value = 10
+
+		mult_modifier = {
+			factor = 3
+			is_patrician = yes
+		}
+		mult_modifier = {
+			factor = 1.5
+			trait = administrator
+		}
+		mult_modifier = {
+			factor = 1.3
+			trait = diligent
+		}
+		mult_modifier = {
+			factor = 1.2
+			trait = greedy
+		}
+	}
+
+	startup_populate = {
+		trigger = {
+			has_fighter_societies_northern_culture = yes
+			is_adult = yes
+			ai = yes
+			lower_real_tier_than = KING
+			is_tribal = no
+			is_nomadic = no
+			mercenary = no
+			holy_order = no
+			is_priest = no
+			controls_religion = no
+			is_in_society = no
+			has_secret_religion = no
+
+			OR = {
+				is_patrician = yes
+				stewardship >= 16
+				AND = {
+					stewardship >= 13
+					OR = {
+						trait = administrator
+						trait = greedy
+						trait = genius
+						trait = quick
+						trait = shrewd
+					}
+				}
+			}
+		}
+	}
+}
+
+ve_merchants_east = {
+	primary_attribute = stewardship
+	society_ranks_gfx = generic_ranks
+	opinion_to_other_members = +10
+	opinion_per_rank_above = +5
+	sound = hermetic_society_interface
+
+	indestructible = yes
+	society_influence = no
+
+	non_interference = { always = yes }
+
+	active = { has_dlc = "Mystics" }
+
+	show_society = {
+		has_fighter_societies_eastern_culture = yes
+		trigger_if = {
+			limit = { NOT = { society_member_of = ve_merchants_east } }
+			is_tribal = no
+			is_nomadic = no
+		}
+	}
+
+	can_join_society = {
+		trigger_if = {
+			limit = { ai = yes }
+			NOT = {
+				is_society_rank_full = {
+					society = ve_merchants_east
+					rank = 1
+				}
+			}
+		}
+		trigger_if = {
+			limit = { has_character_flag = society_join_block }
+			always = no
+		}
+		trigger_else = {
+			has_fighter_societies_eastern_culture = yes
+			is_adult = yes
+			prisoner = no
+			is_tribal = no
+			is_nomadic = no
+			mercenary = no
+			holy_order = no
+			is_priest = no
+			OR = {
+				stewardship >= 10
+				is_patrician = yes
+				is_merchant_republic = yes
+			}
+			scaled_wealth >= 0.25
+		}
+	}
+
+	potential = { # To remain in society
+		is_nomadic = no
+	}
+
+	society_rank = {
+		level = 1
+		limit = 60
+		startup_limit = 8
+
+		modifier = {
+			stewardship = 1
+			global_tax_modifier = 0.02
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_venture
+		}
+	}
+
+	society_rank = {
+		level = 2
+		limit = 25
+		startup_limit = 5
+
+		modifier = {
+			stewardship = 2
+			global_tax_modifier = 0.03
+			town_opinion = 5
+			build_cost_city_modifier = -0.03
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_charter
+			ve_trade_loan
+		}
+	}
+
+	society_rank = {
+		level = 3
+		limit = 10
+		startup_limit = 3
+
+		modifier = {
+			stewardship = 3
+			diplomacy = 1
+			global_tax_modifier = 0.04
+			town_opinion = 10
+			build_cost_city_modifier = -0.06
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_call_debts
+			ve_trade_embargo
+		}
+	}
+
+	society_rank = {
+		level = 4
+		limit = 1
+		startup_limit = 1
+
+		modifier = {
+			stewardship = 4
+			diplomacy = 2
+			global_tax_modifier = 0.05
+			town_opinion = 15
+			build_cost_city_modifier = -0.1
+			church_opinion = -5
+		}
+
+		decisions = {
+			ve_trade_monopoly
+		}
+	}
+
+	monthly_currency_gain = {
+		name = currency_name_ve_merchants_east
+
+		per_attribute = {
+			name = stewardship
+			value = 0.5
+		}
+
+		has_trait = {
+			trait = administrator
+			value = 3
+		}
+
+		has_trait = {
+			trait = diligent
+			value = 1
+		}
+
+		has_trait = {
+			trait = gregarious
+			value = 1
+		}
+
+		has_trait = {
+			trait = ambitious
+			value = 1
+		}
+
+		has_trait = {
+			trait = patient
+			value = 1
+		}
+
+		has_trait = {
+			trait = honest
+			value = 1
+		}
+
+		has_trait = {
+			trait = greedy
+			value = 1
+		}
+
+		has_trait = {
+			trait = genius
+			value = 2
+		}
+
+		has_trait = {
+			trait = quick
+			value = 1
+		}
+
+		has_trait = {
+			trait = shrewd
+			value = 1
+		}
+
+		has_trait = {
+			trait = midas_touched
+			value = 3
+		}
+
+		has_trait = {
+			trait = fortune_builder
+			value = 1
+		}
+
+		society_rank = {
+			rank = 4
+			value = 10
+		}
+
+		triggered_gain = {
+			desc = ve_merchants_republic_gain
+			value = 3
+			trigger = { is_patrician = yes }
+		}
+	}
+
+	member_score_per_attribute = 3
+	member_score_per_rank = 100
+
+	member_score = {
+		value = 10
+
+		mult_modifier = {
+			factor = 3
+			is_patrician = yes
+		}
+		mult_modifier = {
+			factor = 1.5
+			trait = administrator
+		}
+		mult_modifier = {
+			factor = 1.3
+			trait = diligent
+		}
+		mult_modifier = {
+			factor = 1.2
+			trait = greedy
+		}
+	}
+
+	startup_populate = {
+		trigger = {
+			has_fighter_societies_eastern_culture = yes
+			is_adult = yes
+			ai = yes
+			lower_real_tier_than = KING
+			is_tribal = no
+			is_nomadic = no
+			mercenary = no
+			holy_order = no
+			is_priest = no
+			controls_religion = no
+			is_in_society = no
+			has_secret_religion = no
+
+			OR = {
+				is_patrician = yes
+				stewardship >= 16
+				AND = {
+					stewardship >= 13
+					OR = {
+						trait = administrator
+						trait = greedy
+						trait = genius
+						trait = quick
+						trait = shrewd
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,1687 @@
+namespace = VGUILD
+# Salao da guilda: um so lugar para todos os poderes das guildas e ordens de cavalaria
+
+character_event = {
+	id = VGUILD.1
+	title = EVTNAME_VGUILD.1
+	desc = EVTDESC_VGUILD.1
+	picture = GFX_evt_melee_chivalry
+	border = GFX_event_normal_frame_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_VGUILD.1
+		character_event = { id = VGUILD.2 }
+	}
+
+	option = {
+		name = EVTOPTB_VGUILD.1
+		character_event = { id = VGUILD.3 }
+	}
+
+	option = {
+		name = EVTOPTC_VGUILD.1
+		character_event = { id = VGUILD.4 }
+	}
+
+	option = {
+		name = EVTOPTD_VGUILD.1
+	}
+}
+
+character_event = {
+	id = VGUILD.2
+	title = EVTNAME_VGUILD.2
+	desc = EVTDESC_VGUILD.2
+	picture = GFX_evt_duel_team
+	border = GFX_event_normal_frame_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = chivalry_power_training
+		trigger = {
+			OR = {
+				is_fighter_societies_trigger = yes
+				is_holyorder_societies_trigger = yes
+			}
+			society_rank >= 1
+			NOT = { has_character_flag = chivalry_requested_training }
+			NOT = { has_character_flag = chivalry_being_trained }
+		}
+		if = {
+			limit = {
+				custom_tooltip = {
+					text = chivalry_block_currency_tooltip
+					NOT = {
+						has_character_flag = chivalry_block_currency
+					}
+				}
+				NOT = { has_quest = mission_chivalry_training }
+				society_currency = 100
+				custom_tooltip = {
+					text = chivalry_timer_training_tooltip
+					OR = {
+						NOT = { has_character_flag = chivalry_timer_training_flag }
+						had_character_flag = { flag = chivalry_timer_training_flag days = 720 }
+					}
+				}
+				custom_tooltip = {
+					text = chivalry_resting_tooltip
+					NOT = { has_character_modifier = chivalry_unjustified_rest }
+					NOT = { has_character_modifier = chivalry_justified_rest }
+				}
+				NOT = { trait = chivalry_warrior_pilgrim }
+				is_inaccessible_or_incapable_chivalry_trigger = yes
+			}
+			change_society_currency = -100
+			set_character_flag = chivalry_requested_training
+			set_character_flag = chivalry_timer_training_flag
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_power_training }
+			character_event = { id = VGUILD.2 }
+		}
+	}
+
+	option = {
+		name = chivalry_power_training_stop
+		trigger = {
+			# OR = {
+				# is_fighter_societies_trigger = yes
+				# is_holyorder_societies_trigger = yes
+			# }
+			OR = {
+				has_character_flag = chivalry_being_trained
+				has_character_flag = chivalry_requested_training
+				has_character_flag = chivalry_timer_training_flag
+			}
+		}
+		clr_character_flag = chivalry_requested_training
+		clr_character_flag = chivalry_timer_training_flag
+		clr_character_flag = chivalry_being_trained
+		clr_character_flag = mission_chivalry_training_option_book
+		clr_character_flag = mission_chivalry_training_option_spare
+		clr_character_flag = mission_chivalry_training_option_meditate
+		clr_character_flag = mission_chivalry_training_option_talk
+		clr_character_flag = mission_chivalry_training_option_waterfall
+		clr_character_flag = mission_chivalry_training_option_pray
+		clr_character_flag = mission_chivalry_training_option_train
+		clr_character_flag = mission_chivalry_training_option_drug
+		clr_character_flag = mission_chivalry_training_option_fake
+		clr_character_flag = mission_chivalry_training_option_group
+		clr_character_flag = mission_chivalry_training_poor
+		clr_character_flag = mission_chivalry_training_good
+		clr_character_flag = mission_chivalry_training_guess
+		hidden_tooltip = { 
+			set_variable = { which = mission_chivalry_training_variable value = 0 }
+			set_variable = { which = mission_chivalry_training_variable_round value = 0 }
+			society = {
+				any_society_member = {
+					limit = {
+						has_quest = quest_indian_monastic_order_pilgrimage
+						ROOT = { is_quest_target_of = PREV }
+					}
+					clr_quest = mission_chivalry_training
+					clr_character_flag = mission_chivalry_training_flag
+					change_society_currency = 50
+				}
+			}
+		}
+	}
+
+	option = {
+		name = chivalry_power_gym
+		trigger = {
+			OR = {
+				is_fighter_societies_trigger = yes
+				is_holyorder_societies_trigger = yes
+			}
+			society_rank >= 1
+		}
+		if = {
+			limit = {
+				custom_tooltip = {
+					text = chivalry_block_currency_tooltip
+					NOT = {
+						has_character_flag = chivalry_block_currency
+					}
+				}
+				society_currency = 100
+				custom_tooltip = {
+					text = chivalry_gym_cooldown_tt
+					NOT = {
+						has_character_modifier = chivalry_gym_timer
+					}
+				}
+				NOT = { trait = chivalry_warrior_pilgrim }
+				is_inaccessible_or_incapable_chivalry_trigger = yes
+			}
+			change_society_currency = -100
+			hidden_tooltip = {
+				add_character_modifier = {
+					name = chivalry_gym_timer
+					duration = 300
+					hidden = yes
+				}
+				character_event = { id = CHI.410 }
+			}
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_power_gym }
+			character_event = { id = VGUILD.2 }
+		}
+	}
+
+	option = {
+		name = chivalry_power_commander_fighter_upgrade
+		trigger = {
+			is_fighter_societies_trigger = yes
+			society_rank >= 2
+			is_landed = yes
+		}
+		if = {
+			limit = {
+				society_currency = 500
+				custom_tooltip = {
+					text = chivalry_block_currency_tooltip
+					NOT = {
+						has_character_flag = chivalry_block_currency
+					}
+				}
+				is_inaccessible_or_incapable_chivalry_trigger = yes
+				chivalry_leader_trait_upgradable = yes
+				NOT = { trait = chivalry_warrior_pilgrim }
+				custom_tooltip = {
+					text = chivalry_resting_tooltip
+					NOT = { has_character_modifier = chivalry_unjustified_rest }
+					NOT = { has_character_modifier = chivalry_justified_rest }
+				}
+			}
+			change_society_currency = -500
+			add_trait = chivalry_warrior_pilgrim
+			character_event = { id = CHI.332 }
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_power_commander_fighter_upgrade }
+			character_event = { id = VGUILD.2 }
+		}
+	}
+
+	option = {
+		name = chivalry_power_commander_holy_upgrade
+		trigger = {
+			is_holyorder_societies_trigger = yes
+			society_rank >= 2
+			is_landed = yes
+		}
+		if = {
+			limit = {
+				society_currency = 500
+				custom_tooltip = {
+					text = chivalry_block_currency_tooltip
+					NOT = {
+						has_character_flag = chivalry_block_currency
+					}
+				}
+				chivalry_leader_trait_upgradable = yes
+				is_inaccessible_or_incapable_chivalry_trigger = yes
+				NOT = { trait = chivalry_warrior_pilgrim }
+				custom_tooltip = {
+					text = chivalry_resting_tooltip
+					NOT = { has_character_modifier = chivalry_unjustified_rest }
+					NOT = { has_character_modifier = chivalry_justified_rest }
+				}
+			}
+			change_society_currency = -500
+			add_trait = chivalry_warrior_pilgrim
+			character_event = { id = CHI.333 }
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_power_commander_holy_upgrade }
+			character_event = { id = VGUILD.2 }
+		}
+	}
+
+	option = {
+		name = chivalry_power_weapon
+		trigger = {
+			OR = {
+				has_dlc = "Mystics"
+				has_dlc = "Jade Dragon"
+			}
+			is_fighter_societies_trigger = yes
+			NOT = {
+				any_artifact = {
+					OR = {
+						has_artifact_flag = combat
+						has_artifact_flag = combat_weapon
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				society_currency = 100
+				custom_tooltip = {
+					text = chivalry_block_currency_tooltip
+					NOT = {
+						has_character_flag = chivalry_block_currency
+					}
+				}
+				is_inaccessible_or_incapable_chivalry_trigger = yes
+				custom_tooltip = {
+					text = chivalry_weapon_available
+					society = {
+						any_society_member = {
+							NOT = { character = ROOT }
+							NOT = { has_character_flag = chivalry_wont_sell_weapons }
+							any_artifact = {
+								count = 2
+								OR = {
+									has_artifact_flag = combat
+									has_artifact_flag = combat_weapon
+								}
+								NOT = { has_artifact_flag = chivalry_unsellable }
+							}
+						}
+					}
+				}
+			}
+			change_society_currency = -100
+			hidden_tooltip = {
+				society = {
+					random_society_member = {
+						limit = {
+							NOT = { character = ROOT }
+							NOT = { has_character_flag = chivalry_wont_sell_weapons }
+							any_artifact = {
+								OR = {
+									has_artifact_flag = combat_weapon
+									has_artifact_flag = combat
+								}
+								count = 2
+								NOT = { has_artifact_flag = chivalry_unsellable }
+							}
+						}
+						character_event = { id = CHI.351 }
+					}
+				}
+			}
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_power_weapon }
+			character_event = { id = VGUILD.2 }
+		}
+	}
+
+	option = {
+		name = EVTOPTZ_VGUILD
+		character_event = { id = VGUILD.1 }
+	}
+}
+
+character_event = {
+	id = VGUILD.3
+	title = EVTNAME_VGUILD.3
+	desc = EVTDESC_VGUILD.3
+	picture = GFX_evt_large_army
+	border = GFX_event_normal_frame_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = chivalry_power_commander_fighter
+		trigger = {
+			is_fighter_societies_trigger = yes
+			society_rank >= 2
+			is_landed = yes
+			OR = {
+				ai = no
+				OR = {
+					AND = {
+						tier = COUNT
+						NOT = {
+							any_realm_character = {
+								count = 2
+								liege = { character = ROOT }
+								has_minor_title = title_commander
+							}
+						}
+					}
+					AND = {
+						tier = DUKE
+						NOT = {
+							any_realm_character = {
+								count = 4
+								liege = { character = ROOT }
+								has_minor_title = title_commander
+							}
+						}
+					}
+					AND = {
+						tier = KING
+						is_nomadic = no
+						NOT = {
+							any_realm_character = {
+								count = 6
+								liege = { character = ROOT }
+								has_minor_title = title_commander
+							}
+						}
+					}
+					AND = {
+						tier = EMPEROR
+						is_nomadic = no
+						NOT = {
+							any_realm_character = {
+								count = 8
+								liege = { character = ROOT }
+								has_minor_title = title_commander
+							}
+						}
+					}
+					AND = {
+						tier = KING
+						is_nomadic = yes
+						NOT = {
+							any_realm_character = {
+								count = 2
+								liege = { character = ROOT }
+								has_minor_title = title_commander
+							}
+						}
+					}
+					AND = {
+						tier = EMPEROR
+						is_nomadic = yes
+						NOT = {
+							any_realm_character = {
+								count = 4
+								liege = { character = ROOT }
+								has_minor_title = title_commander
+							}
+						}
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				society_currency = 500
+				custom_tooltip = {
+					text = chivalry_block_currency_tooltip
+					NOT = {
+						has_character_flag = chivalry_block_currency
+					}
+				}
+				is_inaccessible_or_incapable_chivalry_trigger = yes
+			}
+			change_society_currency = -500
+			character_event = { id = CHI.330 }
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_power_commander_fighter }
+			character_event = { id = VGUILD.3 }
+		}
+	}
+
+	option = {
+		name = chivalry_power_commander_holy
+		trigger = {
+			is_holyorder_societies_trigger = yes
+			society_rank >= 2
+			is_landed = yes
+			OR = {
+				ai = no
+				OR = {
+					AND = {
+						tier = COUNT
+						NOT = {
+							any_realm_character = {
+								count = 2
+								liege = { character = ROOT }
+								has_minor_title = title_commander
+							}
+						}
+					}
+					AND = {
+						tier = DUKE
+						NOT = {
+							any_realm_character = {
+								count = 4
+								liege = { character = ROOT }
+								has_minor_title = title_commander
+							}
+						}
+					}
+					AND = {
+						tier = KING
+						is_nomadic = no
+						NOT = {
+							any_realm_character = {
+								count = 6
+								liege = { character = ROOT }
+								has_minor_title = title_commander
+							}
+						}
+					}
+					AND = {
+						tier = EMPEROR
+						is_nomadic = no
+						NOT = {
+							any_realm_character = {
+								count = 8
+								liege = { character = ROOT }
+								has_minor_title = title_commander
+							}
+						}
+					}
+					AND = {
+						tier = KING
+						is_nomadic = yes
+						NOT = {
+							any_realm_character = {
+								count = 2
+								liege = { character = ROOT }
+								has_minor_title = title_commander
+							}
+						}
+					}
+					AND = {
+						tier = EMPEROR
+						is_nomadic = yes
+						NOT = {
+							any_realm_character = {
+								count = 4
+								liege = { character = ROOT }
+								has_minor_title = title_commander
+							}
+						}
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				society_currency = 500
+				custom_tooltip = {
+					text = chivalry_block_currency_tooltip
+					NOT = {
+						has_character_flag = chivalry_block_currency
+					}
+				}
+				is_inaccessible_or_incapable_chivalry_trigger = yes
+			}
+			change_society_currency = -500
+			character_event = { id = CHI.331 }
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_power_commander_holy }
+			character_event = { id = VGUILD.3 }
+		}
+	}
+
+	option = {
+		name = chivalry_power_army_fighter
+		trigger = {
+			is_playable = yes
+			is_fighter_societies_trigger = yes
+			society_rank >= 2
+		}
+		if = {
+			limit = {
+				custom_tooltip = {
+					text = chivalry_army_timer_tt
+					NOT = { has_character_modifier = chivalry_army_timer }
+				}
+				war = yes
+				custom_tooltip = {
+					text = chivalry_block_currency_tooltip
+					NOT = {
+						has_character_flag = chivalry_block_currency
+					}
+				}
+				society_currency = 1000
+			}
+			hidden_tooltip = {
+				add_character_modifier = {
+					name = chivalry_army_timer
+					duration = 720
+					hidden = yes
+				}
+			}
+			sound_effect = army_selected
+			change_society_currency = -1000
+			capital_scope = {
+				ROOT = {
+					if = {
+						limit = {
+							ROOT = {
+								OR = {
+									AND = {
+										tier = EMPEROR
+										is_nomadic = no
+									}
+									AND = {
+										is_nomadic = yes
+										num_of_count_titles_in_realm > 16
+									}
+								}
+							}
+						}
+						spawn_unit = {
+							owner = ROOT
+							home = PREV
+							province = PREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.25
+							attrition = 1.0 
+
+							troops = {
+								archers = { 1000 1000 }
+								light_infantry = { 2000 2000 }
+							}
+						}
+					}
+					else_if = {
+						limit = {
+							ROOT = {
+								OR = {
+									tier = KING
+									AND = {
+										is_nomadic = yes
+										num_of_count_titles_in_realm > 12
+									}
+								}
+							}
+						}
+						spawn_unit = {
+							owner = ROOT
+							home = PREV
+							province = PREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.25
+							attrition = 1.0 
+
+							troops = {
+								archers = { 750 750 }
+								light_infantry = { 1500 1500 }
+							}
+						}
+					}
+					else_if = {
+						limit = {
+							ROOT = {
+								OR = {
+									tier = DUKE
+									AND = {
+										is_nomadic = yes
+										AND = {
+											is_nomadic = yes
+											num_of_count_titles_in_realm > 8
+										}
+									}
+								}
+							}
+						}
+						spawn_unit = {
+							owner = ROOT
+							home = PREV
+							province = PREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.25
+							attrition = 1.0 
+
+							troops = {
+								archers = { 500 500 }
+								light_infantry = { 1000 1000 }
+							}
+						}
+					}
+					else = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREV
+							province = PREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.25
+							attrition = 1.0 
+
+							troops = {
+								archers = { 350 350 }
+								light_infantry = { 750 750 }
+							}
+						}
+					}
+				}
+			}
+			any_realm_province = { #any_demesne_province
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_light_infantry_mod_1
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								light_infantry = { 200 200 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_light_infantry_mod_2
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								light_infantry = { 400 400 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_light_infantry_mod_3
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								light_infantry = { 600 600 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_archers_mod_1
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								archers = { 150 150 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_archers_mod_2
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								archers = { 300 300 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_archers_mod_3
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								archers = { 450 450 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_heavy_infantry_mod_1
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								heavy_infantry = { 150 150 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_heavy_infantry_mod_2
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								heavy_infantry = { 300 300 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_heavy_infantry_mod_3
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								heavy_infantry = { 450 450 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_pikemen_mod_1
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								pikemen = { 100 150 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_pikemen_mod_2
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								pikemen = { 300 300 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_pikemen_mod_3
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								pikemen = { 450 450 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_light_cavalry_mod_1
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								light_cavalry = { 150 150 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_light_cavalry_mod_2
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								light_cavalry = { 300 300 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_light_cavalry_mod_3
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								light_cavalry = { 450 450 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_knights_mod_1
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								knights = { 75 75 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_knights_mod_2
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								knights = { 150 150 }
+							}
+						}
+					}
+				}
+				any_province_holding = { 
+					limit = {
+						owner = { character = ROOT }
+						has_holding_modifier = chivalry_knights_mod_3
+					}
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREVPREV
+							province = PREVPREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.50
+							attrition = 1.0 
+
+							troops = {
+								knights = { 225 225 }
+							}
+						}
+					}
+				}
+			}
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_power_army_fighter }
+			character_event = { id = VGUILD.3 }
+		}
+	}
+
+	option = {
+		name = chivalry_power_army_holy
+		trigger = {
+			is_playable = yes
+			is_holyorder_societies_trigger = yes
+			society_rank >= 2
+		}
+		if = {
+			limit = {
+				custom_tooltip = {
+					text = chivalry_army_timer_tt
+					NOT = { has_character_modifier = chivalry_army_timer }
+				}
+				war = yes
+				custom_tooltip = {
+					text = chivalry_block_currency_tooltip
+					NOT = {
+						has_character_flag = chivalry_block_currency
+					}
+				}
+				# custom_tooltip = {
+					# text = raise_defensive_unit_tooltip
+
+					# hidden_tooltip = {
+						any_war = {
+							OR = {
+								AND = {
+									any_defender = {
+										character = ROOT
+										is_primary_war_defender = yes
+									}
+									any_attacker = {
+										OR = {
+											NOT = { religion_group = ROOT }
+											is_heresy_of = ROOT
+											is_parent_religion = ROOT
+										}
+									}
+									ROOT = { society_currency = 750 }
+								}
+								AND = {
+									any_attacker = {
+										character = ROOT
+										is_primary_war_attacker = yes
+									}
+									any_defender = {
+										OR = {
+											NOT = { religion_group = ROOT }
+											is_heresy_of = ROOT
+											is_parent_religion = ROOT
+										}
+									}
+									ROOT = { society_currency = 1000 }
+								}
+							}
+						}
+					# }
+				# }
+			}
+			hidden_tooltip = {
+				add_character_modifier = {
+					name = chivalry_army_timer
+					duration = 720
+					hidden = yes
+				}
+			}
+			sound_effect = army_selected
+			if = {
+				limit = {
+					any_war = {
+						OR = {
+							AND = {
+								any_defender = {
+									character = ROOT
+									is_primary_war_defender = yes
+								}
+								any_attacker = {
+									OR = {
+										NOT = { religion_group = ROOT }
+										is_heresy_of = ROOT
+										is_parent_religion = ROOT
+									}
+								}
+							}
+						}
+					}
+				}
+				change_society_currency = -750
+				capital_scope = {
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREV
+							province = PREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0 #no maintenance for defence
+							attrition = 1.0 
+							#match them with influence later on forget
+							# match_character = ROOT
+							# match_mult = 0.2
+							# match_min = 1000
+							# match_max = 15000
+
+							troops = {
+								archers = { 800 800 }
+								heavy_infantry = { 1000 1000 }
+								knights = { 200 200 }
+							}
+						}
+					}
+				}
+			}
+			else = {
+				change_society_currency = -1000
+				capital_scope = {
+					ROOT = {
+						spawn_unit = {
+							owner = ROOT
+							home = PREV
+							province = PREV
+							disband_on_peace = yes
+							cannot_inherit = yes
+							maintenance_multiplier = 0.5
+							attrition = 1.0 
+							#match them with influence later on
+							# match_character = ROOT
+							# match_mult = 0.2
+							# match_min = 1000
+							# match_max = 15000
+
+							troops = {
+								archers = { 800 800 }
+								heavy_infantry = { 1000 1000 }
+								knights = { 200 200 }
+							}
+						}
+					}
+				}
+			}
+			any_demesne_province = {
+				limit = {
+					capital_holding = {
+						has_holding_modifier = chivalry_holy_castle
+					}
+				}
+				ROOT = {
+					spawn_unit = {
+						owner = ROOT
+						home = PREV
+						province = PREV
+						disband_on_peace = yes
+						cannot_inherit = yes
+						maintenance_multiplier = 0.5
+						attrition = 1.0 
+						#match them with influence later on
+						# match_character = ROOT
+						# match_mult = 0.2
+						# match_min = 1000
+						# match_max = 15000
+
+						troops = {
+							archers = { 160 160 }
+							heavy_infantry = { 200 200 }
+							knights = { 40 40 }
+						}
+					}
+				}
+			}
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_power_army_holy }
+			character_event = { id = VGUILD.3 }
+		}
+	}
+
+	option = {
+		name = chivalry_power_take_bounty
+		trigger = {
+			is_fighter_societies_trigger = yes
+		}
+		if = {
+			limit = {
+				is_inaccessible_or_incapable_chivalry_trigger = yes
+				custom_tooltip = {
+					text = chivalry_not_dueling_tooltip
+					NOT = { has_character_flag = chivalry_duel_ongoing }
+				}
+				NOR = {
+					has_character_modifier = chivalry_unjustified_rest
+					has_character_modifier = chivalry_justified_rest
+				}
+				hidden_tooltip = {
+					OR = {
+						ai = no
+						AND = {
+							combat_rating >= 3
+							NOT = { has_injury_trigger = yes }
+						}
+					}
+				}
+			}
+			set_character_flag = chivalry_duel_ongoing
+			character_event = { id = CHI.209 }
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_power_take_bounty }
+			character_event = { id = VGUILD.3 }
+		}
+	}
+
+	option = {
+		name = ve_guild_holy_castle
+		trigger = {
+			is_playable = yes
+			is_holyorder_societies_trigger = yes
+			society_rank == 3
+			is_landed = yes
+		}
+		if = {
+			limit = {
+				custom_tooltip = {
+					text = chivalry_block_currency_tooltip
+					NOT = {
+						has_character_flag = chivalry_block_currency
+					}
+				}
+				is_nomadic = no
+				is_inaccessible_or_incapable_chivalry_trigger = yes
+				society_currency = 700
+				liege = { 
+					holy_order = no 
+					religion = ROOT
+				}
+				has_dlc = "Sons of Abraham"
+				any_demesne_province = {
+					OR = {
+						has_empty_holding = yes
+						AND = {
+							has_dlc = "Reapers"
+							has_province_modifier = prosperity_modifier_3
+							custom_tooltip = {
+								text = chivalry_allow_holy_castle_tooltip
+								has_empty_holding = no
+								NOT = {
+									num_of_max_settlements = 7
+								}
+							}
+							ROOT = { scaled_wealth = { value = 2.5 min = 750 } }
+						}
+					}
+					hidden_tooltip = {
+					# custom_tooltip = {
+						# text = chivalry_no_holy_castle_tooltip
+						NOT = {
+							any_province_holding = {
+								OR = {
+									owner = { primary_title = { holy_order = yes } }
+									owner = { liege = { primary_title = { holy_order = yes } } }
+									# owner = { liege = { NOT = { character = root } } }
+								}
+							}
+						}
+					}
+				}
+			}
+			set_character_flag = chivalry_block_currency
+			custom_tooltip = {
+				text = chivalry_start_holy_castle_tooltip
+				society = { # event to grand master
+					random_society_member = {
+						limit = {
+							is_society_grandmaster = yes
+						}
+						save_event_target_as = grand_master_target
+						character_event = { id = CHI.400 }
+					}
+				}
+			}
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_power_holy_castle }
+			character_event = { id = VGUILD.3 }
+		}
+	}
+
+	option = {
+		name = EVTOPTZ_VGUILD
+		character_event = { id = VGUILD.1 }
+	}
+}
+
+character_event = {
+	id = VGUILD.4
+	title = EVTNAME_VGUILD.4
+	desc = EVTDESC_VGUILD.4
+	picture = GFX_evt_noble_in_castle
+	border = GFX_event_normal_frame_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = chivalry_decision_rest
+		trigger = {
+			is_fighter_societies_trigger = yes
+			# custom_tooltip = {
+				# text = chivalry_resting_tooltip
+				NOT = { has_character_modifier = chivalry_unjustified_rest }
+				NOT = { has_character_modifier = chivalry_justified_rest }
+			# }
+		}
+		if = {
+			limit = {
+				society_currency = 100
+				custom_tooltip = {
+					text = chivalry_block_currency_tooltip
+					NOT = {
+						has_character_flag = chivalry_block_currency
+					}
+				}
+				custom_tooltip = {
+					text = chivalry_not_dueling_tooltip
+					NOT = { has_character_flag = chivalry_duel_ongoing }
+				}
+				NOT = { trait = chivalry_warrior_pilgrim }
+			}
+			change_society_currency = -100
+			add_character_modifier = {
+				name = chivalry_unjustified_rest
+				duration = -1
+			}
+			if = {
+				limit = {
+					society_rank = 4
+				}
+				character_event = { id = CHI.360 days = 30 }  #check to downrank champion
+			}
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_decision_rest }
+			character_event = { id = VGUILD.4 }
+		}
+	}
+
+	option = {
+		name = chivalry_decision_recovering
+		trigger = {
+			is_fighter_societies_trigger = yes
+			has_injury_trigger = yes
+			# custom_tooltip = {
+				# text = chivalry_resting_tooltip
+				NOT = { has_character_modifier = chivalry_unjustified_rest }
+				NOT = { has_character_modifier = chivalry_justified_rest }
+			# }
+		}
+		if = {
+			limit = {
+				has_injury_trigger = yes
+				# society_currency = 50
+				custom_tooltip = {
+					text = chivalry_not_dueling_tooltip
+					NOT = { has_character_flag = chivalry_duel_ongoing }
+				}
+				custom_tooltip = {
+					text = chivalry_flesh_wound_tooltip
+					has_character_modifier = chivalry_flesh_wound_timer
+				}
+				NOT = { trait = chivalry_warrior_pilgrim }
+			}
+			# change_society_currency = -50
+			add_character_modifier = {
+				name = chivalry_justified_rest
+				months = 18
+			}
+			hidden_tooltip = {
+				remove_character_modifier = chivalry_flesh_wound_timer
+			}
+			if = {
+				limit = {
+					society_rank = 4
+				}
+				character_event = { id = CHI.360 days = 30 }  #check to downrank champion
+			}
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_decision_recovering }
+			character_event = { id = VGUILD.4 }
+		}
+	}
+
+	option = {
+		name = chivalry_decision_wake
+		trigger = {
+			# is_fighter_societies_trigger = yes
+			OR = {
+				has_character_modifier = chivalry_unjustified_rest
+				has_character_modifier = chivalry_justified_rest
+			}
+		}
+		remove_character_modifier = chivalry_unjustified_rest
+		remove_character_modifier = chivalry_justified_rest
+		# clear_delayed_event = { id = CHI.360 }
+	}
+
+	option = {
+		name = chivalry_decision_merge_trophy
+		trigger = {
+			is_fighter_societies_trigger = yes
+			OR = {
+				has_artifact = chivalry_item_skull
+				has_artifact = chivalry_item_broke
+			}
+			NOT = { has_character_flag = chivalry_merged_trophy }
+			# OR = {
+				# AND = { 
+					# NOT = { has_artifact = chivalry_item_skull_stack }
+					# OR = {
+						# is_tribal = yes
+						# is_nomadic = yes
+					# }
+				# }
+				# AND = {
+					# NOT = { has_artifact = chivalry_item_broke_stack }
+					# is_tribal = no
+					# is_nomadic = no
+				# }
+			# }
+		}
+		if = {
+			limit = {
+				custom_tooltip = {
+					text = chivalry_decision_merge_trophy_tooltip
+					OR = {
+						any_artifact = { #maybe find how to limit count = 10?
+							count = 10
+							artifact_type = chivalry_item_skull
+						}
+						any_artifact = {
+							count = 10
+							artifact_type = chivalry_item_broke
+						}
+					}
+				}
+			}
+			any_artifact = {
+				limit = { 
+					OR = {
+						artifact_type = chivalry_item_skull
+						artifact_type = chivalry_item_broke
+					}
+				}
+				destroy_artifact = yes
+			}
+			if = {
+				limit = {
+					OR = {
+						is_tribal = yes
+						is_nomadic = yes
+					}
+				}
+				add_artifact = chivalry_item_skull_stack
+			}
+			else = {
+				add_artifact = chivalry_item_broke_stack
+			}
+			set_character_flag = chivalry_merged_trophy
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_decision_merge_trophy }
+			character_event = { id = VGUILD.4 }
+		}
+	}
+
+	option = {
+		name = chivalry_power_vote_law
+		trigger = {
+			is_holyorder_societies_trigger = yes
+			society_rank = 3
+		}
+		if = {
+			limit = {
+				society_currency = 800
+				custom_tooltip = {
+					text = chivalry_block_currency_tooltip
+					NOT = {
+						has_character_flag = chivalry_block_currency
+					}
+				}
+				custom_tooltip = { 
+					text = chivalry_power_law_timer_tooltip
+					OR = {
+						NOT = { has_character_flag = chivalry_power_law_timer }
+						had_character_flag = { flag = chivalry_power_law_timer days = 1825 }
+					}
+				}
+				is_inaccessible_or_incapable_chivalry_trigger = yes
+			}
+			change_society_currency = -800
+			character_event = { id = CHI.340 }
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_power_vote_law }
+			character_event = { id = VGUILD.4 }
+		}
+	}
+
+	option = {
+		name = chivalry_power_merc_governement
+		trigger = {
+			is_fighter_societies_trigger = yes
+			society_rank = 3
+			NOT = { government = mercenary_government }
+			NOT = { has_character_flag = chivalry_holy_order_created }
+			d_chivalry_holy_hand = { has_holder = no }
+			d_chivalry_holy_warden = { has_holder = no }
+			d_chivalry_holy_scion = { has_holder = no }
+			d_chivalry_holy_rose = { has_holder = no }
+			d_chivalry_holy_hand_true = { has_holder = no }
+			d_chivalry_holy_warden_true = { has_holder = no }
+			d_chivalry_holy_scion_true = { has_holder = no }
+			d_chivalry_holy_rose_true = { has_holder = no }
+			d_chivalry_merc_black = { has_holder = no }
+			d_chivalry_merc_cloak = { has_holder = no }
+			d_chivalry_merc_falcon = { has_holder = no }
+			d_chivalry_merc_hound = { has_holder = no }
+			d_chivalry_holy_black_true = { has_holder = no }
+			d_chivalry_holy_cloak_true = { has_holder = no }
+			d_chivalry_holy_falcon_true = { has_holder = no }
+			d_chivalry_holy_hound_true = { has_holder = no }
+		}
+		if = {
+			limit = {
+				is_inaccessible_or_incapable_chivalry_trigger = yes
+				is_patrician = no
+				is_tribal = no
+				OR = {
+					tier = duke
+					AND = {
+						tier = count
+						demesne_size_compared_to_limit = 1
+						OR = {
+							independent = yes
+							liege = { higher_tier_than = duke }
+						}
+					}
+				}
+				NOT = { tier = king }
+				war = no
+				society_currency = 2000
+				prestige = 750
+				custom_tooltip = {
+					text = chivalry_block_currency_tooltip
+					NOT = {
+						has_character_flag = chivalry_block_currency
+					}
+				}
+			}
+			change_society_currency = -2000
+			prestige = -750
+			character_event = { id = CHI.371 }
+			set_character_flag = chivalry_holy_order_created
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_power_merc_governement }
+			character_event = { id = VGUILD.4 }
+		}
+	}
+
+	option = {
+		name = chivalry_power_holy_governement
+		trigger = {
+			is_holyorder_societies_trigger = yes
+			society_rank = 3
+			NOT = { has_holy_order_government = yes }
+			NOT = { has_character_flag = chivalry_holy_order_created }
+			d_chivalry_holy_hand = { has_holder = no }
+			d_chivalry_holy_warden = { has_holder = no }
+			d_chivalry_holy_scion = { has_holder = no }
+			d_chivalry_holy_rose = { has_holder = no }
+			d_chivalry_holy_hand_true = { has_holder = no }
+			d_chivalry_holy_warden_true = { has_holder = no }
+			d_chivalry_holy_scion_true = { has_holder = no }
+			d_chivalry_holy_rose_true = { has_holder = no }
+			d_chivalry_merc_black = { has_holder = no }
+			d_chivalry_merc_cloak = { has_holder = no }
+			d_chivalry_merc_falcon = { has_holder = no }
+			d_chivalry_merc_hound = { has_holder = no }
+			d_chivalry_holy_black_true = { has_holder = no }
+			d_chivalry_holy_cloak_true = { has_holder = no }
+			d_chivalry_holy_falcon_true = { has_holder = no }
+			d_chivalry_holy_hound_true = { has_holder = no }
+		}
+		if = {
+			limit = {
+				is_inaccessible_or_incapable_chivalry_trigger = yes
+				is_patrician = no
+				is_tribal = no
+				OR = {
+					tier = duke
+					AND = {
+						tier = count
+						demesne_size_compared_to_limit = 1
+						OR = {
+							independent = yes
+							liege = { higher_tier_than = duke }
+						}
+					}
+				}
+				NOT = { tier = king }
+				war = no
+				society_currency = 2000
+				piety = 500
+				prestige = 250
+				custom_tooltip = {
+					text = chivalry_block_currency_tooltip
+					NOT = {
+						has_character_flag = chivalry_block_currency
+					}
+				}
+			}
+			change_society_currency = -2000
+			piety = -500
+			prestige = -250
+			character_event = { id = CHI.370 }
+			set_character_flag = chivalry_holy_order_created
+		}
+		else = {
+			custom_tooltip = { text = ve_guild_need_chivalry_power_holy_governement }
+			character_event = { id = VGUILD.4 }
+		}
+	}
+
+	option = {
+		name = EVTOPTZ_VGUILD
+		character_event = { id = VGUILD.1 }
+	}
+}

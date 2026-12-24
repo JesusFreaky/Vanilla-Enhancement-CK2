@@ -1,0 +1,46 @@
+# Eventos de rota (ve_comercio.py)
+
+ve_trade_escort = {
+	tradevalue = 15
+	icon = 18
+}
+
+ve_trade_pirates = {
+	tradevalue = -25
+	icon = 18
+}
+
+ve_trade_fair = {
+	local_tax_modifier = 0.1
+	tradevalue = 15
+	icon = 18
+}
+
+ve_trade_inn = {
+	tradevalue = 15
+	local_revolt_risk = -0.01
+	icon = 18
+}
+
+ve_trade_war_won = {
+	global_tax_modifier = 0.03
+	monthly_character_prestige = 0.2
+	icon = 18
+}
+
+ve_trade_war_lost = {
+	global_tax_modifier = -0.03
+	icon = 18
+}
+
+ve_trade_pact = {
+	global_tax_modifier = 0.02
+	town_opinion = 5
+	icon = 18
+}
+
+ve_trade_monopolist = {
+	global_tax_modifier = 0.03
+	town_opinion = -5
+	icon = 18
+}

@@ -144,19 +144,19 @@ geb‰ude_9_3 = {
 geb‰ude_10_1 = {
 	icon = 10
 	build_time_modifier = -0.02
-	build_cost_modifier = -0.05
+	build_cost_modifier = -0.02
 }
 
 geb‰ude_10_2 = {
 	icon = 10
 	build_time_modifier = -0.04
-	build_cost_modifier = -0.10
+	build_cost_modifier = -0.035
 }
 
 geb‰ude_10_3 = {
 	icon = 10
 	build_time_modifier = -0.06
-	build_cost_modifier = -0.15
+	build_cost_modifier = -0.05
 }
 
 revolt_1_1 = {
@@ -446,64 +446,64 @@ lended_money = {
 investition_klein_1 = {
 	icon = 6
 	general_opinion = 2
-	build_cost_modifier = -0.05
-	global_tax_modifier = 0.05
+	build_cost_modifier = -0.025
+	global_tax_modifier = 0.025
 }
 
 investition_klein_2 = {
 	icon = 6
 	general_opinion = 4
-	build_cost_modifier = -0.10
-	global_tax_modifier = 0.10
+	build_cost_modifier = -0.05
+	global_tax_modifier = 0.05
 }
 
 investition_klein_3 = {
 	icon = 6
 	general_opinion = 6
-	build_cost_modifier = -0.15
-	global_tax_modifier = 0.15
+	build_cost_modifier = -0.075
+	global_tax_modifier = 0.075
 }
 
 investition_groﬂ_1 = {
 	icon = 6
 	general_opinion = 6
-	build_cost_modifier = -0.15
-	global_tax_modifier = 0.15
+	build_cost_modifier = -0.075
+	global_tax_modifier = 0.075
 }
 
 investition_groﬂ_2 = {
 	icon = 6
 	general_opinion = 8
-	build_cost_modifier = -0.20
-	global_tax_modifier = 0.20
+	build_cost_modifier = -0.1
+	global_tax_modifier = 0.1
 }
 
 investition_groﬂ_3 = {
 	icon = 6
 	general_opinion = 10
-	build_cost_modifier = -0.25
-	global_tax_modifier = 0.25
+	build_cost_modifier = -0.125
+	global_tax_modifier = 0.125
 }
 
 investition_riesig_1 = {
 	icon = 6
 	general_opinion = 10
-	build_cost_modifier = -0.25
-	global_tax_modifier = 0.25
+	build_cost_modifier = -0.125
+	global_tax_modifier = 0.125
 }
 
 investition_riesig_2 = {
 	icon = 6
 	general_opinion = 12
-	build_cost_modifier = -0.30
-	global_tax_modifier = 0.30
+	build_cost_modifier = -0.15
+	global_tax_modifier = 0.15
 }
 
 investition_riesig_3 = {
 	icon = 6
 	general_opinion = 14
-	build_cost_modifier = -0.35
-	global_tax_modifier = 0.35
+	build_cost_modifier = -0.175
+	global_tax_modifier = 0.175
 }
 
 investition_fail = {
@@ -516,64 +516,64 @@ investition_fail = {
 investition_ausland_klein_1 = {
 	icon = 6
 	diplomacy = 1
+	build_cost_modifier = -0.013
+	global_tax_modifier = 0.013
+}
+
+investition_ausland_klein_2 = {
+	icon = 6
+	diplomacy = 1
 	build_cost_modifier = -0.025
 	global_tax_modifier = 0.025
 }
 
-investition_ausland_klein_2 = {
+investition_ausland_klein_3 = {
+	icon = 6
+	diplomacy = 1
+	build_cost_modifier = -0.037
+	global_tax_modifier = 0.037
+}
+
+investition_ausland_groﬂ_1 = {
+	icon = 6
+	diplomacy = 1
+	build_cost_modifier = -0.037
+	global_tax_modifier = 0.037
+}
+
+investition_ausland_groﬂ_2 = {
 	icon = 6
 	diplomacy = 1
 	build_cost_modifier = -0.05
 	global_tax_modifier = 0.05
 }
 
-investition_ausland_klein_3 = {
-	icon = 6
-	diplomacy = 1
-	build_cost_modifier = -0.075
-	global_tax_modifier = 0.075
-}
-
-investition_ausland_groﬂ_1 = {
-	icon = 6
-	diplomacy = 1
-	build_cost_modifier = -0.075
-	global_tax_modifier = 0.075
-}
-
-investition_ausland_groﬂ_2 = {
-	icon = 6
-	diplomacy = 1
-	build_cost_modifier = -0.10
-	global_tax_modifier = 0.10
-}
-
 investition_ausland_groﬂ_3 = {
 	icon = 6
 	diplomacy = 1
-	build_cost_modifier = -0.125
-	global_tax_modifier = 0.125
+	build_cost_modifier = -0.062
+	global_tax_modifier = 0.062
 }
 
 investition_ausland_riesig_1 = {
 	icon = 6
 	diplomacy = 1
-	build_cost_modifier = -0.125
-	global_tax_modifier = 0.125
+	build_cost_modifier = -0.062
+	global_tax_modifier = 0.062
 }
 
 investition_ausland_riesig_2 = {
 	icon = 6
 	diplomacy = 1
-	build_cost_modifier = -0.15
-	global_tax_modifier = 0.15
+	build_cost_modifier = -0.075
+	global_tax_modifier = 0.075
 }
 
 investition_ausland_riesig_3 = {
 	icon = 6
 	diplomacy = 1
-	build_cost_modifier = -0.175
-	global_tax_modifier = 0.175
+	build_cost_modifier = -0.087
+	global_tax_modifier = 0.087
 }
 
 investition_ausland_fail = {
@@ -581,4 +581,16 @@ investition_ausland_fail = {
 	diplomacy = -1
 	build_cost_modifier = 0.05
 	global_tax_modifier = -0.05
+}
+
+# VE economia ajustada
+ve_loan_term = {
+	icon = 6
+}
+
+ve_loan_defaulted = {
+	icon = 24
+	general_opinion = -10
+	global_tax_modifier = -0.1
+	monthly_character_prestige = -0.5
 }

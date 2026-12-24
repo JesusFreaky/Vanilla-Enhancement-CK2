@@ -14,104 +14,144 @@
 # bloodline_effect_pet_dog						bloodline_pet_dog				If you lose your dog, you will be given a new one...
 # bloodline_effect_pet_eagle					bloodline_pet_eagle				If you lose your eagle, you will find a new one...
 
-legendary_eagle_hunter_bloodline = { #Hunting Birds
-	falconer_opinion = 5
+legendary_eagle_hunter_bloodline = {
+	martial = 1
 	combat_rating = 15
+	monthly_character_prestige = 0.3
+	falconer_opinion = 10
+	hunter_opinion = 5
+	plot_discovery_chance = 0.1
 	bloodline_effect_pet_eagle = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_pet_eagle }
 	picture = GFX_bloodlines_symbol_tengri_eagle
+	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_pet_eagle }
 }
 
-legendary_dog_hunter_bloodline = { #War Hounds (WoL exclusive)
-	hunter_opinion = 5
+legendary_dog_hunter_bloodline = {
+	martial = 1
 	combat_rating = 15
+	monthly_character_prestige = 0.3
+	hunter_opinion = 10
+	command_modifier = {
+		pursue = 0.15
+	}
 	bloodline_effect_pet_dog = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_pet_dog }
 	picture = GFX_bloodlines_symbol_norse_wolf
+	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_pet_dog }
 }
 
-legendary_battle_survivor_bloodline = { #Battle Survivors
-	combat_rating = 5
+legendary_battle_survivor_bloodline = {
+	martial = 1
+	health = 0.5
+	combat_rating = 12
+	monthly_character_prestige = 0.3
+	command_modifier = {
+		morale_defence = 0.1
+	}
 	bloodline_effect_battle_survivor = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	flags = { legendary_warrior_lodge_bloodline created_bloodline battle_survivor_bloodline }
 	picture = GFX_bloodlines_symbol_war
+	flags = { legendary_warrior_lodge_bloodline created_bloodline battle_survivor_bloodline }
 }
 
-legendary_leader_bloodline = { #Loyal Councilors (Conclave exclusive)
+legendary_leader_bloodline = {
+	diplomacy = 1
+	martial = 1
+	combat_rating = 8
+	monthly_character_prestige = 0.4
 	vassal_opinion = 5
-	combat_rating = 5
+	general_opinion = 5
 	bloodline_effect_loyal_councilors = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_loyalist }
 	picture = GFX_bloodlines_symbol_blessed_child
+	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_loyalist }
 }
-legendary_warrior_bloodline = { #Easier joining warrior lodges
-	monthly_character_prestige = 0.1
-	combat_rating = 15
+legendary_warrior_bloodline = {
+	martial = 1
+	combat_rating = 20
+	monthly_character_prestige = 0.4
+	brave_opinion = 10
+	command_modifier = {
+		damage = 0.05
+	}
 	bloodline_effect_joining_warrior_lodge = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_legendary_warrior }
 	picture = GFX_bloodlines_symbol_war
+	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_legendary_warrior }
 }
 
-legendary_soldier_bloodline = { #Artisan Craftsmen (Monks & Mystics/Jade Dragon exclusive)
-	combat_rating = 10
-	monthly_character_prestige = 0.1
+legendary_soldier_bloodline = {
+	martial = 1
+	stewardship = 1
+	combat_rating = 12
+	monthly_character_prestige = 0.3
+	command_modifier = {
+		defence = 0.1
+		heavy_infantry = 0.1
+	}
 	bloodline_effect_artisan_craftsmen = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_artisan_craftsmen }
 	picture = GFX_bloodlines_symbol_war
+	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_artisan_craftsmen }
 }
 
-legendary_battle_bard_bloodline = { #Battle Bards
-	combat_rating = 10
-	monthly_character_prestige = 0.1
-	poet_opinion = 5
+legendary_battle_bard_bloodline = {
+	diplomacy = 1
+	combat_rating = 12
+	monthly_character_prestige = 0.5
+	poet_opinion = 10
+	land_morale = 0.05
 	bloodline_effect_battle_bards = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_battle_bards }
 	picture = GFX_bloodlines_symbol_war
+	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_battle_bards }
 }
 
-legendary_commander_bloodline = { #Inspire Commanders
-	strategist_opinion = 5
+legendary_commander_bloodline = {
+	martial = 2
 	combat_rating = 10
-	monthly_character_prestige = 0.1
+	monthly_character_prestige = 0.3
+	strategist_opinion = 10
+	land_organisation = 0.1
 	bloodline_effect_inspire_commanders = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_inspire_commanders }
 	picture = GFX_bloodlines_symbol_horse
+	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_inspire_commanders }
 }
 
-legendary_captor_bloodline = { #Fearsome
-	just_opinion = 5
+legendary_captor_bloodline = {
+	intrigue = 1
+	martial = 1
 	combat_rating = 10
-	monthly_character_prestige = 0.1
+	monthly_character_prestige = 0.3
+	just_opinion = 10
+	arrest_chance_modifier = 0.15
 	bloodline_effect_fearsome = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_fearsome }
 	picture = GFX_bloodlines_symbol_murder_war
+	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_fearsome }
 }
 
-legendary_raider_bloodline = { #Reaver
-	greedy_opinion = 5
-	combat_rating = 10
-	monthly_character_prestige = 0.1
+legendary_raider_bloodline = {
+	martial = 1
+	combat_rating = 12
+	monthly_character_prestige = 0.3
+	greedy_opinion = 10
+	global_movement_speed = 0.05
+	levy_reinforce_rate = 0.05
 	bloodline_effect_reaver = 1
 	inheritance = patrilineal
 	allow_bastards = yes
-	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_reaver }
 	picture = GFX_bloodlines_symbol_ruthless
+	flags = { legendary_warrior_lodge_bloodline created_bloodline bloodline_reaver }
 }

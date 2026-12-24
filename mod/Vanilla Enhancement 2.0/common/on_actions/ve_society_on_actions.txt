@@ -1,0 +1,14 @@
+# Sociedades do VE
+on_society_bi_yearly_pulse = {
+	events = {
+		VMER.100 # Missoes da liga de mercadores
+	}
+}
+
+# ROOT is builder
+# FROM is title
+on_settlement_construction_completed = {
+	events = {
+		VMER.110 # Missao: construir uma cidade
+	}
+}

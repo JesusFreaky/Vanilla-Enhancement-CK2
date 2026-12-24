@@ -62,10 +62,10 @@ wonder_university = {
 			}
 		}
 
-		build_time = 350
+		build_time = 175
 		gold_cost_flat = 1500
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 20
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
@@ -77,6 +77,7 @@ wonder_university = {
 
 		owner_modifier = {
 			monthly_character_prestige = 0.1
+			scholar_opinion = 3
 		}
 	}
 
@@ -88,10 +89,10 @@ wonder_university = {
 			}
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 20
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
@@ -99,10 +100,13 @@ wonder_university = {
 
 		local_modifier = {
 			culture_techpoints = 0.05
+			economy_techpoints = 0.03
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.2
+			scholar_opinion = 3
+			tech_growth_modifier = 0.05
 		}
 	}
 
@@ -114,10 +118,10 @@ wonder_university = {
 			}
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
@@ -125,10 +129,13 @@ wonder_university = {
 
 		local_modifier = {
 			culture_techpoints = 0.05
+			military_techpoints = 0.03
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.2
+			scholar_opinion = 4
+			tech_growth_modifier = 0.05
 		}
 	}
 
@@ -140,23 +147,26 @@ wonder_university = {
 			}
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 2
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
-			culture_techpoints = 0.05
-			military_techpoints = 0.02
-			economy_techpoints = 0.02
+			culture_techpoints = 0.1
+			military_techpoints = 0.05
+			economy_techpoints = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.4
+			town_opinion = 5
+			tech_growth_modifier = 0.1
+			learning = 2
 		}
 	}
 }
@@ -211,10 +221,10 @@ wonder_library = {
 		allow = {
 		}
 
-		build_time = 320
+		build_time = 160
 		gold_cost_flat = 2000
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 20
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
@@ -226,6 +236,7 @@ wonder_library = {
 
 		owner_modifier = {
 			monthly_character_prestige = 0.1
+			scholar_opinion = 3
 		}
 	}
 
@@ -233,10 +244,10 @@ wonder_library = {
 		allow = {
 		}
 
-		build_time = 320
+		build_time = 160
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 20
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
@@ -248,6 +259,8 @@ wonder_library = {
 
 		owner_modifier = {
 			monthly_character_prestige = 0.2
+			scholar_opinion = 3
+			tech_growth_modifier_culture = 0.05
 		}
 	}
 
@@ -255,21 +268,24 @@ wonder_library = {
 		allow = {
 		}
 
-		build_time = 320
+		build_time = 160
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
-			tech_growth_modifier_culture = 0.25
+			culture_techpoints = 0.05
+			economy_techpoints = 0.03
 		}
 
 		owner_modifier = {
 			monthly_character_prestige = 0.3
+			scholar_opinion = 4
+			tech_growth_modifier = 0.05
 		}
 	}
 
@@ -277,22 +293,26 @@ wonder_library = {
 		allow = {
 		}
 
-		build_time = 320
+		build_time = 160
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 2
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
-			tech_growth_modifier_economy = 0.25
-			tech_growth_modifier_military = 0.25
+			culture_techpoints = 0.1
+			military_techpoints = 0.03
+			economy_techpoints = 0.03
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.4
+			monthly_character_prestige = 0.5
+			tech_growth_modifier = 0.1
+			learning = 1
+			diplomacy = 1
 		}
 	}
 }

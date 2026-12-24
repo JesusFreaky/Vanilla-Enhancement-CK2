@@ -59,10 +59,10 @@ wonder_amphitheater = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 2500
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 100
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
@@ -73,7 +73,7 @@ wonder_amphitheater = {
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.2
 		}
 	}
 
@@ -81,10 +81,10 @@ wonder_amphitheater = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 100
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
@@ -95,7 +95,8 @@ wonder_amphitheater = {
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.2
+			general_opinion = 2
 		}
 	}
 
@@ -103,10 +104,10 @@ wonder_amphitheater = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 20
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
@@ -114,10 +115,12 @@ wonder_amphitheater = {
 
 		local_modifier = {
 			local_revolt_risk = -0.01
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.3
+			same_religion_opinion = 2
 		}
 	}
 
@@ -125,10 +128,10 @@ wonder_amphitheater = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
@@ -136,11 +139,15 @@ wonder_amphitheater = {
 
 		local_modifier = {
 			local_revolt_risk = -0.01
+			local_tax_modifier = 0.1
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			same_religion_opinion = 1
+			monthly_character_prestige = 0.6
+			general_opinion = 3
+			vassal_opinion = 3
+			town_opinion = 5
+			global_revolt_risk = -0.01
 		}
 	}
 }
@@ -196,22 +203,24 @@ wonder_palace = {
 		allow = {
 		}
 
-		build_time = 315
+		build_time = 157
 		gold_cost_flat = 2600
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 100
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
 			retinuesize = 250
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.2
 			court_size_modifier = 5
+			vassal_opinion = 1
 		}
 	}
 
@@ -219,22 +228,24 @@ wonder_palace = {
 		allow = {
 		}
 
-		build_time = 315
+		build_time = 157
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 100
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
 			retinuesize = 250
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.2
 			court_size_maintenance_cost_modifier = -0.05
+			vassal_opinion = 2
 		}
 	}
 
@@ -242,22 +253,24 @@ wonder_palace = {
 		allow = {
 		}
 
-		build_time = 315
+		build_time = 157
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 20
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
 			retinuesize = 250
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.3
 			court_size_modifier = 5
+			vassal_opinion = 2
 		}
 	}
 
@@ -265,23 +278,27 @@ wonder_palace = {
 		allow = {
 		}
 
-		build_time = 200
+		build_time = 100
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 2
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
+			local_tax_modifier = 0.1
 		}
 
 		owner_modifier = {
-			retinuesize_perc = 0.2
-			monthly_character_prestige = 0.1
-			land_morale = 0.03
+			retinuesize_perc = 0.1
+			monthly_character_prestige = 0.6
 			court_size_maintenance_cost_modifier = -0.05
+			vassal_opinion = 3
+			land_morale = 0.03
+			vassal_limit = 5
+			diplomacy = 1
 		}
 	}
 }
@@ -335,17 +352,17 @@ wonder_garden = {
 		allow = {
 		}
 
-		build_time = 100
+		build_time = 50
 		gold_cost_flat = 1800
 		gold_cost_ticking = 3
-		restore_time = 150
+		restore_time = 75
 		loot_time = 20
 		restore_cost_flat = 400
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
-			disease_defence = 0.025
+			disease_defence = 0.05
 		}
 
 		owner_modifier = {
@@ -357,21 +374,22 @@ wonder_garden = {
 		allow = {
 		}
 
-		build_time = 200
+		build_time = 100
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 20
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
-			disease_defence = 0.025
+			disease_defence = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.2
+			vassal_opinion = 1
 		}
 	}
 
@@ -379,21 +397,23 @@ wonder_garden = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 6
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
-			disease_defence = 0.025
+			disease_defence = 0.05
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
+			monthly_character_prestige = 0.2
+			vassal_opinion = 2
 		}
 	}
 
@@ -401,22 +421,26 @@ wonder_garden = {
 		allow = {
 		}
 
-		build_time = 300
+		build_time = 150
 		gold_cost_flat = 1000
 		gold_cost_ticking = 3
-		restore_time = 200
+		restore_time = 100
 		loot_time = 2
 		restore_cost_flat = 500
 		restore_cost_ticking = 2
 		upgrade_slots = 2
 
 		local_modifier = {
-			disease_defence = 0.025
+			disease_defence = 0.05
+			local_tax_modifier = 0.05
 		}
 
 		owner_modifier = {
-			monthly_character_prestige = 0.1
-			health = 0.2
+			monthly_character_prestige = 0.5
+			vassal_opinion = 3
+			health = 0.25
+			fertility = 0.05
+			diplomacy = 1
 		}
 	}
 }

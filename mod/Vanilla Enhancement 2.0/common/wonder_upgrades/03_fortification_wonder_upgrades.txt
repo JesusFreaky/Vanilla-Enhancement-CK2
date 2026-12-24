@@ -69,10 +69,11 @@ upgrade_armory = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		heavy_infantry = 100
+		heavy_infantry = 250
 	}
 
 	owner_modifier = {
+		retinuesize = 250
 	}
 }
 
@@ -99,11 +100,11 @@ upgrade_watch_tower = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.05
+		siege_defence = 0.1
 	}
 
 	owner_modifier = {
-		arrest_chance_modifier = 0.05
+		arrest_chance_modifier = 0.1
 	}
 }
 
@@ -134,6 +135,7 @@ upgrade_vault = {
 
 	owner_modifier = {
 		custom_modifier_text = less_likely_to_be_looted_modifier_tt
+		global_tax_modifier = 0.02
 	}
 }
 
@@ -160,7 +162,7 @@ upgrade_moat_pit = { # Pit Moat
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.05
+		siege_defence = 0.1
 	}
 
 	owner_modifier = {
@@ -194,7 +196,7 @@ upgrade_moat_spike = { # Spike Moat
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.05
+		siege_defence = 0.1
 	}
 
 	owner_modifier = {
@@ -228,7 +230,8 @@ upgrade_moat_water = { # Water Moat
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.05
+		siege_defence = 0.1
+		disease_defence = 0.03
 	}
 
 	owner_modifier = {
@@ -265,7 +268,7 @@ upgrade_moat_bones = { # Moat of Bones
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.05
+		siege_defence = 0.1
 	}
 
 	owner_modifier = {
@@ -296,12 +299,13 @@ upgrade_hidden_passageways = { # Hidden Passageways
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		assassinate_chance_modifier = 0.05
+		assassinate_chance_modifier = 0.1
 	}
 
 	owner_modifier = {
 		custom_modifier_text = hidden_passageways_modifier_tt
 		court_size_modifier = 2
+		intrigue = 1
 	}
 }
 
@@ -328,7 +332,7 @@ upgrade_garden_inner = { # Inner Garden
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		land_organisation = 0.1
+		land_organisation = 0.15
 	}
 
 	owner_modifier = {
@@ -362,8 +366,8 @@ upgrade_dueling_room = { # Dueling Room
 	}
 
 	owner_modifier = {
-		combat_rating = 3
-		brave_opinion = 5
+		combat_rating = 8
+		brave_opinion = 10
 	}
 }
 
@@ -398,7 +402,7 @@ upgrade_dungeon = { # Dungeon
 	}
 
 	owner_modifier = {
-		arrest_chance_modifier = 0.1
+		arrest_chance_modifier = 0.15
 	}
 }
 
@@ -427,7 +431,7 @@ upgrade_caves_natural = { # Natural Caves
 	}
 
 	owner_modifier = {
-		defensive_plot_power_modifier = 0.1
+		defensive_plot_power_modifier = 0.2
 	}
 }
 
@@ -453,7 +457,7 @@ upgrade_tunnels_travel = { # Travel Tunnels
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_movement_speed = 0.1
+		local_movement_speed = 0.2
 		court_size_modifier = 2
 	}
 
@@ -483,7 +487,7 @@ upgrade_metal_mine_precious = { # Precious metal mine
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_tax_modifier = 0.1
+		local_tax_modifier = 0.15
 	}
 
 	owner_modifier = {
@@ -517,6 +521,8 @@ upgrade_guardian_of_the_deep = {
 
 	owner_modifier = {
 		custom_modifier_text = deep_guardian_custom_modifier_tt
+		defensive_plot_power_modifier = 0.1
+		martial = 1
 	}
 }
 
@@ -550,11 +556,12 @@ upgrade_walls_sea = { # Sea Walls
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.20
+		siege_defence = 0.3
+		fort_level = 0.5
 	}
 
 	owner_modifier = {
-		town_opinion = 5
+		town_opinion = 10
 	}
 }
 
@@ -581,8 +588,9 @@ upgrade_studded_bastions = { # Studded Bastions
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.05
-		archers = 200
+		siege_defence = 0.1
+		archers = 400
+		fort_level = 0.25
 	}
 
 	owner_modifier = {
@@ -612,13 +620,15 @@ upgrade_strategic_exclaves = { # Strategic Exclaves
 	gold_cost_ticking = 5
 
 	local_modifier = {
-		local_tax_modifier = 0.05
+		local_tax_modifier = 0.1
+		levy_size = 0.1
 	}
 
 	owner_modifier = {
-		town_opinion = 3
+		town_opinion = 6
 		# " * Immediately gain maximum walls & fortification buildings in all currently-built baronies in the county (irrelevant of technology or other construction concerns, because wonder).
 		custom_modifier_text = holdings_walls_upgrade_custom_modifier_tt
+		castle_opinion = 5
 	}
 }
 
@@ -646,12 +656,14 @@ upgrade_soaring_fortresses = { # Soaring Fortresses
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		heavy_infantry = 100
-		siege_defence = 0.05
+		heavy_infantry = 250
+		siege_defence = 0.1
+		fort_level = 0.5
 	}
 
 	owner_modifier = {
 		custom_modifier_text = castellan_custom_modifier_tt
+		castle_opinion = 3
 	}
 }
 
@@ -683,7 +695,8 @@ upgrade_hidden_gates = { # Hidden Gates
 	}
 
 	local_modifier = {
-		siege_defence = 0.10
+		siege_defence = 0.2
+		fort_level = 0.25
 	}
 }
 
@@ -710,8 +723,9 @@ upgrade_gatehouse_forts = { # Gatehouse-Forts
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.05
-		archers = 150
+		siege_defence = 0.1
+		archers = 300
+		fort_level = 0.25
 	}
 
 	owner_modifier = {
@@ -740,8 +754,8 @@ upgrade_killing_fields = { # Staged Killing Fields
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		archers = 100
-		siege_defence = 0.10
+		archers = 200
+		siege_defence = 0.2
 	}
 
 	owner_modifier = {
@@ -769,7 +783,8 @@ upgrade_deep_defense_architecture = { # Deep Defense Architecture
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.10
+		siege_defence = 0.2
+		fort_level = 0.5
 	}
 
 	owner_modifier = {
@@ -799,10 +814,12 @@ upgrade_artificial_islands = { # Artificial Islands
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.10
+		siege_defence = 0.2
+		local_tax_modifier = 0.05
 	}
 
 	owner_modifier = {
+		monthly_character_prestige = 0.2
 	}
 }
 
@@ -828,10 +845,12 @@ upgrade_wall_walker = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
+		garrison_size = 0.25
 	}
 
 	owner_modifier = {
 		custom_modifier_text = wall_walker_custom_modifier_tt
+		martial = 1
 	}
 }
 
@@ -861,11 +880,13 @@ upgrade_cothon = { # Cothon
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.10
-		supply_limit = 0.5
+		siege_defence = 0.2
+		supply_limit = 1
+		tradevalue = 30
 	}
 
 	owner_modifier = {
+		town_opinion = 3
 	}
 }
 
@@ -891,9 +912,9 @@ upgrade_piers = { # Piers
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		tradevalue = 30
-		supply_limit = 0.25
-		local_tax_modifier = 0.0025
+		tradevalue = 60
+		supply_limit = 0.5
+		local_tax_modifier = 0.05
 	}
 
 	owner_modifier = {
@@ -922,8 +943,8 @@ upgrade_office_harbor = { # Harbor Office
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_tax_modifier = 0.1
-		supply_limit = 0.25
+		local_tax_modifier = 0.15
+		supply_limit = 0.5
 	}
 
 	owner_modifier = {
@@ -953,9 +974,9 @@ upgrade_lighthouse = { # Lighthouse
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		tradevalue = 30
-		local_tax_modifier = 0.05
-		supply_limit = 0.25
+		tradevalue = 60
+		local_tax_modifier = 0.1
+		supply_limit = 0.5
 	}
 
 	owner_modifier = {
@@ -1015,10 +1036,12 @@ upgrade_master_of_tides = { # master of the Tides
 	gold_cost_ticking = 1
 
 	local_modifier = {
+		tradevalue = 50
 	}
 
 	owner_modifier = {
 		custom_modifier_text = master_of_tides_custom_modifier_tt
+		town_opinion = 5
 	}
 }
 
@@ -1055,6 +1078,7 @@ upgrade_treasure_chamber = { # Treasure Chamber
 
 	owner_modifier = {
 		custom_modifier_text = less_likely_to_be_looted_modifier_tt
+		global_tax_modifier = 0.03
 	}
 }
 
@@ -1084,7 +1108,7 @@ upgrade_giant_banners = { # Giant Banners
 	}
 
 	owner_modifier = {
-		land_morale = 0.05
+		land_morale = 0.1
 	}
 }
 
@@ -1112,10 +1136,12 @@ upgrade_lighthouse_custodian = { # Custodian of the Lighthouse
 	gold_cost_ticking = 1
 
 	local_modifier = {
+		local_tax_modifier = 0.1
 	}
 
 	owner_modifier = {
 		custom_modifier_text = lighthouse_custodian_custom_modifier_tt
+		town_opinion = 5
 	}
 }
 
@@ -1147,8 +1173,9 @@ upgrade_royal_apartments = { # Royal Apartments
 	}
 
 	owner_modifier = {
-		sex_appeal_opinion = 3
+		sex_appeal_opinion = 6
 		custom_modifier_text = private_talk_possible_modifier_tt
 		court_size_modifier = 2
+		diplomacy = 1
 	}
 }

@@ -41,3 +41,10 @@ b_damascus = temple
 1187.1.1 = {
 	b_alsanamayn = castle
 }
+
+# VE great work: inicio
+715.1.1 = {
+	build_wonder = wonder_mosque_damascus
+	set_wonder_stage = 3
+}
+# VE great work: fim

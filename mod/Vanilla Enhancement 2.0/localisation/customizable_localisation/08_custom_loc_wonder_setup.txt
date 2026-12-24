@@ -734,6 +734,115 @@ defined_text = {
 		localisation_key = String_Cathedral
 	}
 
+	text = {
+		trigger = { has_wonder = wonder_temple_mount_jerusalem }
+		localisation_key = String_Mosque
+	}
+	text = {
+		trigger = { has_wonder = wonder_mosque_mecca }
+		localisation_key = String_Mosque
+	}
+	text = {
+		trigger = { has_wonder = wonder_mosque_cordoba }
+		localisation_key = String_Mosque
+	}
+	text = {
+		trigger = { has_wonder = wonder_mosque_damascus }
+		localisation_key = String_Mosque
+	}
+	text = {
+		trigger = { has_wonder = wonder_mosque_samarra }
+		localisation_key = String_Mosque
+	}
+	text = {
+		trigger = { has_wonder = wonder_mosque_kairouan }
+		localisation_key = String_Mosque
+	}
+	text = {
+		trigger = { has_wonder = wonder_mosque_djenne }
+		localisation_key = String_Mosque
+	}
+	text = {
+		trigger = { has_wonder = wonder_cathedral_aachen }
+		localisation_key = String_Cathedral
+	}
+	text = {
+		trigger = { has_wonder = wonder_cathedral_santiago }
+		localisation_key = String_Cathedral
+	}
+	text = {
+		trigger = { has_wonder = wonder_cathedral_westminster }
+		localisation_key = String_Cathedral
+	}
+	text = {
+		trigger = { has_wonder = wonder_cathedral_san_marco }
+		localisation_key = String_Cathedral
+	}
+	text = {
+		trigger = { has_wonder = wonder_cathedral_pisa }
+		localisation_key = String_Cathedral
+	}
+	text = {
+		trigger = { has_wonder = wonder_cathedral_kiev }
+		localisation_key = String_Cathedral
+	}
+	text = {
+		trigger = { has_wonder = wonder_cathedral_lalibela }
+		localisation_key = String_Cathedral
+	}
+	text = {
+		trigger = { has_wonder = wonder_palace_alhambra }
+		localisation_key = wonder_palace_alhambra
+	}
+	text = {
+		trigger = { has_wonder = wonder_palace_persepolis }
+		localisation_key = wonder_palace_persepolis
+	}
+	text = {
+		trigger = { has_wonder = wonder_fortress_krak }
+		localisation_key = wonder_fortress_krak
+	}
+	text = {
+		trigger = { has_wonder = wonder_wall_hadrian }
+		localisation_key = wonder_wall_hadrian
+	}
+	text = {
+		trigger = { has_wonder = wonder_wall_gorgan }
+		localisation_key = wonder_wall_gorgan
+	}
+	text = {
+		trigger = { has_wonder = wonder_parthenon }
+		localisation_key = String_Temple
+	}
+	text = {
+		trigger = { has_wonder = wonder_temple_uppsala }
+		localisation_key = String_Temple
+	}
+	text = {
+		trigger = { has_wonder = wonder_stones_tara }
+		localisation_key = wonder_stones_tara
+	}
+	text = {
+		trigger = { has_wonder = wonder_temple_jokhang }
+		localisation_key = String_Temple
+	}
+	text = {
+		trigger = { has_wonder = wonder_buddhas_bamiyan }
+		localisation_key = wonder_buddhas_bamiyan
+	}
+	text = {
+		trigger = { has_wonder = wonder_caves_mogao }
+		localisation_key = wonder_caves_mogao
+	}
+	text = {
+		trigger = { has_wonder = wonder_alazhar }
+		localisation_key = wonder_alazhar
+	}
+	text = {
+		trigger = { has_wonder = wonder_qarawiyyin }
+		localisation_key = wonder_qarawiyyin
+	}
+
 	fallback_text = {
 		localisation_key = String_Great_Work
 	}
@@ -884,6 +993,115 @@ defined_text = {
 	text = {
 		trigger = { has_wonder = wonder_cathedral_notre_dame }
 		localisation_key = String_cathedral
+	}
+
+	text = {
+		trigger = { has_wonder = wonder_temple_mount_jerusalem }
+		localisation_key = String_mosque
+	}
+	text = {
+		trigger = { has_wonder = wonder_mosque_mecca }
+		localisation_key = String_mosque
+	}
+	text = {
+		trigger = { has_wonder = wonder_mosque_cordoba }
+		localisation_key = String_mosque
+	}
+	text = {
+		trigger = { has_wonder = wonder_mosque_damascus }
+		localisation_key = String_mosque
+	}
+	text = {
+		trigger = { has_wonder = wonder_mosque_samarra }
+		localisation_key = String_mosque
+	}
+	text = {
+		trigger = { has_wonder = wonder_mosque_kairouan }
+		localisation_key = String_mosque
+	}
+	text = {
+		trigger = { has_wonder = wonder_mosque_djenne }
+		localisation_key = String_mosque
+	}
+	text = {
+		trigger = { has_wonder = wonder_cathedral_aachen }
+		localisation_key = String_cathedral
+	}
+	text = {
+		trigger = { has_wonder = wonder_cathedral_santiago }
+		localisation_key = String_cathedral
+	}
+	text = {
+		trigger = { has_wonder = wonder_cathedral_westminster }
+		localisation_key = String_cathedral
+	}
+	text = {
+		trigger = { has_wonder = wonder_cathedral_san_marco }
+		localisation_key = String_cathedral
+	}
+	text = {
+		trigger = { has_wonder = wonder_cathedral_pisa }
+		localisation_key = String_cathedral
+	}
+	text = {
+		trigger = { has_wonder = wonder_cathedral_kiev }
+		localisation_key = String_cathedral
+	}
+	text = {
+		trigger = { has_wonder = wonder_cathedral_lalibela }
+		localisation_key = String_cathedral
+	}
+	text = {
+		trigger = { has_wonder = wonder_palace_alhambra }
+		localisation_key = wonder_palace_alhambra
+	}
+	text = {
+		trigger = { has_wonder = wonder_palace_persepolis }
+		localisation_key = wonder_palace_persepolis
+	}
+	text = {
+		trigger = { has_wonder = wonder_fortress_krak }
+		localisation_key = wonder_fortress_krak
+	}
+	text = {
+		trigger = { has_wonder = wonder_wall_hadrian }
+		localisation_key = wonder_wall_hadrian
+	}
+	text = {
+		trigger = { has_wonder = wonder_wall_gorgan }
+		localisation_key = wonder_wall_gorgan
+	}
+	text = {
+		trigger = { has_wonder = wonder_parthenon }
+		localisation_key = String_temple
+	}
+	text = {
+		trigger = { has_wonder = wonder_temple_uppsala }
+		localisation_key = String_temple
+	}
+	text = {
+		trigger = { has_wonder = wonder_stones_tara }
+		localisation_key = wonder_stones_tara
+	}
+	text = {
+		trigger = { has_wonder = wonder_temple_jokhang }
+		localisation_key = String_temple
+	}
+	text = {
+		trigger = { has_wonder = wonder_buddhas_bamiyan }
+		localisation_key = wonder_buddhas_bamiyan
+	}
+	text = {
+		trigger = { has_wonder = wonder_caves_mogao }
+		localisation_key = wonder_caves_mogao
+	}
+	text = {
+		trigger = { has_wonder = wonder_alazhar }
+		localisation_key = wonder_alazhar
+	}
+	text = {
+		trigger = { has_wonder = wonder_qarawiyyin }
+		localisation_key = wonder_qarawiyyin
 	}
 
 	fallback_text = {

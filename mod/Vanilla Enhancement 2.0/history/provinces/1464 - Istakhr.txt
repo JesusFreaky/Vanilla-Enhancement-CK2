@@ -18,3 +18,11 @@ b_sarmaq = city
 # History
 800.1.1 = { religion = sunni }
 # 850.1.1 = { religion = shiite } # From old province 691 - Al Nasiryah
+
+# VE great work: inicio
+400.1.1 = {
+	build_wonder = wonder_palace_persepolis
+	set_wonder_stage = 4
+	set_wonder_damaged = yes
+}
+# VE great work: fim

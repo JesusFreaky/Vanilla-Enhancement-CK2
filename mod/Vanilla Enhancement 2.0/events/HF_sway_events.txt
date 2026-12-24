@@ -14497,20 +14497,48 @@ character_event = {
 
 				20 = {
 					trigger = {
-						lifestyle_traits < 1
+						has_lifestyle_room_trigger = yes
 
-						FROM = {
-							OR = {
-								trait = scholar
-								trait = mystic
-								trait = hunter
-								trait = falconer
-								trait = gardener
-								trait = duelist
-								trait = architect
-								trait = hedonist
-								trait = game_master
-								trait = socializer
+						OR = {
+							AND = {
+								can_gain_lifestyle_scholar_trigger = yes
+								FROM = { trait = scholar }
+							}
+							AND = {
+								can_gain_lifestyle_mystic_trigger = yes
+								FROM = { trait = mystic }
+							}
+							AND = {
+								can_gain_lifestyle_socializer_trigger = yes
+								FROM = { trait = socializer }
+							}
+							AND = {
+								can_gain_lifestyle_game_master_trigger = yes
+								FROM = { trait = game_master }
+							}
+							AND = {
+								can_gain_lifestyle_hunter_trigger = yes
+								FROM = { trait = hunter }
+							}
+							AND = {
+								can_gain_lifestyle_gardener_trigger = yes
+								FROM = { trait = gardener }
+							}
+							AND = {
+								can_gain_lifestyle_duelist_trigger = yes
+								FROM = { trait = duelist }
+							}
+							AND = {
+								can_gain_lifestyle_architect_trigger = yes
+								FROM = { trait = architect }
+							}
+							AND = {
+								can_gain_lifestyle_hedonist_trigger = yes
+								FROM = { trait = hedonist }
+							}
+							AND = {
+								NOT = { trait = falconer }
+								FROM = { trait = falconer }
 							}
 						}
 
@@ -14744,52 +14772,82 @@ character_event = {
 	immediate = {
 		random_list = {
 			10 = {
-				trigger = { trait = scholar }
+				trigger = {
+					trait = scholar
+					FROM = { can_gain_lifestyle_scholar_trigger = yes }
+				}
 				FROM = { set_character_flag = flag_becoming_scholar }
 			}
 
 			10 = {
-				trigger = { trait = mystic }
+				trigger = {
+					trait = mystic
+					FROM = { can_gain_lifestyle_mystic_trigger = yes }
+				}
 				FROM = { set_character_flag = flag_becoming_mystic }
 			}
 
 			10 = {
-				trigger = { trait = socializer }
+				trigger = {
+					trait = socializer
+					FROM = { can_gain_lifestyle_socializer_trigger = yes }
+				}
 				FROM = { set_character_flag = flag_becoming_socializer }
 			}
 
 			10 = {
-				trigger = { trait = game_master }
+				trigger = {
+					trait = game_master
+					FROM = { can_gain_lifestyle_game_master_trigger = yes }
+				}
 				FROM = { set_character_flag = flag_becoming_gamer }
 			}
 
 			10 = {
-				trigger = { trait = hunter }
+				trigger = {
+					trait = hunter
+					FROM = { can_gain_lifestyle_hunter_trigger = yes }
+				}
 				FROM = { set_character_flag = flag_becoming_hunter }
 			}
 
 			10 = {
-				trigger = { trait = falconer }
+				trigger = {
+					trait = falconer
+					FROM = { NOT = { trait = falconer } }
+				}
 				FROM = { set_character_flag = flag_becoming_falconer }
 			}
 
 			10 = {
-				trigger = { trait = gardener }
+				trigger = {
+					trait = gardener
+					FROM = { can_gain_lifestyle_gardener_trigger = yes }
+				}
 				FROM = { set_character_flag = flag_becoming_gardener }
 			}
 
 			10 = {
-				trigger = { trait = duelist }
+				trigger = {
+					trait = duelist
+					FROM = { can_gain_lifestyle_duelist_trigger = yes }
+				}
 				FROM = { set_character_flag = flag_becoming_duelist }
 			}
 
 			10 = {
-				trigger = { trait = architect }
+				trigger = {
+					trait = architect
+					FROM = { can_gain_lifestyle_architect_trigger = yes }
+				}
 				FROM = { set_character_flag = flag_becoming_architect }
 			}
 
 			10 = {
-				trigger = { trait = hedonist }
+				trigger = {
+					trait = hedonist
+					FROM = { can_gain_lifestyle_hedonist_trigger = yes }
+				}
 				FROM = { set_character_flag = flag_becoming_hedonist }
 			}
 		}
@@ -14862,16 +14920,16 @@ character_event = {
 		trigger_switch = {
 			on_trigger = has_character_flag
 
-			flag_becoming_scholar    = { add_trait = scholar }
-			flag_becoming_mystic     = { add_trait = mystic }
-			flag_becoming_socializer = { add_trait = socializer }
-			flag_becoming_gamer      = { add_trait = game_master }
-			flag_becoming_hunter     = { add_trait = hunter }
+			flag_becoming_scholar    = { if = { limit = { can_gain_lifestyle_scholar_trigger = yes } add_trait = scholar } }
+			flag_becoming_mystic     = { if = { limit = { can_gain_lifestyle_mystic_trigger = yes } add_trait = mystic } }
+			flag_becoming_socializer = { if = { limit = { can_gain_lifestyle_socializer_trigger = yes } add_trait = socializer } }
+			flag_becoming_gamer      = { if = { limit = { can_gain_lifestyle_game_master_trigger = yes } add_trait = game_master } }
+			flag_becoming_hunter     = { if = { limit = { can_gain_lifestyle_hunter_trigger = yes } add_trait = hunter } }
 			flag_becoming_falconer   = { add_trait = falconer }
-			flag_becoming_gardener   = { add_trait = gardener }
-			flag_becoming_duelist    = { add_trait = duelist }
-			flag_becoming_architect  = { add_trait = architect }
-			flag_becoming_hedonist   = { add_trait = hedonist }
+			flag_becoming_gardener   = { if = { limit = { can_gain_lifestyle_gardener_trigger = yes } add_trait = gardener } }
+			flag_becoming_duelist    = { if = { limit = { can_gain_lifestyle_duelist_trigger = yes } add_trait = duelist } }
+			flag_becoming_architect  = { if = { limit = { can_gain_lifestyle_architect_trigger = yes } add_trait = architect } }
+			flag_becoming_hedonist   = { if = { limit = { can_gain_lifestyle_hedonist_trigger = yes } add_trait = hedonist } }
 		}
 
 		FROM = {

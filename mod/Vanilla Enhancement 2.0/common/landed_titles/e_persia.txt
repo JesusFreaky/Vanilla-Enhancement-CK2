@@ -109,6 +109,8 @@ e_persia = {
 			zun_pagan_reformed = 300 # Crusade target weight
 
 			c_ghazna = {
+				holy_site = zun_pagan
+				holy_site = zun_pagan_reformed
 				color = { 175 110 50 }
 				color2 = { 255 255 255 }
 

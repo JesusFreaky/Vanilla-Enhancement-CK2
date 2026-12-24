@@ -1,0 +1,46 @@
+ve_trade_post_two_goods_tt;This trade post deals in fewer than §Y2§! kinds of goods\n;;;;;;;;;;;;;x
+ve_merchant_republic_trade;Republic of Merchants;;;;;;;;;;;;;x
+ve_merchant_republic_trade_desc;Trade is not a pastime for this family. It is the family.;;;;;;;;;;;;;x
+ve_trade_escort;Escorted Shipping;;;;;;;;;;;;;x
+ve_trade_escort_desc;Armed ships sail with every convoy from this port.;;;;;;;;;;;;;x
+ve_trade_pirates;Pirate Waters;;;;;;;;;;;;;x
+ve_trade_pirates_desc;Captains avoid this port while the pirates are about.;;;;;;;;;;;;;x
+ve_trade_fair;Famous Fair;;;;;;;;;;;;;x
+ve_trade_fair_desc;Merchants from many lands meet here every year.;;;;;;;;;;;;;x
+ve_trade_inn;Caravanserai;;;;;;;;;;;;;x
+ve_trade_inn_desc;Good wells and honest innkeepers bring the caravans back.;;;;;;;;;;;;;x
+ve_trade_war_won;Master of the Market;;;;;;;;;;;;;x
+ve_trade_war_won_desc;A rival house was driven out of the best markets.;;;;;;;;;;;;;x
+ve_trade_war_lost;Undersold;;;;;;;;;;;;;x
+ve_trade_war_lost_desc;A rival sells the same goods for less.;;;;;;;;;;;;;x
+ve_trade_pact;Price Agreement;;;;;;;;;;;;;x
+ve_trade_pact_desc;Two houses agreed not to ruin each other.;;;;;;;;;;;;;x
+ve_trade_monopolist;Cornered Market;;;;;;;;;;;;;x
+ve_trade_monopolist_desc;Whoever wants the goods must pay your price.;;;;;;;;;;;;;x
+EVTTITLE_VETR_10;Black Sails;;;;;;;;;;;;;x
+EVTDESC_VETR_10;The captains in [ve_port.GetName] refuse to leave harbour. Three ships have not come back this month, and a fourth came back without its cargo or its clothes. The pirates have even sent a letter. It is surprisingly polite.;;;;;;;;;;;;;x
+EVTOPTA_VETR_10;Pay for armed escorts.;;;;;;;;;;;;;x
+EVTOPTB_VETR_10;Hunt them down.;;;;;;;;;;;;;x
+EVTOPTC_VETR_10;Perhaps they will get bored.;;;;;;;;;;;;;x
+EVTTITLE_VETR_11;Four Hundred Camels;;;;;;;;;;;;;x
+EVTDESC_VETR_11;The largest caravan in living memory is camped outside [ve_port.GetName]. The master of the caravan offers you a share of the cargo. Your guards point out that the cargo is right there and that the master has very few men.;;;;;;;;;;;;;x
+EVTOPTA_VETR_11;Buy a share.;;;;;;;;;;;;;x
+EVTOPTB_VETR_11;Build them wells and an inn.;;;;;;;;;;;;;x
+EVTOPTC_VETR_11;Collect a very generous toll.;;;;;;;;;;;;;x
+EVTTITLE_VETR_12;Everybody Is Coming;;;;;;;;;;;;;x
+EVTDESC_VETR_12;The guilds of [ve_port.GetName] want to hold a great fair. They promise cloth from Flanders, spices from the East and a bear that dances. They need a charter, a field and someone to pay for the bear.;;;;;;;;;;;;;x
+EVTOPTA_VETR_12;Pay for all of it, bear included.;;;;;;;;;;;;;x
+EVTOPTB_VETR_12;Granted, but the guilds pay.;;;;;;;;;;;;;x
+EVTOPTC_VETR_12;No. Crowds bring trouble.;;;;;;;;;;;;;x
+EVTTITLE_VETR_13;A Price War;;;;;;;;;;;;;x
+EVTDESC_VETR_13;[ve_rival.GetTitledFirstName] has begun to sell at half your price, and every buyer in [ve_port.GetName] suddenly has other plans. Your agents say that the rival cannot keep this up for long. They also say that neither can you.;;;;;;;;;;;;;x
+EVTOPTA_VETR_13;Sell even lower. Let us see who bleeds first.;;;;;;;;;;;;;x
+EVTOPTB_VETR_13;Offer to share the market.;;;;;;;;;;;;;x
+EVTOPTC_VETR_13;Spread rumours about the quality of the goods.;;;;;;;;;;;;;x
+EVTTITLE_VETR_14;The Last Warehouse;;;;;;;;;;;;;x
+EVTDESC_VETR_14;A bad season has emptied every warehouse on the route except yours in [ve_port.GetName]. The buyers are waiting outside, with their purses open and their hats in their hands.;;;;;;;;;;;;;x
+EVTOPTA_VETR_14;Name my price.;;;;;;;;;;;;;x
+EVTOPTB_VETR_14;Sell at the usual price.;;;;;;;;;;;;;x
+EVTOPTC_VETR_14;Feed the poor first.;;;;;;;;;;;;;x
+opinion_ve_trade_war;Price War;;;;;;;;;;;;;x
+opinion_ve_trade_pact;Shares the Market;;;;;;;;;;;;;x

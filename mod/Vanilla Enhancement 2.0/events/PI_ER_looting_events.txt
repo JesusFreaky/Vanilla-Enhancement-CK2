@@ -168,30 +168,30 @@ narrative_event = {
 		if = { 
 			limit = { is_female = no }
 			create_bloodline = {
-				type = seaking_bloodline
+				type = sea_king_bloodline
 			}
 			set_bloodline_founder_religion_flag_effect = yes
 			if = { 
 				limit = { OR = { religion = norse_pagan religion  = norse_pagan_reformed } }
 				new_bloodline = {
-					set_description = "bloodline_desc_seaking_bloodline_viking"
+					set_description = "sea_king_bloodline_viking_desc"
 					random_list = { 
-						20 = { set_name = bloodline_seaking_viking_random_a } #Randomize names to avoid too much repetition.
-						20 = { set_name = bloodline_seaking_viking_random_b }
-						20 = { set_name = bloodline_seaking_viking_random_c }
-						20 = { set_name = bloodline_seaking_viking_random_d } 
+						20 = { set_name = sea_king_bloodline_viking_a } #Randomize names to avoid too much repetition.
+						20 = { set_name = sea_king_bloodline_viking_b }
+						20 = { set_name = sea_king_bloodline_viking_c }
+						20 = { set_name = sea_king_bloodline_viking_d } 
 					}
 				}		
 			}
 			if = { 
 				limit = { NOR = { religion = norse_pagan religion  = norse_pagan_reformed } }
 				new_bloodline = {
-					set_description = "bloodline_desc_seaking_bloodline_pirate"
+					set_description = "sea_king_bloodline_pirate_desc"
 					random_list = { 
-						20 = { set_name = bloodline_seaking_pirate_random_a } #Randomize names to avoid too much repetition.
-						20 = { set_name = bloodline_seaking_pirate_random_b }
-						20 = { set_name = bloodline_seaking_pirate_random_c }
-						20 = { set_name = bloodline_seaking_pirate_random_d } 
+						20 = { set_name = sea_king_bloodline_pirate_a } #Randomize names to avoid too much repetition.
+						20 = { set_name = sea_king_bloodline_pirate_b }
+						20 = { set_name = sea_king_bloodline_pirate_c }
+						20 = { set_name = sea_king_bloodline_pirate_d } 
 					}
 				}		
 			}	
@@ -199,30 +199,30 @@ narrative_event = {
 		if = { 
 			limit = { is_female = yes }
 			create_bloodline = {
-				type = seaqueen_bloodline
+				type = sea_queen_bloodline
 			}
 			set_bloodline_founder_religion_flag_effect = yes
 			if = { 
 				limit = { OR = { religion = norse_pagan religion  = norse_pagan_reformed } }
 				new_bloodline = {
-					set_description = "bloodline_desc_seaking_bloodline_viking"
+					set_description = "sea_king_bloodline_viking_desc"
 					random_list = { 
-						20 = { set_name = bloodline_seaqueen_viking_random_a } #Randomize names to avoid too much repetition.
-						20 = { set_name = bloodline_seaqueen_viking_random_b }
-						20 = { set_name = bloodline_seaqueen_viking_random_c }
-						20 = { set_name = bloodline_seaqueen_viking_random_d } 
+						20 = { set_name = sea_queen_bloodline_viking_a } #Randomize names to avoid too much repetition.
+						20 = { set_name = sea_queen_bloodline_viking_b }
+						20 = { set_name = sea_queen_bloodline_viking_c }
+						20 = { set_name = sea_queen_bloodline_viking_d } 
 					}
 				}		
 			}
 			if = { 
 				limit = { NOR = { religion = norse_pagan religion  = norse_pagan_reformed } }
 				new_bloodline = {
-					set_description = "bloodline_desc_seaking_bloodline_pirate"
+					set_description = "sea_king_bloodline_pirate_desc"
 					random_list = { 
-						20 = { set_name = bloodline_seaqueen_pirate_random_a } #Randomize names to avoid too much repetition.
-						20 = { set_name = bloodline_seaqueen_pirate_random_b }
-						20 = { set_name = bloodline_seaqueen_pirate_random_c }
-						20 = { set_name = bloodline_seaqueen_pirate_random_d } 
+						20 = { set_name = sea_queen_bloodline_pirate_a } #Randomize names to avoid too much repetition.
+						20 = { set_name = sea_queen_bloodline_pirate_b }
+						20 = { set_name = sea_queen_bloodline_pirate_c }
+						20 = { set_name = sea_queen_bloodline_pirate_d } 
 					}
 				}		
 			}		

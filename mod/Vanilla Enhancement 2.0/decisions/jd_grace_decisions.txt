@@ -187,16 +187,6 @@ offmap_decisions = {
 							held_under_PREV = yes
 						}
 					}
-
-					custom_tooltip = { # Within diplo range of China and has a port in India
-						text = chinese_grace_become_tributary_allow_india_tt
-
-						any_realm_province = {
-							is_coastal = yes
-							region = world_india
-							held_under_PREV = yes
-						}
-					}
 				}
 
 				custom_tooltip = {
@@ -5150,16 +5140,6 @@ offmap_decisions = {
 
 						any_realm_province = {
 							region = custom_chinese_invasion_target_region
-							held_under_PREV = yes
-						}
-					}
-
-					custom_tooltip = { # Within diplo range of China and has a port in India
-						text = chinese_grace_become_tributary_allow_india_tt
-
-						any_realm_province = {
-							is_coastal = yes
-							region = world_india
 							held_under_PREV = yes
 						}
 					}

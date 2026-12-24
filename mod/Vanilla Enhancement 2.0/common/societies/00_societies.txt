@@ -5,24 +5,15 @@ hermetics = {
 	opinion_to_other_members = +10
 	opinion_per_rank_above = +5
 	sound = hermetic_society_interface
-
 	indestructible = yes
 	society_influence = no
-
-	non_interference = {
-		always = yes
-	}
-
-	active = {
-		has_dlc = "Mystics"
-	}
-
+	non_interference = { always = yes }
+	active = { has_dlc = "Mystics" }
 	show_society = {
 		trigger_if = {
 			limit = {
 				NOT = { society_member_of = hermetics }
 			}
-
 			OR = {
 				religion_has_astrology_trigger = yes
 				religion_group = christian
@@ -34,11 +25,9 @@ hermetics = {
 			}
 		}
 	}
-
 	can_join_society = {
 		trigger_if = {
 			limit = { ai = yes }
-
 			NOT = {
 				is_society_rank_full = {
 					society = hermetics
@@ -46,7 +35,6 @@ hermetics = {
 				}
 			}
 		}
-
 		trigger_if = {
 			limit = { has_character_flag = society_join_block }
 			always = no
@@ -54,16 +42,13 @@ hermetics = {
 		trigger_else = {
 			learning >= 10
 			is_adult = yes
-
 			trigger_if = {
 				limit = { is_landed = no }
 				is_patrician = yes
 			}
-
 			mercenary = no
 			is_nomadic = no
 			is_tribal = no
-
 			OR = {
 				religion_has_astrology_trigger = yes
 				religion = taoist
@@ -75,194 +60,147 @@ hermetics = {
 			}
 		}
 	}
-
-	potential = { # To remain in society
-		# If something is added here, it could break apprenticeship. Create an event if they can get kicked out. title_hermetics_apprentice
-	}
-
+	potential = { }
 	society_rank = {
 		level = 1
 		limit = 200
 		startup_limit = 10
-
 		modifier = {
-			church_opinion = -10
+			learning = 1
+			tech_growth_modifier = 0.1
+			church_opinion = -5
 		}
-
-		decisions = {
-			hermetics_write_theory_paper # Enables you to write a theorem paper that, if approved, gives you society currency
-		}
+		decisions = { hermetics_write_theory_paper }
 	}
-
 	society_rank = {
 		level = 2
 		limit = 100
 		startup_limit = 6
-
 		modifier = {
-			learning = 1
-			church_opinion = -10
+			learning = 2
+			tech_growth_modifier = 0.2
+			church_opinion = -5
 		}
-
-		decisions = {
-			hermetics_perform_scrying # Enables you to perform a scrying and gain an omen
-			brew_happiness_potion # Enables you to brew a potion
-		}
+		decisions = { hermetics_perform_scrying brew_happiness_potion }
 	}
-
 	society_rank = {
 		level = 3
 		limit = 50
 		startup_limit = 4
-
 		modifier = {
-			learning = 2
-			church_opinion = -10
+			learning = 4
+			tech_growth_modifier = 0.3
+			global_tax_modifier = 0.05
+			church_opinion = -5
 		}
-
-		decisions = {
-			hermetics_make_horoscope # Enables you to "predict" your children's future
-		}
+		decisions = { hermetics_transmutation hermetics_make_horoscope }
 	}
-
 	society_rank = {
 		level = 4
 		limit = 20
 		startup_limit = 2
-
 		modifier = {
-			learning = 3
-			church_opinion = -10
+			learning = 6
+			tech_growth_modifier = 0.4
+			global_tax_modifier = 0.1
+			church_opinion = -5
 		}
-
-		decisions = {
-			choose_hermetic_art # Enables you to pick/change your lifestyle trait
-			hermetics_write_magnum_opus # Write an enciphered book of lore (artifact)
-		}
+		decisions = { hermetics_write_magnum_opus hermetics_forge_invention choose_hermetic_art }
 	}
-
-	plots = {
-	}
-
-	ambitions = {
-	}
-
+	plots = { }
+	ambitions = { }
 	monthly_currency_gain = {
 		name = currency_name_hermetics
-
 		per_attribute = {
 			name = learning
-			value = 0.5
+			value = 1
 		}
-
 		has_trait = {
 			value = 2
 			trait = diligent
 		}
-
 		has_trait = {
 			value = 1
 			trait = scholar
 		}
-
 		has_trait = {
 			value = 1
 			trait = mystic
 		}
-
 		has_trait = {
 			value = 1
 			trait = erudite
 		}
-
 		has_trait = {
 			value = 1
 			trait = stubborn
 		}
-
 		has_trait = {
 			value = 1
 			trait = patient
 		}
-
 		has_trait = {
 			value = 1
 			trait = genius
 		}
-
 		has_trait = {
 			value = 1
 			trait = quick
 		}
-
 		has_trait = {
 			value = 1
 			trait = shrewd
 		}
-
 		has_trait = {
 			value = 1
 			trait = just
 		}
-
 		society_rank = {
 			rank = 4
 			value = 10
 		}
 	}
-
 	member_score_per_attribute = 3
 	member_score_per_rank = 100
-
 	member_score = {
 		value = 10
-
 		mult_modifier = {
 			factor = 2
 			trait = diligent
 		}
-
 		mult_modifier = {
 			factor = 1.5
 			trait = scholar
 		}
-
 		mult_modifier = {
 			factor = 1.5
 			trait = mystic
 		}
-
 		mult_modifier = {
 			factor = 1.5
 			trait = erudite
 		}
-
 		mult_modifier = {
 			factor = 1.5
 			trait = stubborn
 		}
-
 		mult_modifier = {
 			factor = 1.5
 			trait = patient
 		}
-
 		mult_modifier = {
 			factor = 1.5
-
 			OR = {
 				trait = genius
 				trait = quick
 				trait = shrewd
 			}
 		}
-
 		mult_modifier = {
 			factor = 1.5
 			trait = just
 		}
 	}
-
 	startup_populate = {
 		trigger = {
 			OR = {
@@ -274,26 +212,21 @@ hermetics = {
 				religion_openly_hellenic_or_reformed_trigger = yes
 				religion_openly_zun_or_reformed_trigger = yes
 			}
-
 			ai = yes
 			is_adult = yes
 			is_in_society = no
 			is_dumb_trigger = no
 			controls_religion = no
-
 			trigger_if = {
 				limit = { is_priest = yes }
-
 				OR = {
 					trait = mystic
 					trait = scholar
 					trait = cynical
 				}
 			}
-
 			trigger_if = {
 				limit = { is_landed = yes }
-
 				OR = {
 					learning >= 14
 					trait = scholar
@@ -305,9 +238,7 @@ hermetics = {
 			}
 			trigger_else_if = {
 				limit = { learning < 20 }
-
 				learning >= 18
-
 				OR = {
 					trait = scholar
 					trait = faqih

@@ -7165,6 +7165,10 @@ defined_text = {
 			}
 		}
 	}
+	text = {
+		localisation_key = String_God
+		trigger = { is_ve_pious_order_trigger = yes }
+	}
 }
 
 defined_text = {
@@ -7216,6 +7220,14 @@ defined_text = {
 		localisation_key = String_Zeno
 		trigger = { society_member_of = monastic_order_stoics }
 	}
+	text = {
+		localisation_key = String_ve_Rabia
+		trigger = { society_member_of = ve_sufi }
+	}
+	text = {
+		localisation_key = String_ve_Hillel
+		trigger = { society_member_of = ve_hasidim }
+	}
 }
 
 defined_text = {
@@ -7250,6 +7262,14 @@ defined_text = {
 				society_member_of = monastic_order_buddhist
 			}
 		}
+	}
+	text = {
+		localisation_key = String_ve_lodge
+		trigger = { society_member_of = ve_sufi }
+	}
+	text = {
+		localisation_key = String_ve_study_house
+		trigger = { society_member_of = ve_hasidim }
 	}
 }
 
@@ -7302,6 +7322,14 @@ defined_text = {
 		localisation_key = String_the_Aretai
 		trigger = { society_member_of = monastic_order_stoics }
 	}
+	text = {
+		localisation_key = String_ve_the_Path
+		trigger = { society_member_of = ve_sufi }
+	}
+	text = {
+		localisation_key = String_ve_the_Torah
+		trigger = { society_member_of = ve_hasidim }
+	}
 }
 
 defined_text = {
@@ -7320,6 +7348,10 @@ defined_text = {
 				is_dharmic_monastic_member_trigger = yes
 			}
 		}
+	}
+	text = {
+		localisation_key = String_ve_in_retreat
+		trigger = { is_ve_pious_order_trigger = yes }
 	}
 }
 
@@ -7346,6 +7378,10 @@ defined_text = {
 		trigger = {
 			is_christian_monastic_member_trigger = yes
 		}
+	}
+	text = {
+		localisation_key = String_Peace_be_upon_you
+		trigger = { is_ve_pious_order_trigger = yes }
 	}
 }
 
@@ -7379,6 +7415,10 @@ defined_text = {
 		trigger = {
 			society_member_of = monastic_order_stoics
 		}
+	}
+	text = {
+		localisation_key = String_Go_with_God
+		trigger = { is_ve_pious_order_trigger = yes }
 	}
 }
 

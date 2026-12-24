@@ -11,7 +11,7 @@ Primeiro teste em 2026-12-23: 1066 a 1080, em modo observador no ultimo save. Ab
 - Bonus das construcoes da capital: so para governantes. Antes, toda a corte tambem recebia (como no Techmod original), o que enchia o save.
 - Tracos `minus_4` e `minus_6`, que nao existem, sairam das listas. Quatro bonus de opiniao de linhagens passaram a existir.
 
-Ainda sem olhar por um jogador: janela de tecnologia, lista de construcoes, contratacao de sequitos, conversao republica/monarquia.
+Ainda sem olhar por um jogador: janela de tecnologia, lista de construcoes, contratacao de sequitos, conversao republica/monarquia, limite de 3 estilos de vida e segunda linhagem forjada.
 
 Avisos do registro que podem ficar: capacetes 3D que nao existem em nenhum dos mods, muralhas historicas sem a construcao anterior e eventos sem imagem.
 
@@ -66,17 +66,67 @@ Avisos do registro que podem ficar: capacetes 3D que nao existem em nenhum dos m
   - Fundar republica: feudal, duque ou mais, independente, em paz, 500 de ouro, capital costeira, cidade propria na capital e foco em negocios (ou casta vaishya). Custa 500 de ouro e 250 de prestigio.
   - Restaurar a monarquia: lider da republica, independente, em paz, 10 anos de governo, 4000 de prestigio (nao gasta) e castelo proprio na capital. Vassalos perdem 50 de opiniao por 30 anos.
   - O titulo recebe a marca `ve_republic_abolished`, para os herdeiros nao voltarem a ser republica.
-- Estilos de vida sem limite, como o VE ja era. Para criar um limite, mudar `has_lifestyle_room_trigger` em `common/scripted_triggers/ve_lifestyle_triggers.txt`.
+- Estilos de vida: limite de 3 por personagem, como no Mythological (`common/scripted_triggers/ve_lifestyle_triggers.txt`). Hermeticos e lojas guerreiras: com vaga, ganha mais um; sem vaga, troca um dos tres da sociedade. Quem ja nasce com mais na historia ou em eventos prontos nao perde nada.
+- Linhagem forjada, como no Mythological: um jogador pode fundar uma de cada caminho (assassinato, guerra, paz, construcao, governo, familia, fe e tecnologia), e as hibridas ocupam dois caminhos. A primeira pede 5000 de prestigio, sem gastar, e cada uma concluida pelo personagem soma 5000 na seguinte. A IA continua limitada a uma.
+- Casus belli, como no Mythological: Force Vassalization entrega o vassalo, conquista paga leva os baronatos do derrotado, decadencia e califado xiita prendem o derrotado, e faccoes de sucessao custam 200 de prestigio ao lider derrotado.
+- Tecnologia: Francia, Germania e Italia comecam em 1/1/1 em 769, e depois o mundo todo sobe 0,7, em todas as datas, com piso 1,0. Ritmo de avanco igual ao do Mythological (`common/defines.lua`). A divisao da infantaria do Techmod foi mantida.
+- Ambicoes: tres niveis (Light, Medium, Great), premio na dica e 12 novas (`ve_ambition*`). Ficaram de fora 7, de racas, magia e Pendragon.
+- Focos: 6 acoes novas e eventos anuais (`ve_focus*`). Os de monstros foram reescritos ou tirados.
+- Tracos: 476 reordenados em `common/traits/03_` a `19_` e 86 de evento escondidos do Ruler Designer. Nenhum valor mudou. A ordem nova quebra os saves antigos.
+- RDU More Options: ouro, prestigio e piedade em tres niveis, exercito completo e cavalaria especial. Sem as tropas de monstros.
+- Guia "How to Earn Special Traits" (`ve_trait_guide*`), sem os tracos do Mythos.
+- Eventos: 4 janelas longas para textos cortados, e o evento VIETmisc.9045, sem texto, saiu do sorteio.
+- Fora de proposito: buffs do Mythological em duelos e decisoes de contratar.
 - Eventos de provincia do VIET: sorteio anual por condado (`events/ve_pulse_events.txt`), com a mesma frequencia media, para o jogo rodar mais leve.
+
+### Sociedades (2026-12-24)
+
+- Hermeticos: sistema do Mythological (`events/ve_hermetics_events.txt`, `mnm_hermetics*`).
+- Sete seitas: moeda mais lenta e Tainted Touch no posto 3, com 30% de falha e recarga de 5 anos. Possessao, Dark Divorce, Dark Healing, Prolong Life e sacrificios tambem tem recarga ou limite (`ve_cult*`).
+- Ordens religiosas: bonus maiores, custos menores e 4 poderes novos (`ve_faith*`). Novas: The Sufi Path (muculmanos) e The Hasidim (judeus), em `common/societies/ve_pious_orders.txt`.
+- Mercadores: uma liga por grande regiao, com as mesmas regioes das guildas (`common/societies/ve_merchants.txt`, eventos VMER). Embargo nao atinge membro da mesma liga.
+- IA (etapas 1 e 2 do Mythological, commit a296cc9b): investe ouro parado, cuida do conselho e contrata soldado, sacerdote, administrador e dama (`ve_ai_*`, eventos VAI). A lista de obras foi refeita para os custos e requisitos do Techmod. O VE nao tem as decisoes de contratar diplomata e espiao, entao essa parte ficou de fora.
+- Guildas: o padrao e uma por grande regiao (Round Table, Sandpit, Ring of Honor, Wheel of Life and Death), por causa do multiplayer. A guilda unica e so uma opcao na regra do jogo. Os poderes do jogador ficam na decisao "Visit the Hall" (eventos VGUILD); a IA segue usando as decisoes antigas.
+
+### Economia, linhagens e Great Works (2026-12-24)
+
+- Economia (`ve_economia.py`): descontos de obra menores, renda das obras do Techmod em 70% e um emprestimo por vez, com prazo de 5 anos (evento VEC.1).
+- IA, etapas 3 e 4 do Mythological (`ve_ia.py`): reserva de guerra, conselho mais exigente, decisao Royal Guard e so retinues boas para reis e imperadores.
+- Linhagens (`ve_linhagens_dados.txt` e `ve_linhagens_bonus.py`): os 242 tipos tem bonus ligados ao fundador e uma linha "Legacy" na descricao. As marcas e os efeitos especiais nao mudaram. A linhagem de saque dos nordicos (`PI_ER_looting_events.txt`) usava um tipo que nao existia.
+- Great Works (`ve_obras.py`, sempre a partir dos arquivos do CleanSlate): bonus maiores por estagio e nas melhorias, e metade do tempo de obra. 27 obras historicas novas (`common/wonders/07_ve_historical.txt`) e uma obra-prima propria para cada uma das 37 historicas.
+- Eventos das Great Works: VEW (`ve_obras_eventos.py`).
+- O jogo so aceita uma obra por condado. Por isso Sao Pedro e o Latrao sao uma obra so em Roma.
+
+### Comercio (2026-12-24)
+
+- `ve_comercio.py`: cada recurso soma um terco da riqueza de antes a rota, cada posto aceita dois recursos, e o posto basico voltou ao preco do CleanSlate.
+- Ligas de mercadores: posto maximo com +5% de imposto e -10% no custo das cidades.
+- Republicas mercantes: bonus proprio das familias (`common/triggered_modifiers/ve_trade_modifiers.txt`).
+- Eventos de rota: VETR (`events/ve_trade_events.txt`), no maximo um a cada 4 anos.
+- Conferir no jogo: se o limite de dois recursos aparece na dica do predio e se o bonus das familias aparece.
+
+### India fora do jogo (2026-12-24)
+
+- `ve_corta_india.py` (adaptado do script do Mythological; roda uma vez so): 229 condados viram terra inacessivel; saem titulos e 2.210 personagens ligados so a ela.
+- Rota da Seda: Tibete, Nepal, Caxemira, Pamir, Kunduz; dali para Merv ou Cabul e Hormuz. O mar vai direto a Mascate, Aden e Egito. Kathmandu e Paro sairam da rota (sem saida).
+- China: tropas chegam sempre pelo noroeste (Anxi, Dunhuang, Jiuquan, Kumul, Kara Khoja, Luntai). O desembarque em Samatata virou Socotra e so vale para capital na India.
+- Hinduismo e jainismo continuam definidos, mas sem provincia e com um so local sagrado cada. Budismo, taoismo, zun, maniqueismo e nestorianismo voltaram a cinco locais.
+- Saiu a peregrinacao darmica e a missao dela, quatro Great Works novas (Brihadisvara, Kailasa, Nalanda, Mahabodhi) e 19 companhias mercenarias indianas do Techmod.
+- Eventos de cultura, religiao ou regiao indiana continuam nos arquivos, mas nao disparam.
+- Conferir no jogo: mapa, rota da seda, guerra contra a China. Campanhas antigas nao servem.
 
 ## Ficou a versao do CleanSlate
 
-- Forjar linhagem: quem ja tem uma linhagem criada ativa nao pode forjar outra. A primeira da dinastia pede 5000 de prestigio, e as seguintes 20000. No VE, cada personagem podia forjar a sua por 5000, mesmo ja tendo uma herdada.
 - As 76 linhagens em que o VE so tirava a marca `created_bloodline`.
-- Roma, mongois (o VE trazia codigo antigo do jogo) e o Palacio de Latrao.
+- Roma e mongois (o VE trazia codigo antigo do jogo).
 
 ## Conferir no jogo
 
+- Great Works: se os bonus dos estagios se somam, a janela das 27 obras novas e o modelo no mapa. Linhagens: se a descricao cabe na janela.
+- Ritmo do ouro nos primeiros 50 anos.
+- Sociedades: entrar em cada uma das novas, janela da sociedade, missoes, os poderes de fe, a expedicao dos mercadores e todas as opcoes do salao da guilda, em campanha nova.
+- Se a IA continua entrando nas sociedades e se nenhuma cresce demais.
+- Ruler Designer, janela de ambicoes, as 6 acoes de foco, RDU More Options e o guia de tracos, sempre em campanha nova.
 - Conversao republica/monarquia: capital muda de lugar, familias patricias aparecem, e o governo continua certo depois da morte do governante.
 - Ao abolir a republica, o palacio da familia pode continuar na lista de titulos.
 - Janelas, brasoes e retratos.
@@ -84,5 +134,5 @@ Avisos do registro que podem ficar: capacetes 3D que nao existem em nenhum dos m
 
 ## Sem texto ou sem icone (ja era assim no VE)
 
-- VIETmisc.9045 a 9052 nao tem texto.
+- VIETmisc.9045 a 9052 nao tem texto e nao aparecem mais.
 - 42 decisoes das ordens de cavaleiros e do RDU nao tem icone proprio.

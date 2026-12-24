@@ -212,7 +212,7 @@ character_event = {
 			trait = legit_bastard
 
 			any_owned_bloodline = { # Let's not stack created bloodlines
-				has_bloodline_flag = created_bloodline
+				has_bloodline_flag = founder_invasions
 				bloodline_is_active_for = PREV
 			}
 

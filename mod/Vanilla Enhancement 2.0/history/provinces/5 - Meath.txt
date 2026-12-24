@@ -22,3 +22,10 @@ b_tara_meath = tribal
 	b_tara_meath = city
 	capital = b_forradh
 }
+
+# VE great work: inicio
+400.1.1 = {
+	build_wonder = wonder_stones_tara
+	set_wonder_stage = 2
+}
+# VE great work: fim

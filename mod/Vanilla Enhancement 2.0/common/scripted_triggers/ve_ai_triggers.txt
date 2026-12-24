@@ -1,0 +1,1951 @@
+# IA: ha uma construcao util que o governante (ROOT) pode pagar neste assentamento?
+# Gerado por ve_ia.py a partir de common/buildings, com os custos e a tecnologia do Techmod
+ve_ai_can_build_econ = {
+	OR = {
+		AND = {
+			holding_type = castle
+			OR = {
+				AND = {
+					NOT = { has_building = ca_town_1 }
+					NOT = { is_building = ca_town_1 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_burg_1_0 }
+					NOT = { is_building = ca_geb_burg_1_0 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_street_1 }
+					NOT = { is_building = ca_geb_street_1 }
+					has_building = ca_geb_burg_1_0
+					ROOT = { wealth >= 150 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_buerg_1 }
+					NOT = { is_building = ca_geb_buerg_1 }
+					has_building = ca_geb_burg_1_0
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_arm_1 }
+					NOT = { is_building = ca_geb_arm_1 }
+					has_building = ca_geb_burg_1_0
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_3_1 }
+					NOT = { is_building = ca_geb_terr_3_1 }
+					location = { terrain = mountain }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_5_1 }
+					NOT = { is_building = ca_geb_terr_5_1 }
+					location = { terrain = hills }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_10_1 }
+					NOT = { is_building = ca_geb_terr_10_1 }
+					location = { terrain = jungle }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_1_1 }
+					NOT = { is_building = ca_geb_terr_1_1 }
+					location = { OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_9_1 }
+					NOT = { is_building = ca_geb_terr_9_1 }
+					location = { OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 230 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_2_1 }
+					NOT = { is_building = ca_geb_terr_2_1 }
+					location = { OR = { terrain = forest terrain = woods } }
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_gilde_3_1 }
+					NOT = { is_building = ca_geb_gilde_3_1 }
+					has_building = ca_geb_burg_1_0
+					location = { TECH_CITY_CONSTRUCTION >= 1 TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 TECH_POPULAR_CUSTOMS >= 1 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_wall_1 }
+					NOT = { is_building = ca_wall_1 }
+					has_building = ca_geb_burg_1_0
+					NOT = { has_building = ca_town_2 }
+					has_building = ca_town_1
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_town_2 }
+					NOT = { is_building = ca_town_2 }
+					has_building = ca_town_1
+					has_building = ca_wall_1
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_burg_1_1 }
+					NOT = { is_building = ca_geb_burg_1_1 }
+					has_building = ca_geb_burg_1_0
+					has_building = ca_geb_arm_1
+					has_building = ca_geb_buerg_1
+					has_building = ca_geb_adl_1
+					has_building = ca_geb_street_1
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_NOBLE_CUSTOMS >= 2 TECH_SIEGE_EQUIPMENT >= 2 }
+					ROOT = { wealth >= 350 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_street_2 }
+					NOT = { is_building = ca_geb_street_2 }
+					has_building = ca_geb_street_1
+					has_building = ca_geb_burg_1_1
+					location = { TECH_CITY_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_TRADE_PRACTICES >= 2 TECH_POPULAR_CUSTOMS >= 2 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_buerg_2 }
+					NOT = { is_building = ca_geb_buerg_2 }
+					has_building = ca_geb_buerg_1
+					has_building = ca_geb_burg_1_1
+					location = { TECH_CITY_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_POPULAR_CUSTOMS >= 2 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_arm_2 }
+					NOT = { is_building = ca_geb_arm_2 }
+					has_building = ca_geb_arm_1
+					has_building = ca_geb_burg_1_1
+					location = { TECH_CITY_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_POPULAR_CUSTOMS >= 2 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_3_2 }
+					NOT = { is_building = ca_geb_terr_3_2 }
+					has_building = ca_geb_terr_3_1
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 terrain = mountain }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_5_2 }
+					NOT = { is_building = ca_geb_terr_5_2 }
+					has_building = ca_geb_terr_5_1
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 terrain = hills }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_10_2 }
+					NOT = { is_building = ca_geb_terr_10_2 }
+					has_building = ca_geb_terr_10_1
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 terrain = jungle }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_1_2 }
+					NOT = { is_building = ca_geb_terr_1_2 }
+					has_building = ca_geb_terr_1_1
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_9_2 }
+					NOT = { is_building = ca_geb_terr_9_2 }
+					has_building = ca_geb_terr_9_1
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_2_2 }
+					NOT = { is_building = ca_geb_terr_2_2 }
+					has_building = ca_geb_terr_2_1
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 OR = { terrain = forest terrain = woods } }
+					ROOT = { wealth >= 230 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_gilde_3_2 }
+					NOT = { is_building = ca_geb_gilde_3_2 }
+					has_building = ca_geb_gilde_3_1
+					has_building = ca_geb_burg_1_1
+					location = { TECH_CITY_CONSTRUCTION >= 3 TECH_TRADE_PRACTICES >= 3 TECH_CONSTRUCTION >= 3 TECH_POPULAR_CUSTOMS >= 3 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_wall_2 }
+					NOT = { is_building = ca_wall_2 }
+					has_building = ca_wall_1
+					has_building = ca_geb_burg_1_1
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_NOBLE_CUSTOMS >= 2 }
+					NOT = { has_building = ca_town_3 }
+					has_building = ca_town_2
+					location = { TECH_CASTLE_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_NOBLE_CUSTOMS >= 2 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_town_3 }
+					NOT = { is_building = ca_town_3 }
+					has_building = ca_town_2
+					has_building = ca_wall_2
+					location = { TECH_CASTLE_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_NOBLE_CUSTOMS >= 2 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_burg_1_2 }
+					NOT = { is_building = ca_geb_burg_1_2 }
+					has_building = ca_geb_burg_1_1
+					has_building = ca_geb_arm_2
+					has_building = ca_geb_buerg_2
+					has_building = ca_geb_adl_2
+					has_building = ca_geb_street_2
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_NOBLE_CUSTOMS >= 4 TECH_SIEGE_EQUIPMENT >= 4 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_street_3 }
+					NOT = { is_building = ca_geb_street_3 }
+					has_building = ca_geb_street_2
+					has_building = ca_geb_burg_1_2
+					location = { TECH_CITY_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_TRADE_PRACTICES >= 4 TECH_POPULAR_CUSTOMS >= 4 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_buerg_3 }
+					NOT = { is_building = ca_geb_buerg_3 }
+					has_building = ca_geb_buerg_2
+					has_building = ca_geb_burg_1_2
+					location = { TECH_CITY_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_POPULAR_CUSTOMS >= 4 }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_arm_3 }
+					NOT = { is_building = ca_geb_arm_3 }
+					has_building = ca_geb_arm_2
+					has_building = ca_geb_burg_1_2
+					location = { TECH_CITY_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_POPULAR_CUSTOMS >= 4 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_3_3 }
+					NOT = { is_building = ca_geb_terr_3_3 }
+					has_building = ca_geb_terr_3_2
+					location = { TECH_TRADE_PRACTICES >= 3 TECH_CONSTRUCTION >= 3 terrain = mountain }
+					ROOT = { wealth >= 310 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_5_3 }
+					NOT = { is_building = ca_geb_terr_5_3 }
+					has_building = ca_geb_terr_5_2
+					location = { TECH_TRADE_PRACTICES >= 3 TECH_CONSTRUCTION >= 3 terrain = hills }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_10_3 }
+					NOT = { is_building = ca_geb_terr_10_3 }
+					has_building = ca_geb_terr_10_2
+					location = { TECH_TRADE_PRACTICES >= 3 TECH_CONSTRUCTION >= 3 terrain = jungle }
+					ROOT = { wealth >= 350 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_1_3 }
+					NOT = { is_building = ca_geb_terr_1_3 }
+					has_building = ca_geb_terr_1_2
+					location = { TECH_TRADE_PRACTICES >= 3 TECH_CONSTRUCTION >= 3 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 240 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_9_3 }
+					NOT = { is_building = ca_geb_terr_9_3 }
+					has_building = ca_geb_terr_9_2
+					location = { TECH_TRADE_PRACTICES >= 3 TECH_CONSTRUCTION >= 3 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_2_3 }
+					NOT = { is_building = ca_geb_terr_2_3 }
+					has_building = ca_geb_terr_2_2
+					location = { TECH_TRADE_PRACTICES >= 3 TECH_CONSTRUCTION >= 3 OR = { terrain = forest terrain = woods } }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_gilde_3_3 }
+					NOT = { is_building = ca_geb_gilde_3_3 }
+					has_building = ca_geb_gilde_3_2
+					has_building = ca_geb_burg_1_2
+					location = { TECH_CITY_CONSTRUCTION >= 4 TECH_TRADE_PRACTICES >= 4 TECH_CONSTRUCTION >= 4 TECH_POPULAR_CUSTOMS >= 4 }
+					ROOT = { wealth >= 350 }
+				}
+				AND = {
+					NOT = { has_building = ca_town_4 }
+					NOT = { is_building = ca_town_4 }
+					has_building = ca_town_3
+					location = { TECH_CASTLE_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_NOBLE_CUSTOMS >= 4 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_burg_1_3 }
+					NOT = { is_building = ca_geb_burg_1_3 }
+					has_building = ca_geb_burg_1_2
+					has_building = ca_geb_arm_3
+					has_building = ca_geb_buerg_3
+					has_building = ca_geb_adl_3
+					has_building = ca_geb_street_3
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 6 TECH_CONSTRUCTION >= 6 TECH_NOBLE_CUSTOMS >= 6 TECH_SIEGE_EQUIPMENT >= 6 }
+					ROOT = { wealth >= 500 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_street_4 }
+					NOT = { is_building = ca_geb_street_4 }
+					has_building = ca_geb_street_3
+					has_building = ca_geb_burg_1_3
+					location = { TECH_CITY_CONSTRUCTION >= 6 TECH_CONSTRUCTION >= 6 TECH_TRADE_PRACTICES >= 6 TECH_POPULAR_CUSTOMS >= 6 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_buerg_4 }
+					NOT = { is_building = ca_geb_buerg_4 }
+					has_building = ca_geb_buerg_3
+					has_building = ca_geb_burg_1_3
+					location = { TECH_CITY_CONSTRUCTION >= 6 TECH_CONSTRUCTION >= 6 TECH_POPULAR_CUSTOMS >= 6 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_arm_4 }
+					NOT = { is_building = ca_geb_arm_4 }
+					has_building = ca_geb_arm_3
+					has_building = ca_geb_burg_1_3
+					location = { TECH_CITY_CONSTRUCTION >= 6 TECH_CONSTRUCTION >= 6 TECH_POPULAR_CUSTOMS >= 6 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_3_4 }
+					NOT = { is_building = ca_geb_terr_3_4 }
+					has_building = ca_geb_terr_3_3
+					location = { TECH_TRADE_PRACTICES >= 5 TECH_CONSTRUCTION >= 5 terrain = mountain }
+					ROOT = { wealth >= 310 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_5_4 }
+					NOT = { is_building = ca_geb_terr_5_4 }
+					has_building = ca_geb_terr_5_3
+					location = { TECH_TRADE_PRACTICES >= 5 TECH_CONSTRUCTION >= 5 terrain = hills }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_10_4 }
+					NOT = { is_building = ca_geb_terr_10_4 }
+					has_building = ca_geb_terr_10_3
+					location = { TECH_TRADE_PRACTICES >= 5 TECH_CONSTRUCTION >= 5 terrain = jungle }
+					ROOT = { wealth >= 350 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_1_4 }
+					NOT = { is_building = ca_geb_terr_1_4 }
+					has_building = ca_geb_terr_1_3
+					location = { TECH_TRADE_PRACTICES >= 5 TECH_CONSTRUCTION >= 5 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_9_4 }
+					NOT = { is_building = ca_geb_terr_9_4 }
+					has_building = ca_geb_terr_9_3
+					location = { TECH_TRADE_PRACTICES >= 5 TECH_CONSTRUCTION >= 5 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_2_4 }
+					NOT = { is_building = ca_geb_terr_2_4 }
+					has_building = ca_geb_terr_2_3
+					location = { TECH_TRADE_PRACTICES >= 5 TECH_CONSTRUCTION >= 5 OR = { terrain = forest terrain = woods } }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_gilde_3_4 }
+					NOT = { is_building = ca_geb_gilde_3_4 }
+					has_building = ca_geb_gilde_3_3
+					has_building = ca_geb_burg_1_3
+					location = { TECH_CITY_CONSTRUCTION >= 6 TECH_TRADE_PRACTICES >= 6 TECH_CONSTRUCTION >= 6 TECH_POPULAR_CUSTOMS >= 6 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ca_town_5 }
+					NOT = { is_building = ca_town_5 }
+					has_building = ca_town_4
+					location = { TECH_CASTLE_CONSTRUCTION >= 6 TECH_CONSTRUCTION >= 6 TECH_NOBLE_CUSTOMS >= 6 }
+					ROOT = { wealth >= 500 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_burg_1_4 }
+					NOT = { is_building = ca_geb_burg_1_4 }
+					has_building = ca_geb_burg_1_3
+					has_building = ca_geb_arm_4
+					has_building = ca_geb_buerg_4
+					has_building = ca_geb_adl_4
+					has_building = ca_geb_street_4
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_NOBLE_CUSTOMS >= 7 TECH_SIEGE_EQUIPMENT >= 7 }
+					ROOT = { wealth >= 600 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_street_5 }
+					NOT = { is_building = ca_geb_street_5 }
+					has_building = ca_geb_street_4
+					has_building = ca_geb_burg_1_4
+					location = { TECH_CITY_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_TRADE_PRACTICES >= 7 TECH_POPULAR_CUSTOMS >= 7 }
+					ROOT = { wealth >= 500 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_buerg_5 }
+					NOT = { is_building = ca_geb_buerg_5 }
+					has_building = ca_geb_buerg_4
+					has_building = ca_geb_burg_1_4
+					location = { TECH_CITY_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_POPULAR_CUSTOMS >= 7 }
+					ROOT = { wealth >= 350 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_arm_5 }
+					NOT = { is_building = ca_geb_arm_5 }
+					has_building = ca_geb_arm_4
+					has_building = ca_geb_burg_1_4
+					location = { TECH_CITY_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_POPULAR_CUSTOMS >= 7 }
+					ROOT = { wealth >= 350 }
+				}
+				AND = {
+					NOT = { has_building = ca_town_6 }
+					NOT = { is_building = ca_town_6 }
+					has_building = ca_town_5
+					location = { TECH_CASTLE_CONSTRUCTION >= 8 TECH_CONSTRUCTION >= 8 TECH_NOBLE_CUSTOMS >= 8 }
+					ROOT = { wealth >= 600 }
+				}
+			}
+		}
+		AND = {
+			holding_type = city
+			OR = {
+				AND = {
+					NOT = { has_building = ct_marketplace_1 }
+					NOT = { is_building = ct_marketplace_1 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_stad_1_0 }
+					NOT = { is_building = ca_geb_stad_1_0 }
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_street_1 }
+					NOT = { is_building = ct_geb_street_1 }
+					has_building = ca_geb_stad_1_0
+					ROOT = { wealth >= 150 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_arm_1 }
+					NOT = { is_building = ct_geb_arm_1 }
+					has_building = ca_geb_stad_1_0
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_buerg_1 }
+					NOT = { is_building = ct_geb_buerg_1 }
+					has_building = ca_geb_stad_1_0
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_3_1 }
+					NOT = { is_building = ct_geb_terr_3_1 }
+					location = { terrain = mountain }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_5_1 }
+					NOT = { is_building = ct_geb_terr_5_1 }
+					location = { terrain = hills }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_10_1 }
+					NOT = { is_building = ct_geb_terr_10_1 }
+					location = { terrain = jungle }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_1_1 }
+					NOT = { is_building = ct_geb_terr_1_1 }
+					location = { OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_9_1 }
+					NOT = { is_building = ct_geb_terr_9_1 }
+					location = { OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 230 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_2_1 }
+					NOT = { is_building = ct_geb_terr_2_1 }
+					location = { OR = { terrain = forest terrain = woods } }
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_gilde_3_1 }
+					NOT = { is_building = ct_geb_gilde_3_1 }
+					has_building = ca_geb_stad_1_0
+					location = { TECH_CITY_CONSTRUCTION >= 1 TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 TECH_POPULAR_CUSTOMS >= 1 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ct_wall_1 }
+					NOT = { is_building = ct_wall_1 }
+					has_building = ca_geb_stad_1_0
+					NOT = { has_building = ct_marketplace_2 }
+					has_building = ct_marketplace_1
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = ct_marketplace_2 }
+					NOT = { is_building = ct_marketplace_2 }
+					has_building = ct_marketplace_1
+					has_building = ct_wall_1
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_stad_1_1 }
+					NOT = { is_building = ca_geb_stad_1_1 }
+					has_building = ca_geb_stad_1_0
+					has_building = ct_geb_arm_1
+					has_building = ct_geb_buerg_1
+					has_building = ct_geb_adl_1
+					has_building = ct_geb_street_1
+					location = { TECH_CITY_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_POPULAR_CUSTOMS >= 2 }
+					ROOT = { wealth >= 280 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_street_2 }
+					NOT = { is_building = ct_geb_street_2 }
+					has_building = ct_geb_street_1
+					has_building = ca_geb_stad_1_1
+					location = { TECH_CITY_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_TRADE_PRACTICES >= 2 TECH_POPULAR_CUSTOMS >= 2 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_arm_2 }
+					NOT = { is_building = ct_geb_arm_2 }
+					has_building = ct_geb_arm_1
+					has_building = ca_geb_stad_1_1
+					location = { TECH_CITY_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_POPULAR_CUSTOMS >= 2 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_buerg_2 }
+					NOT = { is_building = ct_geb_buerg_2 }
+					has_building = ct_geb_buerg_1
+					has_building = ca_geb_stad_1_1
+					location = { TECH_CITY_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_POPULAR_CUSTOMS >= 2 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_3_2 }
+					NOT = { is_building = ct_geb_terr_3_2 }
+					has_building = ct_geb_terr_3_1
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 terrain = mountain }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_5_2 }
+					NOT = { is_building = ct_geb_terr_5_2 }
+					has_building = ct_geb_terr_5_1
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 terrain = hills }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_10_2 }
+					NOT = { is_building = ct_geb_terr_10_2 }
+					has_building = ct_geb_terr_10_1
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 terrain = jungle }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_1_2 }
+					NOT = { is_building = ct_geb_terr_1_2 }
+					has_building = ct_geb_terr_1_1
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_9_2 }
+					NOT = { is_building = ct_geb_terr_9_2 }
+					has_building = ct_geb_terr_9_1
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_2_2 }
+					NOT = { is_building = ct_geb_terr_2_2 }
+					has_building = ct_geb_terr_2_1
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 OR = { terrain = forest terrain = woods } }
+					ROOT = { wealth >= 230 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_gilde_3_2 }
+					NOT = { is_building = ct_geb_gilde_3_2 }
+					has_building = ct_geb_gilde_3_1
+					has_building = ca_geb_stad_1_1
+					location = { TECH_CITY_CONSTRUCTION >= 3 TECH_TRADE_PRACTICES >= 3 TECH_CONSTRUCTION >= 3 TECH_POPULAR_CUSTOMS >= 3 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ct_wall_2 }
+					NOT = { is_building = ct_wall_2 }
+					has_building = ct_wall_1
+					has_building = ca_geb_stad_1_1
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_POPULAR_CUSTOMS >= 2 }
+					NOT = { has_building = ct_marketplace_3 }
+					has_building = ct_marketplace_2
+					location = { TECH_CITY_CONSTRUCTION >= 1 TECH_CONSTRUCTION >= 1 TECH_POPULAR_CUSTOMS >= 1 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = ct_marketplace_3 }
+					NOT = { is_building = ct_marketplace_3 }
+					has_building = ct_marketplace_2
+					has_building = ct_wall_2
+					location = { TECH_CITY_CONSTRUCTION >= 1 TECH_CONSTRUCTION >= 1 TECH_POPULAR_CUSTOMS >= 1 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_stad_1_2 }
+					NOT = { is_building = ca_geb_stad_1_2 }
+					has_building = ca_geb_stad_1_1
+					has_building = ct_geb_arm_2
+					has_building = ct_geb_buerg_2
+					has_building = ct_geb_adl_2
+					has_building = ct_geb_street_2
+					location = { TECH_CITY_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_POPULAR_CUSTOMS >= 4 }
+					ROOT = { wealth >= 340 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_street_3 }
+					NOT = { is_building = ct_geb_street_3 }
+					has_building = ct_geb_street_2
+					has_building = ca_geb_stad_1_2
+					location = { TECH_CITY_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_TRADE_PRACTICES >= 4 TECH_POPULAR_CUSTOMS >= 4 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_arm_3 }
+					NOT = { is_building = ct_geb_arm_3 }
+					has_building = ct_geb_arm_2
+					has_building = ca_geb_stad_1_2
+					location = { TECH_CITY_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_POPULAR_CUSTOMS >= 4 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_buerg_3 }
+					NOT = { is_building = ct_geb_buerg_3 }
+					has_building = ct_geb_buerg_2
+					has_building = ca_geb_stad_1_2
+					location = { TECH_CITY_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_POPULAR_CUSTOMS >= 4 }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_3_3 }
+					NOT = { is_building = ct_geb_terr_3_3 }
+					has_building = ct_geb_terr_3_2
+					location = { TECH_TRADE_PRACTICES >= 3 TECH_CONSTRUCTION >= 3 terrain = mountain }
+					ROOT = { wealth >= 310 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_5_3 }
+					NOT = { is_building = ct_geb_terr_5_3 }
+					has_building = ct_geb_terr_5_2
+					location = { TECH_TRADE_PRACTICES >= 3 TECH_CONSTRUCTION >= 3 terrain = hills }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_10_3 }
+					NOT = { is_building = ct_geb_terr_10_3 }
+					has_building = ct_geb_terr_10_2
+					location = { TECH_TRADE_PRACTICES >= 3 TECH_CONSTRUCTION >= 3 terrain = jungle }
+					ROOT = { wealth >= 350 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_1_3 }
+					NOT = { is_building = ct_geb_terr_1_3 }
+					has_building = ct_geb_terr_1_2
+					location = { TECH_TRADE_PRACTICES >= 3 TECH_CONSTRUCTION >= 3 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 240 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_9_3 }
+					NOT = { is_building = ct_geb_terr_9_3 }
+					has_building = ct_geb_terr_9_2
+					location = { TECH_TRADE_PRACTICES >= 3 TECH_CONSTRUCTION >= 3 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_2_3 }
+					NOT = { is_building = ct_geb_terr_2_3 }
+					has_building = ct_geb_terr_2_2
+					location = { TECH_TRADE_PRACTICES >= 3 TECH_CONSTRUCTION >= 3 OR = { terrain = forest terrain = woods } }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_gilde_3_3 }
+					NOT = { is_building = ct_geb_gilde_3_3 }
+					has_building = ct_geb_gilde_3_2
+					has_building = ca_geb_stad_1_2
+					location = { TECH_CITY_CONSTRUCTION >= 4 TECH_TRADE_PRACTICES >= 4 TECH_CONSTRUCTION >= 4 TECH_POPULAR_CUSTOMS >= 4 }
+					ROOT = { wealth >= 350 }
+				}
+				AND = {
+					NOT = { has_building = ct_marketplace_4 }
+					NOT = { is_building = ct_marketplace_4 }
+					has_building = ct_marketplace_3
+					location = { TECH_CITY_CONSTRUCTION >= 3 TECH_CONSTRUCTION >= 3 TECH_POPULAR_CUSTOMS >= 3 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_stad_1_3 }
+					NOT = { is_building = ca_geb_stad_1_3 }
+					has_building = ca_geb_stad_1_2
+					has_building = ct_geb_arm_3
+					has_building = ct_geb_buerg_3
+					has_building = ct_geb_adl_3
+					has_building = ct_geb_street_3
+					location = { TECH_CITY_CONSTRUCTION >= 6 TECH_CONSTRUCTION >= 6 TECH_POPULAR_CUSTOMS >= 6 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_street_4 }
+					NOT = { is_building = ct_geb_street_4 }
+					has_building = ct_geb_street_3
+					has_building = ca_geb_stad_1_3
+					location = { TECH_CITY_CONSTRUCTION >= 6 TECH_CONSTRUCTION >= 6 TECH_TRADE_PRACTICES >= 6 TECH_POPULAR_CUSTOMS >= 6 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_arm_4 }
+					NOT = { is_building = ct_geb_arm_4 }
+					has_building = ct_geb_arm_3
+					has_building = ca_geb_stad_1_3
+					location = { TECH_CITY_CONSTRUCTION >= 6 TECH_CONSTRUCTION >= 6 TECH_POPULAR_CUSTOMS >= 6 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_buerg_4 }
+					NOT = { is_building = ct_geb_buerg_4 }
+					has_building = ct_geb_buerg_3
+					has_building = ca_geb_stad_1_3
+					location = { TECH_CITY_CONSTRUCTION >= 6 TECH_CONSTRUCTION >= 6 TECH_POPULAR_CUSTOMS >= 6 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_3_4 }
+					NOT = { is_building = ct_geb_terr_3_4 }
+					has_building = ct_geb_terr_3_3
+					location = { TECH_TRADE_PRACTICES >= 5 TECH_CONSTRUCTION >= 5 terrain = mountain }
+					ROOT = { wealth >= 310 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_5_4 }
+					NOT = { is_building = ct_geb_terr_5_4 }
+					has_building = ct_geb_terr_5_3
+					location = { TECH_TRADE_PRACTICES >= 5 TECH_CONSTRUCTION >= 5 terrain = hills }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_10_4 }
+					NOT = { is_building = ct_geb_terr_10_4 }
+					has_building = ct_geb_terr_10_3
+					location = { TECH_TRADE_PRACTICES >= 5 TECH_CONSTRUCTION >= 5 terrain = jungle }
+					ROOT = { wealth >= 350 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_1_4 }
+					NOT = { is_building = ct_geb_terr_1_4 }
+					has_building = ct_geb_terr_1_3
+					location = { TECH_TRADE_PRACTICES >= 5 TECH_CONSTRUCTION >= 5 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_9_4 }
+					NOT = { is_building = ct_geb_terr_9_4 }
+					has_building = ct_geb_terr_9_3
+					location = { TECH_TRADE_PRACTICES >= 5 TECH_CONSTRUCTION >= 5 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_terr_2_4 }
+					NOT = { is_building = ct_geb_terr_2_4 }
+					has_building = ct_geb_terr_2_3
+					location = { TECH_TRADE_PRACTICES >= 5 TECH_CONSTRUCTION >= 5 OR = { terrain = forest terrain = woods } }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_gilde_3_4 }
+					NOT = { is_building = ct_geb_gilde_3_4 }
+					has_building = ct_geb_gilde_3_3
+					has_building = ca_geb_stad_1_3
+					location = { TECH_CITY_CONSTRUCTION >= 6 TECH_TRADE_PRACTICES >= 6 TECH_CONSTRUCTION >= 6 TECH_POPULAR_CUSTOMS >= 6 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ct_marketplace_5 }
+					NOT = { is_building = ct_marketplace_5 }
+					has_building = ct_marketplace_4
+					location = { TECH_CITY_CONSTRUCTION >= 5 TECH_CONSTRUCTION >= 5 TECH_POPULAR_CUSTOMS >= 5 }
+					ROOT = { wealth >= 500 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_stad_1_4 }
+					NOT = { is_building = ca_geb_stad_1_4 }
+					has_building = ca_geb_stad_1_3
+					has_building = ct_geb_arm_4
+					has_building = ct_geb_buerg_4
+					has_building = ct_geb_adl_4
+					has_building = ct_geb_street_4
+					location = { TECH_CITY_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_POPULAR_CUSTOMS >= 7 }
+					ROOT = { wealth >= 450 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_street_5 }
+					NOT = { is_building = ct_geb_street_5 }
+					has_building = ct_geb_street_4
+					has_building = ca_geb_stad_1_4
+					location = { TECH_CITY_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_TRADE_PRACTICES >= 7 TECH_POPULAR_CUSTOMS >= 7 }
+					ROOT = { wealth >= 500 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_arm_5 }
+					NOT = { is_building = ct_geb_arm_5 }
+					has_building = ct_geb_arm_4
+					has_building = ca_geb_stad_1_4
+					location = { TECH_CITY_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_POPULAR_CUSTOMS >= 7 }
+					ROOT = { wealth >= 350 }
+				}
+				AND = {
+					NOT = { has_building = ct_geb_buerg_5 }
+					NOT = { is_building = ct_geb_buerg_5 }
+					has_building = ct_geb_buerg_4
+					has_building = ca_geb_stad_1_4
+					location = { TECH_CITY_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_POPULAR_CUSTOMS >= 7 }
+					ROOT = { wealth >= 350 }
+				}
+				AND = {
+					NOT = { has_building = ct_marketplace_6 }
+					NOT = { is_building = ct_marketplace_6 }
+					has_building = ct_marketplace_5
+					location = { TECH_CITY_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_POPULAR_CUSTOMS >= 7 }
+					ROOT = { wealth >= 600 }
+				}
+			}
+		}
+		AND = {
+			holding_type = temple
+			OR = {
+				AND = {
+					NOT = { has_building = tp_town_1 }
+					NOT = { is_building = tp_town_1 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_8_1 }
+					NOT = { is_building = ca_geb_terr_8_1 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_temp_1_1 }
+					NOT = { is_building = ca_geb_temp_1_1 }
+					location = { TECH_TEMPLE_CONSTRUCTION >= 1 TECH_CONSTRUCTION >= 1 TECH_RELIGIOUS_CUSTOMS >= 1 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = tp_geb_street_1 }
+					NOT = { is_building = tp_geb_street_1 }
+					has_building = ca_geb_temp_1_1
+					ROOT = { wealth >= 150 }
+				}
+				AND = {
+					NOT = { has_building = tp_wall_1 }
+					NOT = { is_building = tp_wall_1 }
+					has_building = ca_geb_temp_1_1
+					NOT = { has_building = tp_town_2 }
+					has_building = tp_town_1
+					ROOT = { wealth >= 150 }
+				}
+				AND = {
+					NOT = { has_building = tp_town_2 }
+					NOT = { is_building = tp_town_2 }
+					has_building = tp_town_1
+					has_building = tp_wall_1
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_8_2 }
+					NOT = { is_building = ca_geb_terr_8_2 }
+					has_building = ca_geb_terr_8_1
+					location = { TECH_TEMPLE_CONSTRUCTION >= 1 TECH_CONSTRUCTION >= 1 }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_temp_1_2 }
+					NOT = { is_building = ca_geb_temp_1_2 }
+					has_building = ca_geb_temp_1_1
+					location = { TECH_TEMPLE_CONSTRUCTION >= 3 TECH_CONSTRUCTION >= 3 TECH_RELIGIOUS_CUSTOMS >= 3 }
+					ROOT = { wealth >= 450 }
+				}
+				AND = {
+					NOT = { has_building = tp_geb_street_2 }
+					NOT = { is_building = tp_geb_street_2 }
+					has_building = tp_geb_street_1
+					has_building = ca_geb_temp_1_2
+					location = { TECH_CITY_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_TRADE_PRACTICES >= 2 TECH_POPULAR_CUSTOMS >= 2 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = tp_wall_2 }
+					NOT = { is_building = tp_wall_2 }
+					has_building = tp_wall_1
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_RELIGIOUS_CUSTOMS >= 2 }
+					NOT = { has_building = tp_town_3 }
+					has_building = tp_town_2
+					location = { TECH_TEMPLE_CONSTRUCTION >= 1 TECH_CONSTRUCTION >= 1 TECH_RELIGIOUS_CUSTOMS >= 1 }
+					ROOT = { wealth >= 150 }
+				}
+				AND = {
+					NOT = { has_building = tp_town_3 }
+					NOT = { is_building = tp_town_3 }
+					has_building = tp_town_2
+					has_building = tp_wall_2
+					location = { TECH_TEMPLE_CONSTRUCTION >= 1 TECH_CONSTRUCTION >= 1 TECH_RELIGIOUS_CUSTOMS >= 1 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_8_3 }
+					NOT = { is_building = ca_geb_terr_8_3 }
+					has_building = ca_geb_terr_8_2
+					location = { TECH_TEMPLE_CONSTRUCTION >= 3 TECH_CONSTRUCTION >= 3 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_temp_1_3 }
+					NOT = { is_building = ca_geb_temp_1_3 }
+					has_building = ca_geb_temp_1_2
+					location = { TECH_TEMPLE_CONSTRUCTION >= 5 TECH_CONSTRUCTION >= 5 TECH_RELIGIOUS_CUSTOMS >= 5 }
+					ROOT = { wealth >= 500 }
+				}
+				AND = {
+					NOT = { has_building = tp_geb_street_3 }
+					NOT = { is_building = tp_geb_street_3 }
+					has_building = tp_geb_street_2
+					has_building = ca_geb_temp_1_3
+					location = { TECH_CITY_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_TRADE_PRACTICES >= 4 TECH_POPULAR_CUSTOMS >= 4 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = tp_town_4 }
+					NOT = { is_building = tp_town_4 }
+					has_building = tp_town_3
+					location = { TECH_TEMPLE_CONSTRUCTION >= 3 TECH_CONSTRUCTION >= 3 TECH_RELIGIOUS_CUSTOMS >= 3 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ca_geb_terr_8_4 }
+					NOT = { is_building = ca_geb_terr_8_4 }
+					has_building = ca_geb_terr_8_3
+					location = { TECH_TEMPLE_CONSTRUCTION >= 5 TECH_CONSTRUCTION >= 5 }
+					ROOT = { wealth >= 325 }
+				}
+				AND = {
+					NOT = { has_building = tp_geb_street_4 }
+					NOT = { is_building = tp_geb_street_4 }
+					has_building = tp_geb_street_3
+					has_building = ca_geb_temp_1_3
+					location = { TECH_CITY_CONSTRUCTION >= 6 TECH_CONSTRUCTION >= 6 TECH_TRADE_PRACTICES >= 6 TECH_POPULAR_CUSTOMS >= 6 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = tp_town_5 }
+					NOT = { is_building = tp_town_5 }
+					has_building = tp_town_4
+					location = { TECH_TEMPLE_CONSTRUCTION >= 5 TECH_CONSTRUCTION >= 5 TECH_RELIGIOUS_CUSTOMS >= 5 }
+					ROOT = { wealth >= 500 }
+				}
+				AND = {
+					NOT = { has_building = tp_geb_street_5 }
+					NOT = { is_building = tp_geb_street_5 }
+					has_building = tp_geb_street_4
+					location = { TECH_CITY_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_TRADE_PRACTICES >= 7 TECH_POPULAR_CUSTOMS >= 7 }
+					ROOT = { wealth >= 500 }
+				}
+				AND = {
+					NOT = { has_building = tp_town_6 }
+					NOT = { is_building = tp_town_6 }
+					has_building = tp_town_5
+					location = { TECH_TEMPLE_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_RELIGIOUS_CUSTOMS >= 7 }
+					ROOT = { wealth >= 600 }
+				}
+			}
+		}
+		AND = {
+			holding_type = tribal
+			OR = {
+				AND = {
+					NOT = { has_building = tb_market_town_1 }
+					NOT = { is_building = tb_market_town_1 }
+					ROOT = { wealth >= 150 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_3_1 }
+					NOT = { is_building = trib_geb_terr_3_1 }
+					location = { terrain = mountain }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_5_1 }
+					NOT = { is_building = trib_geb_terr_5_1 }
+					location = { terrain = hills }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_10_1 }
+					NOT = { is_building = trib_geb_terr_10_1 }
+					location = { terrain = jungle }
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_1_1 }
+					NOT = { is_building = trib_geb_terr_1_1 }
+					location = { OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 185 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_9_1 }
+					NOT = { is_building = trib_geb_terr_9_1 }
+					location = { OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 195 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_2_1 }
+					NOT = { is_building = trib_geb_terr_2_1 }
+					location = { terrain = forest }
+					ROOT = { wealth >= 195 }
+				}
+				AND = {
+					NOT = { has_building = tb_market_town_2 }
+					NOT = { is_building = tb_market_town_2 }
+					has_building = tb_market_town_1
+					location = { TECH_CITY_CONSTRUCTION >= 1 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_3_2 }
+					NOT = { is_building = trib_geb_terr_3_2 }
+					has_building = trib_geb_terr_3_1
+					location = { terrain = mountain }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_5_2 }
+					NOT = { is_building = trib_geb_terr_5_2 }
+					has_building = trib_geb_terr_5_1
+					location = { terrain = hills }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_10_2 }
+					NOT = { is_building = trib_geb_terr_10_2 }
+					has_building = trib_geb_terr_10_1
+					location = { terrain = jungle }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_1_2 }
+					NOT = { is_building = trib_geb_terr_1_2 }
+					has_building = trib_geb_terr_1_1
+					location = { OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_9_2 }
+					NOT = { is_building = trib_geb_terr_9_2 }
+					has_building = trib_geb_terr_9_1
+					location = { OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 205 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_2_2 }
+					NOT = { is_building = trib_geb_terr_2_2 }
+					has_building = trib_geb_terr_2_1
+					location = { terrain = forest }
+					ROOT = { wealth >= 205 }
+				}
+				AND = {
+					NOT = { has_building = tb_market_town_3 }
+					NOT = { is_building = tb_market_town_3 }
+					has_building = tb_market_town_2
+					location = { TECH_CITY_CONSTRUCTION >= 2 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_3_3 }
+					NOT = { is_building = trib_geb_terr_3_3 }
+					has_building = trib_geb_terr_3_2
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 terrain = mountain }
+					ROOT = { wealth >= 290 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_5_3 }
+					NOT = { is_building = trib_geb_terr_5_3 }
+					has_building = trib_geb_terr_5_2
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 terrain = hills }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_10_3 }
+					NOT = { is_building = trib_geb_terr_10_3 }
+					has_building = trib_geb_terr_10_2
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 terrain = jungle }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_1_3 }
+					NOT = { is_building = trib_geb_terr_1_3 }
+					has_building = trib_geb_terr_1_2
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 215 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_9_3 }
+					NOT = { is_building = trib_geb_terr_9_3 }
+					has_building = trib_geb_terr_9_2
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 215 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_2_3 }
+					NOT = { is_building = trib_geb_terr_2_3 }
+					has_building = trib_geb_terr_2_2
+					location = { TECH_TRADE_PRACTICES >= 1 TECH_CONSTRUCTION >= 1 terrain = forest }
+					ROOT = { wealth >= 215 }
+				}
+				AND = {
+					NOT = { has_building = tb_market_town_4 }
+					NOT = { is_building = tb_market_town_4 }
+					has_building = tb_market_town_3
+					location = { TECH_CITY_CONSTRUCTION >= 3 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_3_4 }
+					NOT = { is_building = trib_geb_terr_3_4 }
+					has_building = trib_geb_terr_3_3
+					location = { TECH_TRADE_PRACTICES >= 2 TECH_CONSTRUCTION >= 2 terrain = mountain }
+					ROOT = { wealth >= 310 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_5_4 }
+					NOT = { is_building = trib_geb_terr_5_4 }
+					has_building = trib_geb_terr_5_3
+					location = { TECH_TRADE_PRACTICES >= 2 TECH_CONSTRUCTION >= 2 terrain = hills }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_10_4 }
+					NOT = { is_building = trib_geb_terr_10_4 }
+					has_building = trib_geb_terr_10_3
+					location = { TECH_TRADE_PRACTICES >= 2 TECH_CONSTRUCTION >= 2 terrain = jungle }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_1_4 }
+					NOT = { is_building = trib_geb_terr_1_4 }
+					has_building = trib_geb_terr_1_3
+					location = { TECH_TRADE_PRACTICES >= 2 TECH_CONSTRUCTION >= 2 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 230 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_9_4 }
+					NOT = { is_building = trib_geb_terr_9_4 }
+					has_building = trib_geb_terr_9_3
+					location = { TECH_TRADE_PRACTICES >= 2 TECH_CONSTRUCTION >= 2 OR = { terrain = plains terrain = steppe terrain = farmlands } }
+					ROOT = { wealth >= 225 }
+				}
+				AND = {
+					NOT = { has_building = trib_geb_terr_2_4 }
+					NOT = { is_building = trib_geb_terr_2_4 }
+					has_building = trib_geb_terr_2_3
+					location = { TECH_TRADE_PRACTICES >= 2 TECH_CONSTRUCTION >= 2 terrain = forest }
+					ROOT = { wealth >= 225 }
+				}
+			}
+		}
+	}
+}
+
+ve_ai_can_build_army = {
+	OR = {
+		AND = {
+			holding_type = castle
+			OR = {
+				AND = {
+					NOT = { has_building = ca_barracks_1 }
+					NOT = { is_building = ca_barracks_1 }
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ca_keep_1 }
+					NOT = { is_building = ca_keep_1 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_militia_barracks_1 }
+					NOT = { is_building = ca_militia_barracks_1 }
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ca_bogi_1 }
+					NOT = { is_building = ca_bogi_1 }
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ca_stable_1 }
+					NOT = { is_building = ca_stable_1 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = ca_wall_1 }
+					NOT = { is_building = ca_wall_1 }
+					has_building = ca_geb_burg_1_0
+					NOT = { has_building = ca_barracks_2 }
+					has_building = ca_barracks_1
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_barracks_2 }
+					NOT = { is_building = ca_barracks_2 }
+					has_building = ca_barracks_1
+					has_building = ca_wall_1
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ca_wall_1 }
+					NOT = { is_building = ca_wall_1 }
+					has_building = ca_geb_burg_1_0
+					NOT = { has_building = ca_keep_2 }
+					has_building = ca_keep_1
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_keep_2 }
+					NOT = { is_building = ca_keep_2 }
+					has_building = ca_keep_1
+					has_building = ca_wall_1
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_wall_1 }
+					NOT = { is_building = ca_wall_1 }
+					has_building = ca_geb_burg_1_0
+					NOT = { has_building = ca_militia_barracks_2 }
+					has_building = ca_militia_barracks_1
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_militia_barracks_2 }
+					NOT = { is_building = ca_militia_barracks_2 }
+					has_building = ca_militia_barracks_1
+					has_building = ca_wall_1
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_wall_1 }
+					NOT = { is_building = ca_wall_1 }
+					has_building = ca_geb_burg_1_0
+					NOT = { has_building = ca_bogi_2 }
+					has_building = ca_bogi_1
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_bogi_2 }
+					NOT = { is_building = ca_bogi_2 }
+					has_building = ca_bogi_1
+					has_building = ca_wall_1
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_wall_1 }
+					NOT = { is_building = ca_wall_1 }
+					has_building = ca_geb_burg_1_0
+					NOT = { has_building = ca_stable_2 }
+					has_building = ca_stable_1
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_stable_2 }
+					NOT = { is_building = ca_stable_2 }
+					has_building = ca_stable_1
+					has_building = ca_wall_1
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ca_wall_2 }
+					NOT = { is_building = ca_wall_2 }
+					has_building = ca_wall_1
+					has_building = ca_geb_burg_1_1
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_NOBLE_CUSTOMS >= 2 }
+					NOT = { has_building = ca_barracks_3 }
+					has_building = ca_barracks_2
+					location = { TECH_CASTLE_CONSTRUCTION >= 1 TECH_CONSTRUCTION >= 1 TECH_NOBLE_CUSTOMS >= 1 TECH_HEAVY_INFANTRY >= 1 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_barracks_3 }
+					NOT = { is_building = ca_barracks_3 }
+					has_building = ca_barracks_2
+					has_building = ca_wall_2
+					location = { TECH_CASTLE_CONSTRUCTION >= 1 TECH_CONSTRUCTION >= 1 TECH_NOBLE_CUSTOMS >= 1 TECH_HEAVY_INFANTRY >= 1 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_wall_2 }
+					NOT = { is_building = ca_wall_2 }
+					has_building = ca_wall_1
+					has_building = ca_geb_burg_1_1
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_NOBLE_CUSTOMS >= 2 }
+					NOT = { has_building = ca_keep_3 }
+					has_building = ca_keep_2
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_keep_3 }
+					NOT = { is_building = ca_keep_3 }
+					has_building = ca_keep_2
+					has_building = ca_wall_2
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_NOBLE_CUSTOMS >= 2 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ca_militia_barracks_3 }
+					NOT = { is_building = ca_militia_barracks_3 }
+					has_building = ca_militia_barracks_2
+					location = { TECH_CASTLE_CONSTRUCTION >= 1 TECH_CONSTRUCTION >= 1 TECH_NOBLE_CUSTOMS >= 1 TECH_LIGHT_INFANTRY >= 1 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_bogi_3 }
+					NOT = { is_building = ca_bogi_3 }
+					has_building = ca_bogi_2
+					location = { TECH_CASTLE_CONSTRUCTION >= 1 TECH_CONSTRUCTION >= 1 TECH_NOBLE_CUSTOMS >= 1 TECH_LIGHT_INFANTRY >= 1 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ca_wall_2 }
+					NOT = { is_building = ca_wall_2 }
+					has_building = ca_wall_1
+					has_building = ca_geb_burg_1_1
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_NOBLE_CUSTOMS >= 2 }
+					NOT = { has_building = ca_stable_3 }
+					has_building = ca_stable_2
+					location = { TECH_CASTLE_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_NOBLE_CUSTOMS >= 2 TECH_CAVALRY >= 2 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_stable_3 }
+					NOT = { is_building = ca_stable_3 }
+					has_building = ca_stable_2
+					has_building = ca_wall_2
+					location = { TECH_CASTLE_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_NOBLE_CUSTOMS >= 2 TECH_CAVALRY >= 2 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_barracks_4 }
+					NOT = { is_building = ca_barracks_4 }
+					has_building = ca_barracks_3
+					location = { TECH_CASTLE_CONSTRUCTION >= 3 TECH_CONSTRUCTION >= 3 TECH_NOBLE_CUSTOMS >= 3 TECH_HEAVY_INFANTRY >= 3 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ca_keep_4 }
+					NOT = { is_building = ca_keep_4 }
+					has_building = ca_keep_3
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_NOBLE_CUSTOMS >= 4 }
+					ROOT = { wealth >= 450 }
+				}
+				AND = {
+					NOT = { has_building = ca_militia_barracks_4 }
+					NOT = { is_building = ca_militia_barracks_4 }
+					has_building = ca_militia_barracks_3
+					location = { TECH_CASTLE_CONSTRUCTION >= 3 TECH_CONSTRUCTION >= 3 TECH_NOBLE_CUSTOMS >= 3 TECH_LIGHT_INFANTRY >= 3 }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = ca_bogi_4 }
+					NOT = { is_building = ca_bogi_4 }
+					has_building = ca_bogi_3
+					location = { TECH_CASTLE_CONSTRUCTION >= 3 TECH_CONSTRUCTION >= 3 TECH_NOBLE_CUSTOMS >= 3 TECH_LIGHT_INFANTRY >= 3 }
+					ROOT = { wealth >= 270 }
+				}
+				AND = {
+					NOT = { has_building = ca_stable_4 }
+					NOT = { is_building = ca_stable_4 }
+					has_building = ca_stable_3
+					location = { TECH_CASTLE_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_NOBLE_CUSTOMS >= 4 TECH_CAVALRY >= 4 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ca_barracks_5 }
+					NOT = { is_building = ca_barracks_5 }
+					has_building = ca_barracks_4
+					location = { TECH_CASTLE_CONSTRUCTION >= 5 TECH_CONSTRUCTION >= 5 TECH_NOBLE_CUSTOMS >= 5 TECH_HEAVY_INFANTRY >= 5 }
+					ROOT = { wealth >= 500 }
+				}
+				AND = {
+					NOT = { has_building = ca_keep_5 }
+					NOT = { is_building = ca_keep_5 }
+					has_building = ca_keep_4
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 6 TECH_CONSTRUCTION >= 6 TECH_NOBLE_CUSTOMS >= 6 }
+					ROOT = { wealth >= 550 }
+				}
+				AND = {
+					NOT = { has_building = ca_militia_barracks_5 }
+					NOT = { is_building = ca_militia_barracks_5 }
+					has_building = ca_militia_barracks_4
+					location = { TECH_CASTLE_CONSTRUCTION >= 5 TECH_CONSTRUCTION >= 5 TECH_NOBLE_CUSTOMS >= 5 TECH_LIGHT_INFANTRY >= 5 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_bogi_5 }
+					NOT = { is_building = ca_bogi_5 }
+					has_building = ca_bogi_4
+					location = { TECH_CASTLE_CONSTRUCTION >= 5 TECH_CONSTRUCTION >= 5 TECH_NOBLE_CUSTOMS >= 5 TECH_LIGHT_INFANTRY >= 5 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ca_stable_5 }
+					NOT = { is_building = ca_stable_5 }
+					has_building = ca_stable_4
+					location = { TECH_CASTLE_CONSTRUCTION >= 6 TECH_CONSTRUCTION >= 6 TECH_NOBLE_CUSTOMS >= 6 TECH_CAVALRY >= 6 }
+					ROOT = { wealth >= 500 }
+				}
+				AND = {
+					NOT = { has_building = ca_barracks_6 }
+					NOT = { is_building = ca_barracks_6 }
+					has_building = ca_barracks_5
+					location = { TECH_CASTLE_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_NOBLE_CUSTOMS >= 7 TECH_HEAVY_INFANTRY >= 7 }
+					ROOT = { wealth >= 600 }
+				}
+				AND = {
+					NOT = { has_building = ca_keep_6 }
+					NOT = { is_building = ca_keep_6 }
+					has_building = ca_keep_5
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 8 TECH_CONSTRUCTION >= 8 TECH_NOBLE_CUSTOMS >= 8 }
+					ROOT = { wealth >= 600 }
+				}
+				AND = {
+					NOT = { has_building = ca_militia_barracks_6 }
+					NOT = { is_building = ca_militia_barracks_6 }
+					has_building = ca_militia_barracks_5
+					location = { TECH_CASTLE_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_NOBLE_CUSTOMS >= 7 TECH_LIGHT_INFANTRY >= 7 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ca_bogi_6 }
+					NOT = { is_building = ca_bogi_6 }
+					has_building = ca_bogi_5
+					location = { TECH_CASTLE_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_NOBLE_CUSTOMS >= 7 TECH_LIGHT_INFANTRY >= 7 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ca_stable_6 }
+					NOT = { is_building = ca_stable_6 }
+					has_building = ca_stable_5
+					location = { TECH_CASTLE_CONSTRUCTION >= 8 TECH_CONSTRUCTION >= 8 TECH_NOBLE_CUSTOMS >= 8 TECH_CAVALRY >= 8 }
+					ROOT = { wealth >= 600 }
+				}
+			}
+		}
+		AND = {
+			holding_type = city
+			OR = {
+				AND = {
+					NOT = { has_building = ct_guard_1 }
+					NOT = { is_building = ct_guard_1 }
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ct_barracks_1 }
+					NOT = { is_building = ct_barracks_1 }
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = ct_wall_1 }
+					NOT = { is_building = ct_wall_1 }
+					has_building = ca_geb_stad_1_0
+					NOT = { has_building = ct_guard_2 }
+					has_building = ct_guard_1
+					location = { TECH_CITY_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_POPULAR_CUSTOMS >= 2 TECH_HEAVY_INFANTRY >= 2 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = ct_guard_2 }
+					NOT = { is_building = ct_guard_2 }
+					has_building = ct_guard_1
+					has_building = ct_wall_1
+					location = { TECH_CITY_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_POPULAR_CUSTOMS >= 2 TECH_HEAVY_INFANTRY >= 2 }
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ct_wall_1 }
+					NOT = { is_building = ct_wall_1 }
+					has_building = ca_geb_stad_1_0
+					NOT = { has_building = ct_barracks_2 }
+					has_building = ct_barracks_1
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = ct_barracks_2 }
+					NOT = { is_building = ct_barracks_2 }
+					has_building = ct_barracks_1
+					has_building = ct_wall_1
+					ROOT = { wealth >= 250 }
+				}
+				AND = {
+					NOT = { has_building = ct_wall_2 }
+					NOT = { is_building = ct_wall_2 }
+					has_building = ct_wall_1
+					has_building = ca_geb_stad_1_1
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_POPULAR_CUSTOMS >= 2 }
+					NOT = { has_building = ct_guard_3 }
+					has_building = ct_guard_2
+					location = { TECH_CITY_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_POPULAR_CUSTOMS >= 4 TECH_HEAVY_INFANTRY >= 4 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = ct_guard_3 }
+					NOT = { is_building = ct_guard_3 }
+					has_building = ct_guard_2
+					has_building = ct_wall_2
+					location = { TECH_CITY_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_POPULAR_CUSTOMS >= 4 TECH_HEAVY_INFANTRY >= 4 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ct_wall_2 }
+					NOT = { is_building = ct_wall_2 }
+					has_building = ct_wall_1
+					has_building = ca_geb_stad_1_1
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_POPULAR_CUSTOMS >= 2 }
+					NOT = { has_building = ct_barracks_3 }
+					has_building = ct_barracks_2
+					location = { TECH_CITY_CONSTRUCTION >= 1 TECH_CONSTRUCTION >= 1 TECH_POPULAR_CUSTOMS >= 1 TECH_LIGHT_INFANTRY >= 1 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = ct_barracks_3 }
+					NOT = { is_building = ct_barracks_3 }
+					has_building = ct_barracks_2
+					has_building = ct_wall_2
+					location = { TECH_CITY_CONSTRUCTION >= 1 TECH_CONSTRUCTION >= 1 TECH_POPULAR_CUSTOMS >= 1 TECH_LIGHT_INFANTRY >= 1 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = ct_guard_4 }
+					NOT = { is_building = ct_guard_4 }
+					has_building = ct_guard_3
+					location = { TECH_CITY_CONSTRUCTION >= 6 TECH_CONSTRUCTION >= 6 TECH_POPULAR_CUSTOMS >= 6 TECH_HEAVY_INFANTRY >= 6 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ct_barracks_4 }
+					NOT = { is_building = ct_barracks_4 }
+					has_building = ct_barracks_3
+					location = { TECH_CITY_CONSTRUCTION >= 3 TECH_CONSTRUCTION >= 3 TECH_POPULAR_CUSTOMS >= 3 TECH_LIGHT_INFANTRY >= 3 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = ct_guard_5 }
+					NOT = { is_building = ct_guard_5 }
+					has_building = ct_guard_4
+					location = { TECH_CITY_CONSTRUCTION >= 8 TECH_CONSTRUCTION >= 8 TECH_POPULAR_CUSTOMS >= 8 TECH_HEAVY_INFANTRY >= 8 }
+					ROOT = { wealth >= 500 }
+				}
+				AND = {
+					NOT = { has_building = ct_barracks_5 }
+					NOT = { is_building = ct_barracks_5 }
+					has_building = ct_barracks_4
+					location = { TECH_CITY_CONSTRUCTION >= 5 TECH_CONSTRUCTION >= 5 TECH_POPULAR_CUSTOMS >= 5 TECH_LIGHT_INFANTRY >= 5 }
+					ROOT = { wealth >= 500 }
+				}
+				AND = {
+					NOT = { has_building = ct_barracks_6 }
+					NOT = { is_building = ct_barracks_6 }
+					has_building = ct_barracks_5
+					location = { TECH_CITY_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_POPULAR_CUSTOMS >= 7 TECH_LIGHT_INFANTRY >= 7 }
+					ROOT = { wealth >= 600 }
+				}
+			}
+		}
+		AND = {
+			holding_type = temple
+			OR = {
+				AND = {
+					NOT = { has_building = tp_elite_barracks_1 }
+					NOT = { is_building = tp_elite_barracks_1 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = tp_barracks_1 }
+					NOT = { is_building = tp_barracks_1 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = tp_wall_1 }
+					NOT = { is_building = tp_wall_1 }
+					has_building = ca_geb_temp_1_1
+					NOT = { has_building = tp_elite_barracks_2 }
+					has_building = tp_elite_barracks_1
+					ROOT = { wealth >= 150 }
+				}
+				AND = {
+					NOT = { has_building = tp_elite_barracks_2 }
+					NOT = { is_building = tp_elite_barracks_2 }
+					has_building = tp_elite_barracks_1
+					has_building = tp_wall_1
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = tp_wall_1 }
+					NOT = { is_building = tp_wall_1 }
+					has_building = ca_geb_temp_1_1
+					NOT = { has_building = tp_barracks_2 }
+					has_building = tp_barracks_1
+					ROOT = { wealth >= 150 }
+				}
+				AND = {
+					NOT = { has_building = tp_barracks_2 }
+					NOT = { is_building = tp_barracks_2 }
+					has_building = tp_barracks_1
+					has_building = tp_wall_1
+					ROOT = { wealth >= 220 }
+				}
+				AND = {
+					NOT = { has_building = tp_wall_2 }
+					NOT = { is_building = tp_wall_2 }
+					has_building = tp_wall_1
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_RELIGIOUS_CUSTOMS >= 2 }
+					NOT = { has_building = tp_elite_barracks_3 }
+					has_building = tp_elite_barracks_2
+					location = { TECH_TEMPLE_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_RELIGIOUS_CUSTOMS >= 2 TECH_HEAVY_INFANTRY >= 2 }
+					ROOT = { wealth >= 150 }
+				}
+				AND = {
+					NOT = { has_building = tp_elite_barracks_3 }
+					NOT = { is_building = tp_elite_barracks_3 }
+					has_building = tp_elite_barracks_2
+					has_building = tp_wall_2
+					location = { TECH_TEMPLE_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_RELIGIOUS_CUSTOMS >= 2 TECH_HEAVY_INFANTRY >= 2 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = tp_wall_2 }
+					NOT = { is_building = tp_wall_2 }
+					has_building = tp_wall_1
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 2 TECH_CONSTRUCTION >= 2 TECH_RELIGIOUS_CUSTOMS >= 2 }
+					NOT = { has_building = tp_barracks_3 }
+					has_building = tp_barracks_2
+					location = { TECH_TEMPLE_CONSTRUCTION >= 1 TECH_CONSTRUCTION >= 1 TECH_RELIGIOUS_CUSTOMS >= 1 TECH_LIGHT_INFANTRY >= 1 }
+					ROOT = { wealth >= 150 }
+				}
+				AND = {
+					NOT = { has_building = tp_barracks_3 }
+					NOT = { is_building = tp_barracks_3 }
+					has_building = tp_barracks_2
+					has_building = tp_wall_2
+					location = { TECH_TEMPLE_CONSTRUCTION >= 1 TECH_CONSTRUCTION >= 1 TECH_RELIGIOUS_CUSTOMS >= 1 TECH_LIGHT_INFANTRY >= 1 }
+					ROOT = { wealth >= 300 }
+				}
+				AND = {
+					NOT = { has_building = tp_elite_barracks_4 }
+					NOT = { is_building = tp_elite_barracks_4 }
+					has_building = tp_elite_barracks_3
+					location = { TECH_TEMPLE_CONSTRUCTION >= 4 TECH_CONSTRUCTION >= 4 TECH_RELIGIOUS_CUSTOMS >= 4 TECH_HEAVY_INFANTRY >= 4 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = tp_barracks_4 }
+					NOT = { is_building = tp_barracks_4 }
+					has_building = tp_barracks_3
+					location = { TECH_TEMPLE_CONSTRUCTION >= 3 TECH_CONSTRUCTION >= 3 TECH_RELIGIOUS_CUSTOMS >= 3 TECH_LIGHT_INFANTRY >= 3 }
+					ROOT = { wealth >= 400 }
+				}
+				AND = {
+					NOT = { has_building = tp_elite_barracks_5 }
+					NOT = { is_building = tp_elite_barracks_5 }
+					has_building = tp_elite_barracks_4
+					location = { TECH_TEMPLE_CONSTRUCTION >= 6 TECH_CONSTRUCTION >= 6 TECH_RELIGIOUS_CUSTOMS >= 6 TECH_HEAVY_INFANTRY >= 6 }
+					ROOT = { wealth >= 500 }
+				}
+				AND = {
+					NOT = { has_building = tp_barracks_5 }
+					NOT = { is_building = tp_barracks_5 }
+					has_building = tp_barracks_4
+					location = { TECH_TEMPLE_CONSTRUCTION >= 5 TECH_CONSTRUCTION >= 5 TECH_RELIGIOUS_CUSTOMS >= 5 TECH_LIGHT_INFANTRY >= 5 }
+					ROOT = { wealth >= 500 }
+				}
+				AND = {
+					NOT = { has_building = tp_elite_barracks_6 }
+					NOT = { is_building = tp_elite_barracks_6 }
+					has_building = tp_elite_barracks_5
+					location = { TECH_TEMPLE_CONSTRUCTION >= 8 TECH_CONSTRUCTION >= 8 TECH_RELIGIOUS_CUSTOMS >= 8 TECH_HEAVY_INFANTRY >= 8 }
+					ROOT = { wealth >= 600 }
+				}
+				AND = {
+					NOT = { has_building = tp_barracks_6 }
+					NOT = { is_building = tp_barracks_6 }
+					has_building = tp_barracks_5
+					location = { TECH_TEMPLE_CONSTRUCTION >= 7 TECH_CONSTRUCTION >= 7 TECH_RELIGIOUS_CUSTOMS >= 7 TECH_LIGHT_INFANTRY >= 7 }
+					ROOT = { wealth >= 600 }
+				}
+			}
+		}
+		AND = {
+			holding_type = tribal
+			OR = {
+				AND = {
+					NOT = { has_building = tb_hillfort_1 }
+					NOT = { is_building = tb_hillfort_1 }
+					ROOT = { prestige >= 350 }
+				}
+				AND = {
+					NOT = { has_building = tb_training_grounds_1 }
+					NOT = { is_building = tb_training_grounds_1 }
+					ROOT = { prestige >= 400 }
+				}
+				AND = {
+					NOT = { has_building = tb_war_camp_1 }
+					NOT = { is_building = tb_war_camp_1 }
+					ROOT = { prestige >= 400 }
+				}
+				AND = {
+					NOT = { has_building = tb_practice_range_1 }
+					NOT = { is_building = tb_practice_range_1 }
+					ROOT = { prestige >= 400 }
+				}
+				AND = {
+					NOT = { has_building = tb_arsenal_1 }
+					NOT = { is_building = tb_arsenal_1 }
+					ROOT = { prestige >= 400 }
+				}
+				AND = {
+					NOT = { has_building = tb_hillfort_2 }
+					NOT = { is_building = tb_hillfort_2 }
+					has_building = tb_hillfort_1
+					location = { TECH_CASTLE_CONSTRUCTION >= 1 }
+					ROOT = { prestige >= 350 }
+				}
+				AND = {
+					NOT = { has_building = tb_training_grounds_2 }
+					NOT = { is_building = tb_training_grounds_2 }
+					has_building = tb_training_grounds_1
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 1 }
+					ROOT = { prestige >= 400 }
+				}
+				AND = {
+					NOT = { has_building = tb_war_camp_2 }
+					NOT = { is_building = tb_war_camp_2 }
+					has_building = tb_war_camp_1
+					location = { TECH_LIGHT_INFANTRY >= 1 }
+					ROOT = { prestige >= 400 }
+				}
+				AND = {
+					NOT = { has_building = tb_practice_range_2 }
+					NOT = { is_building = tb_practice_range_2 }
+					has_building = tb_practice_range_1
+					location = { TECH_LIGHT_INFANTRY >= 1 }
+					ROOT = { prestige >= 400 }
+				}
+				AND = {
+					NOT = { has_building = tb_arsenal_2 }
+					NOT = { is_building = tb_arsenal_2 }
+					has_building = tb_arsenal_1
+					location = { TECH_RECRUITMENT >= 1 }
+					ROOT = { prestige >= 400 }
+				}
+				AND = {
+					NOT = { has_building = tb_hillfort_3 }
+					NOT = { is_building = tb_hillfort_3 }
+					has_building = tb_hillfort_2
+					location = { TECH_CASTLE_CONSTRUCTION >= 2 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = tb_training_grounds_3 }
+					NOT = { is_building = tb_training_grounds_3 }
+					has_building = tb_training_grounds_2
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 2 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = tb_war_camp_3 }
+					NOT = { is_building = tb_war_camp_3 }
+					has_building = tb_war_camp_2
+					location = { TECH_LIGHT_INFANTRY >= 2 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = tb_practice_range_3 }
+					NOT = { is_building = tb_practice_range_3 }
+					has_building = tb_practice_range_2
+					location = { TECH_LIGHT_INFANTRY >= 2 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = tb_arsenal_3 }
+					NOT = { is_building = tb_arsenal_3 }
+					has_building = tb_arsenal_2
+					location = { TECH_RECRUITMENT >= 2 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = tb_hillfort_4 }
+					NOT = { is_building = tb_hillfort_4 }
+					has_building = tb_hillfort_3
+					location = { TECH_CASTLE_CONSTRUCTION >= 2 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = tb_training_grounds_4 }
+					NOT = { is_building = tb_training_grounds_4 }
+					has_building = tb_training_grounds_3
+					location = { TECH_FORTIFICATIONS_CONSTRUCTION >= 2 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = tb_war_camp_4 }
+					NOT = { is_building = tb_war_camp_4 }
+					has_building = tb_war_camp_3
+					location = { TECH_LIGHT_INFANTRY >= 2 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = tb_practice_range_4 }
+					NOT = { is_building = tb_practice_range_4 }
+					has_building = tb_practice_range_3
+					location = { TECH_LIGHT_INFANTRY >= 3 }
+					ROOT = { wealth >= 200 }
+				}
+				AND = {
+					NOT = { has_building = tb_arsenal_4 }
+					NOT = { is_building = tb_arsenal_4 }
+					has_building = tb_arsenal_3
+					location = { TECH_RECRUITMENT >= 3 }
+					ROOT = { wealth >= 200 }
+				}
+			}
+		}
+	}
+}
+
+ve_ai_needs_chancellor = {
+	OR = {
+		NOT = { job_chancellor = { always = yes } }
+		job_chancellor = {
+			NOT = { diplomacy >= 11 }
+			is_powerful_vassal = no
+		}
+	}
+}
+
+ve_ai_has_chancellor_candidate = {
+	any_courtier = {
+		diplomacy >= 13
+		has_job_title = no
+		prisoner = no
+		can_hold_title = job_chancellor
+	}
+}
+
+ve_ai_needs_marshal = {
+	OR = {
+		NOT = { job_marshal = { always = yes } }
+		job_marshal = {
+			NOT = { martial >= 11 }
+			is_powerful_vassal = no
+		}
+	}
+}
+
+ve_ai_has_marshal_candidate = {
+	any_courtier = {
+		martial >= 13
+		has_job_title = no
+		prisoner = no
+		can_hold_title = job_marshal
+	}
+}
+
+ve_ai_needs_treasurer = {
+	OR = {
+		NOT = { job_treasurer = { always = yes } }
+		job_treasurer = {
+			NOT = { stewardship >= 11 }
+			is_powerful_vassal = no
+		}
+	}
+}
+
+ve_ai_has_treasurer_candidate = {
+	any_courtier = {
+		stewardship >= 13
+		has_job_title = no
+		prisoner = no
+		can_hold_title = job_treasurer
+	}
+}
+
+ve_ai_needs_spymaster = {
+	OR = {
+		NOT = { job_spymaster = { always = yes } }
+		job_spymaster = {
+			NOT = { intrigue >= 11 }
+			is_powerful_vassal = no
+		}
+	}
+}
+
+ve_ai_has_spymaster_candidate = {
+	any_courtier = {
+		intrigue >= 13
+		has_job_title = no
+		prisoner = no
+		can_hold_title = job_spymaster
+	}
+}
+
+ve_ai_needs_spiritual = {
+	trigger_if = {
+		limit = { religion_group = muslim }
+		NOT = { job_spiritual = { always = yes } }
+	}
+	OR = {
+		NOT = { job_spiritual = { always = yes } }
+		job_spiritual = {
+			NOT = { learning >= 11 }
+			is_powerful_vassal = no
+		}
+	}
+}
+
+ve_ai_has_spiritual_candidate = {
+	any_courtier = {
+		learning >= 13
+		has_job_title = no
+		prisoner = no
+		can_hold_title = job_spiritual
+	}
+}
+

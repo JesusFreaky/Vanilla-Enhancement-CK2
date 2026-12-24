@@ -66,7 +66,9 @@ upgrade_roads = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_movement_speed = 0.1
+		local_movement_speed = 0.2
+		tradevalue = 20
+		local_tax_modifier = 0.05
 	}
 
 	owner_modifier = {
@@ -95,10 +97,12 @@ upgrade_watchtower_network = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		levy_size = 0.1
+		levy_size = 0.2
+		local_revolt_risk = -0.01
 	}
 
 	owner_modifier = {
+		plot_discovery_chance = 0.05
 	}
 }
 
@@ -125,7 +129,7 @@ upgrade_spikes = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.05
+		siege_defence = 0.1
 	}
 
 	owner_modifier = {
@@ -169,11 +173,11 @@ upgrade_tower = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		siege_defence = 0.05
+		siege_defence = 0.1
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.02
+		monthly_character_prestige = 0.1
 	}
 }
 
@@ -200,11 +204,11 @@ upgrade_hypocausts = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		disease_defence = 0.01
+		disease_defence = 0.05
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.02
+		monthly_character_prestige = 0.1
 	}
 }
 
@@ -233,11 +237,11 @@ upgrade_heating_pipes = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		disease_defence = 0.02
+		disease_defence = 0.08
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.02
+		monthly_character_prestige = 0.1
 	}
 }
 
@@ -265,12 +269,13 @@ upgrade_retinue = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		garrison_size = 0.1
-		supply_limit = 1
+		garrison_size = 0.25
+		supply_limit = 2
 	}
 
 	owner_modifier = {
-		land_organisation = 0.05
+		land_organisation = 0.1
+		retinuesize = 250
 	}
 }
 
@@ -301,10 +306,12 @@ upgrade_torture_chamber = {
 	}
 
 	owner_modifier = {
-		cruel_opinion = 10
+		cruel_opinion = 15
 		custom_modifier_text = execution_possible_modifier_tt
 		custom_modifier_text = intimidation_possible_modifier_tt
 		custom_modifier_text = private_talk_possible_modifier_tt
+		intrigue = 1
+		arrest_chance_modifier = 0.1
 	}
 
 	ai_will_do = {
@@ -347,10 +354,11 @@ upgrade_brewery = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
+		local_tax_modifier = 0.05
 	}
 
 	owner_modifier = {
-		drunkard_opinion = 10
+		drunkard_opinion = 15
 		custom_modifier_text = produces_alcohol_modifier_tt
 		custom_modifier_text = private_talk_possible_modifier_tt
 	}
@@ -394,10 +402,11 @@ upgrade_vineyard = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
+		local_tax_modifier = 0.1
 	}
 
 	owner_modifier = {
-		drunkard_opinion = 10
+		drunkard_opinion = 15
 		custom_modifier_text = produces_alcohol_modifier_tt
 		custom_modifier_text = private_talk_possible_modifier_tt
 	}
@@ -431,7 +440,7 @@ upgrade_historical_mural = {
 	}
 
 	owner_modifier = {
-		dynasty_opinion = 3
+		dynasty_opinion = 6
 	}
 }
 
@@ -457,7 +466,7 @@ upgrade_road_tolls = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
-		local_tax_modifier = 0.05
+		local_tax_modifier = 0.1
 	}
 
 	owner_modifier = {
@@ -495,10 +504,11 @@ upgrade_tavern = {
 	gold_cost_ticking = 1
 
 	local_modifier = {
+		local_tax_modifier = 0.05
 	}
 
 	owner_modifier = {
-		drunkard_opinion = 5
+		drunkard_opinion = 10
 		custom_modifier_text = tavern_custom_modifier_tt
 		court_size_modifier = 5
 	}

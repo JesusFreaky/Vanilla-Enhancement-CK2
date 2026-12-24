@@ -37,12 +37,19 @@ obj_create_treasury = {
 	}
 
 	effect = {
-		change_stewardship = 1
 		set_character_flag = created_treasury
 
 		add_character_modifier = {
 			name = impressive_treasury
 			years = 5
+		}
+
+		if = {
+			limit = { NOT = { has_character_flag = vamb_create_treasury } }
+
+			set_character_flag = vamb_create_treasury
+			custom_tooltip = { text = vamb_reward_2 }
+			character_event = { id = VAMB.2 }
 		}
 	}
 
@@ -87,6 +94,14 @@ obj_make_friends = {
 			name = popular_modifier
 			years = 5
 		}
+
+		if = {
+			limit = { NOT = { has_character_flag = vamb_make_friends } }
+
+			set_character_flag = vamb_make_friends
+			custom_tooltip = { text = vamb_reward_1 }
+			character_event = { id = VAMB.1 }
+		}
 	}
 
 	abort = {
@@ -111,14 +126,12 @@ obj_forge_bloodline = {
 		age >= 6
 		is_incapable = no
 
-		NOR = {
-			trait = content
-
-			any_owned_bloodline = { # Should not already have a created bloodline
-				has_bloodline_flag = created_bloodline
-				bloodline_is_active_for = PREV
-			}
+		NOT = { trait = content }
+		trigger_if = {
+			limit = { ai = yes }
+			owns_created_bloodline_trigger = no
 		}
+		trigger_else = { owns_every_path_trigger = no }
 
 		trigger_if = { # The AI shouldn't create bloodlines when they already have a historical one
 			limit = { ai = yes }
@@ -131,6 +144,35 @@ obj_forge_bloodline = {
 			}
 		}
 
+		# +5000 prestige for each Forge Bloodline this character has completed
+		trigger_if = {
+			limit = { check_variable = { which = forged_bloodlines_count value >= 1 } }
+			prestige >= 10000
+		}
+		trigger_if = {
+			limit = { check_variable = { which = forged_bloodlines_count value >= 2 } }
+			prestige >= 15000
+		}
+		trigger_if = {
+			limit = { check_variable = { which = forged_bloodlines_count value >= 3 } }
+			prestige >= 20000
+		}
+		trigger_if = {
+			limit = { check_variable = { which = forged_bloodlines_count value >= 4 } }
+			prestige >= 25000
+		}
+		trigger_if = {
+			limit = { check_variable = { which = forged_bloodlines_count value >= 5 } }
+			prestige >= 30000
+		}
+		trigger_if = {
+			limit = { check_variable = { which = forged_bloodlines_count value >= 6 } }
+			prestige >= 35000
+		}
+		trigger_if = {
+			limit = { check_variable = { which = forged_bloodlines_count value >= 7 } }
+			prestige >= 40000
+		}
 		trigger_if = {
 			limit = { has_dynasty_flag = flag_dynasty_forged_bloodline }
 
@@ -172,6 +214,18 @@ obj_forge_bloodline = {
 	}
 
 	creation_effect = {
+		clr_character_flag = flag_bloodline_path_forged
+		clr_character_flag = flag_had_bloodline_before_ambition
+		clr_character_flag = flag_about_to_murder_bloodline
+		clr_character_flag = flag_about_to_war_bloodline
+		clr_character_flag = flag_about_to_builder_bloodline
+		clr_character_flag = flag_forge_bloodline_was_child
+		clear_delayed_event = { id = HF.24020 }
+		clear_delayed_event = { id = HF.24052 }
+		if = {
+			limit = { owns_created_bloodline_trigger = yes }
+			set_character_flag = flag_had_bloodline_before_ambition
+		}
 		if = {
 			limit = { age < 12 }
 
@@ -266,7 +320,7 @@ obj_forge_bloodline = {
 
 		# If you already fulfilled one of the paths, fire event immediately
 		if = {
-			limit = {
+			limit = { owns_murder_path_trigger = no 
 				check_variable = {
 					which = bloodline_murdered_people
 					value >= 30
@@ -282,7 +336,7 @@ obj_forge_bloodline = {
 			}
 		}
 		else_if = {
-			limit = {
+			limit = { owns_war_path_trigger = no 
 				check_variable = {
 					which = bloodline_won_wars
 					value >= 15
@@ -298,7 +352,7 @@ obj_forge_bloodline = {
 			}
 		}
 		else_if = {
-			limit = {
+			limit = { owns_builder_path_trigger = no 
 				check_variable = {
 					which = bloodline_built_holdings
 					value >= 24
@@ -314,7 +368,7 @@ obj_forge_bloodline = {
 			}
 		}
 		else_if = {
-			limit = {
+			limit = { owns_builder_path_trigger = no 
 				check_variable = {
 					which = bloodline_built_cities
 					value >= 10
@@ -330,7 +384,7 @@ obj_forge_bloodline = {
 			}
 		}
 		else_if = {
-			limit = {
+			limit = { owns_builder_path_trigger = no 
 				check_variable = {
 					which = bloodline_built_castles
 					value >= 10
@@ -346,7 +400,7 @@ obj_forge_bloodline = {
 			}
 		}
 		else_if = {
-			limit = {
+			limit = { owns_builder_path_trigger = no 
 				check_variable = {
 					which = bloodline_built_temples
 					value >= 10
@@ -394,9 +448,12 @@ obj_forge_bloodline = {
 			text = obj_forge_bloodline_condition_tooltip
 
 			# Could be either one of the Bloodlines tied to this ambition or one of the other earned bloodlines scattered throughout the game.
-			any_owned_bloodline = {
-				has_bloodline_flag = created_bloodline
-				bloodline_is_active_for = PREV
+			OR = {
+				has_character_flag = flag_bloodline_path_forged
+				AND = {
+					NOT = { has_character_flag = flag_had_bloodline_before_ambition }
+					owns_created_bloodline_trigger = yes
+				}
 			}
 
 			# Possible Bloodlines specifically tied to this ambition:
@@ -429,7 +486,7 @@ obj_forge_bloodline = {
 
 	effect = {
 		prestige = 1000
-		set_dynasty_flag = flag_dynasty_forged_bloodline
+		hidden_effect = { change_variable = { which = forged_bloodlines_count value = 1 } }
 	}
 
 	abort = {

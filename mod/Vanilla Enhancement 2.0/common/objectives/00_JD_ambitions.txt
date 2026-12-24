@@ -124,6 +124,14 @@ obj_strengthen_religion = {
 			name = strengthen_religion_ambition
 			years = 30
 		}
+
+		if = {
+			limit = { NOT = { has_character_flag = vamb_strengthen_religion } }
+
+			set_character_flag = vamb_strengthen_religion
+			custom_tooltip = { text = vamb_reward_2 }
+			character_event = { id = VAMB.2 }
+		}
 	}
 
 	abort = {

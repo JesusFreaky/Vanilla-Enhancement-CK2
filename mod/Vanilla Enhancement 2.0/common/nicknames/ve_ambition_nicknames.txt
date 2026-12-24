@@ -1,0 +1,4 @@
+# Vanilla Enhancement: apelidos das ambicoes Great
+nick_vamb_imperial = { }
+nick_vamb_three_crowns = { }
+nick_vamb_exalted = { }

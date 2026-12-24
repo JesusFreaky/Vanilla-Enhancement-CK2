@@ -31,3 +31,13 @@ b_rammala = castle
 	b_jerusalem = tp_wall_1
 	b_jerusalem = tp_barracks_1
 }
+
+# VE great work: inicio
+692.1.1 = {
+	build_wonder = wonder_temple_mount_jerusalem
+	set_wonder_stage = 2
+}
+780.1.1 = {
+	set_wonder_stage = 3
+}
+# VE great work: fim

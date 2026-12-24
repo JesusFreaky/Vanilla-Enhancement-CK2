@@ -1,0 +1,1333 @@
+# VE: obra-prima de cada Great Work historica, gerada por ve_obras.py
+
+upgrade_ve_apostolic_palace = {
+	picture = GFX_upgrade_icon_ingots_gold
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.1
+		tradevalue = 40
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.6
+		monthly_character_prestige = 0.4
+		christian_opinion = 5
+		church_opinion = 5
+		diplomacy = 1
+	}
+}
+
+upgrade_ve_pagan_stones_stonehenge = {
+	picture = GFX_upgrade_icon_stones
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_revolt_risk = -0.02
+		disease_defence = 0.05
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.4
+		monthly_character_prestige = 0.3
+		health = 0.25
+		learning = 1
+		celtic_opinion = 5
+	}
+}
+
+upgrade_ve_pyramid_giza = {
+	picture = GFX_upgrade_icon_ingots_gold
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.1
+	}
+
+	owner_modifier = {
+		monthly_character_prestige = 0.8
+		dynasty_opinion = 5
+		short_reign_length = -1
+	}
+}
+
+upgrade_ve_mausoleum_halicarnassus = {
+	picture = GFX_upgrade_icon_roses_white
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.05
+	}
+
+	owner_modifier = {
+		monthly_character_prestige = 0.5
+		dynasty_opinion = 5
+		greek_opinion = 5
+	}
+}
+
+upgrade_ve_lighthouse_alexandria = {
+	picture = GFX_upgrade_icon_brazier
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		tradevalue = 80
+		local_tax_modifier = 0.1
+	}
+
+	owner_modifier = {
+		monthly_character_prestige = 0.3
+		town_opinion = 5
+		global_tax_modifier = 0.03
+	}
+}
+
+upgrade_ve_temple_hindu_konark = {
+	picture = GFX_upgrade_icon_ingots_gold
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.1
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.5
+		monthly_character_prestige = 0.3
+		hindu_opinion = 5
+	}
+}
+
+upgrade_ve_house_of_wisdom = {
+	picture = GFX_upgrade_icon_book_blue
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		culture_techpoints = 0.1
+		economy_techpoints = 0.05
+	}
+
+	owner_modifier = {
+		tech_growth_modifier = 0.15
+		learning = 1
+		scholar_opinion = 5
+	}
+}
+
+upgrade_ve_underground_city_petra = {
+	picture = GFX_upgrade_icon_crates
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		tradevalue = 60
+		supply_limit = 1
+	}
+
+	owner_modifier = {
+		global_tax_modifier = 0.03
+		monthly_character_prestige = 0.3
+	}
+}
+
+upgrade_ve_cathedral_hagia_sophia = {
+	picture = GFX_upgrade_icon_ingots_gold
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.1
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.5
+		monthly_character_prestige = 0.5
+		vassal_opinion = 5
+		church_opinion = 5
+	}
+}
+
+upgrade_ve_cathedral_notre_dame = {
+	picture = GFX_upgrade_icon_roses_blue
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.1
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.4
+		monthly_character_prestige = 0.4
+		town_opinion = 5
+	}
+}
+
+upgrade_ve_temple_mount_jerusalem = {
+	picture = GFX_upgrade_icon_ingots_gold
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.15
+		tradevalue = 40
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.8
+		monthly_character_prestige = 0.4
+		same_religion_opinion = 5
+	}
+}
+
+upgrade_ve_mosque_mecca = {
+	picture = GFX_upgrade_icon_ingots_gold
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.2
+		tradevalue = 60
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.8
+		monthly_character_prestige = 0.3
+		muslim_opinion = 5
+	}
+}
+
+upgrade_ve_mosque_cordoba = {
+	picture = GFX_upgrade_icon_roses_red
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.1
+		culture_techpoints = 0.1
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.3
+		monthly_character_prestige = 0.5
+		scholar_opinion = 5
+	}
+}
+
+upgrade_ve_mosque_damascus = {
+	picture = GFX_upgrade_icon_roses_white
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.1
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.4
+		monthly_character_prestige = 0.3
+		muslim_opinion = 5
+	}
+}
+
+upgrade_ve_mosque_samarra = {
+	picture = GFX_upgrade_icon_bricks
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.1
+	}
+
+	owner_modifier = {
+		monthly_character_prestige = 0.5
+		monthly_character_piety = 0.2
+		sunni_opinion = 5
+	}
+}
+
+upgrade_ve_mosque_kairouan = {
+	picture = GFX_upgrade_icon_bricks
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		culture_techpoints = 0.05
+		local_tax_modifier = 0.05
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.4
+		scholar_opinion = 5
+		tech_growth_modifier = 0.05
+	}
+}
+
+upgrade_ve_mosque_djenne = {
+	picture = GFX_upgrade_icon_logs
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.1
+		tradevalue = 40
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.4
+		monthly_character_prestige = 0.3
+		town_opinion = 5
+	}
+}
+
+upgrade_ve_cathedral_aachen = {
+	picture = GFX_upgrade_icon_ingots_gold
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.05
+	}
+
+	owner_modifier = {
+		monthly_character_prestige = 0.7
+		vassal_opinion = 5
+		short_reign_length = -1
+	}
+}
+
+upgrade_ve_cathedral_santiago = {
+	picture = GFX_upgrade_icon_roses_yellow
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.15
+		tradevalue = 40
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.5
+		monthly_character_prestige = 0.3
+		christian_opinion = 5
+	}
+}
+
+upgrade_ve_cathedral_westminster = {
+	picture = GFX_upgrade_icon_ingots_gold
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.05
+	}
+
+	owner_modifier = {
+		monthly_character_prestige = 0.5
+		monthly_character_piety = 0.2
+		vassal_opinion = 4
+		short_reign_length = -1
+	}
+}
+
+upgrade_ve_cathedral_san_marco = {
+	picture = GFX_upgrade_icon_ingots_gold
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		tradevalue = 60
+		local_tax_modifier = 0.05
+	}
+
+	owner_modifier = {
+		monthly_character_prestige = 0.5
+		town_opinion = 5
+		global_tax_modifier = 0.03
+	}
+}
+
+upgrade_ve_cathedral_pisa = {
+	picture = GFX_upgrade_icon_stones
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.1
+		tradevalue = 30
+	}
+
+	owner_modifier = {
+		monthly_character_prestige = 0.5
+		town_opinion = 5
+	}
+}
+
+upgrade_ve_cathedral_kiev = {
+	picture = GFX_upgrade_icon_ingots_gold
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.1
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.4
+		monthly_character_prestige = 0.4
+		church_opinion = 5
+	}
+}
+
+upgrade_ve_cathedral_lalibela = {
+	picture = GFX_upgrade_icon_stones
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		disease_defence = 0.05
+		local_tax_modifier = 0.1
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.6
+		monthly_character_prestige = 0.3
+		same_religion_opinion = 5
+	}
+}
+
+upgrade_ve_palace_alhambra = {
+	picture = GFX_upgrade_icon_roses_red
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		disease_defence = 0.05
+		local_tax_modifier = 0.05
+	}
+
+	owner_modifier = {
+		monthly_character_prestige = 0.6
+		diplomacy = 1
+		vassal_opinion = 4
+	}
+}
+
+upgrade_ve_palace_persepolis = {
+	picture = GFX_upgrade_icon_ingots_gold
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.1
+	}
+
+	owner_modifier = {
+		monthly_character_prestige = 1
+		persian_opinion = 10
+		vassal_limit = 5
+		zoroastrian_opinion = 5
+	}
+}
+
+upgrade_ve_fortress_krak = {
+	picture = GFX_upgrade_icon_bricks
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		fort_level = 1
+		siege_defence = 0.15
+		garrison_size = 0.3
+	}
+
+	owner_modifier = {
+		castle_opinion = 5
+		land_organisation = 0.1
+		monthly_character_prestige = 0.3
+	}
+}
+
+upgrade_ve_wall_hadrian = {
+	picture = GFX_upgrade_icon_bricks
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		fort_level = 1
+		garrison_size = 0.3
+		local_revolt_risk = -0.02
+	}
+
+	owner_modifier = {
+		monthly_character_prestige = 0.4
+		land_organisation = 0.05
+		castle_opinion = 5
+	}
+}
+
+upgrade_ve_wall_gorgan = {
+	picture = GFX_upgrade_icon_bricks
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		fort_level = 1
+		garrison_size = 0.3
+		siege_defence = 0.1
+	}
+
+	owner_modifier = {
+		monthly_character_prestige = 0.4
+		persian_opinion = 5
+		land_organisation = 0.05
+	}
+}
+
+upgrade_ve_parthenon = {
+	picture = GFX_upgrade_icon_ingots_gold
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		culture_techpoints = 0.1
+		local_tax_modifier = 0.05
+	}
+
+	owner_modifier = {
+		monthly_character_prestige = 0.6
+		monthly_character_piety = 0.3
+		greek_opinion = 5
+		learning = 1
+	}
+}
+
+upgrade_ve_temple_uppsala = {
+	picture = GFX_upgrade_icon_ingots_gold
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		levy_size = 0.15
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.5
+		monthly_character_prestige = 0.5
+		norse_opinion = 5
+		martial = 1
+	}
+}
+
+upgrade_ve_stones_tara = {
+	picture = GFX_upgrade_icon_stones
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_revolt_risk = -0.02
+	}
+
+	owner_modifier = {
+		monthly_character_prestige = 0.6
+		vassal_opinion = 5
+		celtic_opinion = 5
+		short_reign_length = -1
+	}
+}
+
+upgrade_ve_temple_jokhang = {
+	picture = GFX_upgrade_icon_ingots_gold
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		local_tax_modifier = 0.1
+		disease_defence = 0.05
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.6
+		monthly_character_prestige = 0.3
+		buddhist_opinion = 5
+	}
+}
+
+upgrade_ve_buddhas_bamiyan = {
+	picture = GFX_upgrade_icon_roses_yellow
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		tradevalue = 60
+		local_tax_modifier = 0.1
+	}
+
+	owner_modifier = {
+		monthly_character_piety = 0.5
+		monthly_character_prestige = 0.5
+		buddhist_opinion = 5
+	}
+}
+
+upgrade_ve_caves_mogao = {
+	picture = GFX_upgrade_icon_written_paper
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		tradevalue = 60
+		culture_techpoints = 0.1
+	}
+
+	owner_modifier = {
+		learning = 1
+		monthly_character_piety = 0.4
+		tech_growth_modifier = 0.05
+	}
+}
+
+upgrade_ve_alazhar = {
+	picture = GFX_upgrade_icon_book_greem
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		culture_techpoints = 0.1
+		local_tax_modifier = 0.05
+	}
+
+	owner_modifier = {
+		tech_growth_modifier = 0.1
+		learning = 1
+		monthly_character_piety = 0.4
+		muslim_opinion = 5
+	}
+}
+
+upgrade_ve_qarawiyyin = {
+	picture = GFX_upgrade_icon_book_turquoise
+
+	potential = {
+		FROMFROM = { is_active = yes }
+	}
+
+	allow = {
+	}
+
+	active = {
+		FROMFROM = { is_active = yes }
+	}
+
+	flags = {
+		decorative
+		is_singular
+		ve_masterwork
+	}
+
+	build_time = 24
+	gold_cost_flat = 700
+	gold_cost_ticking = 1
+
+	local_modifier = {
+		culture_techpoints = 0.1
+		economy_techpoints = 0.05
+	}
+
+	owner_modifier = {
+		tech_growth_modifier = 0.1
+		learning = 1
+		scholar_opinion = 5
+		monthly_character_prestige = 0.3
+	}
+}

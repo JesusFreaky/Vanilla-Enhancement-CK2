@@ -1,8 +1,7 @@
-# Vanilla Enhancement: sem limite de estilos de vida (Unlimited Lifestyle Traits).
-# Cada gatilho confere se o personagem ja tem o traco ou um oposto.
-# Para criar um limite, troque o "always = yes" abaixo, por exemplo, por: lifestyle_traits < 3
+# Vanilla Enhancement: limite de 3 estilos de vida por personagem, como no Mythological.
+# Para mudar o limite, troque o numero deste gatilho, os "lifestyle_traits >= 3" e "< 3" de hf_warrior_lodge_events e mnm_hermetics_events, e o texto fewer_than_3_lifestyle_traits_tt.
 has_lifestyle_room_trigger = {
-	always = yes
+	lifestyle_traits < 3
 }
 
 can_gain_lifestyle_administrator_trigger = {

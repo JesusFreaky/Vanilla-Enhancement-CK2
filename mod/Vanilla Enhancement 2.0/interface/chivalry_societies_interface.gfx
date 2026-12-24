@@ -2922,7 +2922,7 @@ spriteTypes = {
 		texturefile = "gfx\\interface\\decision_icon_chivalry_army.dds"
 	}
 	spriteType = {
-		name = "GFX_chivalry_show_decisions_on"
+		name = "GFX_ve_guild_hall"
 		texturefile = "gfx\\interface\\decision_icon_chivalry_on.dds"
 	}
 	spriteType = {

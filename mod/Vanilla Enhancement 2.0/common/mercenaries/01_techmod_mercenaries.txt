@@ -426,172 +426,24 @@ pirates_12_composition = {
 	galleys = 20
 }
 
-d_indian_1_composition = {
-	levy_size = 3
-	light_infantry = 400
-	light_cavalry = 100
-	archers = 200
-	war_elephants = 20
-}
 
-d_indian_2_composition = {
-	levy_size = 3
-	light_infantry = 400
-	heavy_infantry = 400
-	light_cavalry = 100
-	archers = 150
-	war_elephants = 100
-}
 
-d_indian_3_composition = {
-	levy_size = 3
-	light_infantry = 400
-	heavy_infantry = 100
-	light_cavalry = 50
-	knights = 10
-	archers = 100
-}
 
-d_indian_4_composition = {
-	levy_size = 3
-	light_infantry = 100
-	heavy_infantry = 300
-	light_cavalry = 150
-	knights = 75
-	archers = 75
-}
 
-d_indian_5_composition = {
-	levy_size = 3
-	light_infantry = 400
-	heavy_infantry = 50
-	light_cavalry = 300
-	archers = 150
-	war_elephants = 50
-}
 
-d_indian_6_composition = {
-	levy_size = 3
-	light_infantry = 800
-	light_cavalry = 300
-	archers = 300
-	war_elephants = 50
-}
 
-d_indian_7_composition = {
-	levy_size = 3
-	light_infantry = 400
-	heavy_infantry = 50
-	light_cavalry = 300
-	archers = 150
-	war_elephants = 50
-}
 
-d_indian_8_composition = {
-	levy_size = 3
-	heavy_infantry = 450
-	light_cavalry = 100
-	knights = 200
-	archers = 50
-	war_elephants = 150
-}
 
-d_indian_9_composition = {
-	levy_size = 3
-	light_infantry = 250
-	heavy_infantry = 250
-	light_cavalry = 500
-	archers = 200
-}
 
-d_indian_10_composition = {
-	levy_size = 3
-	light_infantry = 600
-	heavy_infantry = 200
-	archers = 150
-}
 
-d_indian_11_composition = {
-	levy_size = 3
-	light_infantry = 200
-	heavy_infantry = 150
-	light_cavalry = 300
-	knights = 100
-	archers = 150
-	war_elephants = 50
-}
 
-d_indian_12_composition = {
-	levy_size = 3
-	heavy_infantry = 500
-	knights = 50
-	war_elephants = 250
-}
 
-d_indian_13_composition = {
-	levy_size = 3
-	light_infantry = 300
-	heavy_infantry = 350
-	light_cavalry = 200
-	knights = 100
-	archers = 300
-	war_elephants = 75
-}
 
-d_indian_14_composition = {
-	levy_size = 3
-	light_infantry = 200
-	heavy_infantry = 200
-	light_cavalry = 100
-	knights = 25
-	archers = 75
-}
 
-d_indian_15_composition = {
-	levy_size = 3
-	heavy_infantry = 650
-	light_cavalry = 75
-	knights = 55
-	archers = 175
-	war_elephants = 100
-}
 
-d_indian_16_composition = {
-	levy_size = 3
-	light_infantry = 40
-	heavy_infantry = 250
-	light_cavalry = 250
-	knights = 50
-	archers = 200
-	war_elephants = 75
-}
 
-d_indian_17_composition = {
-	levy_size = 3
-	light_infantry = 750
-	light_cavalry = 250
-	archers = 200
-	war_elephants = 75
-}
 
-d_indian_18_composition = {
-	levy_size = 3
-	light_infantry = 200
-	heavy_infantry = 120
-	light_cavalry = 70
-	knights = 10
-	archers = 80
-}
 
-d_indian_19_composition = {
-	levy_size = 3
-	light_infantry = 120
-	heavy_infantry = 500
-	light_cavalry = 250
-	knights = 90
-	archers = 190
-	war_elephants = 20
-}
 
 d_indian_20_composition = {
 	levy_size = 3

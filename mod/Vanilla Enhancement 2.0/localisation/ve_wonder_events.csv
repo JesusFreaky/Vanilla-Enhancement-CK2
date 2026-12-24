@@ -1,0 +1,107 @@
+ve_wonder_pilgrims;Host of Pilgrims;;;;;;;;;;;;;x
+ve_wonder_pilgrims_desc;Pilgrims bless the roof that shelters them.;;;;;;;;;;;;;x
+ve_wonder_scholars;Patron of Debates;;;;;;;;;;;;;x
+ve_wonder_scholars_desc;The best minds of the age argue under your roof.;;;;;;;;;;;;;x
+ve_wonder_orthodoxy;Guardian of Doctrine;;;;;;;;;;;;;x
+ve_wonder_orthodoxy_desc;The clergy approves of what is taught in your halls.;;;;;;;;;;;;;x
+ve_wonder_garrison;Sworn Garrison;;;;;;;;;;;;;x
+ve_wonder_garrison_desc;Young nobles have taken their oaths on your walls.;;;;;;;;;;;;;x
+ve_wonder_court;Splendid Court;;;;;;;;;;;;;x
+ve_wonder_court_desc;Nobody of importance wants to miss a season at your court.;;;;;;;;;;;;;x
+ve_wonder_whispers;Listening Walls;;;;;;;;;;;;;x
+ve_wonder_whispers_desc;The guests talk. The walls take notes.;;;;;;;;;;;;;x
+ve_wonder_vigil;Vigil of the Ancestors;;;;;;;;;;;;;x
+ve_wonder_vigil_desc;The dead of the house were honoured, and the living took heart.;;;;;;;;;;;;;x
+ve_wonder_solstice;Blessing of the Stones;;;;;;;;;;;;;x
+ve_wonder_solstice_desc;You stood among the stones at sunrise, and something looked back.;;;;;;;;;;;;;x
+ve_wonder_fame;Wonder of the World;;;;;;;;;;;;;x
+ve_wonder_fame_desc;Travellers describe your great work in distant courts.;;;;;;;;;;;;;x
+ve_wonder_trade;Merchant Charter;;;;;;;;;;;;;x
+ve_wonder_trade_desc;The merchants pay willingly for a safe harbour.;;;;;;;;;;;;;x
+ve_wonder_builder;Master Builder;;;;;;;;;;;;;x
+ve_wonder_builder_desc;The finest builder of the age works for you alone.;;;;;;;;;;;;;x
+ve_wonder_harsh;Driven Builders;;;;;;;;;;;;;x
+ve_wonder_harsh_desc;The work goes faster than the workers would like.;;;;;;;;;;;;;x
+ve_wonder_glory;Glory of the Great Work;;;;;;;;;;;;;x
+ve_wonder_glory_desc;You finished what others only dreamed of.;;;;;;;;;;;;;x
+ve_wonder_dedication;Dedicated to Heaven;;;;;;;;;;;;;x
+ve_wonder_dedication_desc;You gave your greatest work to God.;;;;;;;;;;;;;x
+ve_wonder_dynasty;Monument to the Dynasty;;;;;;;;;;;;;x
+ve_wonder_dynasty_desc;The name of your house is carved over the gate.;;;;;;;;;;;;;x
+ve_wonder_apostle;Guardian of the Apostle's Tomb;;;;;;;;;;;;;x
+ve_wonder_apostle_desc;You kept the door of Saint Peter open to the whole of Christendom.;;;;;;;;;;;;;x
+ve_wonder_mecca;Servant of the Holy Places;;;;;;;;;;;;;x
+ve_wonder_mecca_desc;The pilgrims reached the House of God in safety, thanks to you.;;;;;;;;;;;;;x
+ve_wonder_mount;Keeper of the Shared Hill;;;;;;;;;;;;;x
+ve_wonder_mount_desc;Three faiths pray on the same hill by your leave.;;;;;;;;;;;;;x
+EVTTITLE_VEW_10;The Road Is Full;;;;;;;;;;;;;x
+EVTDESC_VEW_10;The road to [ve_wonder.GetName] has not been this crowded in years. Some of the pilgrims came on foot from the other end of the realm. They are tired, hungry and very happy to be here, and the keepers ask how you want to receive them.;;;;;;;;;;;;;x
+EVTOPTA_VEW_10;Open the kitchens and the guest halls.;;;;;;;;;;;;;x
+EVTOPTB_VEW_10;A small offering at the door is only fair.;;;;;;;;;;;;;x
+EVTOPTC_VEW_10;I will pray beside them.;;;;;;;;;;;;;x
+EVTTITLE_VEW_11;A Question Nobody Should Ask;;;;;;;;;;;;;x
+EVTDESC_VEW_11;Two scholars at [ve_wonder.GetName] have been shouting at each other since morning. One has a new theory. The other calls it an insult to every authority since the ancients. Half the hall supports each side, and now all of them are looking at you.;;;;;;;;;;;;;x
+EVTOPTA_VEW_11;Let the new idea be heard.;;;;;;;;;;;;;x
+EVTOPTB_VEW_11;The old authorities are good enough.;;;;;;;;;;;;;x
+EVTOPTC_VEW_11;Copy both arguments and sell them.;;;;;;;;;;;;;x
+EVTTITLE_VEW_12;Sons and Daughters at the Gate;;;;;;;;;;;;;x
+EVTDESC_VEW_12;A group of young nobles waits below [ve_wonder.GetName]. They grew up with stories about these walls, and they ask to serve on them. They brought their own horses and, it seems, most of their own opinions.;;;;;;;;;;;;;x
+EVTOPTA_VEW_12;Swear them in.;;;;;;;;;;;;;x
+EVTOPTB_VEW_12;Hold a tournament and take the best.;;;;;;;;;;;;;x
+EVTOPTC_VEW_12;Send them home.;;;;;;;;;;;;;x
+EVTTITLE_VEW_13;The Season Begins;;;;;;;;;;;;;x
+EVTDESC_VEW_13;The first guests of the season have arrived at [ve_wonder.GetName], and more carriages are on the road. A great gathering would be remembered for years. It would also bring every secret in the realm under one roof.;;;;;;;;;;;;;x
+EVTOPTA_VEW_13;Spare no expense.;;;;;;;;;;;;;x
+EVTOPTB_VEW_13;Pour the wine and listen.;;;;;;;;;;;;;x
+EVTOPTC_VEW_13;Seats near me are for those who pay.;;;;;;;;;;;;;x
+EVTTITLE_VEW_14;The Night of the Dead;;;;;;;;;;;;;x
+EVTDESC_VEW_14;It is the custom to keep one night of vigil at [ve_wonder.GetName] for those who lie there. The lamps are lit. Your kin have come, even the ones who no longer speak to each other.;;;;;;;;;;;;;x
+EVTOPTA_VEW_14;Read every name aloud, down to the last.;;;;;;;;;;;;;x
+EVTOPTB_VEW_14;Pray alone until dawn.;;;;;;;;;;;;;x
+EVTOPTC_VEW_14;The dead can wait. We have business to discuss.;;;;;;;;;;;;;x
+EVTTITLE_VEW_15;The Longest Day;;;;;;;;;;;;;x
+EVTDESC_VEW_15;By midnight there are hundreds of people around [ve_wonder.GetName]. Nobody called them. They stand quietly, facing the place where the sun will rise, just as their grandparents did, and they have left a space for you in the middle.;;;;;;;;;;;;;x
+EVTOPTA_VEW_15;Take my place among them.;;;;;;;;;;;;;x
+EVTOPTB_VEW_15;Let them have their sunrise.;;;;;;;;;;;;;x
+EVTOPTC_VEW_15;Clear the field. This is not our faith.;;;;;;;;;;;;;x
+EVTTITLE_VEW_16;Travellers from Far Away;;;;;;;;;;;;;x
+EVTDESC_VEW_16;A traveller has crossed half the world to see [ve_wonder.GetName]. The visitor walks around it for an entire day, says nothing, and finally asks for ink.;;;;;;;;;;;;;x
+EVTOPTA_VEW_16;Pay for the book, and for the copies.;;;;;;;;;;;;;x
+EVTOPTB_VEW_16;Let everyone in to see it.;;;;;;;;;;;;;x
+EVTOPTC_VEW_16;There is a fee for visitors.;;;;;;;;;;;;;x
+EVTTITLE_VEW_17;Sails on the Horizon;;;;;;;;;;;;;x
+EVTDESC_VEW_17;Captains who trust [ve_wonder.GetName] to bring them home are asking for a charter: fixed dues, fair judges and dry warehouses. Your steward would rather charge them now and talk about justice later.;;;;;;;;;;;;;x
+EVTOPTA_VEW_17;Grant the charter.;;;;;;;;;;;;;x
+EVTOPTB_VEW_17;Collect the dues today.;;;;;;;;;;;;;x
+EVTTITLE_VEW_18;The Builder Has an Idea;;;;;;;;;;;;;x
+EVTDESC_VEW_18;The builder of [ve_wonder.GetName] has a plan drawn on the back of a bill. With better cranes and better masons, the work could be finished years sooner. The overseer agrees about the years, and says that longer days would do the same for less.;;;;;;;;;;;;;x
+EVTOPTA_VEW_18;Hire the best.;;;;;;;;;;;;;x
+EVTOPTB_VEW_18;Longer days, then.;;;;;;;;;;;;;x
+EVTOPTC_VEW_18;Good work takes time. Reward the workers.;;;;;;;;;;;;;x
+EVTTITLE_VEW_30;At the Tomb of the Apostle;;;;;;;;;;;;;x
+EVTDESC_VEW_30;The crowd in front of Saint Peter's has been singing since before dawn. Peasants, bishops and two kings in plain cloaks are waiting to touch the stone above the grave of the fisherman. The canons ask you to decide who goes first.;;;;;;;;;;;;;x
+EVTOPTA_VEW_30;The poor go first, and the doors stay open all night.;;;;;;;;;;;;;x
+EVTOPTB_VEW_30;The kings. They will remember it.;;;;;;;;;;;;;x
+EVTOPTC_VEW_30;Whoever leaves the largest gift.;;;;;;;;;;;;;x
+EVTTITLE_VEW_31;The Caravans Arrive;;;;;;;;;;;;;x
+EVTDESC_VEW_31;The great caravans from Egypt, Syria and Iraq reached Mecca within a day of each other. A hundred thousand people in white need water, order and safety from the tribes along the road.;;;;;;;;;;;;;x
+EVTOPTA_VEW_31;Guard the roads and fill the wells.;;;;;;;;;;;;;x
+EVTOPTB_VEW_31;Walk the seven circuits with them.;;;;;;;;;;;;;x
+EVTOPTC_VEW_31;The markets of Mecca can pay for the guards.;;;;;;;;;;;;;x
+EVTTITLE_VEW_32;One Hill, Three Prayers;;;;;;;;;;;;;x
+EVTDESC_VEW_32;A priest, a rabbi and an imam have come to you together, which is already a kind of miracle. Each wants to pray on the Temple Mount on the same morning. They have agreed that you should decide.;;;;;;;;;;;;;x
+EVTOPTA_VEW_32;There are hours enough in a day for all of you.;;;;;;;;;;;;;x
+EVTOPTB_VEW_32;This hill belongs to the true faith.;;;;;;;;;;;;;x
+EVTOPTC_VEW_32;Whoever keeps the gates may charge for them.;;;;;;;;;;;;;x
+EVTTITLE_VEW_40;Another Stage Complete;;;;;;;;;;;;;x
+EVTDESC_VEW_40;The scaffolding is coming down at [ve_wonder.GetName]. It is not finished yet, but people already slow down when they pass, and the masons pretend not to notice.;;;;;;;;;;;;;x
+EVTOPTA_VEW_40;Keep the master builder on the payroll.;;;;;;;;;;;;;x
+EVTOPTB_VEW_40;Let the realm come and look.;;;;;;;;;;;;;x
+EVTOPTC_VEW_40;Give thanks for a safe work.;;;;;;;;;;;;;x
+EVTTITLE_VEW_41;The Work of a Lifetime;;;;;;;;;;;;;x
+EVTDESC_VEW_41;The last stone is in place. [ve_wonder.GetName] is complete. Some of the workers are the grandchildren of those who dug the foundations. The crowd falls silent and waits for you to say to whom all of this belongs.;;;;;;;;;;;;;x
+EVTOPTA_VEW_41;To the realm! Let the feast begin!;;;;;;;;;;;;;x
+EVTOPTB_VEW_41;To Heaven, and to Heaven alone.;;;;;;;;;;;;;x
+EVTOPTC_VEW_41;To my house, for as long as stone lasts.;;;;;;;;;;;;;x
+ve_wonder_calm;Quiet Land;;;;;;;;;;;;;x
+ve_wonder_calm_desc;The people were left to their old customs, and they are grateful.;;;;;;;;;;;;;x

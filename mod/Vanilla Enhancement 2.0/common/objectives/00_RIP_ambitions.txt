@@ -61,7 +61,6 @@ obj_see_the_realm_prosper = {
 	}
 
 	effect = {
-		change_stewardship = 1
 
 		custom_tooltip = {
 			text = realm_prospers_custom_tooltip
@@ -110,6 +109,14 @@ obj_see_the_realm_prosper = {
 			name = prosper_ambition_timer
 			years = 25
 			hidden = yes
+		}
+
+		if = {
+			limit = { NOT = { has_character_flag = vamb_see_the_realm_prosper } }
+
+			set_character_flag = vamb_see_the_realm_prosper
+			custom_tooltip = { text = vamb_reward_2 }
+			character_event = { id = VAMB.2 }
 		}
 	}
 

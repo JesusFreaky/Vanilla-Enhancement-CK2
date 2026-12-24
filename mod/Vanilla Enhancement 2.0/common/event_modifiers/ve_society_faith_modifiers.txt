@@ -1,0 +1,34 @@
+# Ordens religiosas
+ve_faith_devotion_cd = { icon = 1 }
+ve_faith_open_doors_cd = { icon = 1 }
+ve_faith_care_for_sick_cd = { icon = 1 }
+ve_faith_blessing_cd = { icon = 1 }
+ve_faith_peace = {
+	icon = 33
+	health = 0.5
+	monthly_character_piety = 0.25
+}
+ve_faith_concord = {
+	icon = 33
+	diplomacy = 1
+	vassal_opinion = 5
+	spouse_opinion = 10
+}
+ve_faith_wisdom = {
+	icon = 33
+	learning = 2
+	stewardship = 1
+}
+ve_faith_blessing_mod = {
+	icon = 33
+	vassal_opinion = 10
+	land_morale = 0.05
+	global_revolt_risk = -0.02
+	monthly_character_piety = 0.5
+}
+ve_faith_open_doors_mod = {
+	icon = 33
+	local_revolt_risk = -0.05
+	local_tax_modifier = 0.1
+	disease_defence = 0.05
+}

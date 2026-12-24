@@ -1,0 +1,390 @@
+namespace = VMER
+# Liga de mercadores
+
+# VMER.1 - Quanto investir
+character_event = {
+	id = VMER.1
+	title = EVTNAME_VMER.1
+	desc = EVTDESC_VMER.1
+	picture = GFX_evt_merchant_caravan
+	border = GFX_event_normal_frame_economy
+
+	is_triggered_only = yes
+
+	immediate = {
+		clr_character_flag = ve_venture_small
+		clr_character_flag = ve_venture_medium
+		clr_character_flag = ve_venture_large
+	}
+
+	option = {
+		name = EVTOPTA_VMER.1
+		trigger = { wealth >= 50 }
+		wealth = -50
+		set_character_flag = ve_venture_small
+		character_event = { id = VMER.2 days = 240 random = 120 tooltip = ve_trade_venture_wait_tt }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = EVTOPTB_VMER.1
+		trigger = { wealth >= 150 }
+		wealth = -150
+		set_character_flag = ve_venture_medium
+		character_event = { id = VMER.2 days = 240 random = 120 tooltip = ve_trade_venture_wait_tt }
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = EVTOPTC_VMER.1
+		trigger = { wealth >= 300 }
+		wealth = -300
+		set_character_flag = ve_venture_large
+		character_event = { id = VMER.2 days = 240 random = 120 tooltip = ve_trade_venture_wait_tt }
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = EVTOPTD_VMER.1
+		remove_character_modifier = ve_trade_venture_cd
+		ai_chance = { factor = 0 }
+	}
+}
+
+# VMER.2 - Sorteio do resultado
+character_event = {
+	id = VMER.2
+
+	hide_window = yes
+	is_triggered_only = yes
+
+	immediate = {
+		random_list = {
+			15 = {
+				mult_modifier = { factor = 0.7 stewardship >= 15 }
+				mult_modifier = { factor = 0.7 stewardship >= 25 }
+				character_event = { id = VMER.3 }
+			}
+			25 = { character_event = { id = VMER.4 } }
+			45 = { character_event = { id = VMER.5 } }
+			15 = {
+				mult_modifier = { factor = 1.5 stewardship >= 15 }
+				mult_modifier = { factor = 1.5 stewardship >= 25 }
+				character_event = { id = VMER.6 }
+			}
+		}
+	}
+}
+
+# VMER.3 - Perdeu tudo
+character_event = {
+	id = VMER.3
+	title = EVTNAME_VMER.3
+	desc = EVTDESC_VMER.3
+	picture = GFX_evt_ship_voyage_hf
+	border = GFX_event_normal_frame_economy
+
+	is_triggered_only = yes
+
+	after = {
+		clr_character_flag = ve_venture_small
+		clr_character_flag = ve_venture_medium
+		clr_character_flag = ve_venture_large
+	}
+
+	option = {
+		name = EVTOPTA_VMER.3
+		change_society_currency = 50
+		if = {
+			limit = { has_quest = quest_ve_merchants_venture }
+			clr_quest = quest_ve_merchants_venture
+			add_society_currency_medium_effect = yes
+		}
+	}
+}
+
+# VMER.4 - Empatou
+character_event = {
+	id = VMER.4
+	title = EVTNAME_VMER.4
+	desc = EVTDESC_VMER.4
+	picture = GFX_evt_market
+	border = GFX_event_normal_frame_economy
+
+	is_triggered_only = yes
+
+	after = {
+		clr_character_flag = ve_venture_small
+		clr_character_flag = ve_venture_medium
+		clr_character_flag = ve_venture_large
+	}
+
+	option = {
+		name = EVTOPTA_VMER.4
+		if = {
+			limit = { has_character_flag = ve_venture_small }
+			wealth = 50
+		}
+		else_if = {
+			limit = { has_character_flag = ve_venture_medium }
+			wealth = 150
+		}
+		else_if = {
+			limit = { has_character_flag = ve_venture_large }
+			wealth = 300
+		}
+		change_society_currency = 75
+		if = {
+			limit = { has_quest = quest_ve_merchants_venture }
+			clr_quest = quest_ve_merchants_venture
+			add_society_currency_medium_effect = yes
+		}
+	}
+}
+
+# VMER.5 - Lucro
+character_event = {
+	id = VMER.5
+	title = EVTNAME_VMER.5
+	desc = EVTDESC_VMER.5
+	picture = GFX_evt_market
+	border = GFX_event_normal_frame_economy
+
+	is_triggered_only = yes
+
+	after = {
+		clr_character_flag = ve_venture_small
+		clr_character_flag = ve_venture_medium
+		clr_character_flag = ve_venture_large
+	}
+
+	option = {
+		name = EVTOPTA_VMER.5
+		if = {
+			limit = { has_character_flag = ve_venture_small }
+			wealth = 75
+		}
+		else_if = {
+			limit = { has_character_flag = ve_venture_medium }
+			wealth = 225
+		}
+		else_if = {
+			limit = { has_character_flag = ve_venture_large }
+			wealth = 450
+		}
+		change_society_currency = 125
+		prestige = 25
+		if = {
+			limit = { has_quest = quest_ve_merchants_venture }
+			clr_quest = quest_ve_merchants_venture
+			add_society_currency_medium_effect = yes
+		}
+	}
+}
+
+# VMER.6 - Fortuna
+character_event = {
+	id = VMER.6
+	title = EVTNAME_VMER.6
+	desc = EVTDESC_VMER.6
+	picture = GFX_evt_merchant_caravan
+	border = GFX_event_normal_frame_economy
+
+	is_triggered_only = yes
+
+	after = {
+		clr_character_flag = ve_venture_small
+		clr_character_flag = ve_venture_medium
+		clr_character_flag = ve_venture_large
+	}
+
+	option = {
+		name = EVTOPTA_VMER.6
+		if = {
+			limit = { has_character_flag = ve_venture_small }
+			wealth = 112
+		}
+		else_if = {
+			limit = { has_character_flag = ve_venture_medium }
+			wealth = 338
+		}
+		else_if = {
+			limit = { has_character_flag = ve_venture_large }
+			wealth = 675
+		}
+		change_society_currency = 200
+		prestige = 100
+		if = {
+			limit = { has_quest = quest_ve_merchants_venture }
+			clr_quest = quest_ve_merchants_venture
+			add_society_currency_medium_effect = yes
+		}
+	}
+}
+
+# VMER.20 - Alvo do embargo
+character_event = {
+	id = VMER.20
+	title = EVTNAME_VMER.20
+	desc = EVTDESC_VMER.20
+	picture = GFX_evt_market
+	border = GFX_event_normal_frame_economy
+	portrait = FROM
+
+	is_triggered_only = yes
+
+	option = { name = EVTOPTA_VMER.20 }
+}
+
+# VMER.21 - Recebeu o emprestimo
+character_event = {
+	id = VMER.21
+	title = EVTNAME_VMER.21
+	desc = EVTDESC_VMER.21
+	picture = GFX_evt_market
+	border = GFX_event_normal_frame_economy
+	portrait = FROM
+
+	is_triggered_only = yes
+
+	option = { name = EVTOPTA_VMER.21 }
+}
+
+# VMER.100 - Sorteio de missoes, a cada dois anos
+character_event = {
+	id = VMER.100
+
+	hide_window = yes
+	is_triggered_only = yes
+
+	only_playable = yes
+	only_capable = yes
+	prisoner = no
+
+	trigger = {
+		is_ve_merchant_trigger = yes
+		has_any_quest = no
+		is_society_grandmaster = no
+		is_inaccessible_trigger = no
+		NOT = { has_character_modifier = quest_cooldown_timer }
+	}
+
+	immediate = {
+		society = {
+			leader = { save_event_target_as = ve_merchant_leader }
+		}
+		random_list = {
+			10 = { society_quest_event = { id = VMER.101 } }
+			10 = {
+				trigger = { society_rank >= 2 }
+				society_quest_event = { id = VMER.102 }
+			}
+			10 = {
+				trigger = {
+					is_tribal = no
+					any_demesne_province = {
+						num_of_empty_holdings >= 1
+						owned_by = PREV
+					}
+				}
+				society_quest_event = { id = VMER.103 }
+			}
+		}
+	}
+}
+
+# VMER.101 - Missao: investir
+society_quest_event = {
+	id = VMER.101
+	desc = EVTDESC_VMER.101
+	border = GFX_event_letter_frame_economy
+	portrait = event_target:ve_merchant_leader
+
+	is_triggered_only = yes
+
+	option = {
+		name = ACCEPT
+		set_quest = quest_ve_merchants_venture
+	}
+	option = {
+		name = DECLINE
+		custom_tooltip = { text = decline_quest_tooltip }
+		add_character_modifier = {
+			name = quest_cooldown_timer
+			hidden = yes
+			days = 1000
+		}
+		ai_chance = { factor = 0 }
+	}
+}
+
+# VMER.102 - Missao: emprestar
+society_quest_event = {
+	id = VMER.102
+	desc = EVTDESC_VMER.102
+	border = GFX_event_letter_frame_economy
+	portrait = event_target:ve_merchant_leader
+
+	is_triggered_only = yes
+
+	option = {
+		name = ACCEPT
+		set_quest = quest_ve_merchants_loan
+	}
+	option = {
+		name = DECLINE
+		custom_tooltip = { text = decline_quest_tooltip }
+		add_character_modifier = {
+			name = quest_cooldown_timer
+			hidden = yes
+			days = 1000
+		}
+		ai_chance = { factor = 0 }
+	}
+}
+
+# VMER.103 - Missao: construir uma cidade
+society_quest_event = {
+	id = VMER.103
+	desc = EVTDESC_VMER.103
+	border = GFX_event_letter_frame_economy
+	portrait = event_target:ve_merchant_leader
+
+	is_triggered_only = yes
+
+	option = {
+		name = ACCEPT
+		set_quest = quest_ve_merchants_city
+	}
+	option = {
+		name = DECLINE
+		custom_tooltip = { text = decline_quest_tooltip }
+		add_character_modifier = {
+			name = quest_cooldown_timer
+			hidden = yes
+			days = 1000
+		}
+		ai_chance = { factor = 0 }
+	}
+}
+
+# VMER.110 - Construiu a cidade pedida
+character_event = {
+	id = VMER.110
+	title = EVTNAME_VMER.110
+	desc = EVTDESC_VMER.110
+	picture = GFX_evt_small_town
+	border = GFX_event_normal_frame_economy
+
+	is_triggered_only = yes
+
+	trigger = {
+		is_ve_merchant_trigger = yes
+		has_quest = quest_ve_merchants_city
+		FROM = { holding_type = city }
+	}
+
+	option = {
+		name = EVTOPTA_VMER.110
+		clr_quest = quest_ve_merchants_city
+		add_society_currency_major_effect = yes
+		prestige = 100
+	}
+}

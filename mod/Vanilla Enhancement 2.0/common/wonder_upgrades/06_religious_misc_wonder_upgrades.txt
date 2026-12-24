@@ -52,7 +52,7 @@ upgrade_statues_dead = { # Statues of the Dead
 	}
 
 	owner_modifier = {
-		dynasty_opinion = 3
+		dynasty_opinion = 6
 	}
 }
 
@@ -83,8 +83,9 @@ upgrade_eternal_flame = { #Eternal flame
 	}
 
 	owner_modifier = {
-		zun_pagan_opinion = 5
-		zun_pagan_reformed_opinion = 5
+		zun_pagan_opinion = 10
+		zun_pagan_reformed_opinion = 10
+		monthly_character_piety = 0.2
 	}
 }
 
@@ -115,7 +116,7 @@ upgrade_unmarked_tombs = { #Unmarked Tombs
 	}
 
 	owner_modifier = {
-		assassinate_chance_modifier = 0.1
+		assassinate_chance_modifier = 0.15
 		custom_modifier_text = intimidation_possible_modifier_tt
 	}
 }
@@ -148,7 +149,8 @@ upgrade_quadriga_statue = { # Quadriga
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.05
+		monthly_character_prestige = 0.2
+		land_morale = 0.03
 	}
 }
 
@@ -179,6 +181,8 @@ upgrade_keeper_of_the_dead = {
 
 	owner_modifier = {
 		custom_modifier_text = kepper_of_dead_custom_modifier_tt
+		dynasty_opinion = 5
+		monthly_character_piety = 0.1
 	}
 }
 
@@ -211,8 +215,8 @@ upgrade_extra_pyramids = { # For relatives, etc
 	}
 
 	owner_modifier = {
-		dynasty_opinion = 3
-		monthly_character_prestige = 0.05
+		dynasty_opinion = 6
+		monthly_character_prestige = 0.2
 	}
 }
 
@@ -241,8 +245,8 @@ upgrade_mythological_beast = { # Think sphinx
 	}
 
 	owner_modifier = {
-		proud_opinion = 5
-		same_religion_opinion = 2
+		proud_opinion = 10
+		same_religion_opinion = 5
 	}
 }
 
@@ -277,6 +281,8 @@ upgrade_hidden_room = {
 	owner_modifier = {
 		custom_modifier_text = less_likely_to_be_looted_modifier_tt
 		custom_modifier_text = private_talk_possible_modifier_tt
+		plot_discovery_chance = 0.05
+		defensive_plot_power_modifier = 0.05
 	}
 }
 
@@ -307,6 +313,8 @@ upgrade_necropolis = {
 
 	owner_modifier = {
 		custom_modifier_text = less_likely_to_be_looted_modifier_tt
+		dynasty_opinion = 5
+		monthly_character_prestige = 0.2
 	}
 }
 
@@ -337,6 +345,7 @@ upgrade_traps = {
 	owner_modifier = {
 		# LT.60401 that has a high chance of killing members of the new court
 		custom_modifier_text = traps_custom_modifier_tt
+		plot_discovery_chance = 0.1
 	}
 }
 
@@ -365,8 +374,8 @@ upgrade_lime_stone_casing = { # For pyramids
 	}
 
 	owner_modifier = {
-		monthly_character_piety = 0.01
-		monthly_character_prestige = 0.05
+		monthly_character_piety = 0.1
+		monthly_character_prestige = 0.2
 	}
 }
 
@@ -397,6 +406,7 @@ upgrade_overseer_of_rites = {
 
 	owner_modifier = {
 		custom_modifier_text = overseer_of_rites_custom_modifier_tt
+		monthly_character_piety = 0.3
 	}
 }
 ##########################################
@@ -431,7 +441,8 @@ upgrade_runestones = {
 	}
 
 	owner_modifier = {
-		dynasty_opinion = 3
+		dynasty_opinion = 6
+		monthly_character_prestige = 0.2
 	}
 }
 
@@ -453,7 +464,7 @@ upgrade_stone_custodian = { # Custodian of the Stone
 		stone_custodian
 	}
 
-	build_time = 575
+	build_time = 36
 	gold_cost_flat = 450
 	gold_cost_ticking = 1
 
@@ -462,6 +473,8 @@ upgrade_stone_custodian = { # Custodian of the Stone
 
 	owner_modifier = {
 		custom_modifier_text = stone_custodian_custom_modifier_tt
+		monthly_character_piety = 0.3
+		monthly_character_prestige = 0.1
 	}
 }
 
@@ -482,7 +495,7 @@ upgrade_more_stones = { # Additional stones
 		more_stones
 	}
 
-	build_time = 575
+	build_time = 36
 	gold_cost_flat = 450
 	gold_cost_ticking = 1
 
@@ -490,7 +503,8 @@ upgrade_more_stones = { # Additional stones
 	}
 
 	owner_modifier = {
-		same_religion_opinion = 2
+		same_religion_opinion = 5
+		monthly_character_piety = 0.2
 	}
 }
 
@@ -524,6 +538,8 @@ upgrade_vestibule = {
 
 	owner_modifier = {
 		# Prestige/Opinion Bonus with Jewish Subjects
+		jewish_group_opinion = 5
+		monthly_character_prestige = 0.2
 	}
 }
 
@@ -553,6 +569,7 @@ upgrade_holy_place = {
 
 	owner_modifier = {
 		# Prestige/Opinion Bonus with Jewish Subjects
+		monthly_character_piety = 0.4
 	}
 }
 
@@ -583,6 +600,8 @@ upgrade_holy_of_holies = {
 
 	owner_modifier = {
 		# Moral Authority for Jewish Religions
+		monthly_character_piety = 0.6
+		church_opinion = 5
 	}
 }
 
@@ -612,7 +631,8 @@ upgrade_cherubim = {
 	}
 
 	owner_modifier = {
-		monthly_character_prestige = 0.05
+		monthly_character_prestige = 0.2
+		monthly_character_piety = 0.2
 	}
 }
 
@@ -643,6 +663,7 @@ upgrade_great_court = {
 
 	owner_modifier = {
 		# Reduction of revolt risk in jewish religion provinces
+		same_religion_opinion = 5
 	}
 }
 
@@ -671,7 +692,7 @@ upgrade_inner_court = {
 	}
 
 	owner_modifier = {
-		church_opinion = 5
+		church_opinion = 10
 	}
 }
 

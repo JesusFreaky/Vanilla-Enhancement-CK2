@@ -3965,7 +3965,7 @@ character_event = {
 
 		add_character_modifier = {
 			name = dark_healing_recent
-			years = 1
+			years = 5
 		}
 
 		# demonic healing specific clearing:
@@ -4346,67 +4346,74 @@ character_event = {
 	option = { # Bye bye baby
 		name = EVTOPTA_MNM_7801
 
-		trigger = { has_society_currency_minor_trigger = yes }
+		trigger = { has_society_currency_medium_trigger = yes }
 
 		custom_tooltip = { text = EVTOPTA_MNM_7801_TOOLTIP }
 
-		detract_society_currency_minor_effect = yes
+		detract_society_currency_medium_effect = yes
 
-		event_target:dark_divorce_target = {
-			show_scope_change = no
+		hidden_effect = {
+			random_list = {
+				70 = {
+					event_target:dark_divorce_target = {
+						show_scope_change = no
 
-			trigger_switch = {
-				on_trigger = has_character_flag
+						trigger_switch = {
+							on_trigger = has_character_flag
 
-				supernatural_death_fear = {
-					ROOT = {
-						character_event = {
-							id = MNM.7803
-							days = 3
-							random = 27
+							supernatural_death_fear = {
+								ROOT = {
+									character_event = {
+										id = MNM.7803
+										days = 3
+										random = 27
+									}
+								}
+							}
+
+							supernatural_death_lightning = {
+								ROOT = {
+									character_event = {
+										id = MNM.7804
+										days = 3
+										random = 27
+									}
+								}
+							}
+
+							supernatural_death_combustion = {
+								ROOT = {
+									character_event = {
+										id = MNM.7805
+										days = 3
+										random = 27
+									}
+								}
+							}
+
+							supernatural_death_crows = {
+								ROOT = {
+									character_event = {
+										id = MNM.7806
+										days = 3
+										random = 27
+									}
+								}
+							}
+
+							supernatural_death_suicide = {
+								ROOT = {
+									character_event = {
+										id = MNM.7808
+										days = 1
+										random = 6
+									}
+								}
+							}
 						}
 					}
 				}
-
-				supernatural_death_lightning = {
-					ROOT = {
-						character_event = {
-							id = MNM.7804
-							days = 3
-							random = 27
-						}
-					}
-				}
-
-				supernatural_death_combustion = {
-					ROOT = {
-						character_event = {
-							id = MNM.7805
-							days = 3
-							random = 27
-						}
-					}
-				}
-
-				supernatural_death_crows = {
-					ROOT = {
-						character_event = {
-							id = MNM.7806
-							days = 3
-							random = 27
-						}
-					}
-				}
-
-				supernatural_death_suicide = {
-					ROOT = {
-						character_event = {
-							id = MNM.7808
-							days = 1
-							random = 6
-						}
-					}
-				}
+				30 = { character_event = { id = VSEI.2 days = 3 random = 27 } }
 			}
 		}
 	}
@@ -4710,7 +4717,32 @@ character_event = {
 
 	immediate = {
 		random_list = {
-			30 = { # Mild
+			30 = { # The curse fails
+				mult_modifier = {
+					factor = 0.7
+					event_target:curser = { society_rank == 4 }
+				}
+				mult_modifier = {
+					factor = 0.7
+					event_target:curser = { is_learned_trigger = yes }
+				}
+				mult_modifier = {
+					factor = 1.5
+					has_character_flag = small_defense_against_dark_forces
+				}
+				mult_modifier = {
+					factor = 2.5
+					has_character_flag = medium_defense_against_dark_forces
+				}
+				mult_modifier = {
+					factor = 5
+					has_character_flag = large_defense_against_dark_forces
+				}
+
+				set_character_flag = ve_curse_failed
+			}
+
+			40 = { # Mild
 				random_list = {
 					10 = { give_ill_effect = yes }
 
@@ -4731,7 +4763,7 @@ character_event = {
 				}
 			}
 
-			50 = { # Dangerous
+			25 = { # Dangerous
 				mult_modifier = {
 					factor = 1.3
 					event_target:curser = {
@@ -4777,7 +4809,7 @@ character_event = {
 				}
 			}
 
-			20 = { # Lethal
+			5 = { # Lethal
 				mult_modifier = {
 					factor = 1.5
 					event_target:curser = {
@@ -4814,7 +4846,17 @@ character_event = {
 			}
 		}
 
-		character_event = { id = MNM.7820 days = 7 }
+		if = {
+			limit = { has_character_flag = ve_curse_failed }
+			clr_character_flag = ve_curse_failed
+			clr_character_flag = small_defense_against_dark_forces
+			clr_character_flag = medium_defense_against_dark_forces
+			clr_character_flag = large_defense_against_dark_forces
+			event_target:curser = { character_event = { id = VSEI.1 days = 7 } }
+		}
+		else = {
+			character_event = { id = MNM.7820 days = 7 }
+		}
 	}
 }
 
@@ -6648,7 +6690,7 @@ character_event = {
 
 		hidden_effect = {
 			random_list = {
-				80 = {
+				60 = {
 					character_event = { # controlled possession
 						id = MNM.7843
 						days = 6
@@ -6656,7 +6698,7 @@ character_event = {
 					}
 				}
 
-				10 = {
+				20 = {
 					character_event = { # just possession
 						id = MNM.7844
 						days = 6
@@ -6664,7 +6706,7 @@ character_event = {
 					}
 				}
 
-				10 = {
+				20 = {
 					character_event = { # lunatic instead of possession
 						id = MNM.7845
 						days = 6

@@ -20,3 +20,13 @@ b_barkhor = city		# subdistrict of the city of Lhasa built by Songtsen Gampo aro
 641.1.1 = { religion = buddhist } # Songtsen Gampo promotes Buddhism
 840.1.1 = { religion = bon_pagan } # Langdarma persecutes Buddhism and promotes Bön
 1045.1.1 = { religion = buddhist } # Atisa's renewal of Buddhism in Central Tibet
+
+# VE great work: inicio
+652.1.1 = {
+	build_wonder = wonder_temple_jokhang
+	set_wonder_stage = 2
+}
+1049.1.1 = {
+	set_wonder_stage = 3
+}
+# VE great work: fim

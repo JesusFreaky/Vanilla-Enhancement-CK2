@@ -26,19 +26,19 @@ society_dralhas_children_rank_4_male;Grand Master;;;;;;;;;;;;;x
 #
 chivalry_champion_bloodline_tooltip;You have defeated §Y[Root.chivalry_champion_bloodline_var.GetValue]§! pretenders out of the required §Y10§!.\n- - - - - - -;;;;;;;;;;;;;x
 western_champion_bloodline;Champion Blood;;;;;;;;;;;;;x
-western_champion_bloodline_desc;Everyone know the exploits of [This.GetTitledFirstNameWithNick]. The undefeated Grand Champion of the Round Table!;;;;;;;;;;;;;x
+western_champion_bloodline_desc;Everyone know the exploits of [This.GetTitledFirstNameWithNick]. The undefeated Grand Champion of the Round Table! §YLegacy:§! The Round Table keeps a seat for the blood of its champion.;;;;;;;;;;;;;x
 southern_champion_bloodline;Champion Blood;;;;;;;;;;;;;x
-southern_champion_bloodline_desc;Everyone know the exploits of [This.GetTitledFirstNameWithNick]. The undefeated Grand Champion of the Sandpit!;;;;;;;;;;;;;x
+southern_champion_bloodline_desc;Everyone know the exploits of [This.GetTitledFirstNameWithNick]. The undefeated Grand Champion of the Sandpit! §YLegacy:§! The crowd of the Sandpit still shouts the founder's name when an heir walks in.;;;;;;;;;;;;;x
 northern_champion_bloodline;Champion Blood;;;;;;;;;;;;;x
-northern_champion_bloodline_desc;Everyone know the exploits of [This.GetTitledFirstNameWithNick]. The undefeated Grand Champion of the Ring of Honor!;;;;;;;;;;;;;x
+northern_champion_bloodline_desc;Everyone know the exploits of [This.GetTitledFirstNameWithNick]. The undefeated Grand Champion of the Ring of Honor! §YLegacy:§! Nobody ever pushed the founder out of the Ring, and the family stands just as firmly.;;;;;;;;;;;;;x
 eastern_champion_bloodline;Champion Blood;;;;;;;;;;;;;x
-eastern_champion_bloodline_desc;Everyone know the exploits of [This.GetTitledFirstNameWithNick]. The undefeated Grand Champion of the Wheel of Life and Death!;;;;;;;;;;;;;x
+eastern_champion_bloodline_desc;Everyone know the exploits of [This.GetTitledFirstNameWithNick]. The undefeated Grand Champion of the Wheel of Life and Death! §YLegacy:§! On the Wheel, life and death are only a matter of balance, and this family was born with it.;;;;;;;;;;;;;x
 generic_champion_bloodline;Champion Blood;;;;;;;;;;;;;x
-generic_champion_bloodline_desc;Everyone know the exploits of [This.GetTitledFirstNameWithNick]. The undefeated Grand Champion of the Warriors Guild!;;;;;;;;;;;;;x
+generic_champion_bloodline_desc;Everyone know the exploits of [This.GetTitledFirstNameWithNick]. The undefeated Grand Champion of the Warriors Guild! §YLegacy:§! The Guild charges double for a warrior of this blood, and is paid.;;;;;;;;;;;;;x
 female_champion_bloodline;Champion Blood;;;;;;;;;;;;;x
-female_champion_bloodline_desc;Everyone know the exploits of [This.GetTitledFirstNameWithNick]. The undefeated Grand Champion of the Amazons!;;;;;;;;;;;;;x
+female_champion_bloodline_desc;Everyone know the exploits of [This.GetTitledFirstNameWithNick]. The undefeated Grand Champion of the Amazons! §YLegacy:§! The Amazons raise the daughters and sons of their champion as their own.;;;;;;;;;;;;;x
 risk_champion_bloodline;Champion Blood;;;;;;;;;;;;;x
-risk_champion_bloodline_desc;Everyone know the exploits of [This.GetTitledFirstNameWithNick]. The undefeated Grand Champion of the Berserkers!;;;;;;;;;;;;;x
+risk_champion_bloodline_desc;Everyone know the exploits of [This.GetTitledFirstNameWithNick]. The undefeated Grand Champion of the Berserkers! §YLegacy:§! Fury is inherited. So are the scars.;;;;;;;;;;;;;x
 bloodline_effect_chivalry_champion;Can ignore most of the §YFighters' Guilds'§! joining requirements;;;;;;;;;;;;;x
 #
 chivalry_gym_shape_tt;Perfect Shape: §G+1.0§!;;;;;;;;;;;;;x
@@ -157,15 +157,15 @@ chivalry_power_training_stop;Cancel Military Training;;;;;;;;;;;;;x
 chivalry_power_training_stop_desc;This will cancel your request for military training.;;;;;;;;;;;;;x
 chivalry_power_gym;Get into Shape;;;;;;;;;;;;;x
 chivalry_power_gym_desc;Will train your body so it is more in shape, removing superfluous fat and building muscles.;;;;;;;;;;;;;x
-chivalry_power_gym_power_desc;§PIntrigue Decision§! Can train toward removing the Fat and Malnourished traits using some §Y[From.GetMaalSocietyCurrency]§!. If you keep training you will perfect your body.;;;;;;;;;;;;;x
+chivalry_power_gym_power_desc;§PGuild Hall§! Can train toward removing the Fat and Malnourished traits using some §Y[From.GetMaalSocietyCurrency]§!. If you keep training you will perfect your body.;;;;;;;;;;;;;x
 chivalry_power_holy_castle;Offer land to [From.Society.GetName];;;;;;;;;;;;;x
 chivalry_gym_cooldown_tt;Has NOT trained [From.GetHerHis] body recently;;;;;;;;;;;;;x
 chivalry_power_take_bounty;The Bounty Board;;;;;;;;;;;;;x
 chivalry_power_take_bounty_desc;Look for a §Ytarget§! in the realm to hunt for gold.\n§RIt may end in a duel to the death.§!;;;;;;;;;;;;;x
-chivalry_power_take_bounty_power_desc;§PIntrigue Decision§! Look at some of the bounties available in the realm, if there is any. Hunting them will earn you Ducats¤, Prestige and §Y[From.GetMaalSocietyCurrency]§!.;;;;;;;;;;;;;x
+chivalry_power_take_bounty_power_desc;§PGuild Hall§! Look at some of the bounties available in the realm, if there is any. Hunting them will earn you Ducats¤, Prestige and §Y[From.GetMaalSocietyCurrency]§!.;;;;;;;;;;;;;x
 chivalry_power_holy_castle;Offer land to [From.Society.GetName];;;;;;;;;;;;;x
 chivalry_power_holy_castle_desc;You will contact the Grand Master of the [From.Society.GetName] to give them land upon which they may build a castle. It won't be under your own jurisdiction but they will offer you support when you request men from the order or if you are being besieged.\nTo give one of your own castle, use the decision available from the province where it is located.;;;;;;;;;;;;;x
-chivalry_power_holy_castle_power_desc;§PIntrigue Decision§! Allow you to spend §Y[From.GetMaalSocietyCurrency]§! and perhaps Ducats¤ to give some land to [From.Society.GetName]. It will bolster the province and allow them to send more men when you request it.;;;;;;;;;;;;;x
+chivalry_power_holy_castle_power_desc;§PGuild Hall§! Allow you to spend §Y[From.GetMaalSocietyCurrency]§! and perhaps Ducats¤ to give some land to [From.Society.GetName]. It will bolster the province and allow them to send more men when you request it.;;;;;;;;;;;;;x
 chivalry_allow_holy_castle_tooltip;No empty holding but have room to create more.;;;;;;;;;;;;;x
 chivalry_no_holy_castle_tooltip;Any province have no holy order castle.;;;;;;;;;;;;;x
 chivalry_start_holy_castle_tooltip;Contact the Grand Master.;;;;;;;;;;;;;x
@@ -173,10 +173,10 @@ chivalry_power_holy_castle_province;Offer land to [From.Society.GetName];;;;;;;;
 chivalry_power_holy_castle_province_desc;You will contact the Grand Master of the [From.Society.GetName] to give them land upon which they may build a castle or offer them one of yours in this province. It won't be under your own jurisdiction but they will offer you support when you request men from the order or if you are being besieged.;;;;;;;;;;;;;x
 chivalry_power_army_fighter;Raise an Army;;;;;;;;;;;;;x
 chivalry_power_army_fighter_desc;Use your glorious deeds to rouse up the peasantry in your demesne to follow your banner, alongside anybody fighting in tournaments.\nThese armies will disband if you are not war.;;;;;;;;;;;;;x
-chivalry_power_army_fighter_power_desc;§PIntrigue Decision§! Spend §Y[From.GetMaalSocietyCurrency]§! to create an army in your capital, every tournaments you have created in your demesne will spawn additional troops.;;;;;;;;;;;;;x
+chivalry_power_army_fighter_power_desc;§PGuild Hall§! Spend §Y[From.GetMaalSocietyCurrency]§! to create an army in your capital, every tournaments you have created in your demesne will spawn additional troops.;;;;;;;;;;;;;x
 chivalry_power_army_holy;Request Military Support;;;;;;;;;;;;;x
 chivalry_power_army_holy_desc;If you are at war with infidels, you may request that a branch of [Root.Society.GetName] help you in your battles. The marshalls from the various holy order's castles in your demesne will send men as well.\nThese armies will disband if you are not war.;;;;;;;;;;;;;x
-chivalry_power_army_holy_power_desc;§PIntrigue Decision§! Spend §Y[From.GetMaalSocietyCurrency]§! to create an army in your capital, only usable if you are at war with infidels.;;;;;;;;;;;;;x
+chivalry_power_army_holy_power_desc;§PGuild Hall§! Spend §Y[From.GetMaalSocietyCurrency]§! to create an army in your capital, only usable if you are at war with infidels.;;;;;;;;;;;;;x
 chivalry_army_timer_tt;Need to wait 2 years for the troops to replenish;;;;;;;;;;;;;x
 chivalry_show_decisions_on;- Show [From.Society.GetName]'s Decisions;;;;;;;;;;;;;x
 chivalry_show_decisions_on_desc;Click to show the Society decisions.;;;;;;;;;;;;;x

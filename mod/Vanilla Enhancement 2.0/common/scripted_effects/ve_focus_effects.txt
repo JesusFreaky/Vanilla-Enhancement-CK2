@@ -1,0 +1,26 @@
+# Vanilla Enhancement: chama o proximo caso do Hold Court, ou encerra depois de tres
+vfoc_court_next_effect = {
+	hidden_effect = {
+		if = {
+			limit = { has_character_flag = vfoc_in_court }
+
+			change_variable = {
+				which = vfoc_court_cases
+				value = 1
+			}
+
+			if = {
+				limit = {
+					check_variable = {
+						which = vfoc_court_cases
+						value = 3
+					}
+				}
+				character_event = { id = VFOC.121 }
+			}
+			else = {
+				character_event = { id = VFOC.120 }
+			}
+		}
+	}
+}

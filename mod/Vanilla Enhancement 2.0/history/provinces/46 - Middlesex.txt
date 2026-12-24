@@ -20,3 +20,13 @@ b_tottenham = castle
 1100.11.11 = { culture = english }
 1187.1.1 = { b_fulham = castle }
 1290.1.1 = { trade_post = b_vorrade }
+
+# VE great work: inicio
+1065.12.28 = {
+	build_wonder = wonder_cathedral_westminster
+	set_wonder_stage = 2
+}
+1269.10.13 = {
+	set_wonder_stage = 3
+}
+# VE great work: fim

@@ -26,3 +26,10 @@ b_bandiagara = temple
 	religion = sunni
 	b_mopti = city
 }
+
+# VE great work: inicio
+1240.1.1 = {
+	build_wonder = wonder_mosque_djenne
+	set_wonder_stage = 2
+}
+# VE great work: fim

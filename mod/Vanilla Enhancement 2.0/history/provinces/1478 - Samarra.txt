@@ -18,3 +18,10 @@ b_amirli = castle
 
 # History
 1255.1.1 = { remove_settlement = b_tagrit }
+
+# VE great work: inicio
+851.1.1 = {
+	build_wonder = wonder_mosque_samarra
+	set_wonder_stage = 3
+}
+# VE great work: fim
