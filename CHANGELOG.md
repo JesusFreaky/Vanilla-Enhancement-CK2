@@ -1,5 +1,9 @@
 # Novidades
 
+## 2.3 - 24/12/2026
+
+- Tecnologia: o ritmo planejado agora vale de verdade. O jogo espera o primeiro nível no ano 500 e o último em 1250, em vez de 850 e 1600. Pesquisar muito adiantado continua caro.
+
 ## 2.2 - 24/12/2026
 
 Comece uma campanha nova: a tecnologia inicial corrigida só vale nela. A versão anterior a estas correções rodou de 769 a 780, em modo observador, sem travar.
