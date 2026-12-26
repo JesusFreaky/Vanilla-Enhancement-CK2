@@ -110,7 +110,7 @@ Avisos do registro que podem ficar: capacetes 3D que nao existem em nenhum dos m
 - `ve_corta_india.py` (adaptado do script do Mythological; roda uma vez so): 229 condados viram terra inacessivel; saem titulos e 2.210 personagens ligados so a ela.
 - Rota da Seda: Tibete, Nepal, Caxemira, Pamir, Kunduz; dali para Merv ou Cabul e Hormuz. O mar vai direto a Mascate, Aden e Egito. Kathmandu e Paro sairam da rota (sem saida).
 - China: tropas chegam sempre pelo noroeste (Anxi, Dunhuang, Jiuquan, Kumul, Kara Khoja, Luntai). O desembarque em Samatata virou Socotra e so vale para capital na India.
-- Hinduismo e jainismo continuam definidos, mas sem provincia e com um so local sagrado cada. Budismo, taoismo, zun, maniqueismo e nestorianismo voltaram a cinco locais.
+- Hinduismo: 3 condados do Himalaia em 867 e 8 a partir de 1066, com cinco locais sagrados (Purang, Kangra, Caxemira, Kathmandu, Janakpur). Jainismo: sem provincia, sem local sagrado e fora do mundo aleatorio; a definicao fica porque muitos arquivos a citam (`Ferramentas\Eventos VE\religioes_india.py`). Budismo, taoismo, zun, maniqueismo e nestorianismo voltaram a cinco locais.
 - Saiu a peregrinacao darmica e a missao dela, quatro Great Works novas (Brihadisvara, Kailasa, Nalanda, Mahabodhi) e 19 companhias mercenarias indianas do Techmod.
 - Eventos de cultura, religiao ou regiao indiana continuam nos arquivos, mas nao disparam.
 - Conferir no jogo: mapa, rota da seda, guerra contra a China. Campanhas antigas nao servem.
@@ -159,3 +159,69 @@ Avisos do registro que podem ficar: capacetes 3D que nao existem em nenhum dos m
 - Janelas de escolha do Ruler Designer (27 em `rdu_events.txt`) ganharam imagem. Os outros eventos "sem imagem" do log escolhem a imagem pelo texto e estao certos; os capacetes 3D que faltam sao invisiveis de proposito.
 - Corrigido, instalado e publicado como 2.2 em 2026-12-24. A 2.2 em si ainda nao rodou no jogo; precisa de campanha nova para a tecnologia do Tibete.
 - Versao 2.3, publicada em 2026-12-24 e sem teste no jogo: `common/defines/00_mix.lua` (Techmod) anulava os anos ideais da tecnologia. Agora valem 500 e 1250, como planejado no Mythological (antes 850 e 1600). Ficaram do Techmod o bonus de vizinhos (0,10, maior que os 0,05 do plano) e a multa por adiantar (2,0). Copia do valor antigo: repositorio, versao 2.2.
+
+## Revisao das decisoes (2026-12-26)
+
+- 664 decisoes revistas; correcoes por `Ferramentas\Decisoes VE\corrige.py` (reexecutavel). Instalado em 2026-12-26, nao publicado (seria a 2.4), sem teste no jogo.
+- Curas do Personal Castle (15) somem com o DLC Reapers, porque o cargo de medico delas so existe sem ele. Tutores exigem o ouro que cobram e a aula termina se o conselheiro sair.
+- Emprestimos, investimentos, recompensas por cabeca, compra de reivindicacao de reino, Bacantes, Exercito da Luz e jogos nomades passaram a exigir o preco inteiro.
+- Cancelar o treino da guilda nao zera mais a espera de dois anos. O exorcismo pode ser repetido na mesma pessoa depois de um ano.
+- Sem a India: Hold a Tiger Hunt nao aparece para ninguem (exige capital na regiao da India).
+- Aprovado pelo autor: Money Lender custa meio ano de renda; compra de reivindicacoes tem o preco moderado como padrao; Starting Bonuses so aparece fora do multiplayer.
+
+## Ferreiro refeito (2026-12-26)
+
+- `Ferramentas\Ferreiro VE\ferreiro.py` (reexecutavel; gera `events/mnm_smith_events.txt` a partir do CleanSlate). Instalado em 2026-12-26, nao publicado, sem teste no jogo.
+- Fluxo: oficio (9130), arma (9118), qualidade (9120), entrega (9104). Sem roubo, segundo pagamento, peca ruim ou sorteio de qualidade.
+- Preco em anos de renda (min a max), prazo e titulo: Good 1 (50-100) 90 dias, qualquer um; Fine 2 (120-400) 180, duque; Superb 3,5 (300-1200) 240, rei; Legendary 5,5 (600-2500) 300, imperador. Armory no reino ou linhagem dos artesaos: um titulo a menos e metade do prazo. Espera entre encomendas: 1 ano (pedido do autor, antes 2); os prazos cabem nela para dois pedidos nao se misturarem.
+- Ferreiro morto ou mandado embora devolve o preco; cliente morto, o herdeiro recebe. Cenas na forja so para jogador e sem risco.
+- Corrigido: quem tinha o machado simples nunca recebia o fino.
+- Conferir no jogo: preco mostrado e cobrado, voltar da qualidade para o oficio, as tres versoes na entrega, heranca do pedido, IA encomendando.
+
+## Artefatos refeitos (2026-12-26)
+
+- `Ferramentas\Artefatos VE\`: `dados.py` (tabelas), `artefatos.py` (regras e textos, parte sempre de `originais\`), `arte.py` (icones, com o Pillow no PYTHONPATH), `mapa.py` (lista de tudo). Rodar `ferreiro.py` antes de atualizar `originais\` se ele mudar `mnm_artifact_decisions.txt`. Instalado em 2026-12-26, nao publicado, sem teste no jogo.
+- Correcoes: Sudario de Jesus (busca por reliquias) e Radius Astronomicus (forja hermetica) nao tinham como ser obtidos; o Cilindro de Ciro chegava sem texto; o Cursor Mundi dava outro livro; 114 livros apareciam antes de serem escritos.
+- Livros `cbs_*`: 160 com qualidade 2, 3 ou 4 e bonus proprio (antes todos iguais). `ve_order_book`: assunto, origem, obra. Preco 1 (50-150), 2 (100-400) ou 3,5 (250-1000) anos de renda; 120 dias da propria regiao, 300 de fora.
+- Reliquias: `ve_seek_relic` substitui o boato sorteado (MNM.9000 fora do sorteio anual) e as decisoes `search_for_artifact`/`stop_artifact_search`. Preco 1,5 (100-400) 120 dias; 3 (250-1000) 240, duque; 5 (600-2500) 330, rei. Metade do prazo com conselheiro de 15 em diplomacia, intriga ou erudicao. Limite de reliquias para poder buscar: 2 conde, 3 duque, 5 rei, 7 imperador.
+- Tesouros novos (24, `ve_treasure_artifacts.txt`): o dono historico ja comeca com o seu; `ve_restore_treasure` recupera por 3 anos de renda (250-1000), 300 dias, se nenhum outro governante tiver a peca.
+- Entregas: morrendo quem encomendou, o herdeiro recebe pelo conselheiro; morrendo o conselheiro, chega assim mesmo. Uma encomenda de cada tipo por ano (IA: 10 anos).
+- Conferir no jogo: icones nas decisoes e no inventario, tamanho das janelas com muitas opcoes, preco cobrado, entrega, heranca, tesouros no inicio de 769, 867, 1066 e 1337.
+
+## Retratos refeitos (2026-12-26)
+
+- `Ferramentas\Retratos VE\`: `dados.py` (culturas, tinturas, fundos), `pinturas.py` (fundos e coroas), `shader.py` (acabamento), `retratos.py` (conjuntos e regras, parte de `originais\`), `antes_depois.py` (folha). Precisa do Pillow no PYTHONPATH. Instalado em 2026-12-26, nao publicado, sem teste no jogo.
+- Corrigido: 14 pecas com nome errado, 2 texturas ausentes, criancas de andaluz, dalmata e occitano, grisalho de persas e crimeanos velhos.
+- 57 conjuntos regionais (`zz_ve_regional_portraits.gfx`), 28 fundos (quadros 25 a 52), 5 coroas dos tesouros (quadros 16 a 20), rosto de reserva para quem nao tem os DLCs.
+- `gfx/FX/portrait.lua` sobrepoe o do jogo e vale para todos os retratos; as 7 tinturas usam `portrait_ve_*.lua`. Se os retratos sumirem no jogo, olhar aqui primeiro.
+- Mulheres germanicas, nordicas e inglesas envelhecem: camada de rugas propria (`rugas.py`), usada nos rostos german, norse, english, norman, saxon e crimean. Alemaes e ingleses passaram para os conjuntos `highgerman` e `middleenglish`. Instalado em 2026-12-26.
+- Conferir no jogo: tempo de abertura, tinturas, fundos por regiao, coroas ao equipar, jogo sem DLC de retrato.
+
+## Revisao dos eventos (2026-12-26)
+
+- `Ferramentas\Eventos VE\corrige_ev.py` e `textos_cavalaria.txt` (reexecutaveis). Instalado em 2026-12-26, nao publicado, sem teste no jogo.
+- 353 textos das ordens de cavalaria e do duelo reescritos; perto de 100 erros de escrita corrigidos em outros eventos.
+- Retiradas do mod as cenas sexuais que podiam envolver menores (VIET): VIETmisc.5028 a 5042 e 5060, opcoes em 2104, 2245 e VIETnam.183, idade minima 16 em Scarborough Fair 20 e 29 e VIETmisc.8209. Nao trazer de volta do VE antigo.
+- Primeiro amor (VIETmisc.5061 a 5082): 7 janelas em vez de 22.
+- Adega, passagem secreta, observatorio, biblioteca e ordens: efeitos quebrados, custos sem exigencia e penas permanentes por motivo banal.
+- Nao lidos por inteiro: os efeitos de `rdu_events` e dos eventos do Techmod (passaram so pelo verificador).
+- Rascunhos da 2.4: `Ferramentas\Guia VE\changelog-2.4.md` e `guia-2.4.md`.
+- Conferir no jogo: carta e duelo das ordens, adega, treino de escudeiro.
+- Log de 2026-12-26 (abertura, tela de 769): fundo do claustro citava o traco martial_cleric, que nao existe; trocado por dutiful_cleric na Oficina, falta instalar. O aviso "Not enough Holy Sites: Jain" e esperado.
+
+## Conselheiros por decisao (2026-12-26)
+
+- Pedido do autor, trazido do Mythological por `Ferramentas\Decisoes VE\conselheiros.py` (reexecutavel). Nao rodar `ve_ia.py` depois sem repetir este script.
+- Novas: Invite Diplomat e Invite Spy (15 de prestigio e um quarto da renda anual). Todos os contratados tem educacao da area no nivel 2 ou mais, tracos uteis, Content e Trusting. Custos iguais aos do Mythological. A IA usa as duas novas.
+- So na Oficina, junto com a correcao do fundo do claustro: falta instalar e testar.
+- O jogo mostra `build_cost_city_modifier` como numero puro (-0.10 = -10%), tambem no original. O rotulo agora explica (cidade e templo). Falta instalar.
+- Papa, bispos e cardeais (ate 1245): tiara e mitras proprias, `Ferramentas\Retratos VE\mitras.py`. Rodar sempre depois de `pinturas.py`. Falta instalar e ver no jogo.
+- Ligas de mercadores: o botao Join Society nao fazia nada (faltava o evento de entrada). Criado VMER.30 (custa um quarto da renda anual, como as ordens monasticas). Conferido: todas as outras sociedades tem evento de entrada. Falta instalar e testar.
+- Teste do autor em 2026-12-26 (769 a 774, sem travar). Corrigido na Oficina: bonus da cultura latgalian (o arquivo usava o nome antigo, lettigallish, e criava uma cultura sem nomes) e tres textos de opiniao. Falta instalar.
+- Correcoes de 2026-12-26 (conselheiros, ligas, mitras, textos, latgalian, claustro) INSTALADAS em 2026-12-26, nao publicadas. Falta testar no jogo.
+- Janelinha do personagem (CHARACTER_TOOLTIP_DELAYED): a linha curta do CS saiu do 00_ui.csv para valer a de good_tooltip_loc.csv, como no VE antigo. INSTALADA em 2026-12-26, falta ver no jogo.
+
+## Versao 2.4
+
+- Publicada em 2026-12-26. Tudo o que as secoes acima marcam como "nao publicado" ou "falta instalar" entrou nela.
+- Rodou de 769 a 772 sem travar. A janelinha do personagem e a maior parte dos itens "conferir no jogo" ainda nao foram vistos.

@@ -1,311 +1,318 @@
 # Caesar's Books by CaesarTheRoman
 
 cbs_exped = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	command_modifier = { morale_offence = 0.05 }
 }
 
 cbs_hako = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_ancient_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 2
+	martial = 1
+	command_modifier = { morale_offence = 0.03 }
 }
 
 cbs_leovi = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 4
+	martial = 3
+	stewardship = 1
+	command_modifier = { morale_defence = 0.1 }
 }
 
 cbs_greek = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_ancient_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 2
+	martial = 1
+	monthly_character_prestige = 0.15
 }
 
 cbs_prae = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 4
+	martial = 3
+	learning = 1
+	command_modifier = { morale_offence = 0.1 }
 }
 
 cbs_walth = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 2
+	martial = 1
+	combat_rating = 4
 }
 
 cbs_eirik = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_ancient_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 2
+	martial = 1
+	command_modifier = { morale_offence = 0.03 }
 }
 
 cbs_beowulf = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_ancient_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 4
+	martial = 3
+	diplomacy = 1
+	combat_rating = 10
 }
 
 cbs_maldon = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 2
+	martial = 1
+	command_modifier = { morale_defence = 0.03 }
 }
 
 cbs_febail = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_ancient_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 2
+	martial = 1
+	tribal_opinion = 3
 }
 
 cbs_liet = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 4
+	martial = 3
+	intrigue = 1
+	combat_rating = 10
 }
 
 cbs_slovo = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	command_modifier = { morale_defence = 0.05 }
 }
 
 cbs_povesti = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	vassal_opinion = 3
 }
 
 cbs_troi = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 2
+	martial = 1
+	command_modifier = { morale_offence = 0.03 }
 }
 
 cbs_cogad = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_ancient_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	command_modifier = { religious_enemy = 0.075 }
 }
 
 cbs_acallam = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	tribal_opinion = 5
 }
 
 cbs_akritas = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	command_modifier = { religious_enemy = 0.075 }
 }
 
 cbs_erec = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 2
+	martial = 1
+	combat_rating = 4
 }
 
 cbs_destroi = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	monthly_character_prestige = 0.25
 }
 
 cbs_herva = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 2
+	martial = 1
+	combat_rating = 4
 }
 
 cbs_lyvon = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	command_modifier = { religious_enemy = 0.075 }
 }
 
 cbs_heims = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 4
+	martial = 3
+	diplomacy = 1
+	monthly_character_prestige = 0.4
 }
 
 cbs_egils = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	combat_rating = 6
 }
 
 cbs_caesarg = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_ancient_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 4
+	martial = 3
+	diplomacy = 1
+	command_modifier = { morale_offence = 0.1 }
 }
 
 cbs_caesarc = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_ancient_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	vassal_opinion = 3
 }
 
 cbs_liu = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_chinese_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	plot_power_modifier = 0.05
 }
 
 cbs_sunzi = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_chinese_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 4
+	martial = 3
+	intrigue = 1
+	command_modifier = { morale_offence = 0.1 }
 }
 
 cbs_wuzi = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_chinese_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	command_modifier = { morale_offence = 0.05 }
 }
 
 cbs_sima = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_chinese_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	command_modifier = { morale_defence = 0.05 }
 }
 
 cbs_huang = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_chinese_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	command_modifier = { morale_defence = 0.05 }
 }
 
 cbs_sanshil = {
-	quality = 3
-	martial = 3
-	learning = 1
-	combat_rating = 5
 	picture = "GFX_cbs_chinese_martial"
 	slot = library
 	flags = { about_martial book cbs_book }
+
+	quality = 3
+	martial = 2
+	plot_power_modifier = 0.05
 }

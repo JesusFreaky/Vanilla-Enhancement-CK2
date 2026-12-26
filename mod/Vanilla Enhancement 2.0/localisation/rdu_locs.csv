@@ -64,13 +64,13 @@ rdu_minusfifty_1;Subtract 50 Years;;;;;;;;;;;;;x
 rdu_minusfifty_2;Subtract 50 Years;;;;;;;;;;;;;x
 rdu_minusfifty_3;Subtract 50 Years;;;;;;;;;;;;;x
 rdu_minushundred_1;Subtract 100 Years;;;;;;;;;;;;;x
-rdu_more_options;RDU More Options;;;;;;;;;;;;;x
-rdu_more_options_desc;Unlocks a decision to start with gold, prestige, piety, a complete army or special troops for the created character.;;;;;;;;;;;;;x
+rdu_more_options;Starting Bonuses;;;;;;;;;;;;;x
+rdu_more_options_desc;Choose extra gold, prestige, piety, a complete army or special troops for the character you created. Only for characters made in the Ruler Designer with this trait, and only in single player.;;;;;;;;;;;;;x
 EVTDESCrdu_events.1;I awoke this morning with no knowledge of my past or of where I was. I was assured by confused servants who, assuming that this was some prank or test, told me that I am their ruler...;;;;;;;x
 EVTOPTArdu_events.1;Who am I!? Where did I come from?!;;;;;;;;;;;;;x
-rdu_more_options;RDU More Options;;;;;;;;;;;;;x
-remove_rdu_more_options;Remove "RDU More Options" Decision;;;;;;;;;;;;;x
-remove_rdu_more_options_desc;Removes the decision from the list to prevent yourself from cheating or to reduce clutter.;;;;;;;;;;;;;x
+rdu_more_options;Starting Bonuses;;;;;;;;;;;;;x
+remove_rdu_more_options;Give Up the Starting Bonuses;;;;;;;;;;;;;x
+remove_rdu_more_options_desc;Removes the Starting Bonuses trait and its decision, if you do not want the extra help.;;;;;;;;;;;;;x
 EVTDESCrdu_events.12;Convert to what government type?;;;;;;;;;;;;;x
 EVTOPTArdu_events.12;Feudal/Iqta;;;;;;;;;;;;;x
 EVTOPTBrdu_events.12;Merchant Republic;;;;;;;;;;;;;x
@@ -80,7 +80,7 @@ EVTDESCrdu_events.16;I am...;;;;;;;;;;;;;x
 EVTOPTArdu_events.16;Immortal!;;;;;;;;;;;;;x
 EVTOPTBrdu_events.16;A beast!;;;;;;;;;;;;;x
 EVTOPTCrdu_events.16;Indecisive! (Exit);;;;;;;;;;;;;x
-EVTDESCrdu_events.17;Are you sure you want to remove the "RDU More Options" decision?;;;;;;;;;;;;;x
+EVTDESCrdu_events.17;Are you sure you want to give up the starting bonuses?;;;;;;;;;;;;;x
 EVTOPTArdu_events.17;Yes;;;;;;;;;;;;;x
 EVTOPTBrdu_events.17;No (Exit);;;;;;;;;;;;;x
 EVTDESCrdu_events.18;I am...;;;;;;;;;;;;;x

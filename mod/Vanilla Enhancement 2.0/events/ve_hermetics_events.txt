@@ -200,6 +200,12 @@ character_event = {
 		add_artifact = hermetic_glasses
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = EVTOPTF_HERMES.50
+		trigger = { NOT = { has_artifact = radius_astronomicus } }
+		add_artifact = radius_astronomicus
+		ai_chance = { factor = 1 }
+	}
 }
 
 # HERMES.60 - Magnum Opus: escolhe o tema, o livro chega em um ano

@@ -13,6 +13,7 @@ cbs_taktik = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 975 # Written by then
 			capital_scope = { 
 				region = world_middle_east_asia_minor
 			}	
@@ -39,6 +40,7 @@ cbs_suda = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 980 # Written by then
 			capital_scope = { 
 				region = world_middle_east_asia_minor
 			}	
@@ -117,6 +119,7 @@ cbs_emmae = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1042 # Written by then
 			capital_scope = { 
 				region = world_europe_west
 			}
@@ -170,6 +173,7 @@ cbs_huon = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1220 # Written by then
 			capital_scope = { 
 				region = world_europe_west
 			}
@@ -197,6 +201,7 @@ cbs_seven = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 900 # Written by then
 			capital_scope = { 
 				OR = {
 					region = world_middle_east_persia
@@ -230,6 +235,7 @@ cbs_reyna = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1250 # Written by then
 			capital_scope = { 
 				region = world_europe_west
 			}
@@ -257,6 +263,7 @@ cbs_njals = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1280 # Written by then
 			capital_scope = { 
 				region = world_europe_north
 			}

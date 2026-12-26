@@ -363,7 +363,6 @@ e_tibet = {
 
 				# Mount Kailash
 				holy_site = hindu
-				holy_site = jain
 				holy_site = bon_pagan
 				holy_site = bon_pagan_reformed
 
@@ -493,6 +492,7 @@ e_tibet = {
 			}
 
 			c_kasmira = {
+				holy_site = hindu # Sharada Peeth
 				holy_site = buddhist
 				color = { 245 160 31 }
 				color2 = { 255 255 255 }
@@ -586,6 +586,7 @@ e_tibet = {
 			}
 
 			c_kangra = {
+				holy_site = hindu # Jwalamukhi
 				color = { 150 140 30 }
 				color2 = { 255 255 255 }
 
@@ -1008,6 +1009,7 @@ e_tibet = {
 			han = "Jiademandu"
 
 			c_janakpur = {
+				holy_site = hindu # Devghat and Janaki
 				color = { 180 40 20 }
 				color2 = { 255 255 255 }
 
@@ -1025,6 +1027,7 @@ e_tibet = {
 			}
 
 			c_kathmandu = {
+				holy_site = hindu # Pashupatinath
 				holy_site = buddhist
 				color = { 175 60 30 }
 				color2 = { 255 255 255 }

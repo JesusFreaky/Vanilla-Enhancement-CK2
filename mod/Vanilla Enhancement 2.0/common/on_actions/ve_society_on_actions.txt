@@ -12,3 +12,11 @@ on_settlement_construction_completed = {
 		VMER.110 # Missao: construir uma cidade
 	}
 }
+
+# ROOT is character
+# FROM is society
+on_character_ask_to_join_society = {
+	events = {
+		VMER.30 # Entrar na liga de mercadores
+	}
+}

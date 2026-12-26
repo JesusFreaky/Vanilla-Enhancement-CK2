@@ -12191,7 +12191,7 @@ character_event = {
 		trigger = { is_ruler = yes }
 		custom_tooltip = { text = chivalry_tooltip_hunt_bribe }
 		FROMFROM = { character_event = { id = CHI.203 } }
-		tooltip = { transfer_scaled_wealth = { to = FROM value = 2 min = 50 max = 500 } }
+		tooltip = { transfer_scaled_wealth = { to = FROMFROM value = 2 min = 50 max = 500 } }
 		ai_chance = {
 			factor = 1
 			modifier = {
@@ -14628,6 +14628,7 @@ character_event = {
 	}
 	option = { #Rent the whole inn
 		name = EVTOPTB_CHI_335
+		trigger = { wealth = 50 }
 		prestige = 50
 		wealth = -50
 		random_list = {
@@ -15216,6 +15217,7 @@ character_event = {
 	
 	option = { #Teach me master
 		name = EVTOPTA_CHI_336
+		trigger = { wealth = 50 }
 		wealth = -50
 		random_list = {
 			20 = { #nothing
@@ -15257,6 +15259,7 @@ character_event = {
 	}
 	option = { #I am ready for anything
 		name = EVTOPTB_CHI_336
+		trigger = { wealth = 50 }
 		wealth = -50
 		random_list = {
 			0 = { #nothing
@@ -15313,6 +15316,7 @@ character_event = {
 	}
 	option = { #Come to my court
 		name = EVTOPTC_CHI_336
+		trigger = { wealth = 200 }
 		wealth = -200
 		event_target:chivalry_event_commander = {
 			opinion = {
@@ -16666,6 +16670,7 @@ letter_event = {
 	}
 	option = { #Gold
 		name = EVTOPTB_CHI_3412
+		trigger = { wealth = 50 }
 		FROM = { letter_event = { id = CHI.34122 } }
 		wealth = -50
 		hidden_tooltip = {

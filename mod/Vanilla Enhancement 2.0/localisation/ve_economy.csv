@@ -7,6 +7,7 @@ ve_loan_term_desc;The moneylenders will wait until this runs out. After that, th
 ve_loan_defaulted;Defaulted on a Loan;;;;;;;;;;;;;x
 ve_loan_defaulted_desc;No moneylender will open the door, and merchants ask to be paid in advance;;;;;;;;;;;;;x
 ve_raise_royal_guard;Raise a Royal Guard;;;;;;;;;;;;;x
-ve_raise_royal_guard_desc;Small realms rarely have room for a standing army. For §Y150 gold§!, the palace makes room for one. Your §Gretinue limit rises by 1,000§! for §Y15 years§!, and you still pay for each retinue you hire;;;;;;;;;;;;;x
+ve_raise_royal_guard_desc;Small realms rarely have room for a standing army. For §Y150 gold§!, the palace makes room for one. Your §Gretinue limit rises by 1,000§! for §Y15 years§!, and you still pay for each retinue you hire.;;;;;;;;;;;;;x
 ve_royal_guard;Royal Guard;;;;;;;;;;;;;x
-ve_royal_guard_desc;The palace has beds, stables and bad food for a standing army;;;;;;;;;;;;;x
+ve_royal_guard_desc;The palace has beds, stables and bad food for a standing army.;;;;;;;;;;;;;x
+EVTDESC_VE_INVEST_NO;The messenger returns with our gold still in the chest. They thanked us for the offer and refused it.;;;;;;;;;;;;;x

@@ -701,7 +701,7 @@ holy_order_government_desc;The most pious followers of their religion might join
 # holy_order_government_pagan;Holy Order;;;;;;;;;;;;;x
 # holy_order_government_pagan_desc;The Holy Order government is composed by members of a militarized chivalric order with an agressive focus on its religious faith. They rule their territories like feudal lords, but they are merciless to vassals that do not follow their faith, regardless of said vassals government type. Their particular focus on solely being a military organization prevents them from managing anything higher than a dukedom.;;;;;;;;;;;;;x
 mercenary_government;Mercenary Band;;;;;;;;;;;;;x
-mercenary_government_desc;The Mercenary government is composed by members of a highly militarized organization ruled with sheer military power, its main export. Due to its lack of divine right to rule, it is not as stable as a feudal realm and it lacks the religious legitimacy of the Holy Orders, so bribes and and ruling with an iron fist are necessary to keep control. They receive most of their income from their work as mercenaries and from the tributes of their vassals.;;;;;;;;;;;;;x
+mercenary_government_desc;The Mercenary government is composed by members of a highly militarized organization ruled with sheer military power, its main export. Due to its lack of divine right to rule, it is not as stable as a feudal realm and it lacks the religious legitimacy of the Holy Orders, so bribes and ruling with an iron fist are necessary to keep control. They receive most of their income from their work as mercenaries and from the tributes of their vassals.;;;;;;;;;;;;;x
 gov_holy_order;Holy Order;;;;;;;;;;;;;x
 gov_merc;Mercenaries;;;;;;;;;;;;;x
 #Landed title stuff
@@ -863,7 +863,7 @@ chivalry_decision_recovering_desc;Avoid any further combat and mission related t
 chivalry_flesh_wound_tooltip;Was wounded in a duel;;;;;;;;;;;;;x
 chivalry_resting_tooltip;Is not Avoiding Combat or Resting;;;;;;;;;;;;;x
 chivalry_power_weapon;Buy a Weapon;;;;;;;;;;;;;x
-chivalry_power_weapon_desc;Contact members of [Root.Society.GetName] in order to buy one of their spare weapon.;;;;;;;;;;;;;x
+chivalry_power_weapon_desc;Contact members of [Root.Society.GetName] to buy one of their spare weapons.;;;;;;;;;;;;;x
 chivalry_power_weapon_power_desc;§PGuild Hall§! Contact a fellow society member and spend §Y[From.GetMaalSocietyCurrency]§! to buy one of his spares weapons.;;;;;;;;;;;;;x
 chivalry_weapon_available;Any member has a spare weapon available;;;;;;;;;;;;;x
 chivalry_power_training;Request Military Training;;;;;;;;;;;;;x
@@ -884,9 +884,9 @@ chivalry_power_commander_holy_upgrade_desc;Leave your court for around a year to
 chivalry_power_commander_holy_upgrade_power_desc;§PGuild Hall§! Spend §Y[From.GetMaalSocietyCurrency]§! to go on a Warrior Pilgrimage to improve your martial and leadership skills.;;;;;;;;;;;;;;x
 chivalry_leader_upgrade_tooltip;Has a basic leadership trait;;;;;;;;;;;;;;x
 chivalry_power_vote_law;Organize a Vote;;;;;;;;;;;;;x
-chivalry_power_vote_law_desc;Propose a change of Law for [Root.Society.GetName] or request a boon, success isn't guarantee.;;;;;;;;;;;;;x
+chivalry_power_vote_law_desc;Propose a change of law for [Root.Society.GetName] or request a boon. Success is not guaranteed.;;;;;;;;;;;;;x
 chivalry_power_vote_law_power_desc;§PGuild Hall§! Start a vote by spending your §Y[From.GetMaalSocietyCurrency]§!. All rank 3 members of [From.Society.GetName] will vote on your proposed change of law or boon request..;;;;;;;;;;;;;x
-chivalry_power_law_timer_tooltip;Need to wait five years between each attempts;;;;;;;;;;;;;x
+chivalry_power_law_timer_tooltip;You need to wait five years between attempts;;;;;;;;;;;;;x
 chivalry_power_squire_dummy;Name a Squire;;;;;;;;;;;;;x
 chivalry_power_squire_dummy_desc;Take a young courtier as your §Ysquire§! and train them.;;;;;;;;;;;;;x
 chivalry_power_squire_dummy_power_desc;§BMinor Title§! Allow you to name a boy or girl, if allowed, between 6 and 16 in your court as a Squire or Lady-in-waiting. The longer they spend with the title, the more the special trait will improve, up to four times.;;;;;;;;;;;;;x
@@ -897,7 +897,7 @@ chivalry_power_arena_champ_dummy;Set up Championship;;;;;;;;;;;;;x
 chivalry_power_arena_champ_dummy_desc;Hold a §Ychampionship§! among the best fighters of your society.;;;;;;;;;;;;;x
 chivalry_power_arena_champ_dummy_power_desc;§GHolding Decision§! Lets you right-click on your own province's holdings to upgrade a rank II Tournament to a rank III Championship. There can be only one Championship per holding.;;;;;;;;;;;;;x
 chivalry_decision_pay_bounty;Pay off your Bounty;;;;;;;;;;;;;x
-chivalry_decision_pay_bounty_desc;Either spend double the amount of the bounty on your head to clear it or join a Fighters Guilds to temporarily stop hunters.;;;;;;;;;;;;;x
+chivalry_decision_pay_bounty_desc;Buy off the hunters for twice the bounty on your head: from §Y100 gold§! for a courtier to §Y1,000§! for an emperor. You can also join a Fighters Guild to stop them for a time.;;;;;;;;;;;;;x
 decision_mission_chivalry_helpwar;Help in the War (Mission);;;;;;;;;;;;;x
 decision_mission_chivalry_helpwar_desc;Offer to help [Root.GetFirstName] in [Root.GetHerHis] war.;;;;;;;;;;;;;x
 decision_mission_chivalry_training;Start Training (Mission);;;;;;;;;;;;;x
@@ -905,7 +905,7 @@ decision_mission_chivalry_training_desc;Offer to start [Root.GetHerHis] training
 decision_mission_chivalry_hunt;Hunt your Target (Mission);;;;;;;;;;;;;x
 decision_mission_chivalry_hunt_desc;Challenge your marked foe to a death match.;;;;;;;;;;;;;x
 decision_chivalry_set_bounty;Place a Bounty;;;;;;;;;;;;;x
-decision_chivalry_set_bounty_desc;Mark this character as a target for bounty hunters. [Root.GetSheHe] will be targeted by members of local Fighters Guilds, if there is any, who will hunt [Root.GetHerHim] until death.;;;;;;;;;;;;;x
+decision_chivalry_set_bounty_desc;Put a price on this character's head. Members of the local Fighters Guild, if there is one, will hunt [Root.GetHerHim] until death.\nIt costs §Y50 gold§! for a courtier and up to §Y500§! for an emperor.;;;;;;;;;;;;;x
 decision_chivalry_remove_bounty;Clear Bounty;;;;;;;;;;;;;x
 decision_chivalry_remove_bounty_desc;Remove the Bounty you placed. This will not refund the ducats you had spent.;;;;;;;;;;;;;x
 decision_chivalry_remove_bounty_target;Clear Bounty;;;;;;;;;;;;;x
@@ -984,9 +984,9 @@ chivalry_true_order_ducal;-All duke level titles that are not Holy Orders will b
 decision_chivalry_hide_rank_up;Hide/Show Rank Up Alert;;;;;;;;;;;;;x
 decision_chivalry_hide_rank_up_desc;Enabling this will prevent you from pressing the Rank Up button for Fighters Guilds, and therefore will prevent the alert spam.\nPress this to enable ranking up again.;;;;;;;;;;;;;x
 chivalry_hide_rank_up_tooltip;Hasn't used the character decision to hide the Rank Up alert;;;;;;;;;;;;;x
-decision_chivalry_holy_society_one;*Create a Society*;;;;;;;;;;;;;x
+decision_chivalry_holy_society_one;Create a Society;;;;;;;;;;;;;x
 decision_chivalry_holy_society_one_desc;Give this Holy Order a society.\nChoose well, only one society can be created.;;;;;;;;;;;;;x
-decision_chivalry_holy_society_one_feminist;*Create a Society - Women Allowed*;;;;;;;;;;;;;x
+decision_chivalry_holy_society_one_feminist;Create a Society, Women Allowed;;;;;;;;;;;;;x
 decision_chivalry_holy_society_one_feminist_desc;Give this Holy Order a society that will allow women to join from the start.\nChoose well, only one society can be created.;;;;;;;;;;;;;x
 #minor title
 title_chivalry_squire;Squire;;;;;;;;;;;;;x
@@ -1183,23 +1183,23 @@ chivalry_item_skull_stack_desc;This grim display is the achievement of [From.Ori
 chivalry_item_broke_stack;Coffer of Broken Weapons;;;;;;;;;;;;;x
 chivalry_item_broke_stack_desc;This chest contains the weapons from the defeated foes of [From.OriginalOwner.GetTitledName]. While not interesting for the common folk, in the right circles it is a source of pride.;;;;;;;;;;;;;x
 #events
-EVTDESC_CHI_102_holy;Greetings [Root.GetTitledFirstName],\n\nI am the [From.GetSocietyRank] of [From.Society.GetName]. I have received your application to join our order and have decided to accept you as a non-ordained member. Due to your situation, you will not be bound by an eternal oath to [From.Religion.GetHighGodName]. For all intend and purpose you will have similar rights and powers compared to a member of the clergy.;;;;;;;;;;;;;x
-EVTDESC_CHI_102_holy_custom;Greetings [Root.GetTitledFirstName],\n\nI am the [From.GetSocietyRank] of the [chivalry_holy_society_one_name.GetName]. I have received your application to join our order and have decided to accept you as a non-ordained member. Due to your situation, you will not be bound by an oath to [From.Religion.GetHighGodName]. For all intend and purpose you will have similar rights and powers compared to a member of the clergy.;;;;;;;;;;;;;x
-EVTDESC_CHI_102_fighter;Well met [Root.GetFirstName], you have the highest honor to receive a letter from me: [From.GetFirstName], [From.GetSocietyRank] of [From.Society.GetName], greatest warrior this world has ever known. I have no doubt that you wish to bask in my glory in person, so I hereby allow you to join us as we clash steel and bleed together.\n\nGood luck and may your blade never dull.;;;;;;;;;;;;;x
+EVTDESC_CHI_102_holy;Greetings [Root.GetTitledFirstName],\n\nI am the [From.GetSocietyRank] of [From.Society.GetName]. I have received your application to join our order and have decided to accept you as a lay member. Because of your station, you will not be bound by an eternal oath to [From.Religion.GetHighGodName]. In every other matter you will have the same rights and duties as your ordained brothers.;;;;;;;;;;;;;x
+EVTDESC_CHI_102_holy_custom;Greetings [Root.GetTitledFirstName],\n\nI am the [From.GetSocietyRank] of the [chivalry_holy_society_one_name.GetName]. I have received your application to join our order and have decided to accept you as a lay member. Because of your station, you will not be bound by an eternal oath to [From.Religion.GetHighGodName]. In every other matter you will have the same rights and duties as your ordained brothers.;;;;;;;;;;;;;x
+EVTDESC_CHI_102_fighter;Well met, [Root.GetFirstName]!\n\nYou have the great honor of receiving a letter from me, [From.GetFirstName], [From.GetSocietyRank] of [From.Society.GetName] and the greatest warrior this world has ever known. I have no doubt that you wish to bask in my glory in person, so I hereby allow you to join us as we clash steel and bleed together.\n\nGood luck, and may your blade never dull.;;;;;;;;;;;;;x
 EVTOPTA_CHI_102;For [From.Religion.GetHighGodName]!;;;;;;;;;;;;;x
 EVTOPTB_CHI_102;For Glory!;;;;;;;;;;;;;x
 EVTOPTC_CHI_102;I am not so sure anymore.;;;;;;;;;;;;;x
-EVTOPTD_CHI_102;I shall still make the oath!;;;;;;;;;;;;;x
+EVTOPTD_CHI_102;I will take the full oath!;;;;;;;;;;;;;x
 chivalry_nazirite_tooltip;I shall separate myself from wine and similar drink.\nNo razor shall come upon my head.\nI shall not go near a dead body.;;;;;;;;;;;;;x
-EVTDESC_CHI_10023_HOLYORDER;To [Root.GetTitledFirstName],\n\nIt has come to our attention that you no longer adhere to the true faith. While we hope you will realize your grave error and return to [From.Religion.GetHighGodName], we cannot be lenient in our battles against the infidels.\n\nSigned, [From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_10023_FIGHTERSGUILD;To [Root.GetFirstName],\n\nIt has come to our attention that you do have the same definition of honor as the rest of your now former peers. We have faith that you will be able find dogs with values close to yours just fine.\n\nSigned, [From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_10023_HOLYORDER;To [Root.GetTitledFirstName],\n\nIt has come to our attention that you no longer follow the true faith. We hope you will see your error and return to [From.Religion.GetHighGodName], but until then we cannot show leniency in our fight against the infidels.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_10023_FIGHTERSGUILD;To [Root.GetFirstName],\n\nIt has come to our attention that you do not share our idea of honor. You are no longer one of us. I am sure you will find some dogs whose values are closer to yours.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_10023;Seems like I made some enemies today.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_112_holy;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nYour contributions to the Order and your service to [From.Religion.GetHighGodName] has been duly noted. I hereby grant you the honor of rising up in the ranks of [Root.Society.GetName]. \n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_112_holy_custom;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nYour contributions to the Order and your service to [From.Religion.GetHighGodName] has been duly noted. I hereby grant you the honor of rising up in the ranks of the [chivalry_holy_society_one_name.GetName]. \n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_112_fighter;In spite of the fact that it is against everything our group stand for, you are indeed the less worst of your bracket, [Root.GetSocietyRank] [Root.GetFirstName].\nI will allow you to rank up within [Root.Society.GetName].\n\nMay our blade cross soon,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_112_holy;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nYour contributions to the Order and your service to [From.Religion.GetHighGodName] have been duly noted. I hereby grant you the honor of a higher rank within [Root.Society.GetName].\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_112_holy_custom;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nYour contributions to the Order and your service to [From.Religion.GetHighGodName] have been duly noted. I hereby grant you the honor of a higher rank within the [chivalry_holy_society_one_name.GetName].\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_112_fighter;[Root.GetSocietyRank] [Root.GetFirstName],\n\nIt goes against everything we stand for, but I must admit that you are the least terrible of your peers. I will allow you to rise in rank within [Root.Society.GetName].\n\nMay our blades cross soon,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_112;The honor is mine.;;;;;;;;;;;;;x
-EVTOPTB_CHI_112;I'm just saving my strength.;;;;;;;;;;;;;x
+EVTOPTB_CHI_112;I was only saving my strength.;;;;;;;;;;;;;x
 #
 mission_chivalry_focus_war;Focus on War;;;;;;;;;;;;;x 
 mission_chivalry_focus_war_fallback;Focus on War;;;;;;;;;;;;;x
@@ -1211,17 +1211,17 @@ mission_chivalry_focus_theology_fallback;Focus on Theology;;;;;;;;;;;;;x
 mission_chivalry_focus_theology_desc;When the Holy Order is at peace, the troops have some time to relax and clean their bodies and souls. The next fight is never far for them and need to make use of any moments of respite.;;;;;;;;;;;;;x
 mission_chivalry_focus_theology_tooltip;Pick the §YTheology Focus§!.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_131;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nIt cames to my attention that you were not preparing yourself for war. The order must be always ready for when the infidels strike. I must request that you turn your attention to matters of war and conflicts in accordance to our current state of affair.\n\nMay [From.Religion.GetRandomGodName] protect you,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_132;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nIn these few times of calm and peace, one must think about their soul. Meditations and prayers are essentials for any practitioner of the [From.Religion.GetName] faith. I highly recommend that you use this time the most efficiently possible.\n\nMay [From.Religion.GetRandomGodName] watch over you,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_135;I am glad to see you listen to my guidance, [Root.GetSocietyRank] [Root.GetFirstName].\n\nOne must never forget the soul, for without it we are only good for doing the bidding of [From.Religion.GetRandomEvilGodName]. I hope that you will not take this matter lightly in the future.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_131;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nIt has come to my attention that you are not preparing yourself for war. The order must always be ready for when the infidels strike. I ask you to turn your attention to matters of war, as our situation demands.\n\nMay [From.Religion.GetRandomGodName] protect you,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_132;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nIn these rare times of calm, we must think about our souls. Meditation and prayer are essential for every follower of the [From.Religion.GetName] faith. I strongly advise you to make good use of this time.\n\nMay [From.Religion.GetRandomGodName] watch over you,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_135;I am glad to see that you listened to my guidance, [Root.GetSocietyRank] [Root.GetFirstName].\n\nWe must never forget the soul, for without it we are only good for doing the bidding of [From.Religion.GetRandomEvilGodName]. I hope that you will not take this matter lightly in the future.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_135;Of course!;;;;;;;;;;;;;x
 EVTOPTB_CHI_135;Of course...;;;;;;;;;;;;;x
-EVTDESC_CHI_136;It pleases me that you followed my advice, [Root.GetSocietyRank] [Root.GetFirstName].\n\nWartime require a dedication that one cannot find without dedicating their entire attention to it. I hope that you will improve your mind and body in preparation for the battles to come.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_136;It pleases me that you followed my advice, [Root.GetSocietyRank] [Root.GetFirstName].\n\nWar demands a dedication that leaves no room for anything else. I hope that you will continue to train your mind and body for the battles to come.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_136;I will.;;;;;;;;;;;;;x
 EVTOPTB_CHI_136;I am always ready!;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_141;[Root.GetSocietyRank] [Root.GetFirstName]!\nI cannot believe your lack of dedication to your personal training! Sure, you can wait for someone to plan a training course for you, but you must do your part as well. Some people go running, some plan some strategy meeting, or some like me just go fight drunkard.\n\nA concerned fellow,\n[From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_146;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI couldn't help but notice your dedication to your personal training. You are an inspiration to your fellow fighters and motivated me to think about taking my training into my own hands, eventually. I wish you success in battles,\n[From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_141;[Root.GetSocietyRank] [Root.GetFirstName]!\n\nI cannot believe how little you care about your own training! You could wait for someone to plan it for you, but you must do your part as well. Some people run, some discuss strategy, and some, like me, just go and fight drunkards.\n\nA concerned fellow,\n[From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_146;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI couldn't help but notice your dedication to your training. You are an inspiration to your fellow fighters, and you have made me think about taking my own training more seriously. Eventually.\n\nI wish you success in battle,\n[From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_146;Yes, you go do that.;;;;;;;;;;;;;x
 EVTOPTB_CHI_146;I am that amazing.;;;;;;;;;;;;;x
 #
@@ -1230,62 +1230,62 @@ mission_chivalry_helpwar_fallback;Help in a War;;;;;;;;;;;;;x
 mission_chivalry_helpwar_desc;Members of a Fighters Guilds or Holy Orders can be called to help outsiders in their wars. It doesn't need to be a direct involvement, they can offer them support in various ways that doesn't get them in the war.;;;;;;;;;;;;;x
 mission_chivalry_helpwar_tooltip;Start the §YHelp in a War§! event chain in the target's decision list.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_151;[Root.GetSocietyRank] [Root.GetFirstName], we have situation that require your attention.\nA fellow member of the [From.Religion.GetName] faith is under attack by infidels! The order is unfortunately occupied elsewhere to offer assistance. I request your help in assisting [mission_chivalry_helpwar_target.GetTitledFirstName] in any way you possibly can.\n\nAct with due haste,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_153_WAR;[From.GetTitledFirstName]'s realm is at war with infidels and is in need of assistance.\nThe simplest option would be to simply offer [From.GetHerHim] funds or send [From.GetHerHim] some of your men. There is also the possibilities [From.GetHerHim] in the war, but you would need to actively participate in [From.GetHerHis] war.;;;;;;;;;;;;;x
-EVTDESC_CHI_153_PEACE;[From.GetTitledFirstName]'s realm is at peace. It appears that the war ended before you could get involved. You could offer ducats or workers to help repair [From.GetHerHis] demesne, but it probably won't be as well received as if you had helped during the war.;;;;;;;;;;;;;x
+EVTDESC_CHI_151;[Root.GetSocietyRank] [Root.GetFirstName], there is a situation that requires your attention.\n\nA fellow member of the [From.Religion.GetName] faith is at war with infidels! The order is unfortunately needed elsewhere and cannot assist. I ask you to help [mission_chivalry_helpwar_target.GetTitledFirstName] in any way you can.\n\nAct with haste,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_153_WAR;[From.GetTitledFirstName] is at war with infidels and needs help.\nThe simplest way is to offer [From.GetHerHim] gold or send [From.GetHerHim] some of your men. You can also join the war yourself, but then you will be expected to take an active part in it.;;;;;;;;;;;;;x
+EVTDESC_CHI_153_PEACE;[From.GetTitledFirstName] is at peace. The war ended before you could get involved. You can still offer gold or workers to help repair [From.GetHerHis] demesne, but it won't be as well received as help during the war.;;;;;;;;;;;;;x
 EVTOPTA_CHI_153;Offer ducats.;;;;;;;;;;;;;x
 EVTOPTC_CHI_153;Offer men.;;;;;;;;;;;;;x
 EVTOPTD_CHI_153;Offer workers.;;;;;;;;;;;;;x
 EVTOPTE_CHI_153;Offer to join war.;;;;;;;;;;;;;x
 EVTOPTF_CHI_153;I am not ready to assist [From.GetHerHis] yet.;;;;;;;;;;;;;x
-EVTDESC_CHI_155_ADVICES;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI have received words that you have indeed helped the one I had requested you to. Even if it is only a monetary help, I hope that the money will be enough for his victory and repair afterward.\n\nMay [From.Religion.GetRandomGodName] be with you,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_155_TROOPS;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI heard that you assisted in the war by sending your own levy in support. I pray that the men you sent to war will bring a swift victory so they can come back to their homes soon.\n\nMay [From.Religion.GetRandomGodName] be with you,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_155_WORKERS;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI see that you have somewhat helped in the conflict. However, I had expected you to help in the war, I am a bit concerned that your help arrived so late. While is better than nothing, it isn't quite up to our standards.\n\nMay [From.Religion.GetRandomGodName] be with you,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_155_WAR;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI see that you took heed of my request and helped in the conflict of our fellow believer. I only hope it will not put too big of a burden on your own territories, but know that such help will also come your way if need be.\n\nMay [From.Religion.GetRandomGodName] be with you,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_155_ADVICES;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI have received word that you helped the one I asked you to. It was only gold, but I hope it will be enough for [From.GetHerHis] victory and for the repairs that follow.\n\nMay [From.Religion.GetRandomGodName] be with you,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_155_TROOPS;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI heard that you sent your own levies in support of the war. I pray that these men will bring a swift victory, so that they can return to their homes soon.\n\nMay [From.Religion.GetRandomGodName] be with you,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_155_WORKERS;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI see that you helped, in a way. I had expected you to help during the war, and it concerns me that your help arrived so late. It is better than nothing, but it is not quite up to our standards.\n\nMay [From.Religion.GetRandomGodName] be with you,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_155_WAR;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI see that you answered my request and joined the war of our fellow believer. I hope it will not be too great a burden on your lands. Know that the same help will come your way if you ever need it.\n\nMay [From.Religion.GetRandomGodName] be with you,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_155;It is my pleasure to help my fellow man.;;;;;;;;;;;;;x
 EVTOPTB_CHI_155;I could have acted faster.;;;;;;;;;;;;;x
-EVTDESC_CHI_158_ADVICES;To the attention of [Root.GetTitledFirstName],\nI am [From.GetSocietyRank] [From.GetFirstName] of [From.Society.GetName]. Our order have noticed your situation and tasked me with assisting you.\nPlease do accept this modest sum in your fight against the infidels.\n\nMay [From.Religion.GetRandomGodName] be with you.;;;;;;;;;;;;x
-EVTDESC_CHI_158_TROOPS;To the attention of [Root.GetTitledFirstName],\nI am [From.GetSocietyRank] [From.GetFirstName] of [From.Society.GetName]. Our order have noticed your situation and tasked me with assisting you.\nI have sent some brave men to assist you in your fight against the infidels.\n\nMay [From.Religion.GetRandomGodName] be with you.;;;;;;;;;;;;;x
-EVTDESC_CHI_158_WORKERS;To the attention of [Root.GetTitledFirstName],\nI am [From.GetSocietyRank] [From.GetFirstName] of [From.Society.GetName]. Our order have noticed your situation and tasked me with assisting you.\nUnfortunately I couldn't come to your aid in time, thus I am sending workers assist you the reconstruction.\n\nMay [From.Religion.GetRandomGodName] be with you.;;;;;;;;;;;;;x
-EVTDESC_CHI_158_WAR;To the attention of [Root.GetTitledFirstName],\nI am [From.GetSocietyRank] [From.GetFirstName] of [From.Society.GetName]. Our order have noticed your situation and tasked me with assisting you.\nYour struggle inspired me so much that I will assist you directly in your war.\n\nMay the infidels tremble!;;;;;;;;;;;;;x
-EVTDESC_CHI_158_ADVICES_custom;To the attention of [Root.GetTitledFirstName],\nI am [From.GetSocietyRank] [From.GetFirstName] of the [chivalry_holy_society_one_name.GetName]. Our order have noticed your situation and tasked me with assisting you.\nPlease do accept this modest sum in your fight against the infidels.\n\nMay [From.Religion.GetRandomGodName] be with you.;;;;;;;;;;;;x
-EVTDESC_CHI_158_TROOPS_custom;To the attention of [Root.GetTitledFirstName],\nI am [From.GetSocietyRank] [From.GetFirstName] of the [chivalry_holy_society_one_name.GetName]. Our order have noticed your situation and tasked me with assisting you.\nI have sent some brave men to assist you in your fight against the infidels.\n\nMay [From.Religion.GetRandomGodName] be with you.;;;;;;;;;;;;;x
-EVTDESC_CHI_158_WORKERS_custom;To the attention of [Root.GetTitledFirstName],\nI am [From.GetSocietyRank] [From.GetFirstName] of the [chivalry_holy_society_one_name.GetName]. Our order have noticed your situation and tasked me with assisting you.\nUnfortunately I couldn't come to your aid in time, thus I am sending workers assist you the reconstruction.\n\nMay [From.Religion.GetRandomGodName] be with you.;;;;;;;;;;;;;x
-EVTDESC_CHI_158_WAR_custom;To the attention of [Root.GetTitledFirstName],\nI am [From.GetSocietyRank] [From.GetFirstName] of the [chivalry_holy_society_one_name.GetName]. Our order have noticed your situation and tasked me with assisting you.\nYour struggle inspired me so much that I will assist you directly in your war.\n\nMay the infidels tremble!;;;;;;;;;;;;;x
+EVTDESC_CHI_158_ADVICES;To the attention of [Root.GetTitledFirstName],\n\nI am [From.GetSocietyRank] [From.GetFirstName] of [From.Society.GetName]. Our order has heard of your situation and asked me to help you. Please accept this modest sum for your fight against the infidels.\n\nMay [From.Religion.GetRandomGodName] be with you.;;;;;;;;;;;;;x
+EVTDESC_CHI_158_TROOPS;To the attention of [Root.GetTitledFirstName],\n\nI am [From.GetSocietyRank] [From.GetFirstName] of [From.Society.GetName]. Our order has heard of your situation and asked me to help you. I am sending some brave men to join your fight against the infidels.\n\nMay [From.Religion.GetRandomGodName] be with you.;;;;;;;;;;;;;x
+EVTDESC_CHI_158_WORKERS;To the attention of [Root.GetTitledFirstName],\n\nI am [From.GetSocietyRank] [From.GetFirstName] of [From.Society.GetName]. Our order has heard of your situation and asked me to help you. Unfortunately I couldn't come to your aid in time, so I am sending workers to help you rebuild.\n\nMay [From.Religion.GetRandomGodName] be with you.;;;;;;;;;;;;;x
+EVTDESC_CHI_158_WAR;To the attention of [Root.GetTitledFirstName],\n\nI am [From.GetSocietyRank] [From.GetFirstName] of [From.Society.GetName]. Our order has heard of your situation and asked me to help you. Your struggle inspired me so much that I will fight at your side.\n\nMay the infidels tremble!;;;;;;;;;;;;;x
+EVTDESC_CHI_158_ADVICES_custom;To the attention of [Root.GetTitledFirstName],\n\nI am [From.GetSocietyRank] [From.GetFirstName] of the [chivalry_holy_society_one_name.GetName]. Our order has heard of your situation and asked me to help you. Please accept this modest sum for your fight against the infidels.\n\nMay [From.Religion.GetRandomGodName] be with you.;;;;;;;;;;;;;x
+EVTDESC_CHI_158_TROOPS_custom;To the attention of [Root.GetTitledFirstName],\n\nI am [From.GetSocietyRank] [From.GetFirstName] of the [chivalry_holy_society_one_name.GetName]. Our order has heard of your situation and asked me to help you. I am sending some brave men to join your fight against the infidels.\n\nMay [From.Religion.GetRandomGodName] be with you.;;;;;;;;;;;;;x
+EVTDESC_CHI_158_WORKERS_custom;To the attention of [Root.GetTitledFirstName],\n\nI am [From.GetSocietyRank] [From.GetFirstName] of the [chivalry_holy_society_one_name.GetName]. Our order has heard of your situation and asked me to help you. Unfortunately I couldn't come to your aid in time, so I am sending workers to help you rebuild.\n\nMay [From.Religion.GetRandomGodName] be with you.;;;;;;;;;;;;;x
+EVTDESC_CHI_158_WAR_custom;To the attention of [Root.GetTitledFirstName],\n\nI am [From.GetSocietyRank] [From.GetFirstName] of the [chivalry_holy_society_one_name.GetName]. Our order has heard of your situation and asked me to help you. Your struggle inspired me so much that I will fight at your side.\n\nMay the infidels tremble!;;;;;;;;;;;;;x
 EVTOPTA_CHI_158;I'll gladly accept assistance.;;;;;;;;;;;;;x
-EVTDESC_CHI_1581_ADVICES;Thanks [From.Religion.GetRandomGodName] for you, [Root.GetSocietyRank] [Root.GetFirstName]!\n\nKnow that your help is appreciated and welcome. Your coins will pay the wages due to my men and mercenaries. I will make sure to send a letter to your superior and tell [From.GetHerHim] of your generosity.\n\n[From.Religion.GetRandomGodName] blessings upon you,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_1581_TROOPS;Thanks [From.Religion.GetRandomGodName] for you, [Root.GetSocietyRank] [Root.GetFirstName]!\n\nKnow that your help is appreciated and welcome. Your men will ease the burden that my men have to face. I will make sure to send a letter to your superior and tell [From.GetHerHim] of your generosity.\n\n[From.Religion.GetRandomGodName] blessings upon you,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_1581_WORKERS;I thank you, [Root.GetSocietyRank] [Root.GetFirstName]!\n\nKnow that your help is appreciated. Your workforce will make rebuilding what was lost easier. I will make sure to send a letter to your superior and tell [From.GetHerHim] about it.\n\nMay you fare well,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_1581_WAR;Thanks [From.Religion.GetRandomGodName] for you, [Root.GetSocietyRank] [Root.GetFirstName]!\n\nKnow that your help is appreciated and welcome. Your assistance in this holy war will help tide the outcome in the proper direction. I will make sure to send a letter to your superior and tell [From.GetHerHim] of your generosity.\n\n[From.Religion.GetRandomGodName] blessings upon you,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_1581_ADVICES;Praise [From.Religion.GetRandomGodName] for sending you, [Root.GetSocietyRank] [Root.GetFirstName]!\n\nYour help is most welcome. Your gold will pay the wages of my men. I will write to your superior and make your generosity known.\n\nMay you be blessed,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_1581_TROOPS;Praise [From.Religion.GetRandomGodName] for sending you, [Root.GetSocietyRank] [Root.GetFirstName]!\n\nYour help is most welcome. Your men will ease the burden that mine have to carry. I will write to your superior and make your generosity known.\n\nMay you be blessed,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_1581_WORKERS;I thank you, [Root.GetSocietyRank] [Root.GetFirstName]!\n\nYour workers will make it easier to rebuild what was lost. I will write to your superior and make your help known.\n\nFarewell,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_1581_WAR;Praise [From.Religion.GetRandomGodName] for sending you, [Root.GetSocietyRank] [Root.GetFirstName]!\n\nWith you at our side, this holy war may finally turn in our favor. I will write to your superior and make your courage known.\n\nMay you be blessed,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_1581;[From.GetSheHeCap] is welcome.;;;;;;;;;;;;;x
-EVTDESC_CHI_1594;[Root.GetSocietyRank] [Root.GetFirstName],\n\nIt appears that our trust in you may have been misplaced. You had chosen with your own will to be directly involved in that war, yet you haven't done much to help at all in the past few years. We hope that such thing won't happen again.\n\nMay [From.Religion.GetRandomEvilGodName] not influence you any further,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_1594;[Root.GetSocietyRank] [Root.GetFirstName],\n\nIt appears that our trust in you was misplaced. You chose to join that war yourself, yet in all these years you have done almost nothing to help. We hope that this will not happen again.\n\nMay [From.Religion.GetRandomEvilGodName] have no more influence over you,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_1594;I should have known.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_161;[Root.GetFirstName], I have an opportunity that may interest you.\nThere is a war going on that that could use a few good man like you, a perfect opportunity to do some real combat and test your skills. Contact [mission_chivalry_helpwar_target.GetTitledFirstName] and receive his permission to help.\n\nMake haste, for wars are fleeting things,\n[From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_163_WAR;[From.GetTitledFirstName]'s realm is at war and glory is on the menu.\nThe simplest option would be to simply offer [From.GetHerHim] some military advice or send [From.GetHerHim] some of your men. There is also the possibilities [From.GetHerHim] in the war, but you would need to actively participate in [From.GetHerHis] war.;;;;;;;;;;;;;x
-EVTDESC_CHI_163_PEACE;[From.GetTitledFirstName]'s realm is at peace. It appears that the war ended before you could get involved. You could offer some advice for the future or workers to help repair [From.GetHerHis] demesne, but it probably won't be as well received as if you had helped during the war.;;;;;;;;;;;;;x
+EVTDESC_CHI_161;[Root.GetFirstName], I have an opportunity that may interest you.\n\nThere is a war going on that could use a fighter like you, and it is a perfect chance to see some real combat and test your skills. Write to [mission_chivalry_helpwar_target.GetTitledFirstName] and offer your help.\n\nMake haste, for wars are fleeting things,\n[From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_163_WAR;[From.GetTitledFirstName] is at war, and glory is on the menu.\nThe simplest way is to offer [From.GetHerHim] some military advice or send [From.GetHerHim] some of your men. You can also join the war yourself, but then you will be expected to take an active part in it.;;;;;;;;;;;;;x
+EVTDESC_CHI_163_PEACE;[From.GetTitledFirstName] is at peace. The war ended before you could get involved. You can still offer advice for the future, or workers to help repair [From.GetHerHis] demesne, but it won't be as well received as help during the war.;;;;;;;;;;;;;x
 EVTOPTA_CHI_163;Offer advice and training.;;;;;;;;;;;;;x
 EVTOPTC_CHI_163;Offer men.;;;;;;;;;;;;;x
 EVTOPTD_CHI_163;Offer workers.;;;;;;;;;;;;;x
 EVTOPTE_CHI_163;Offer to join war.;;;;;;;;;;;;;x
 EVTOPTF_CHI_163;I am not ready to assist [From.GetHerHim] yet.;;;;;;;;;;;;;x
-EVTDESC_CHI_165_ADVICES;Greetings to you [Root.GetFirstName],\n\nI heard that you got involved in some war in order to spread our fame. Even if it is only giving some advice, [From.Society.GetName] is renowed for its expertise in the matter.\n\nMay you find glory,\n[From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_165_TROOPS;Greetings to you [Root.GetFirstName],\n\nI heard that you got involved in some war in order to spread our fame. Even if it is only giving some men, [From.Society.GetName] is renowed for its expertise in the matter.\n\nMay you find glory,\n[From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_165_WORKERS;Greetings to you [Root.GetFirstName],\n\nI heard that you tried to get involved in some war in order to spread our fame. It would have been better is you hadn't waited until it was too late. Your workers will at least prevent you from suffering any shame.\n\nMay you find glory,\n[From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_165_WAR;Greetings to you [Root.GetFirstName],\n\nI heard that you got involved in some war in order to spread our fame. Not only that but went to fight in the war itself, nothing like a real battlefield to train ones mind and body. Do be careful to not take a stray arrow and die a miserable death.\n\nMay you find glory,\n[From.GetFirstName];;;;;;;;;;;;;x
-EVTOPTA_CHI_165;It is only a stepping stone toward greatness..;;;;;;;;;;;;;x
+EVTDESC_CHI_165_ADVICES;Greetings, [Root.GetFirstName]!\n\nI heard that you got involved in a war to spread our fame. Even if it was only advice, [From.Society.GetName] is renowned for its knowledge of the matter.\n\nMay you find glory,\n[From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_165_TROOPS;Greetings, [Root.GetFirstName]!\n\nI heard that you got involved in a war to spread our fame. Even if you only sent some men, they were trained by one of ours, and everybody will know it.\n\nMay you find glory,\n[From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_165_WORKERS;Greetings, [Root.GetFirstName]!\n\nI heard that you tried to get involved in a war to spread our fame. It would have been better if you hadn't waited until it was over. At least your workers saved you from the shame.\n\nMay you find glory,\n[From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_165_WAR;Greetings, [Root.GetFirstName]!\n\nI heard that you went to war to spread our fame, and that you are fighting in it yourself. There is nothing like a real battlefield to train mind and body. Just be careful not to catch a stray arrow and die a miserable death.\n\nMay you find glory,\n[From.GetFirstName];;;;;;;;;;;;;x
+EVTOPTA_CHI_165;It is only a stepping stone toward greatness.;;;;;;;;;;;;;x
 EVTOPTB_CHI_165;I could have acted faster.;;;;;;;;;;;;;x
-EVTDESC_CHI_168_ADVICES;Greetings [Root.GetTitledFirstName]!\nI am [From.GetFirstName], from the [From.Society.GetName]. I have noticed your current situation and just couldn't stop myself from getting involved.\nDo accept some military advice from a master of warfare.\n\nMay we both find glory and honors!;;;;;;;;;;;;x
-EVTDESC_CHI_168_TROOPS;Greetings [Root.GetTitledFirstName]!\nI am [From.GetFirstName], from the [From.Society.GetName]. I have noticed your current situation and just couldn't stop myself from getting involved.\nI have sent some brave men to assist you in your fight.\n\nMay we both find glory and honors!;;;;;;;;;;;;;x
-EVTDESC_CHI_168_WORKERS;Greetings [Root.GetTitledFirstName]!\nI am [From.GetFirstName], from the [From.Society.GetName]. I have noticed your current situation and just couldn't stop myself from getting involved.\nUnfortunately I couldn't come to your aid in time, thus I am sending workers assist you the reconstruction.\n\nMay we both find glory and honors in the future!;;;;;;;;;;;;;x
-EVTDESC_CHI_168_WAR;Greetings [Root.GetTitledFirstName]!\nI am [From.GetFirstName], from the [From.Society.GetName]. I have noticed your current situation and just couldn't stop myself from getting involved.\nYour enemies are my enemies and they'll will taste my blade!\n\nMay we both find glory and honors!;;;;;;;;;;;;;x
+EVTDESC_CHI_168_ADVICES;Greetings, [Root.GetTitledFirstName]!\n\nI am [From.GetFirstName], of [From.Society.GetName]. I heard of your situation and just couldn't stay out of it. Please accept some advice from a master of warfare.\n\nMay we both find glory and honor!;;;;;;;;;;;;;x
+EVTDESC_CHI_168_TROOPS;Greetings, [Root.GetTitledFirstName]!\n\nI am [From.GetFirstName], of [From.Society.GetName]. I heard of your situation and just couldn't stay out of it. I am sending some brave men to join your fight.\n\nMay we both find glory and honor!;;;;;;;;;;;;;x
+EVTDESC_CHI_168_WORKERS;Greetings, [Root.GetTitledFirstName]!\n\nI am [From.GetFirstName], of [From.Society.GetName]. I heard of your situation, but unfortunately I couldn't come to your aid in time. I am sending workers to help you rebuild.\n\nMay we both find glory and honor in the future!;;;;;;;;;;;;;x
+EVTDESC_CHI_168_WAR;Greetings, [Root.GetTitledFirstName]!\n\nI am [From.GetFirstName], of [From.Society.GetName]. I heard of your situation and just couldn't stay out of it. Your enemies are my enemies, and they will taste my blade!\n\nMay we both find glory and honor!;;;;;;;;;;;;;x
 EVTOPTA_CHI_168;I'll gladly accept assistance.;;;;;;;;;;;;;x
-EVTDESC_CHI_1681_ADVICES;Thank you for your help, [Root.GetFirstName]!\n\nKnow that your help is appreciated and welcome. Your advice will help me wage the war more efficiently. I will make sure to spread the words about your assistance in the matter.\n\nMay you find your glory,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_1681_TROOPS;Thank you for your help, [Root.GetFirstName]!\n\nKnow that your help is appreciated and welcome. Your men will ease the burden that my men have to face. I will make sure to spread the words about your assistance in the matter.\n\nMay you find your glory,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_1681_WORKERS;I thank you, [Root.GetFirstName]!\n\nKnow that your help is appreciated. Your workforce will make rebuilding what was lost easier. I will make sure to spread the words about your assistance in the matter.\n\nMay you find your glory,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_1681_WAR;Thank you for your help, [Root.GetFirstName]!\n\nKnow that your help is appreciated and welcome. Your assistance in this war will help tide the outcome in the proper direction. I will make sure to spread the words about your assistance in the matter.\n\nMay you find your glory,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_1681_ADVICES;Thank you for your help, [Root.GetFirstName]!\n\nYour advice will help me wage this war with fewer mistakes. I will make sure that everyone hears who gave it to me.\n\nMay you find your glory,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_1681_TROOPS;Thank you for your help, [Root.GetFirstName]!\n\nYour men will ease the burden that mine have to carry. I will make sure that everyone hears who sent them.\n\nMay you find your glory,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_1681_WORKERS;I thank you, [Root.GetFirstName]!\n\nYour workers will make it easier to rebuild what was lost. I will make sure that everyone hears who sent them.\n\nMay you find your glory,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_1681_WAR;Thank you for your help, [Root.GetFirstName]!\n\nWith you at our side, this war may finally turn in our favor. I will make sure that everyone hears of it.\n\nMay you find your glory,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_1681;[From.GetSheHeCap] is welcome.;;;;;;;;;;;;;x
-EVTDESC_CHI_1694;To [Root.GetFirstName] the goat keeper ,\n\nI heard that you were assisting someone in a war, but it appears that your words are honorless. I am ashamed to claim that I am part of the same organization as you,  perhaps you could consider goat keeping instead?\n\nMay honor find you not influence you any further,\n[From.GetFirstName] of [From.Society.GetName];;;;;;;;;;;;;x
+EVTDESC_CHI_1694;To [Root.GetFirstName] the goatherd,\n\nI heard that you promised to help someone in a war, but it seems that your word is worth nothing. I am ashamed to belong to the same company as you. Have you considered keeping goats instead?\n\nMay honor find you one day,\n[From.GetFirstName] of [From.Society.GetName];;;;;;;;;;;;;x
 EVTOPTA_CHI_1694;I should have gotten involved.;;;;;;;;;;;;;x
 #
 mission_chivalry_training;Train a fellow member;;;;;;;;;;;;;x 
@@ -1293,103 +1293,103 @@ mission_chivalry_training_fallback;Train a fellow member;;;;;;;;;;;;;x
 mission_chivalry_training_desc;Someone has requested help to become a better knight or fighter and you have accepted to help. There is several ways to train someone but a proper instructor will choose the method he know best or else the student may be misguided.;;;;;;;;;;;;;x
 mission_chivalry_training_tooltip;Start the §YTraining§! event chain in the target's character decision list.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_171;Greetings to you [Root.GetSocietyRank] [Root.GetFirstName],\n\nI am currently in the search for an instructor to assist me in learning about knighthood and matters of warfare. Could you spare some of your previous time to help a fellow member of [From.Society.GetName]? I would be grateful if you could help me become a better man to serve [From.Religion.GetHighGodName].\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_171_custom;Greetings to you [Root.GetSocietyRank] [Root.GetFirstName],\n\nI am currently in the search for an instructor to assist me in learning about knighthood and matters of warfare. Could you spare some of your previous time to help a fellow member of the [chivalry_holy_society_one_name.GetName]? I would be grateful if you could help me become a better man to serve [From.Religion.GetHighGodName].\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_173;You have accepted to teach [From.GetSocietyRank] [From.GetFirstName] about warfare and how to live your life as a [From.GetSocietyRank] of [From.Society.GetName]. But one can only teach about things that he [From.GetHerselfHimself] know about.\nWhat are you going to teach [From.GetHerHim] about...?;;;;;;;;;;;;;x
-EVTDESC_CHI_173_custom;You have accepted to teach [From.GetSocietyRank] [From.GetFirstName] about warfare and how to live your life as a [From.GetSocietyRank] of the [chivalry_holy_society_one_name.GetName]. But one can only teach about things that he [From.GetHerselfHimself] knows about.\nWhat are you going to teach [From.GetHerHim] about...?;;;;;;;;;;;;;x
+EVTDESC_CHI_171;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI am looking for an instructor to teach me about knighthood and matters of warfare. Could you spare some of your precious time for a fellow member of [From.Society.GetName]? I would be grateful if you could help me serve [From.Religion.GetHighGodName] better.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_171_custom;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI am looking for an instructor to teach me about knighthood and matters of warfare. Could you spare some of your precious time for a fellow member of the [chivalry_holy_society_one_name.GetName]? I would be grateful if you could help me serve [From.Religion.GetHighGodName] better.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_173;You have agreed to teach [From.GetSocietyRank] [From.GetFirstName] about warfare and the life of a [From.GetSocietyRank] of [From.Society.GetName]. But nobody can teach what they do not know themselves.\nWhat are you going to teach [From.GetHerHim]?;;;;;;;;;;;;;x
+EVTDESC_CHI_173_custom;You have agreed to teach [From.GetSocietyRank] [From.GetFirstName] about warfare and the life of a [From.GetSocietyRank] of the [chivalry_holy_society_one_name.GetName]. But nobody can teach what they do not know themselves.\nWhat are you going to teach [From.GetHerHim]?;;;;;;;;;;;;;x
 EVTOPTA_CHI_173;Warfare and combat.;;;;;;;;;;;;;x
 EVTOPTB_CHI_173;How to be less sinful.;;;;;;;;;;;;;x
 EVTOPTC_CHI_173;Being virtuous.;;;;;;;;;;;;;x
-EVTDESC_CHI_1733_MARTIAL;You have been waiting for someone to teach you about knighthood for quite some time and somebody has answered your call. [From.GetSocietyRank] [From.GetFirstName] has stepped forward to teach you about combat and warfare.\nYou are awaiting [From.GetHerHis] instructions.;;;;;;;;;;;;;x
-EVTDESC_CHI_1733_SIN;You have been waiting for someone to teach you about knighthood for quite some time and somebody has answered your call. [From.GetSocietyRank] [From.GetFirstName] has stepped forward to help you purge yourself of sins.\nYou are awaiting [From.GetHerHis] instructions.;;;;;;;;;;;;;x
-EVTDESC_CHI_1733_VIRTUE;You have been waiting for someone to teach you about knighthood for quite some time and somebody has answered your call. [From.GetSocietyRank] [From.GetFirstName] has stepped forward to make you a more virtuous person.\nYou are awaiting [From.GetHerHis] instructions.;;;;;;;;;;;;;x
+EVTDESC_CHI_1733_MARTIAL;You have waited a long time for someone to teach you, and somebody has answered at last. [From.GetSocietyRank] [From.GetFirstName] has offered to teach you about combat and warfare.\nYou await [From.GetHerHis] instructions.;;;;;;;;;;;;;x
+EVTDESC_CHI_1733_SIN;You have waited a long time for someone to teach you, and somebody has answered at last. [From.GetSocietyRank] [From.GetFirstName] has offered to help you leave your sins behind.\nYou await [From.GetHerHis] instructions.;;;;;;;;;;;;;x
+EVTDESC_CHI_1733_VIRTUE;You have waited a long time for someone to teach you, and somebody has answered at last. [From.GetSocietyRank] [From.GetFirstName] has offered to help you lead a more virtuous life.\nYou await [From.GetHerHis] instructions.;;;;;;;;;;;;;x
 EVTOPTA_CHI_1733;Good, I cannot wait!;;;;;;;;;;;;;x
-EVTDESC_CHI_174;It is time to start [From.GetSocietyRank] [From.GetFirstName] training, these is several ways to train a man and a few come to mind. Not all of them are the best of ideas and your pupil may choose to not follow through. If no significant result are shown after a while it'll hurt your credibility.;;;;;;;;;;;;;x
+EVTDESC_CHI_174;It is time to train [From.GetSocietyRank] [From.GetFirstName]. There are several ways to do it, and not all of them are good ideas. Your pupil may choose to ignore you, and if there are no results after a while, your credibility will suffer.;;;;;;;;;;;;;x
 EVTOPTA_CHI_174;Suggest a book.;;;;;;;;;;;;;x
 EVTOPTB_CHI_174;Suggest a friendly competition.;;;;;;;;;;;;;x
 EVTOPTC_CHI_174;Suggest meditation.;;;;;;;;;;;;;x
 EVTOPTD_CHI_174;Suggest a serious talk.;;;;;;;;;;;;;x
 EVTOPTE_CHI_174;Suggest sitting under a waterfall.;;;;;;;;;;;;;x
 EVTOPTF_CHI_174;Suggest praying.;;;;;;;;;;;;;x
-EVTOPTG_CHI_174;Suggest to train alone.;;;;;;;;;;;;;x
-EVTOPTH_CHI_174;Suggest some medications.;;;;;;;;;;;;;x
+EVTOPTG_CHI_174;Suggest training alone.;;;;;;;;;;;;;x
+EVTOPTH_CHI_174;Suggest some remedies.;;;;;;;;;;;;;x
 EVTOPTI_CHI_174;Suggest faking it until it becomes true.;;;;;;;;;;;;;x
 EVTOPTJ_CHI_174;Suggest immersing [From.GetHerselfHimself] in a group.;;;;;;;;;;;;;x
-EVTOPTK_CHI_174;I give up, there is nothing to do with [From.GetHerHim].;;;;;;;;;;;;;x
-EVTDESC_CHI_1742;It appears that your student has met with a sudden death.\nThis also abruptly put an end to your training sessions together.;;;;;;;;;;;;;x
+EVTOPTK_CHI_174;I give up. [From.GetSheHeCap] is hopeless.;;;;;;;;;;;;;x
+EVTDESC_CHI_1742;Your student has died suddenly.\nYour training sessions are over.;;;;;;;;;;;;;x
 EVTOPTA_CHI_1742;It is unfortunate.;;;;;;;;;;;;;x
-EVTDESC_CHI_175_BOOK;[From.GetSocietyRank] [From.GetFirstName] offer you some books about the subject.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_175_SPARE;[From.GetSocietyRank] [From.GetFirstName] suggest a small competition to teach you the basics.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_175_MEDITATE;[From.GetSocietyRank] [From.GetFirstName] think that you should spend some time in meditation to think about it.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_175_TALK;[From.GetSocietyRank] [From.GetFirstName] say that the both of you talk at long length about the matter.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_175_WATERFALL;[From.GetSocietyRank] [From.GetFirstName] believe that standing under a waterfall would help understand more.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_175_PRAY;[From.GetSocietyRank] [From.GetFirstName] propose that you should pray so that [From.Religion.GetHighGodName] show you the way.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_175_TRAIN;[From.GetSocietyRank] [From.GetFirstName] submit an harsh training program.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_175_DRUG;[From.GetSocietyRank] [From.GetFirstName] present you some strange concoctions that apparently would help you.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_175_FAKE;[From.GetSocietyRank] [From.GetFirstName] claim that lying and faking about it enough time will make it true.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_175_GROUP;[From.GetSocietyRank] [From.GetFirstName] advance that immersion in a group of people is the best teacher.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_175_BOOK;[From.GetSocietyRank] [From.GetFirstName] offers you some books about the subject.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_175_SPARE;[From.GetSocietyRank] [From.GetFirstName] suggests a small competition to teach you the basics.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_175_MEDITATE;[From.GetSocietyRank] [From.GetFirstName] thinks that you should spend some time in meditation.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_175_TALK;[From.GetSocietyRank] [From.GetFirstName] suggests that the two of you talk about the matter at length.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_175_WATERFALL;[From.GetSocietyRank] [From.GetFirstName] believes that standing under a waterfall would help you understand.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_175_PRAY;[From.GetSocietyRank] [From.GetFirstName] suggests that you pray for [From.Religion.GetHighGodName] to show you the way.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_175_TRAIN;[From.GetSocietyRank] [From.GetFirstName] presents you with a harsh training program.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_175_DRUG;[From.GetSocietyRank] [From.GetFirstName] presents you with some strange concoctions that will supposedly help you.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_175_FAKE;[From.GetSocietyRank] [From.GetFirstName] claims that if you pretend for long enough, it will become true.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_175_GROUP;[From.GetSocietyRank] [From.GetFirstName] insists that good company is the best teacher.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
 EVTOPTA_CHI_175;Follow [From.GetHerHis] advice.;;;;;;;;;;;;;x
 EVTOPTB_CHI_175;Ignore [From.GetHerHis] advice.;;;;;;;;;;;;;x
-EVTOPTC_CHI_175;This is going no where, I no longer wish [From.GetSocietyRank] [From.GetFirstName]'s help.;;;;;;;;;;;;;x
-EVTDESC_CHI_1751;It appears that your teacher has met with a sudden death.\nThis also abruptly put an end to your training sessions together.;;;;;;;;;;;;;x
+EVTOPTC_CHI_175;This is going nowhere. I no longer want the help of [From.GetSocietyRank] [From.GetFirstName].;;;;;;;;;;;;;x
+EVTDESC_CHI_1751;Your teacher has died suddenly.\nYour training sessions are over.;;;;;;;;;;;;;x
 EVTOPTA_CHI_1751;It is unfortunate. I'll need to find someone else.;;;;;;;;;;;;;x
 EVTOPTB_CHI_1751;I am no longer interested in training.;;;;;;;;;;;;;x
-EVTDESC_CHI_176;Instructor [Root.GetFirstName],\nI believe that our training sessions together are at an end. You have taught me well and I thank you for it for I am a changed [From.GetManWoman].\n\nYour former apprentice,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTOPTA_CHI_176;Always glad to a fellow member of [From.Society.GetName].;;;;;;;;;;;;;x
-EVTOPTA_CHI_176_custom;Always glad to a fellow member of the [chivalry_holy_society_one_name.GetName].;;;;;;;;;;;;;x
-EVTDESC_CHI_177;Your training is over.\nYou've endured a lot of more or less relevant training techniques from your instructor but in the end it was worth it. You are better prepared for the hardship ahead but you could always improve yourself more.;;;;;;;;;;;;;x
-EVTOPTA_CHI_177;All to better serve [Root.Religion.GetHighGodName].;;;;;;;;;;;;;x
-EVTDESC_CHI_1771;You are on the path to improve your combat skill.;;;;;;;;;;;;;x
-EVTDESC_CHI_178;[Root.GetSocietyRank] [Root.GetFirstName],\nIt is with great regrets that I must announce you the end of your training sessions. I do not believe that I can offer you proper counseling that you would understand. I hope you can find an instructor that can work better with you.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_176;Instructor [Root.GetFirstName],\n\nI believe that our training sessions have come to an end. You have taught me well, and I thank you for it. I am a changed [From.GetManWoman].\n\nYour former apprentice,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTOPTA_CHI_176;Always glad to help a fellow member of [From.Society.GetName].;;;;;;;;;;;;;x
+EVTOPTA_CHI_176_custom;Always glad to help a fellow member of the [chivalry_holy_society_one_name.GetName].;;;;;;;;;;;;;x
+EVTDESC_CHI_177;Your training is over.\nSome of your instructor's methods were more useful than others, but in the end it was worth it. You are better prepared for the hardships ahead, even if there is always more to learn.;;;;;;;;;;;;;x
+EVTOPTA_CHI_177;All the better to serve [Root.Religion.GetHighGodName].;;;;;;;;;;;;;x
+EVTDESC_CHI_1771;You are on the path to improving your combat skill.;;;;;;;;;;;;;x
+EVTDESC_CHI_178;[Root.GetSocietyRank] [Root.GetFirstName],\n\nIt is with great regret that I must put an end to your training sessions. I do not believe that my teachings can reach you. I hope you will find an instructor who suits you better.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_178;Incompetent.;;;;;;;;;;;;;x
-EVTDESC_CHI_179;[Root.GetSocietyRank] [Root.GetFirstName],\nIt is with great regrets that I must announce you the end of your training sessions. I do not believe that I can properly follow your methods of counseling. I hope you will not take it personally.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_179;[Root.GetSocietyRank] [Root.GetFirstName],\n\nIt is with great regret that I must put an end to our training sessions. I do not believe that your methods are helping me. I hope you will not take it personally.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_179;Coward.;;;;;;;;;;;;;x
 chivalry_training_warrior_tooltip_one;You are improving your fighting skills.;;;;;;;;;;;;;x
 chivalry_training_warrior_tooltip_two;You continue to improving your fighting skills.;;;;;;;;;;;;;x
 chivalry_training_warrior_tooltip_three;You are close to finishing improving your fighting skills.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_181;Greetings [Root.GetFirstName]!\n\nI am currently in the search for an instructor to help me train in combat and other matters of warfare. Could you spare some of your time to help another fighter? I would appreciate being able to learn some of your skills.\n\nA [From.GetFirstName] in need of training;;;;;;;;;;;;;x
-EVTDESC_CHI_183;You have accepted to teach [From.GetFirstName] from [From.GetSocietyRank] about combat and warfare. You will spend the next few months trying to infuse [From.GetHerHim] with your own skills.;;;;;;;;;;;;;x
+EVTDESC_CHI_181;Greetings [Root.GetFirstName]!\n\nI am looking for an instructor to train me in combat and other matters of warfare. Could you spare some of your time to help another fighter? I would love to learn some of your skills.\n\n[From.GetFirstName], in need of training;;;;;;;;;;;;;x
+EVTDESC_CHI_183;You have agreed to teach [From.GetFirstName] of [From.Society.GetName] about combat and warfare. You will spend the next few months trying to pass your own skills on to [From.GetHerHim].;;;;;;;;;;;;;x
 EVTOPTA_CHI_183;I hope [From.GetSheHe] is ready.;;;;;;;;;;;;;x
-EVTDESC_CHI_1833;You have been waiting for someone to teach you about warfare for quite some time and somebody has answered your call. [From.GetFirstName] has stepped forward to teach you some of his fighting skills and tricks.\nYou are awaiting [From.GetHerHis] instructions.;;;;;;;;;;;;;x
+EVTDESC_CHI_1833;You have waited a long time for someone to teach you, and somebody has answered at last. [From.GetFirstName] has offered to show you some of [From.GetHerHis] fighting skills and tricks.\nYou await [From.GetHerHis] instructions.;;;;;;;;;;;;;x
 EVTOPTA_CHI_1833;Good, I cannot wait!;;;;;;;;;;;;;x
-EVTDESC_CHI_184;It is time to start [From.GetFirstName] training, these is several ways to train a man and a few come to mind. Not all of them are the best of ideas and your pupil may choose to not follow through. If no significant result are shown after a while it'll hurt your credibility.;;;;;;;;;;;;;x
+EVTDESC_CHI_184;It is time to train [From.GetFirstName]. There are several ways to do it, and not all of them are good ideas. Your pupil may choose to ignore you, and if there are no results after a while, your credibility will suffer.;;;;;;;;;;;;;x
 EVTOPTA_CHI_184;Suggest a book.;;;;;;;;;;;;;x
 EVTOPTB_CHI_184;Suggest a friendly competition.;;;;;;;;;;;;;x
 EVTOPTC_CHI_184;Suggest meditation.;;;;;;;;;;;;;x
 EVTOPTD_CHI_184;Suggest a serious talk.;;;;;;;;;;;;;x
 EVTOPTE_CHI_184;Suggest sitting under a waterfall.;;;;;;;;;;;;;x
 EVTOPTF_CHI_184;Suggest praying.;;;;;;;;;;;;;x
-EVTOPTG_CHI_184;Suggest to train alone.;;;;;;;;;;;;;x
-EVTOPTH_CHI_184;Suggest some medications.;;;;;;;;;;;;;x
-EVTOPTI_CHI_184;Suggest faking it until it become true.;;;;;;;;;;;;;x
+EVTOPTG_CHI_184;Suggest training alone.;;;;;;;;;;;;;x
+EVTOPTH_CHI_184;Suggest some remedies.;;;;;;;;;;;;;x
+EVTOPTI_CHI_184;Suggest faking it until it becomes true.;;;;;;;;;;;;;x
 EVTOPTJ_CHI_184;Suggest immersing [From.GetHerselfHimself] in a group.;;;;;;;;;;;;;x
-EVTOPTK_CHI_184;I give up, there is nothing to do with [From.GetHerHim].;;;;;;;;;;;;;x
-EVTDESC_CHI_1842;It appears that your student has met with a sudden death.\nThis also abruptly put an end to your training sessions together.;;;;;;;;;;;;;x
+EVTOPTK_CHI_184;I give up. [From.GetSheHeCap] is hopeless.;;;;;;;;;;;;;x
+EVTDESC_CHI_1842;Your student has died suddenly.\nYour training sessions are over.;;;;;;;;;;;;;x
 EVTOPTA_CHI_1842;It is unfortunate.;;;;;;;;;;;;;x
-EVTDESC_CHI_185_BOOK;[From.GetSocietyRank] [From.GetFirstName] offer you some books about tactics and warfare.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_185_SPARE;[From.GetSocietyRank] [From.GetFirstName] suggest a friendly duel to teach you the basics.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_185_MEDITATE;[From.GetSocietyRank] [From.GetFirstName] think that you should spend some time in meditation to sharpen your senses.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_185_TALK;[From.GetSocietyRank] [From.GetFirstName] say that the both of you talk at long length about strategy.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_185_WATERFALL;[From.GetSocietyRank] [From.GetFirstName] believe that standing under a waterfall would help your body.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_185_PRAY;[From.GetSocietyRank] [From.GetFirstName] propose that you should pray so that [From.Religion.GetHighGodName] show you the way.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_185_TRAIN;[From.GetSocietyRank] [From.GetFirstName] submit an harsh training program.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_185_DRUG;[From.GetSocietyRank] [From.GetFirstName] present you some strange concoctions that apparently would help you.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_185_FAKE;[From.GetSocietyRank] [From.GetFirstName] claim that lying and faking about your skills enough time will make it true.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
-EVTDESC_CHI_185_GROUP;[From.GetSocietyRank] [From.GetFirstName] advance that immersion in a group of hardened veteran is would let their experiences rub on you.\nWhether or not his advice are worth listening to is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_185_BOOK;[From.GetSocietyRank] [From.GetFirstName] offers you some books about tactics and warfare.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_185_SPARE;[From.GetSocietyRank] [From.GetFirstName] suggests a friendly duel to teach you the basics.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_185_MEDITATE;[From.GetSocietyRank] [From.GetFirstName] thinks that you should spend some time in meditation to sharpen your senses.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_185_TALK;[From.GetSocietyRank] [From.GetFirstName] suggests that the two of you talk about strategy at length.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_185_WATERFALL;[From.GetSocietyRank] [From.GetFirstName] believes that standing under a waterfall would harden your body.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_185_PRAY;[From.GetSocietyRank] [From.GetFirstName] suggests that you pray for [From.Religion.GetHighGodName] to show you the way.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_185_TRAIN;[From.GetSocietyRank] [From.GetFirstName] presents you with a harsh training program.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_185_DRUG;[From.GetSocietyRank] [From.GetFirstName] presents you with some strange concoctions that will supposedly help you.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_185_FAKE;[From.GetSocietyRank] [From.GetFirstName] claims that if you pretend to have the skills for long enough, you will have them.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
+EVTDESC_CHI_185_GROUP;[From.GetSocietyRank] [From.GetFirstName] insists that some of the experience of hardened veterans would rub off on you if you spent time among them.\nWhether [From.GetHerHis] advice is worth following is up to you.;;;;;;;;;;;;;x
 EVTOPTA_CHI_185;Follow [From.GetHerHis] advice.;;;;;;;;;;;;;x
 EVTOPTB_CHI_185;Ignore [From.GetHerHis] advice.;;;;;;;;;;;;;x
-EVTOPTC_CHI_185;This is going no where, I no longer wish [From.GetFirstName]'s help.;;;;;;;;;;;;;x
-EVTDESC_CHI_1851;It appears that your teacher has met with a sudden death.\nThis also abruptly put an end to your training sessions together.;;;;;;;;;;;;;x
+EVTOPTC_CHI_185;This is going nowhere. I no longer want [From.GetFirstName]'s help.;;;;;;;;;;;;;x
+EVTDESC_CHI_1851;Your teacher has died suddenly.\nYour training sessions are over.;;;;;;;;;;;;;x
 EVTOPTA_CHI_1851;It is unfortunate. I'll need to find someone else.;;;;;;;;;;;;;x
 EVTOPTB_CHI_1851;I am no longer interested in training.;;;;;;;;;;;;;x
-EVTDESC_CHI_186;Instructor [Root.GetFirstName],\nI believe that our training sessions together are at an end. You have taught me well and I thank you for it for I am a changed [From.GetManWoman].\n\nYour former apprentice,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTOPTA_CHI_186;Always glad to a fellow fighter of [From.Society.GetName].;;;;;;;;;;;;;x
-EVTDESC_CHI_187;Your training is over.\nYou've endured a lot of more or less relevant training techniques from your instructor but in the end it was worth it. You are better prepared for the battles ahead but you could always improve yourself more.;;;;;;;;;;;;;x
+EVTDESC_CHI_186;Instructor [Root.GetFirstName],\n\nI believe that our training sessions have come to an end. You have taught me well, and I thank you for it. I am a changed [From.GetManWoman].\n\nYour former apprentice,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTOPTA_CHI_186;Always glad to help a fellow fighter of [From.Society.GetName].;;;;;;;;;;;;;x
+EVTDESC_CHI_187;Your training is over.\nSome of your instructor's methods were more useful than others, but in the end it was worth it. You are better prepared for the battles ahead, even if there is always more to learn.;;;;;;;;;;;;;x
 EVTOPTA_CHI_187;Onward to Glory!;;;;;;;;;;;;;x
-EVTDESC_CHI_188;[Root.GetSocietyRank] [Root.GetFirstName],\nIt is with great regrets that I must announce you the end of your training sessions. I do not believe that you have the skills to understand my teachings. I hope you can find an instructor that can work better with you.\n\nSigned,\n[From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_188;[Root.GetSocietyRank] [Root.GetFirstName],\n\nIt is with great regret that I must put an end to your training sessions. I do not believe that you are able to understand my teachings. I hope you will find an instructor who suits you better.\n\nSigned,\n[From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_188;Incompetent.;;;;;;;;;;;;;x
-EVTDESC_CHI_189;[Root.GetSocietyRank] [Root.GetFirstName],\nIt is with great regrets that I must announce you the end of your training sessions. I do not believe that you can properly teach me your skills. I hope you will not take it personally.\n\nSigned,\n[From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_189;[Root.GetSocietyRank] [Root.GetFirstName],\n\nIt is with great regret that I must put an end to our training sessions. I do not believe that you can teach me your skills. I hope you will not take it personally.\n\nSigned,\n[From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_189;Coward.;;;;;;;;;;;;;x
 #
 mission_chivalry_hunt_heretic;Hunt a dangerous cult member;;;;;;;;;;;;;x 
@@ -1397,33 +1397,33 @@ mission_chivalry_hunt_heretic_fallback;Hunt a dangerous cult member;;;;;;;;;;;;;
 mission_chivalry_hunt_heretic_desc;Vile and dangerous individuals lurks in the shadows, practicing forbidden rituals and invoking false gods.\nHunt these misguided souls down!;;;;;;;;;;;;;x
 mission_chivalry_hunt_heretic_tooltip;Start the §YHunt Target§! event chain in the target's decision list.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_191;To the immediate attention of [Root.GetSocietyRank] [Root.GetFirstName].\nWe have just received a worrying report about a certain [chivalry_hunt_target.GetManWoman] close to your lands,[chivalry_hunt_target.GetTitledFirstName]. [chivalry_hunt_target.GetSheHeCap] is a dangerous cult member and must be dealt with in the most short delay.\n\nSmite [chivalry_hunt_target.GetHerHim] in the name of [From.Religion.GetHighGodName],\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x 
-EVTDESC_CHI_192;There has been rumors being whispered around you for quite some time about your actions. Witch, Cultist, Demon... You got used to to these nicknames. But now the worst has happened.\n[From.Society.GetName] has sent someone to deal with you, permanently.;;;;;;;;;;;;;x
-EVTDESC_CHI_192_custom;There has been rumors being whispered around you for quite some time about your actions. Witch, Cultist, Demon... You got used to to these nicknames. But now the worst has happened.\nThe [chivalry_holy_society_one_name.GetName] has sent someone to deal with you, permanently.;;;;;;;;;;;;;x
-EVTOPTA_CHI_192;Nothing a little ducat won't soothe.;;;;;;;;;;;;;x 
+EVTDESC_CHI_191;To the immediate attention of [Root.GetSocietyRank] [Root.GetFirstName],\n\nWe have received a worrying report about someone close to your lands, [chivalry_hunt_target.GetTitledFirstName]. [chivalry_hunt_target.GetSheHeCap] belongs to a dangerous cult and must be dealt with as soon as possible.\n\nSmite [chivalry_hunt_target.GetHerHim] in the name of [From.Religion.GetHighGodName],\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_192;For a long time there have been rumors about you. Witch, cultist, demon... you had grown used to those names. But now the worst has happened.\n[From.Society.GetName] has sent someone to deal with you, permanently.;;;;;;;;;;;;;x
+EVTDESC_CHI_192_custom;For a long time there have been rumors about you. Witch, cultist, demon... you had grown used to those names. But now the worst has happened.\nThe [chivalry_holy_society_one_name.GetName] has sent someone to deal with you, permanently.;;;;;;;;;;;;;x
+EVTOPTA_CHI_192;Nothing that a little gold won't soothe.;;;;;;;;;;;;;x
 chivalry_tooltip_hunt_bribe;Try to bribe the [From.GetSocietyRank].;;;;;;;;;;;;;x 
 EVTOPTB_CHI_192;I must flee!;;;;;;;;;;;;;x 
 EVTOPTC_CHI_192;You will regret this.;;;;;;;;;;;;;x 
 EVTOPTD_CHI_192;*Skip the Duel Engine*;;;;;;;;;;;;;x
 chivalry_tooltip_hunt_duel;Trigger a duel to the death.;;;;;;;;;;;;;x 
-EVTDESC_CHI_193;The worm is trying to avoid [From.GetHerHis] sentence by offering a meager material offering. There is no way such a derisory act could make amends for a life of sin!;;;;;;;;;;;;;x 
-EVTOPTA_CHI_193;Yes, yes it could!;;;;;;;;;;;;;x 
+EVTDESC_CHI_193;The worm is trying to buy [From.GetHerHis] way out with a meager offering. Such a paltry sum could never make amends for a life of sin!;;;;;;;;;;;;;x
+EVTOPTA_CHI_193;Yes. Yes, it could!;;;;;;;;;;;;;x
 EVTOPTB_CHI_193;Time to pass judgment!;;;;;;;;;;;;;x 
 EVTOPTC_CHI_193;*Skip the Duel Engine*;;;;;;;;;;;;;x
-EVTDESC_CHI_1931;The [From.GetSocietyRank] has accepted your noble present and left without making you anymore trouble. [From.GetSheHeCap] will most likely try to spin a story to this Grandmaster of [From.GetHerHis] to explain why you are still alive. You should be left alone for a time.;;;;;;;;;;;;;x 
-EVTOPTA_CHI_1931;Throwing ducats at problems do solve them.;;;;;;;;;;;;;x 
-EVTDESC_CHI_194;There was an incident in your court today. A [FromFrom.GetSocietyRank] of [FromFrom.Society.GetName] came for [From.GetFirstName]. The order could no longer tolerate [From.GetHerHis] actions but [From.GetSheHe] was able to flee successfully.;;;;;;;;;;;;;x 
-EVTDESC_CHI_194_custom;There was an incident in your court today. A [FromFrom.GetSocietyRank] of the [chivalry_holy_society_one_name.GetName] came for [From.GetFirstName]. The order could no longer tolerate [From.GetHerHis] actions but [From.GetSheHe] was able to flee successfully.;;;;;;;;;;;;;x 
+EVTDESC_CHI_1931;The [From.GetSocietyRank] has accepted your noble gift and left without giving you any more trouble. No doubt [From.GetSheHe] will tell [From.GetHerHis] Grand Master some story to explain why you are still alive. You should be left alone for a time.;;;;;;;;;;;;;x
+EVTOPTA_CHI_1931;Throwing gold at problems does solve them.;;;;;;;;;;;;;x
+EVTDESC_CHI_194;There was an incident at your court today. A [FromFrom.GetSocietyRank] of [FromFrom.Society.GetName] came for [From.GetFirstName]. The order could no longer tolerate [From.GetHerHis] actions, but [From.GetSheHe] managed to escape.;;;;;;;;;;;;;x
+EVTDESC_CHI_194_custom;There was an incident at your court today. A [FromFrom.GetSocietyRank] of [FromFrom.Society.GetName] came for [From.GetFirstName]. The order could no longer tolerate [From.GetHerHis] actions, but [From.GetSheHe] managed to escape.;;;;;;;;;;;;;x
 EVTOPTA_CHI_194;It can't be helped.;;;;;;;;;;;;;x 
-EVTDESC_CHI_1942;That is one slippery snake. [From.GetFirstName] was able to dodge and avoid you in the street. With your heavy equipments you are unable to catch [From.GetHerHim] and who know where [From.GetSheHe] will run to. with no knowledge of [From.GetHerHis] whereabout the mission is canceled.;;;;;;;;;;;;;x 
+EVTDESC_CHI_1942;That is one slippery snake. [From.GetFirstName] got away from you in the streets. In heavy armor you couldn't keep up with [From.GetHerHim], and who knows where [From.GetSheHe] will run to. With no idea of [From.GetHerHis] whereabouts, the mission is over.;;;;;;;;;;;;;x
 EVTOPTA_CHI_1942;We will get [From.GetHerHim] next time.;;;;;;;;;;;;;x 
-EVTDESC_CHI_1943;There was an incident in your court today. A [FromFrom.GetSocietyRank] of [FromFrom.Society.GetName] came for [From.GetFirstName]. The order could no longer tolerate [From.GetHerHis] actions. They hunted and executed [From.GetHerHim].;;;;;;;;;;;;;x 
-EVTDESC_CHI_1943_custom;There was an incident in your court today. A [FromFrom.GetSocietyRank] of the [chivalry_holy_society_one_name.GetName] came for [From.GetFirstName]. The order could no longer tolerate [From.GetHerHis] actions. They hunted and executed [From.GetHerHim].;;;;;;;;;;;;;x 
+EVTDESC_CHI_1943;There was an incident at your court today. A [FromFrom.GetSocietyRank] of [FromFrom.Society.GetName] came for [From.GetFirstName]. The order could no longer tolerate [From.GetHerHis] actions. They hunted [From.GetHerHim] down and executed [From.GetHerHim].;;;;;;;;;;;;;x
+EVTDESC_CHI_1943_custom;There was an incident at your court today. A [FromFrom.GetSocietyRank] of [FromFrom.Society.GetName] came for [From.GetFirstName]. The order could no longer tolerate [From.GetHerHis] actions. They hunted [From.GetHerHim] down and executed [From.GetHerHim].;;;;;;;;;;;;;x
 EVTOPTA_CHI_1943;One less threat.;;;;;;;;;;;;;x 
-EVTDESC_CHI_195;[From.GetTitledFirstName] hasn't run away and stand before you. Clearly unable to accept [Root.Religion.GetHighGodName]'s judgment, you will need to be the hammer of justice and strike [From.GetHerHim] down.;;;;;;;;;;;;;x 
-EVTOPTC_CHI_195;[From.GetSheHeCap] will be shown no mercy;;;;;;;;;;;;;x 
+EVTDESC_CHI_195;[From.GetTitledFirstName] did not run away and stands before you, still refusing the judgment of [Root.Religion.GetHighGodName]. You will have to be the hammer of justice and strike [From.GetHerHim] down.;;;;;;;;;;;;;x
+EVTOPTC_CHI_195;[From.GetSheHeCap] will be shown no mercy.;;;;;;;;;;;;;x
 EVTOPTD_CHI_195;*Skip the Duel Engine*;;;;;;;;;;;;;x
-EVTDESC_CHI_1951;That [From.GetSocietyRank] do not know what is good for [From.GetHerHim]. Instead of the easy way out with pockets full of ducats, [From.GetSheHe] stands [From.GetHerHis] ground and choose the path of pain.\n\nA duel is inevitable.;;;;;;;;;;;;;x 
+EVTDESC_CHI_1951;That [From.GetSocietyRank] does not know what is good for [From.GetHerHim]. Instead of leaving with pockets full of gold, [From.GetSheHe] stands [From.GetHerHis] ground and chooses the path of pain.\n\nA duel is inevitable.;;;;;;;;;;;;;x
 EVTOPTC_CHI_1951;[From.GetSheHeCap] will regret this!;;;;;;;;;;;;;x 
 EVTOPTC_CHI_1951;[From.GetSheHeCap] will regret this!;;;;;;;;;;;;;x 
 #
@@ -1432,35 +1432,35 @@ mission_chivalry_hunt_bounty_fallback;Bounty Hunter;;;;;;;;;;;;;x
 mission_chivalry_hunt_bounty_desc;There will always be lords too afraid to get their hands dirty, craven snakes with a lot of ducats and no honor. This is where we come in.\nOne of such coward paid a good sum of money for this head and we shall deliver it.;;;;;;;;;;;;;x
 mission_chivalry_hunt_bounty_tooltip;Start the §YHunt Target§! event chain in the target's decision list.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_201;To [Root.GetFirstName].\nI have the perfect opportunity for someone like you! I am such a busy person, my skills are so requested from all corners of the worlds that I have no time for minors tasks. This is why I'll let you hunt this [chivalry_hunt_target.GetManWoman], this isn't because I am scared, mind you.\nDo not let the reaper get [chivalry_hunt_target.GetTitledFirstName] before you,\n[From.GetFirstName];;;;;;;;;;;;;x 
-EVTDESC_CHI_202;A lord's life is not always easy. Despite all of your hard works there is always some people that are dissatisfied or that feel like they would make a better ruler than you. One of such person got impatient and untied his purse, because a bounty hunter is here for your head!;;;;;;;;;;;;;x
-EVTOPTA_CHI_202;Nothing a little ducat won't soothe.;;;;;;;;;;;;;x 
+EVTDESC_CHI_201;To [Root.GetFirstName],\n\nI have the perfect opportunity for you! My skills are in such demand in every corner of the world that I have no time for minor tasks, so I will let you hunt this one. It is not because I am scared, mind you.\n\nDo not let the reaper get to [chivalry_hunt_target.GetTitledFirstName] before you do,\n[From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_202;A lord's life is not always easy. However hard you work, there are always people who are unhappy with you, or who think they would make a better ruler. One of them has lost patience and opened a purse, because a bounty hunter is here for your head!;;;;;;;;;;;;;x
+EVTOPTA_CHI_202;Nothing that a little gold won't soothe.;;;;;;;;;;;;;x
 # chivalry_tooltip_hunt_bribe;Try to bribe the bounty hunter.;;;;;;;;;;;;;x 
 EVTOPTB_CHI_202;I must flee!;;;;;;;;;;;;;x 
 EVTOPTC_CHI_202;You will regret this.;;;;;;;;;;;;;x 
 EVTOPTD_CHI_202;*Skip the Duel Engine*;;;;;;;;;;;;;x
 # chivalry_tooltip_hunt_duel;Trigger a duel to the death.;;;;;;;;;;;;;x 
-EVTDESC_CHI_203;The bounty is trying to avoid [From.GetHerHis] fate by offering a small amount of ducats. There is no chance such a small amount of coins could make you avoid a good fight!;;;;;;;;;;;;;x 
-EVTOPTA_CHI_203;Yes, yes it could!;;;;;;;;;;;;;x 
+EVTDESC_CHI_203;Your target is trying to escape [From.GetHerHis] fate by offering you some gold. As if such a small sum could make you give up a good fight!;;;;;;;;;;;;;x
+EVTOPTA_CHI_203;Yes. Yes, it could!;;;;;;;;;;;;;x
 EVTOPTB_CHI_203;I will only accept payment in blood!;;;;;;;;;;;;;x
 EVTOPTC_CHI_203;*Skip the Duel Engine*;;;;;;;;;;;;;x 
-EVTDESC_CHI_2031;The dog has accepted your noble present and left without making you anymore trouble. [From.GetSheHeCap] will most likely try to spin a grand story of epic struggle to explain why you are still alive. You should be left alone for a time but your head still has a price on it.;;;;;;;;;;;;;x 
-EVTOPTA_CHI_2031;Throwing ducats at problems do solve them.;;;;;;;;;;;;;x 
-EVTDESC_CHI_204;There was an incident in your court today. A bounty hunter from [FromFrom.Society.GetName] came for [From.GetFirstName]. The courtier's life is apparently a problem for someone and they wasted a lot of ducats to end it as [From.GetSheHe] was able to flee successfully.;;;;;;;;;;;;;x 
+EVTDESC_CHI_2031;The dog has accepted your noble gift and left without giving you any more trouble. No doubt [From.GetSheHe] will tell a grand story of an epic struggle to explain why you are still alive. You should be left alone for a time, but there is still a price on your head.;;;;;;;;;;;;;x
+EVTOPTA_CHI_2031;Throwing gold at problems does solve them.;;;;;;;;;;;;;x
+EVTDESC_CHI_204;There was an incident at your court today. A bounty hunter from [FromFrom.Society.GetName] came for [From.GetFirstName]. Someone must have paid a lot of gold to be rid of [From.GetHerHim], and wasted it, because [From.GetSheHe] managed to escape.;;;;;;;;;;;;;x
 EVTOPTA_CHI_204;It can't be helped.;;;;;;;;;;;;;x 
-EVTDESC_CHI_2042;That is one slippery snake. [From.GetFirstName] was able to dodge and avoid you in the street. With your heavy equipments you are unable to catch [From.GetHerHim] and who know where he will run to. with no knowledge of [From.GetHerHis] whereabout the mission is canceled.;;;;;;;;;;;;;x 
+EVTDESC_CHI_2042;That is one slippery snake. [From.GetFirstName] got away from you in the streets. In heavy armor you couldn't keep up with [From.GetHerHim], and who knows where [From.GetSheHe] will run to. With no idea of [From.GetHerHis] whereabouts, the hunt is over.;;;;;;;;;;;;;x
 EVTOPTA_CHI_2042;Someone will get [From.GetHerHim] next time.;;;;;;;;;;;;;x 
-EVTDESC_CHI_2043;There was an incident in your court today. A bounty hunter from [FromFrom.Society.GetName] came for the life of [From.GetFirstName]. The courtier was apparently a problem for someone and they spent a lot of ducats to get rid of [From.GetHerHim].;;;;;;;;;;;;;x 
-EVTOPTA_CHI_2043;Where do they think this is?!.;;;;;;;;;;;;;x 
-EVTDESC_CHI_205;[From.GetTitledFirstName] hasn't run away and stand before you. This [From.GetManWoman] is brave indeed to accept your challenge despite [From.GetHerHis] obvious doom! This should be a good sport and pay you nicely.;;;;;;;;;;;;;x 
+EVTDESC_CHI_2043;There was an incident at your court today. A bounty hunter from [FromFrom.Society.GetName] came for [From.GetFirstName]. Someone must have wanted [From.GetHerHim] dead, and paid a lot of gold for it.;;;;;;;;;;;;;x
+EVTOPTA_CHI_2043;What do they think this place is?!;;;;;;;;;;;;;x
+EVTDESC_CHI_205;[From.GetTitledFirstName] did not run away and stands before you. It takes courage to accept your challenge when the end is so obvious! This should be good sport, and it will pay you nicely.;;;;;;;;;;;;;x
 EVTOPTA_CHI_205;For Glory!;;;;;;;;;;;;;x 
 EVTOPTB_CHI_205;*Skip the Duel Engine*;;;;;;;;;;;;;x
-EVTDESC_CHI_2051;This beast do not know what is good for [From.GetHerHim]. Instead of the easy way out with pockets full of ducats, [From.GetSheHe] stands [From.GetHerHis] ground and choose the path of pain.\n\nA duel is inevitable.;;;;;;;;;;;;;x 
+EVTDESC_CHI_2051;This beast does not know what is good for [From.GetHerHim]. Instead of leaving with pockets full of gold, [From.GetSheHe] stands [From.GetHerHis] ground and chooses the path of pain.\n\nA duel is inevitable.;;;;;;;;;;;;;x
 EVTOPTA_CHI_2051;[From.GetSheHeCap] will die like the dog [From.GetSheHe] is!;;;;;;;;;;;;;x 
 EVTOPTB_CHI_2051;*Skip the Duel Engine*;;;;;;;;;;;;;x
-EVTDESC_CHI_2072;It appears that the target of your bounty, [From.GetTitledFirstName], has cleared the bounty on [From.GetHerHis] head with a large sum of money.;;;;;;;;;;;;;x 
+EVTDESC_CHI_2072;[From.GetTitledFirstName], the target of your bounty, has paid a large sum of gold to have it lifted.;;;;;;;;;;;;;x
 EVTOPTC_CHI_2072;This game can be played both ways.;;;;;;;;;;;;;x 
-EVTDESC_CHI_208;The target of your bounty, [From.GetTitledFirstName], has drawn [From.GetHerHis] last breath as the bounty hunter announce his victory and pocket the ducats you had set aside previously.;;;;;;;;;;;;;x
+EVTDESC_CHI_208;[From.GetTitledFirstName], the target of your bounty, has drawn [From.GetHerHis] last breath. The bounty hunter announces the victory and pockets the gold you had set aside.;;;;;;;;;;;;;x
 EVTOPTA_CHI_208;Excellent.;;;;;;;;;;;;;x
 #
 mission_chivalry_win_battle;Lead your men into Battle;;;;;;;;;;;;;x
@@ -1468,52 +1468,52 @@ mission_chivalry_win_battle_fallback;Lead your men into Battle;;;;;;;;;;;;;x
 mission_chivalry_win_battle_desc;We do not have to wait for our enemies to attack us. Assemble your men and lead them to victory!;;;;;;;;;;;;;x
 mission_chivalry_win_battle_tooltip;Win a battle you initiated while leading one of the flanks.\nMembers of a Holy Order must attack an infidel army.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_211_HOLY;Good day to you, [Root.GetSocietyRank] [Root.GetFirstName].\nThe infidels never sleep, and neither shall we. Rouse your men's spirit and lead them to war for the glory of [Root.Religion.GetHighGodName].\n\nFight well,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_211_FIGHT;Greetings [Root.GetFirstName]!\nLet me share the best trick to improve yourself as a fighter... field experience! Gather some of your men and lead them onto the battlefield to a certain death, and glory!\nFight well,\n[From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_214_HOLY;To, [Root.GetSocietyRank] [Root.GetFirstName].\nI am pleased to see that you have brought divine justice on the infidels. Undoubtedly, they will think twice before retaliating.\n\nYou have earned a rest,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
-EVTDESC_CHI_214_FIGHT;To [Root.GetFirstName]!\nI heard that you were going to lead an army in person. I didn't think you had the guts. I am a bit scared to see that you survived and are getting stronger.\nMay we not meet in duel,\n[From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_211_HOLY;Good day to you, [Root.GetSocietyRank] [Root.GetFirstName].\n\nThe infidels never sleep, and neither shall we. Raise the spirits of your men and lead them to war for the glory of [Root.Religion.GetHighGodName].\n\nFight well,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_211_FIGHT;Greetings [Root.GetFirstName]!\n\nLet me share the best way to improve as a fighter: experience in the field! Gather some of your men and lead them onto the battlefield, to certain death and glory!\n\nFight well,\n[From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_214_HOLY;To [Root.GetSocietyRank] [Root.GetFirstName],\n\nI am pleased to see that you have brought divine justice to the infidels. They will think twice before they retaliate.\n\nYou have earned your rest,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_214_FIGHT;To [Root.GetFirstName]!\n\nI heard that you were going to lead an army in person. I didn't think you had the guts. Now I am a bit scared to see that you survived, and that you are getting stronger.\n\nMay we never meet in a duel,\n[From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_214;For [Root.Religion.GetHighGodName]!;;;;;;;;;;;;;x
-EVTOPTB_CHI_214;The strong never rest.!;;;;;;;;;;;;;x
+EVTOPTB_CHI_214;The strong never rest!;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_300_1;get rank 1;;;;;;;;;;;;;x#AI only, no actual text is needed
-EVTDESC_CHI_300_2;get rank 2;;;;;;;;;;;;;x
-EVTDESC_CHI_300_3;get rank 3;;;;;;;;;;;;;x
-EVTDESC_CHI_300_4;get rank 4;;;;;;;;;;;;;x
-EVTOPTA_CHI_300;OK;;;;;;;;;;;;;x
-EVTOPTB_CHI_300;OK;;;;;;;;;;;;;x
-EVTOPTC_CHI_300;OK;;;;;;;;;;;;;x
-EVTOPTD_CHI_300;OK;;;;;;;;;;;;;x
+EVTDESC_CHI_300_1;Your training has begun. As a page you clean armor, carry weapons and learn to look after your lord's equipment.;;;;;;;;;;;;;x
+EVTDESC_CHI_300_2;You have learned the basics, and the stables are now your charge. You look after the horses and take your first lessons in combat.;;;;;;;;;;;;;x
+EVTDESC_CHI_300_3;You are trusted to carry your lord's shield. You spend more time on the training ground than with your tutors, and it shows in both.;;;;;;;;;;;;;x
+EVTDESC_CHI_300_4;After years of service, there is little left to teach you. Your training is complete, and the orders will look on you with favor.;;;;;;;;;;;;;x
+EVTOPTA_CHI_300;I will work hard.;;;;;;;;;;;;;x
+EVTOPTB_CHI_300;I like the horses.;;;;;;;;;;;;;x
+EVTOPTC_CHI_300;I will not drop it.;;;;;;;;;;;;;x
+EVTOPTD_CHI_300;I am ready.;;;;;;;;;;;;;x
 EVTOPTE_CHI_300;OK;;;;;;;;;;;;;x
 EVTDESC_CHI_301;§Y[From.GetFirstName]§! has improved as a §Y[From.GetSquire]§!!;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_310;You arrange a meeting with some of the events organizers in order to challenge a member and increase your standing in [Root.Society.GetName].\nThese duels do not, usually, lead to death but they are nonetheless dangerous. A fighter with enough Prestige and [Root.GetMaalSocietyCurrency] to [Root.GetHerHis] name could try to leverage it to avoid the duel.;;;;;;;;;;;;;x
+EVTDESC_CHI_310;You meet with the organizers to arrange a challenge and raise your standing in [Root.Society.GetName].\nThese duels rarely end in death, but they are always dangerous. A fighter with enough Prestige and [Root.GetMaalSocietyCurrency] can use that influence to rise without drawing a blade.;;;;;;;;;;;;;x
 EVTOPTA_CHI_310;Ask for a duel.;;;;;;;;;;;;;x
-EVTOPTB_CHI_310;Use your influence to pass to the next rank.;;;;;;;;;;;;;x
+EVTOPTB_CHI_310;Use your influence to rise in rank.;;;;;;;;;;;;;x
 EVTOPTC_CHI_310;Abort the meeting.;;;;;;;;;;;;;x
-EVTDESC_CHI_3101;A Challenger has appeared!\n\nThe [From.GetSocietyRank] [From.GetFirstName] has issued an official duel request approved by the tournaments organizers. Losing or refusing the duel would both end in losing your rank within the [Root.Society.GetName].;;;;;;;;;;;;;x
+EVTDESC_CHI_3101;You have been challenged!\n\n[From.GetSocietyRank] [From.GetFirstName] has issued a formal challenge, and the organizers have approved it. If you lose or refuse, you will lose your rank within [Root.Society.GetName].;;;;;;;;;;;;;x
 EVTOPTA_CHI_3101;Bring me my sword!;;;;;;;;;;;;;x
 EVTOPTB_CHI_3101;I suddenly do not feel so well...;;;;;;;;;;;;;x
 chivalry_rank_down_tooltip;You will rank down to [From.GetSocietyRank].;;;;;;;;;;;;;x
-EVTDESC_CHI_3102_1_2;[From.GetFirstName] has accepted the duel, it is not like [From.GetSheHe] has any choices to begin with. Should you be victorious you will take his rank in [Root.Society.GetName].\nBut if you find defeat you will taste shame and humiliation.;;;;;;;;;;;;;x
-EVTDESC_CHI_3102_3;Greatness is at hand and so is the title of Champion. This fight will not be easy as a Champion superior experience make them stronger than they appear. Defeats at the hand of a champion is harsher than usual as all eyes are on you;;;;;;;;;;;;;x
+EVTDESC_CHI_3102_1_2;[From.GetFirstName] has accepted the duel. Not that [From.GetSheHe] had much of a choice. If you win, you will take [From.GetHerHis] rank in [Root.Society.GetName].\nIf you lose, everyone will hear about it.;;;;;;;;;;;;;x
+EVTDESC_CHI_3102_3;The title of Champion is within reach. This will not be easy, for the experience of a Champion counts for more than strength alone. All eyes are on you, and defeat here is harsher than usual.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3102;It is time!;;;;;;;;;;;;;x
-chivalry_duel_tutorial;Duels are won when a side reach 5 points or by killing your opponent.\nHitting or avoiding being hit give you §Yone point§!.\nCritically hitting or being critically missed give §Ytwo points§!.\nAfter a Critical, you can do an opportunity attack that §Ymay give one point§! to §Yeither opponent§!.;;;;;;;;;;;;;x
+chivalry_duel_tutorial;The first to reach 5 points, or to kill the other, wins the duel.\nHitting your opponent, or avoiding a hit, is worth §Yone point§!.\nA critical hit, or a critical miss by your opponent, is worth §Ytwo points§!.\nA critical also opens the way to a follow-up attack that §Ymay give one point§! to §Yeither side§!.;;;;;;;;;;;;;x
 chivalry_duel_type_score_from;Your score: [Root.chivalry_duel.GetValue] vs [From.chivalry_duel.GetValue] for your foe;;;;;;;;;;;;;x
 chivalry_duel_type_score_fromfrom;Your score: [Root.chivalry_duel.GetValue] vs [FromFrom.chivalry_duel.GetValue] for your foe;;;;;;;;;;;;;x
 chivalry_duel_type_wound;To First Blood;;;;;;;;;;;;;x
 chivalry_duel_type_death;To the Death;;;;;;;;;;;;;x
-EVTDESC_CHI_311_BASE;[Root.DuelTypeFrom]\n\nYour enemy is in front of you, looking directly at you and getting ready to receive your attack.;;;;;;;;;;;;;x
-EVTDESC_CHI_311_TURTLE;[Root.DuelTypeFrom]\n\nYour enemy is taking a Defensive Stance. [From.GetSheHeCap] is protecting himself from being critically hit but is easier to hit with a normal attack.;;;;;;;;;;;;;x
-EVTDESC_CHI_311_CLOSE;[Root.DuelTypeFrom]\n\nYour enemy is taking a Aggressive Stance. [From.GetSheHeCap] is coming directly at you, making the next attack more likely to be a critical hit.;;;;;;;;;;;;;x
-EVTDESC_CHI_311_SCREAM;[Root.DuelTypeFrom]\n\nYour enemy let out a battle cry. [From.GetSheHeCap] is forgoing all form of restraints and rush to you. This is a fairly dangerous action for both you and him, all attack are more likely to be critical.;;;;;;;;;;;;;x
-EVTDESC_CHI_311_BLIND;[Root.DuelTypeFrom]\n\nYour enemy close [From.GetHerHis] eyes. Perhaps [From.GetSheHe] is praying or underestimating you, but it makes [From.GetHerHim] unpredictable.;;;;;;;;;;;;;x
-EVTDESC_CHI_311_WOUNDED;After trading several blows, your enemy's weapon finally drew blood first.\n\nYou have lost this duel.;;;;;;;;;;;;;x
+EVTDESC_CHI_311_BASE;[Root.DuelTypeFrom]\n\nYour opponent stands in front of you, eyes on your weapon, ready for your attack.;;;;;;;;;;;;;x
+EVTDESC_CHI_311_TURTLE;[Root.DuelTypeFrom]\n\nYour opponent takes a defensive stance. [From.GetSheHeCap] is protected against critical hits, but easier to reach with a normal attack.;;;;;;;;;;;;;x
+EVTDESC_CHI_311_CLOSE;[Root.DuelTypeFrom]\n\nYour opponent takes an aggressive stance and comes straight at you. The next attack is more likely to be critical.;;;;;;;;;;;;;x
+EVTDESC_CHI_311_SCREAM;[Root.DuelTypeFrom]\n\nYour opponent lets out a battle cry and rushes at you without restraint. This is dangerous for both of you, as every attack is more likely to be critical.;;;;;;;;;;;;;x
+EVTDESC_CHI_311_BLIND;[Root.DuelTypeFrom]\n\nYour opponent closes [From.GetHerHis] eyes. Perhaps [From.GetSheHe] is praying, perhaps [From.GetSheHe] is mocking you, but it makes [From.GetHerHim] unpredictable.;;;;;;;;;;;;;x
+EVTDESC_CHI_311_WOUNDED;After a long exchange of blows, your opponent's weapon drew blood first.\n\nYou have lost this duel.;;;;;;;;;;;;;x
 EVTOPTA_CHI_311;Take a Defensive Stance.;;;;;;;;;;;;;x
 chivalry_duel_turtle_tooltip;Let your enemy attack. Lower the odds of critical hits and critical misses.;;;;;;;;;;;;;x
 EVTOPTB_CHI_311;Take an Offensive Stance.;;;;;;;;;;;;;x
 chivalry_duel_close_tooltip;Let your enemy attack. Raise the odds of critical hits and critical misses.;;;;;;;;;;;;;x
 EVTOPTH_CHI_311;Let out a Battle Cry.;;;;;;;;;;;;;x
-chivalry_duel_scream_tooltip;Let your enemy attack. Raise all the odds of critical and lower the odds of normal results.;;;;;;;;;;;;;x
+chivalry_duel_scream_tooltip;Let your enemy attack. Raise the odds of all critical results and lower the odds of normal ones.;;;;;;;;;;;;;x
 EVTOPTK_CHI_311;Close your eyes.;;;;;;;;;;;;;x
 chivalry_duel_blind_tooltip;Let your enemy attack. Randomly affect all odds.;;;;;;;;;;;;;x
 EVTOPTC_CHI_311;Swing your weapon.;;;;;;;;;;;;;x
@@ -1534,13 +1534,13 @@ EVTOPTL_CHI_311;Timidly strike.;;;;;;;;;;;;;x
 chivalry_duel_timid_tooltip;Normal Hit: §G++§!\nNormal Miss: §R---§!\nCritical Hit: §G++§!\nCritical Miss: §R-§!\nThis attack is more likely to hit the arms.;;;;;;;;;;;;;x
 EVTOPTM_CHI_311;This is going to be a long journey...;;;;;;;;;;;;;x
 EVTDESC_CHI_312;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] swings [From.GetHerHis] weapon at you!\n\nThis attack is more likely to hit the arms and legs.;;;;;;;;;;;;;x
-EVTDESC_CHI_313;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] swiftly do a lunge attack to you!\n\nThis attack is more likely to hit the arms and torso.;;;;;;;;;;;;;x
-EVTDESC_CHI_314;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] wildly flail [From.GetHerHis] weapon around while running in your direction!\n\nThis attack is more likely to hit the arms and legs.;;;;;;;;;;;;;x
-EVTDESC_CHI_315;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] does not take any chances and aim to land an easy attack!\n\nThis attack is more likely to hit the head and torso.;;;;;;;;;;;;;x
-EVTDESC_CHI_316;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] tooks one step back and then ran into a jump, aiming to slam [From.GetHerHis] weapon down on your head!\n\nThis attack is more likely to hit the head and torso.;;;;;;;;;;;;;x
-EVTDESC_CHI_317;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] was slowly taking swinging [From.GetHerHis] weapon at you before suddenly changing its trajectory!\n\nThis attack is more likely to hit the torso and legs.;;;;;;;;;;;;;x
-EVTDESC_CHI_318;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] aims to end it swiftly by targeting your head!\n\nThis attack is more likely to hit the head.;;;;;;;;;;;;;x
-EVTDESC_CHI_319;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] does a safe and timid attack in your direction!\n\nThis attack is more likely to hit the arms.;;;;;;;;;;;;;x
+EVTDESC_CHI_313;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] lunges at you!\n\nThis attack is more likely to hit the arms and torso.;;;;;;;;;;;;;x
+EVTDESC_CHI_314;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] runs at you, flailing [From.GetHerHis] weapon wildly!\n\nThis attack is more likely to hit the arms and legs.;;;;;;;;;;;;;x
+EVTDESC_CHI_315;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] takes no chances and goes for an easy hit!\n\nThis attack is more likely to hit the head and torso.;;;;;;;;;;;;;x
+EVTDESC_CHI_316;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] takes one step back, then leaps at you to bring [From.GetHerHis] weapon down on your head!\n\nThis attack is more likely to hit the head and torso.;;;;;;;;;;;;;x
+EVTDESC_CHI_317;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] starts a slow swing and suddenly changes its direction!\n\nThis attack is more likely to hit the torso and legs.;;;;;;;;;;;;;x
+EVTDESC_CHI_318;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] aims for your head, hoping to end this quickly!\n\nThis attack is more likely to hit the head.;;;;;;;;;;;;;x
+EVTDESC_CHI_319;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] makes a safe and timid attack in your direction!\n\nThis attack is more likely to hit the arms.;;;;;;;;;;;;;x
 EVTOPTA_CHI_31X_DODGE;Try to dodge.;;;;;;;;;;;;;x
 # chivalry_duel_dodge_tooltip;;;;;;;;;;;;;;x
 EVTOPTB_CHI_31X_COUNTER;Try to counter.;;;;;;;;;;;;;x
@@ -1548,87 +1548,87 @@ EVTOPTB_CHI_31X_COUNTER;Try to counter.;;;;;;;;;;;;;x
 EVTOPTC_CHI_31X_PARRY;Try to parry.;;;;;;;;;;;;;x
 # chivalry_duel_parry_tooltip;;;;;;;;;;;;;;x
 EVTOPTD_CHI_31X_YIELD;Admit defeat.;;;;;;;;;;;;;x
-chivalry_duel_yield_tooltip;Duels become more dangerous as they goes on, surrender before it is too late.;;;;;;;;;;;;;x
+chivalry_duel_yield_tooltip;Duels become more dangerous as they go on. Surrender before it is too late.;;;;;;;;;;;;;x
 chivalry_duel_yield_hunt;Your foe may still kill you.;;;;;;;;;;;;;x
 EVTOPTE_CHI_31X_YIELD;I... I must flee!;;;;;;;;;;;;;x
 EVTOPTF_CHI_31X_YIELD;Please, spare me!;;;;;;;;;;;;;x
 EVTOPTG_CHI_31X_YIELD;I underestimated [From.GetHerHim], time for a strategic retreat.;;;;;;;;;;;;;x
-EVTDESC_CHI_320_DODGE;[Root.DuelTypeFromFrom]\n\nYou timed your dodge at the last second perfectly and your foe put too much weight behind [FromFrom.GetHerHis] attack! [FromFrom.GetSheHeCap] stumbles and fall flat on [FromFrom.GetHerHis] face.;;;;;;;;;;;;;;x
-EVTDESC_CHI_320_COUNTER;[Root.DuelTypeFromFrom]\n\nLeaving yourself open until right before [FromFrom.GetHerHis] attack hit you is daring, but you succeeded in stopping the attack and chain in your own before [FromFrom.GetSheHe] has time to react!;;;;;;;;;;;;;;x
-EVTDESC_CHI_320_PARRY;[Root.DuelTypeFromFrom]\n\nYou were expecting that attack and waited for it. Your parry was so on time that your enemy's weapon is reverberating, you immediately push your foe back while [FromFrom.GetSheHe] is still trying to stop [FromFrom.GetHerHis] hand from shaking.;;;;;;;;;;;;;;x
-EVTDESC_CHI_323_DODGE;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] tried to dodge your attack but failed miserably! Your attack stunned [From.GetHerHim] and give you time to attack once more.;;;;;;;;;;;;;;x
-EVTDESC_CHI_323_COUNTER;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] tried to counter your attack but failed miserably! Your attack stunned [From.GetHerHim] and give you time to attack once more.;;;;;;;;;;;;;;x
-EVTDESC_CHI_323_PARRY;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] tried to parry your attack but failed miserably! Your attack stunned [From.GetHerHim] and give you time to attack once more.;;;;;;;;;;;;;;x
-EVTOPTA_CHI_32X;Do a quick and simple attack.;;;;;;;;;;;;;;x
+EVTDESC_CHI_320_DODGE;[Root.DuelTypeFromFrom]\n\nYou step aside at the last moment. Your opponent put too much weight behind the blow, stumbles and falls flat on [FromFrom.GetHerHis] face.;;;;;;;;;;;;;x
+EVTDESC_CHI_320_COUNTER;[Root.DuelTypeFromFrom]\n\nYou leave yourself open until the last moment. It was a risk, but you stop the blow and strike back before your opponent has time to react!;;;;;;;;;;;;;x
+EVTDESC_CHI_320_PARRY;[Root.DuelTypeFromFrom]\n\nYou were waiting for that attack. You parry so well that the weapon rings in your opponent's hand, and you push [FromFrom.GetHerHim] back before the shaking stops.;;;;;;;;;;;;;x
+EVTDESC_CHI_323_DODGE;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] tried to dodge your attack and failed miserably! The blow leaves [From.GetHerHim] stunned, and you have time to strike once more.;;;;;;;;;;;;;x
+EVTDESC_CHI_323_COUNTER;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] tried to counter your attack and failed miserably! The blow leaves [From.GetHerHim] stunned, and you have time to strike once more.;;;;;;;;;;;;;x
+EVTDESC_CHI_323_PARRY;[Root.DuelTypeFrom]\n\n[From.GetSheHeCap] tried to parry your attack and failed miserably! The blow leaves [From.GetHerHim] stunned, and you have time to strike once more.;;;;;;;;;;;;;x
+EVTOPTA_CHI_32X;Make a quick and simple attack.;;;;;;;;;;;;;x
 chivalry_duel_lowrisk_tooltip;Hit chances: §G+++§!\nAvoidance chances: §R-§!\nYour score chance: §G+§!\nFoe's score chance: §R---§!;;;;;;;;;;;;;;x
-EVTOPTB_CHI_32X;Do a normal attack.;;;;;;;;;;;;;;x
+EVTOPTB_CHI_32X;Make a normal attack.;;;;;;;;;;;;;x
 chivalry_duel_midrisk_tooltip;Hit chances: §G++§!\nAvoidance chances: §R--§!\nYour score chance: §G++§!\nFoe's score chance: §R--§!;;;;;;;;;;;;;;x
-EVTOPTC_CHI_32X;Do a extravagant attack.;;;;;;;;;;;;;;x
+EVTOPTC_CHI_32X;Make a flamboyant attack.;;;;;;;;;;;;;x
 chivalry_duel_hirisk_tooltip;Hit chances: §G+§!\nAvoidance chances: §R---§!\nYour score chance: §G+++§!\nFoe's score chance: §R-§!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3201;You §Gavoided the attack§! and §Gstroke back§!!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3202;Your foe §Ravoided the attack§! and §Rstroke back§!!;;;;;;;;;;;;;;x
+EVTDESC_CHI_3201;You §Gavoided the attack§! and §Gstruck back§!!;;;;;;;;;;;;;x
+EVTDESC_CHI_3202;Your foe §Ravoided the attack§! and §Rstruck back§!!;;;;;;;;;;;;;x
 EVTDESC_CHI_3203;You §Gavoided the attack§! and §Rmissed the follow-up§!!;;;;;;;;;;;;;;x
 EVTDESC_CHI_3204;Your foe §Ravoided the attack§! and §Gmissed the follow-up§!!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3211;You were §Gmissed§!!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3212;You have §Rmissed§!!;;;;;;;;;;;;;;x
+EVTDESC_CHI_3211;Your foe §Gmissed§!!;;;;;;;;;;;;;x
+EVTDESC_CHI_3212;You §Rmissed§!!;;;;;;;;;;;;;x
 EVTDESC_CHI_3221;You were §Rhit§!!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3222;You have §Ghit§!!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3231;You have §Gstunned§! and §Gstroke again§!!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3232;Your foe §Rstunned you§! and §Rstroke you again§!!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3233;You have §Gstunned§! and §Rmissed the follow-up§!!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3234;Your foe §Rstunned you§! and §Gmissed the follow-up§!!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3261_PRET;The duel has come to an abrupt end. Your foe [From.GetFirstName] died in the course of the battle.\nVictory and [From.GetHerHis] rank are yours but killing a fellow member is not something that will bring you glory.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3261_FOE;The duel has come to an abrupt end. The challenger [From.GetFirstName] died in the course of the battle, most likely a result of [From.GetHerHis] inexperience.\nVictory is yours but killing a fellow member is not something that will bring you glory.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3261_FOE_CHAMP;The duel has come to an abrupt end. The challenger [From.GetFirstName] died in the course of trying to steal the title of champion from you. Trying to reach the sun is not for weaklings, [From.GetSheHe] got what [From.GetSheHe] deserved.\nVictory is yours but killing a fellow member is not something that will bring you glory.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3261_DEATH;This duel to the death has come to an abrupt end. Your foe [From.GetFirstName] died at the end of your blade. You resume your journey after a short rest.;;;;;;;;;;;;;;x 
-EVTDESC_CHI_3261_HUNTED;This duel to the death has come to an abrupt end. Your target [From.GetFirstName] died at the end of your blade. Justice is served and you will be rewarded.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3261_HUNTER;This duel to the death has come to an abrupt end. You survived the assault and [From.GetFirstName] died at the end of your blade.\n\nYou are safe, for now.;;;;;;;;;;;;;;x
+EVTDESC_CHI_3222;You §Ghit§! your foe!;;;;;;;;;;;;;x
+EVTDESC_CHI_3231;You §Gstunned§! your foe and §Gstruck again§!!;;;;;;;;;;;;;x
+EVTDESC_CHI_3232;Your foe §Rstunned you§! and §Rstruck you again§!!;;;;;;;;;;;;;x
+EVTDESC_CHI_3233;You §Gstunned§! your foe but §Rmissed the follow-up§!!;;;;;;;;;;;;;x
+EVTDESC_CHI_3234;Your foe §Rstunned you§! but §Gmissed the follow-up§!!;;;;;;;;;;;;;x
+EVTDESC_CHI_3261_PRET;The duel ends abruptly: [From.GetFirstName] is dead.\nVictory and [From.GetHerHis] rank are yours, but killing a fellow member will bring you no glory.;;;;;;;;;;;;;x
+EVTDESC_CHI_3261_FOE;The duel ends abruptly: [From.GetFirstName], who challenged you, is dead. [From.GetSheHeCap] was not ready for this.\nVictory is yours, but killing a fellow member will bring you no glory.;;;;;;;;;;;;;x
+EVTDESC_CHI_3261_FOE_CHAMP;The duel ends abruptly: [From.GetFirstName] died trying to take the title of Champion from you. Not everyone can reach for the sun.\nVictory is yours, but killing a fellow member will bring you no glory.;;;;;;;;;;;;;x
+EVTDESC_CHI_3261_DEATH;The duel to the death is over, and [From.GetFirstName] lies at your feet. After a short rest, you resume your journey.;;;;;;;;;;;;;x
+EVTDESC_CHI_3261_HUNTED;The duel to the death is over, and [From.GetFirstName], whom you were sent to find, lies at your feet. Justice is served, and you will be rewarded.;;;;;;;;;;;;;x
+EVTDESC_CHI_3261_HUNTER;The duel to the death is over. You survived the attempt on your life, and [From.GetFirstName] lies at your feet.\n\nYou are safe, for now.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3261;A bitter victory.;;;;;;;;;;;;;;x
 EVTOPTB_CHI_3261;Unfortunate.;;;;;;;;;;;;;;x
 EVTOPTC_CHI_3261;[From.GetSheHeCap] should have known better than to challenge me.;;;;;;;;;;;;;;x
 EVTOPTD_CHI_3261;The deed is done.;;;;;;;;;;;;;;x
 EVTOPTE_CHI_3261;Wealth and Glory are mine!;;;;;;;;;;;;;;x
 #forget maybe not make all of these so similar
-EVTDESC_CHI_3262_PRET;The duel was not going in your favor, your foe had the upper hand for a while but now is your chance as you can spot a weakness in the defense. You strike for the win... only to see a glimpse of light reflection from the blade going for your neck. Your adversary fooled you and now is the time to pay the price of your inexperience.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3262_FOE;The duel was not going in your favor, your foe had the upper hand for a while but now is your chance as you can spot a weakness in the defense. You strike for the win... only to see a glimpse of light reflection from the blade going for your neck. Your adversary fooled you and now is the time to pay the price of underestimating the challenger.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3262_DEATH;The duel was not going in your favor, your foe had the upper hand for a while but now is your chance as you can spot a weakness in the defense. You aim to strike the lethal blow... only to see a glimpse of light reflection from the blade going for your neck. Your adversary fooled you and now is the time to pay the price of underestimating your challenger.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3262_HUNTED;The duel was not going in your favor, your foe had the upper hand for a while but now is your chance as you can spot a weakness in the defense. You aim to strike the lethal blow... only to see a glimpse of light reflection from the blade going for your neck. Your adversary fooled you and now is the time to pay the price of underestimating your target.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3262_HUNTER;The duel was not going in your favor, your foe had the upper hand for a while but now is your chance as you can spot a weakness in the defense. You aim to strike the lethal blow... only to see a glimpse of light reflection from the blade going for your neck. Your adversary fooled you and now is the time to pay the price of underestimating the [FromFrom.GetSocietyRank].;;;;;;;;;;;;;;x
+EVTDESC_CHI_3262_PRET;Your opponent had the upper hand for most of the duel, but at last you see an opening. You strike for the win... and catch only the glint of a blade on its way to your neck. It was a trap, and you will pay for your inexperience.;;;;;;;;;;;;;x
+EVTDESC_CHI_3262_FOE;Your opponent had the upper hand for most of the duel, but at last you see an opening. You strike for the win... and catch only the glint of a blade on its way to your neck. It was a trap, and you will pay for underestimating the challenger.;;;;;;;;;;;;;x
+EVTDESC_CHI_3262_DEATH;Your opponent had the upper hand for most of the duel, but at last you see an opening. You aim for the lethal blow... and catch only the glint of a blade on its way to your neck. It was a trap, and you will pay for underestimating your challenger.;;;;;;;;;;;;;x
+EVTDESC_CHI_3262_HUNTED;Your prey had the upper hand for most of the duel, but at last you see an opening. You aim for the lethal blow... and catch only the glint of a blade on its way to your neck. It was a trap, and you will pay for underestimating your target.;;;;;;;;;;;;;x
+EVTDESC_CHI_3262_HUNTER;Your attacker had the upper hand for most of the duel, but at last you see an opening. You aim for the lethal blow... and catch only the glint of a blade on its way to your neck. It was a trap, and you will pay for underestimating the [FromFrom.GetSocietyRank].;;;;;;;;;;;;;x
 EVTOPTA_CHI_3262;No! I can still achieve so much more!;;;;;;;;;;;;;;x
-EVTOPTB_CHI_3262;Me? At the hand of this whelp?!;;;;;;;;;;;;;;x
+EVTOPTB_CHI_3262;Me? At the hands of this whelp?!;;;;;;;;;;;;;x
 EVTOPTC_CHI_3262;No! This can't...!;;;;;;;;;;;;;;x
-EVTDESC_CHI_327_1_PRET;Victory is yours!\nThe referees has stopped the fight and declared you as the victor. You can now be considered a Veteran while your defeated foe will be shamed and will be considered to be of lowly Novice rank.;;;;;;;;;;;;;;x
-EVTDESC_CHI_327_2_PRET;Victory is yours!\nThe referees has stopped the fight and declared you as the victor. You can now be considered a Pretender to the title of Champion while your defeated foe will be shamed and will be considered unworthy of being a Pretender.;;;;;;;;;;;;;;x
-EVTDESC_CHI_327_3_PRET;Victory is yours!!!\nThe referees has stopped the fight and declared you as the victor. You are now the Champion while your defeated foe will be shamed and will be return to be a simple Pretender seeking to reach your height. The title is very contested and you will need to stay in perfect shape to survive the horde of challengers.;;;;;;;;;;;;;;x
-EVTDESC_CHI_327_2_FOE;Victory is yours!\nThe referees has stopped the fight and declared you as the victor. The Novice had no chance against a Veteran like you and will need to train again to wash the shame of defeat in order to challenge someone once more.;;;;;;;;;;;;;;x
-EVTDESC_CHI_327_3_FOE;Victory is yours!\nThe referees has stopped the fight and declared you as the victor. The Veteran had no chance against a someone who is to be the next champion and will need to train again to wash the shame of defeat in order to challenge someone once more.;;;;;;;;;;;;;;x
-EVTDESC_CHI_327_4_FOE;Victory is yours!\nThe referees has stopped the fight and declared you as the victor. The Pretender had no chance against you, the Grand Champion, and will need to train again to wash the shame of defeat in order to challenge you once more.;;;;;;;;;;;;;;x
+EVTDESC_CHI_327_1_PRET;Victory is yours!\nThe referees have stopped the fight in your favor. From now on you are a Veteran, while your opponent falls back to the lowly rank of Novice.;;;;;;;;;;;;;x
+EVTDESC_CHI_327_2_PRET;Victory is yours!\nThe referees have stopped the fight in your favor. From now on you are a Pretender to the title of Champion, a rank your opponent is no longer worthy of.;;;;;;;;;;;;;x
+EVTDESC_CHI_327_3_PRET;Victory is yours!!!\nThe referees have stopped the fight in your favor. You are the new Champion, and the old one is a Pretender once more. Many want this title, so stay in perfect shape: the challengers will come.;;;;;;;;;;;;;x
+EVTDESC_CHI_327_2_FOE;Victory is yours!\nThe referees have stopped the fight in your favor. The Novice never had a chance against a Veteran like you, and will need long training before daring to challenge anyone again.;;;;;;;;;;;;;x
+EVTDESC_CHI_327_3_FOE;Victory is yours!\nThe referees have stopped the fight in your favor. The Veteran never had a chance against the one who may be the next Champion, and will need long training before daring to challenge anyone again.;;;;;;;;;;;;;x
+EVTDESC_CHI_327_4_FOE;Victory is yours!\nThe referees have stopped the fight in your favor. The Pretender never had a chance against the Grand Champion, and will need long training before daring to challenge you again.;;;;;;;;;;;;;x
 EVTOPTA_CHI_327;One step closer to greatness.;;;;;;;;;;;;;;x
 EVTOPTB_CHI_327;The glory is now mine!;;;;;;;;;;;;;;x
 EVTOPTC_CHI_327;[From.GetSheHeCap] still has much to learn.;;;;;;;;;;;;;;x
 EVTOPTD_CHI_327;A predictable result.;;;;;;;;;;;;;;x
-EVTDESC_CHI_328_1_PRET;You were defeated.\nThe referees has stopped the fight and declared your opponent as the victor. As the challenger you will not go down in ranks but losing in a duel you initiated is still shameful. You will have to train harder to become a battle-hardened Veteran.;;;;;;;;;;;;;;x
-EVTDESC_CHI_328_2_PRET;You were defeated.\nThe referees has stopped the fight and declared your opponent as the victor. As the challenger you will not go down in ranks but losing in a duel you initiated is still shameful. If you are unable to defeat a Pretender you'll never be able to beat the Champion, time to train up.;;;;;;;;;;;;;;x
-EVTDESC_CHI_328_3_PRET;You were defeated.\nThe referees has stopped the fight and declared your opponent as the victor. As the challenger you will not go down in ranks but losing in a duel you initiated is still shameful. The title of Champion is still out of your grasp but it is only a matter of time.;;;;;;;;;;;;;;x
-EVTDESC_CHI_328_2_FOE;You were defeated.\nThe referees has stopped the fight and declared your opponent as the victor. This mean that you are no longer considered a Veteran, being defeated by a simple Novice, you are back at sqaure one and will need to rise again.;;;;;;;;;;;;;;x
-EVTDESC_CHI_328_3_FOE;You were defeated.\nThe referees has stopped the fight and declared your opponent as the victor. This mean that you are no longer a Pretender to the title of Champion, you are still considered skilled nonetheless and will be seen as a Veteran from now on.;;;;;;;;;;;;;;x
-EVTDESC_CHI_328_4_FOE;You were defeated...\nThe referees has stopped the fight and declared your opponent as the victor. This mean that you are no longer the Grand Champion of the [From.Society.GetName]. As the previous champion you will still be considered a worthy foe for the new one and stay as a Pretender;;;;;;;;;;;;;;x
+EVTDESC_CHI_328_1_PRET;You were defeated.\nThe referees have stopped the fight in favor of your opponent. As the challenger you keep your rank, but losing a duel you asked for is still shameful. You must train harder to become a Veteran.;;;;;;;;;;;;;x
+EVTDESC_CHI_328_2_PRET;You were defeated.\nThe referees have stopped the fight in favor of your opponent. As the challenger you keep your rank, but losing a duel you asked for is still shameful. If you can't defeat a Pretender, you will never defeat the Champion.;;;;;;;;;;;;;x
+EVTDESC_CHI_328_3_PRET;You were defeated.\nThe referees have stopped the fight in favor of your opponent. As the challenger you keep your rank, but losing a duel you asked for is still shameful. The title of Champion must wait for another day.;;;;;;;;;;;;;x
+EVTDESC_CHI_328_2_FOE;You were defeated.\nThe referees have stopped the fight in favor of your opponent. A Novice has taken your rank of Veteran. You are back at square one and will have to rise again.;;;;;;;;;;;;;x
+EVTDESC_CHI_328_3_FOE;You were defeated.\nThe referees have stopped the fight in favor of your opponent. You are no longer a Pretender to the title of Champion, but nobody doubts your skill, and you will still be counted among the Veterans.;;;;;;;;;;;;;x
+EVTDESC_CHI_328_4_FOE;You were defeated...\nThe referees have stopped the fight in favor of your opponent. You are no longer the Grand Champion of [From.Society.GetName]. The new one will still see you as a worthy foe, and you remain a Pretender.;;;;;;;;;;;;;x
 EVTOPTA_CHI_328;I will do better next time.;;;;;;;;;;;;;;x
 EVTOPTB_CHI_328;You won't be the same next time!;;;;;;;;;;;;;;x
 EVTOPTC_CHI_328;I'll come back stronger.;;;;;;;;;;;;;;x
-EVTOPTD_CHI_328;No! I am the champion!.;;;;;;;;;;;;;;x
-EVTDESC_CHI_329_1_PRET;Victory is yours!\nYour foe has yielded and declared you as the victor. You will rank up to Veteran while your milk drinking foe will be shamed into being a Novice for yielding before the fight ended.;;;;;;;;;;;;;;x
-EVTDESC_CHI_329_2_PRET;Victory is yours!\nYour foe has yielded and declared you as the victor. You will rank up to Pretender while your milk drinking foe will be shamed out of being a Pretender for yielding before the fight ended.;;;;;;;;;;;;;;x
-EVTDESC_CHI_329_3_PRET;Victory is yours!!!\nYour foe has yielded and declared you as the victor. You will become the new Champion by default while the previous milk drinking Champion will be shamed back into being a simple for yielding before the fight ended.;;;;;;;;;;;;;;x
-EVTDESC_CHI_329_2_FOE;Victory is yours!\nYour foe has yielded and declared you as the victor. You will stay a Veteran while your milk drinking foe will be shamed into staying a Novice for yielding before the fight ended.;;;;;;;;;;;;;;x
-EVTDESC_CHI_329_3_FOE;Victory is yours!\nYour foe has yielded and declared you as the victor. You will still be a pretender to the title of Champion while your milk drinking foe will be shamed as a Veteran for yielding before the fight ended.;;;;;;;;;;;;;;x
-EVTDESC_CHI_329_4_FOE;Victory is yours!\nYour foe has yielded and declared you as the victor. You will keep your title of Champion while the previous milk drinking Pretender will be shamed to stay a simple Pretender for yielding before the fight ended.;;;;;;;;;;;;;;x
-EVTDESC_CHI_329_PILGRIM_YIELD;Victory is yours!\nYour foe has yielded and declared you as the victor. You resume your journey while your foe try to stanch the flow of his own blood.;;;;;;;;;;;;;;x
-EVTDESC_CHI_329_HUNT_UNLAND_HOLY;Victory is yours!\nYour foe has yielded and try to flee for [From.GetHerHis] dear life like the coward [From.GetSheHe] is. [From.GetHerHisCap] assets are confiscated and [From.GetHerHis] reputation is left in disarray, [From.GetSheHe] is unlikely to be able work from the shadow of a secret society for a while.;;;;;;;;;;;;;;x
-EVTDESC_CHI_329_HUNT_LAND_HOLY;Victory is yours!\nYour foe has yielded and beg you to spare [From.GetHerHis] dear life like the coward [From.GetSheHe] is. [From.GetHerHisCap] assets are confiscated and [From.GetHerHis] reputation is left in disarray, [From.GetSheHe] is unlikely to be able work from the shadow of a secret society for a while.;;;;;;;;;;;;;;x
-EVTDESC_CHI_329_HUNT_UNLAND_BOUNTY;Victory is yours!\nYour foe has yielded and beg you to spare [From.GetHerHis] dear life like the coward [From.GetSheHe] is. Unfortunately, this would mean that your bounty still live and it is not glorious. But it is still more money than what [From.GetHerHis] head would have paid.;;;;;;;;;;;;;;x
-EVTDESC_CHI_329_HUNT_LAND_BOUNTY;Victory is yours!\nYour foe has yielded and beg you to spare [From.GetHerHis] dear life like the coward [From.GetSheHe] is. Unfortunately, this would mean that your bounty still live and it is not glorious. But it is still more money than what [From.GetHerHis] head would have paid.;;;;;;;;;;;;;;x
-EVTDESC_CHI_329_HUNTER;Victory is yours!\nYour foe has yielded and ran for [From.GetHerHis] dear life like the coward [From.GetSheHe] is. With this threat gone you are now safe, for the moment.;;;;;;;;;;;;;;x
+EVTOPTD_CHI_328;No! I am the Champion!;;;;;;;;;;;;;x
+EVTDESC_CHI_329_1_PRET;Victory is yours!\nYour opponent has yielded. You rise to Veteran, while [From.GetFirstName] becomes a Novice for giving up before the fight was over.;;;;;;;;;;;;;x
+EVTDESC_CHI_329_2_PRET;Victory is yours!\nYour opponent has yielded. You rise to Pretender, while [From.GetFirstName] loses that rank for giving up before the fight was over.;;;;;;;;;;;;;x
+EVTDESC_CHI_329_3_PRET;Victory is yours!!!\nThe Champion has yielded. The title is yours, while [From.GetFirstName] is a simple Pretender again for giving up before the fight was over.;;;;;;;;;;;;;x
+EVTDESC_CHI_329_2_FOE;Victory is yours!\nYour opponent has yielded. You remain a Veteran, while [From.GetFirstName] remains a Novice, now with the shame of giving up before the fight was over.;;;;;;;;;;;;;x
+EVTDESC_CHI_329_3_FOE;Victory is yours!\nYour opponent has yielded. You remain a Pretender to the title of Champion, while [From.GetFirstName] remains a Veteran, now with the shame of giving up before the fight was over.;;;;;;;;;;;;;x
+EVTDESC_CHI_329_4_FOE;Victory is yours!\nYour opponent has yielded. You remain the Champion, while [From.GetFirstName] remains a Pretender, now with the shame of giving up before the fight was over.;;;;;;;;;;;;;x
+EVTDESC_CHI_329_PILGRIM_YIELD;Victory is yours!\nYour opponent has yielded. You resume your journey while [From.GetSheHe] tries to stop the bleeding.;;;;;;;;;;;;;x
+EVTDESC_CHI_329_HUNT_UNLAND_HOLY;Victory is yours!\nYour foe has yielded and runs for [From.GetHerHis] life. [From.GetHerHisCap] assets are confiscated and [From.GetHerHis] reputation is ruined. It will be a long time before [From.GetSheHe] can work in the shadows of a secret society again.;;;;;;;;;;;;;x
+EVTDESC_CHI_329_HUNT_LAND_HOLY;Victory is yours!\nYour foe has yielded and begs you to spare [From.GetHerHis] life. [From.GetHerHisCap] assets are confiscated and [From.GetHerHis] reputation is ruined. It will be a long time before [From.GetSheHe] can work in the shadows of a secret society again.;;;;;;;;;;;;;x
+EVTDESC_CHI_329_HUNT_UNLAND_BOUNTY;Victory is yours!\nYour foe has yielded and begs you to spare [From.GetHerHis] life. There is little glory in a bounty that still breathes, but [From.GetSheHe] offers more gold than [From.GetHerHis] head would have paid.;;;;;;;;;;;;;x
+EVTDESC_CHI_329_HUNT_LAND_BOUNTY;Victory is yours!\nYour foe has yielded and begs you to spare [From.GetHerHis] life. There is little glory in a bounty that still breathes, but [From.GetSheHe] offers more gold than [From.GetHerHis] head would have paid.;;;;;;;;;;;;;x
+EVTDESC_CHI_329_HUNTER;Victory is yours!\nYour attacker has yielded and runs for [From.GetHerHis] life. You are safe, for the moment.;;;;;;;;;;;;;x
 EVTOPTA_CHI_329;A victory is a victory.;;;;;;;;;;;;;;x
 EVTOPTB_CHI_329;A bit anticlimactic.;;;;;;;;;;;;;;x
 EVTOPTC_CHI_329;The only reasonable decision [From.GetSheHe] made today.;;;;;;;;;;;;;;x
@@ -1638,244 +1638,244 @@ EVTOPTF_CHI_329;Death to the wicked!;;;;;;;;;;;;;;x
 EVTOPTG_CHI_329;Everyone has a price.;;;;;;;;;;;;;;x
 EVTOPTH_CHI_329;Die well.;;;;;;;;;;;;;;x
 EVTOPTI_CHI_329;And you better not come back!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3291;[From.GetFirstName] has refused your challenge! By the rules of [From.Society.GetName], [From.GetSheHe] forfeits [From.GetHerHis] standing and rank to you.;;;;;;;;;;;;;;x
+EVTDESC_CHI_3291;[From.GetFirstName] has refused your challenge! By the rules of [From.Society.GetName], [From.GetSheHe] forfeits [From.GetHerHis] rank to you.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3291;Coward!;;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_330;You've interviewed severals fighters of [Root.Society.GetName] in order to recruit someone to command your armies. Your search has lead you to [chivalry_event_commander.GetFirstName], who look skilled and has agreed to fight under your banner.;;;;;;;;;;;;;;x
+EVTDESC_CHI_330;You have interviewed several fighters of [Root.Society.GetName], looking for someone to command your armies. Your search has led you to [chivalry_event_commander.GetFirstName], who looks skilled and has agreed to fight under your banner.;;;;;;;;;;;;;x
 EVTOPTA_CHI_330;I shall make good use of [chivalry_event_commander.GetHerHis] skills.;;;;;;;;;;;;;;x
-EVTOPTB_CHI_330;[chivalry_event_commander.GetSheHeCap] will replace a previous commander..;;;;;;;;;;;;;;x
+EVTOPTB_CHI_330;[chivalry_event_commander.GetSheHeCap] will replace another commander.;;;;;;;;;;;;;x
 IS_CHIVALRY_LEADER;Is the leader of a chivalric society;;;;;;;;;;;;;;x
-EVTDESC_CHI_331;You've interviewed severals knights of [Root.Society.GetName] in order to recruit someone to command your armies against the infidels. Your search has lead you to [chivalry_event_commander.GetFirstName], who look skilled and has agreed to fight under your banner.;;;;;;;;;;;;;;x
-EVTDESC_CHI_331_custom;You've interviewed severals knights of the [chivalry_holy_society_one_name.GetName] in order to recruit someone to command your armies against the infidels. Your search has lead you to [chivalry_event_commander.GetFirstName], who look skilled and has agreed to fight under your banner.;;;;;;;;;;;;;;x
-EVTOPTA_CHI_331;I shall make good use of his skills.;;;;;;;;;;;;;;x
-EVTOPTB_CHI_331;[From.GetSheHeCap] will replace a previous commander.;;;;;;;;;;;;;;x
-EVTDESC_CHI_332;You leave your realm in the hand of your capable regent and left on a grand warrior pilgrimage in order to refine your skills as a warrior. It will be a dangerous journey and you may not finish it unscathed, but you will return a [From.GetManWoman] changed, stronger or maimed.;;;;;;;;;;;;;;x
+EVTDESC_CHI_331;You have interviewed several knights of [Root.Society.GetName], looking for someone to command your armies against the infidels. Your search has led you to [chivalry_event_commander.GetFirstName], who looks skilled and has agreed to fight under your banner.;;;;;;;;;;;;;x
+EVTDESC_CHI_331_custom;You have interviewed several knights of the [chivalry_holy_society_one_name.GetName], looking for someone to command your armies against the infidels. Your search has led you to [chivalry_event_commander.GetFirstName], who looks skilled and has agreed to fight under your banner.;;;;;;;;;;;;;x
+EVTOPTA_CHI_331;I shall make good use of [chivalry_event_commander.GetHerHis] skills.;;;;;;;;;;;;;x
+EVTOPTB_CHI_331;[chivalry_event_commander.GetSheHeCap] will replace another commander.;;;;;;;;;;;;;x
+EVTDESC_CHI_332;You leave your realm in the hands of a capable regent and set out on a grand warrior pilgrimage to improve your skills. It will be a dangerous journey, and you may not finish it unscathed, but you will return a changed [Root.GetManWoman], stronger or maimed.;;;;;;;;;;;;;x
 EVTOPTA_CHI_332;To adventure!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3321;Your journey has come to an end. It was not easy and you have faced several challenges that gave you experience, scars and skills. Such pilgrimages do not come often and perhaps you will find the opportunity to go forth again. But now is the time to rest.;;;;;;;;;;;;;;x
+EVTDESC_CHI_3321;Your journey has come to an end. It was not easy, and it left you with experience, scars and skills. Pilgrimages like this do not come often, and perhaps one day you will set out again. But now it is time to rest.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3321;I am home.;;;;;;;;;;;;;;x
-EVTDESC_CHI_333;You leave your realm in the hand of your capable regent and left on a grand warrior pilgrimage in order to refine your skills as a warrior and to learn more about the faith and [Root.Religion.GetName]. It will be a dangerous journey and you may not finish it unscathed, but you will return a [Root.GetManWoman] changed, stronger or maimed.;;;;;;;;;;;;;;x
+EVTDESC_CHI_333;You leave your realm in the hands of a capable regent and set out on a grand warrior pilgrimage to improve your skills and learn more about the [Root.Religion.GetName] faith. It will be a dangerous journey, and you may not finish it unscathed, but you will return a changed [Root.GetManWoman], stronger or maimed.;;;;;;;;;;;;;x
 EVTOPTA_CHI_333;May [Root.Religion.GetHighGodName] watch over me.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3331;Your journey has come to an end. It was not easy and you have faced several challenges that gave you experience, scars and skills. Such pilgrimages do not come often and perhaps you will find the opportunity to go forth again. But now is the time to rest.;;;;;;;;;;;;;;x
+EVTDESC_CHI_3331;Your journey has come to an end. It was not easy, and it left you with experience, scars and skills. Pilgrimages like this do not come often, and perhaps one day you will set out again. But now it is time to rest.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3331;I am home.;;;;;;;;;;;;;;x
-EVTDESC_CHI_334_INFIDEL;While walking the road you see a group of people who stopped walking in the distance. Upon getting closer you see that there is two groups in facts, some wandering merchants being attacked by infidels! As you went on this journey to gain field experience this is a good opportunity, however it can be dangerous.;;;;;;;;;;;;;;x
-EVTDESC_CHI_334_BANDIT;While walking the road you see a group of people who stopped walking in the distance. Upon getting closer you see that there is two groups in facts, some wandering merchants being attacked by bandits! As you went on this journey to gain field experience this is a good opportunity, however it can be dangerous.;;;;;;;;;;;;;;x
-EVTOPTA_CHI_334;Charge by yourself!;;;;;;;;;;;;;;x
+EVTDESC_CHI_334_INFIDEL;You see a group of people standing on the road in the distance. As you get closer, you realize that there are two groups: wandering merchants, and the infidels who are attacking them! You came on this journey to gain experience, and this is a good opportunity, but it could be dangerous.;;;;;;;;;;;;;x
+EVTDESC_CHI_334_BANDIT;You see a group of people standing on the road in the distance. As you get closer, you realize that there are two groups: wandering merchants, and the bandits who are attacking them! You came on this journey to gain experience, and this is a good opportunity, but it could be dangerous.;;;;;;;;;;;;;x
+EVTOPTA_CHI_334;Charge alone!;;;;;;;;;;;;;x
 EVTOPTB_CHI_334;Lead the travelers to battle!;;;;;;;;;;;;;;x
 EVTOPTC_CHI_334_INFIDEL;Help the infidels!;;;;;;;;;;;;;;x
 EVTOPTC_CHI_334_BANDIT;Help the bandits!;;;;;;;;;;;;;;x
 EVTOPTD_CHI_334;Slowly walk away.;;;;;;;;;;;;;;x
-EVTDESC_CHI_335;The day is coming to an end and you see that there is an Inn not far. Upon entering you see that it is not frequented by the most civilized peasants and ruffians. While fraying yourself a way to the owner a loudmouthed fellow start making fun of your noble and colored outfit!;;;;;;;;;;;;;;x
+EVTDESC_CHI_335;The day is coming to an end, and there is an inn not far from here. Inside, you find that its guests are not the most civilized of people. As you push your way toward the innkeeper, a loudmouth starts making fun of your noble and colorful outfit!;;;;;;;;;;;;;x
 EVTOPTA_CHI_335;Start a bar fight!;;;;;;;;;;;;;;x
 EVTOPTB_CHI_335;Rent the whole inn, everybody out.;;;;;;;;;;;;;;x
 EVTOPTC_CHI_335;Ignore him and rent a single room.;;;;;;;;;;;;;;x
 EVTOPTD_CHI_335;Leave the inn and spend the night on the road.;;;;;;;;;;;;;;x
-EVTDESC_CHI_336;While roaming the lone road you suddenly come face to face with a fairly old man. He announce himself as [chivalry_event_commander.GetFirstName], swordmaster.\nHe claim to have heard of your quest and offer to train you body and mind to the art of war.;;;;;;;;;;;;;;x
+EVTDESC_CHI_336;On a lonely road you come face to face with an old man. He introduces himself as [chivalry_event_commander.GetFirstName], swordmaster.\nHe claims to have heard of your quest and offers to train your body and mind in the art of war.;;;;;;;;;;;;;x
 EVTOPTA_CHI_336;Teach me.;;;;;;;;;;;;;;x
 EVTOPTB_CHI_336;I am ready for anything!;;;;;;;;;;;;;;x
 EVTOPTC_CHI_336;Why don't you come to my court?;;;;;;;;;;;;;;x
 EVTOPTD_CHI_336;I have no need of your counsel.;;;;;;;;;;;;;;x
-EVTDESC_CHI_337;It appears that you cannot take two steps without some bandits or knights challenging you as another man face you yet again. He is on a similar journey to improve his own skills and the challenger offer you the choice of how far the duel will go.;;;;;;;;;;;;;;x
+EVTDESC_CHI_337;It seems that you can't take two steps without some bandit or knight challenging you, and here is another one. He is on a similar journey to improve his own skills, and he lets you choose how far the duel will go.;;;;;;;;;;;;;x
 EVTOPTA_CHI_337;Duel to the death.;;;;;;;;;;;;;;x
 EVTOPTB_CHI_337;Duel to first blood.;;;;;;;;;;;;;;x
-EVTOPTC_CHI_337;Simple spare. *Skip the Duel Engine*;;;;;;;;;;;;;;x
-EVTOPTD_CHI_337;I am in no condition to fight now, I must flee!;;;;;;;;;;;;;;x
-EVTDESC_CHI_338;It is getting close to the middle of the night and you were prepared to sleep under the stars if it wasn't for this old half-rotten shack you just found. Yet... somehow it feels strange. You no longer hear any of the nocturnal racket of the wildlife and the moon is now hidden behind a heavy veil of clouds. What is this place...?;;;;;;;;;;;;;;x
+EVTOPTC_CHI_337;A friendly bout. *Skip the Duel Engine*;;;;;;;;;;;;;x
+EVTOPTD_CHI_337;I am in no condition to fight now. I must flee!;;;;;;;;;;;;;x
+EVTDESC_CHI_338;It is almost midnight, and you were ready to sleep under the stars when you found this old, half-rotten shack. Yet it feels strange. You no longer hear the animals of the night, and the moon has disappeared behind a heavy veil of clouds. What is this place?;;;;;;;;;;;;;x
 EVTOPTA_CHI_338;Burn it to the ground.;;;;;;;;;;;;;;x
 EVTOPTB_CHI_338;Spend the night inside.;;;;;;;;;;;;;;x
 EVTOPTC_CHI_338;Try to salvage something before leaving.;;;;;;;;;;;;;;x
 EVTOPTD_CHI_338;I must leave this place, now!;;;;;;;;;;;;;;x
-EVTDESC_CHI_339;The roads can be full of dangers, but nothing is more dangerous than being ill-prepared. You didn't buy enough rations in the last village and you are running out! You'll have to find something to eat as a starving man is a one that cannot fight back properly. But as someone who never had too cook you are as much of a threat to yourself.;;;;;;;;;;;;;;x
+EVTDESC_CHI_339;The roads are full of dangers, but nothing is more dangerous than being ill-prepared. You didn't buy enough food in the last village, and you are running out! You have to find something to eat, as a starving [Root.GetManWoman] cannot fight. Unfortunately, you have never had to cook in your life.;;;;;;;;;;;;;x
 EVTOPTA_CHI_339;Try to find a merchant and buy the first edible thing you see.;;;;;;;;;;;;;;x
-EVTOPTB_CHI_339;Hunt a big game.;;;;;;;;;;;;;;x
-EVTOPTC_CHI_339;Hunt a small game.;;;;;;;;;;;;;;x
+EVTOPTB_CHI_339;Hunt big game.;;;;;;;;;;;;;x
+EVTOPTC_CHI_339;Hunt small game.;;;;;;;;;;;;;x
 EVTOPTD_CHI_339;Fasting is part of my training.;;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_340;As a [Root.GetSocietyRank], you can attempt to influence the order by gathering the votes of your fellow [Root.GetSocietyRank] and presenting your suggestion to your leader.\nYou can attempt to allow women or heretics in the order, request that the order diversify its effectives or even ask for a boon.\nYou can do a request once per 5 years.;;;;;;;;;;;;;;x
+EVTDESC_CHI_340;As a [Root.GetSocietyRank], you can try to influence the order by gathering the votes of your peers and presenting a proposal to your leader.\nYou can try to allow women or heretics into the order, ask it to accept people of other callings, or even request a boon.\nYou can make one request every 5 years.;;;;;;;;;;;;;x
 EVTOPTA_CHI_340;Request to change a law.;;;;;;;;;;;;;;x
 EVTOPTB_CHI_340;Request to temporarily allow non-knights.;;;;;;;;;;;;;;x
 EVTOPTC_CHI_340;Request a boon.;;;;;;;;;;;;;;x
 EVTOPTD_CHI_340;I will not request anything for now.;;;;;;;;;;;;;;x
-EVTDESC_CHI_341;Our fellowship is a selective group, very few people have the qualifications to be able to join. But in these troubled times, allowing more people in the order by loosening the rules would help, but is it really right to let anyone in?;;;;;;;;;;;;;;x
+EVTDESC_CHI_341;Our fellowship is selective, and very few people meet the requirements to join. In these troubled times, looser rules would bring us more members. But is it right to let anyone in?;;;;;;;;;;;;;x
 EVTOPTA_CHI_341;Permit women.;;;;;;;;;;;;;;x
-EVTOPTB_CHI_341;Forbid  women.;;;;;;;;;;;;;;x
+EVTOPTB_CHI_341;Forbid women.;;;;;;;;;;;;;x
 EVTOPTC_CHI_341;Permit heretics.;;;;;;;;;;;;;;x
 EVTOPTD_CHI_341;Forbid heretics.;;;;;;;;;;;;;;x
 EVTOPTE_CHI_341;Request a boon.;;;;;;;;;;;;;;x
 EVTOPTF_CHI_341;Permit animals.;;;;;;;;;;;;;;x
 EVTOPTG_CHI_341;Forbid animals.;;;;;;;;;;;;;;x
 EVTOPTH_CHI_341;I have changed my mind.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3410_FEM_ON;Greetings [Root.GetSocietyRank] [Root.GetFirstName]\n\nThese are dire times and I am gathering support to change the requirements to join the order.\nMore specifically I am seeking to allow women in the order to bolster our numbers facing the infidels. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
-EVTDESC_CHI_3410_FEM_OFF;Greetings [Root.GetSocietyRank] [Root.GetFirstName]\n\nI am gathering support to change the requirements to join the order to restore it to the proper path.\nMore specifically I am seeking to forbid women from joining the order. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
-EVTDESC_CHI_3410_HER_ON;Greetings [Root.GetSocietyRank] [Root.GetFirstName]\n\nThese are dire times and I am gathering support to change the requirements to join the order.\nMore specifically I am seeking to allow heretics in the order to bolster our numbers facing the infidels. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
-EVTDESC_CHI_3410_HER_OFF;Greetings [Root.GetSocietyRank] [Root.GetFirstName]\n\nI am gathering support to change the requirements to join the order to restore it to the proper path.\nMore specifically I am seeking to forbid heretics from joining the order. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
-EVTDESC_CHI_3410_ANI_ON;Greetings [Root.GetSocietyRank] [Root.GetFirstName]!\n\nThese are dire times and I am gathering support to change the requirements to join the order.\nMore specifically I am seeking to allow animals in the order to bolster our numbers facing the infidels! I hope that I can count on your support!\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
-EVTDESC_CHI_3410_ANI_OFF;Greetings [Root.GetSocietyRank] [Root.GetFirstName]\n\nI am gathering support to change the requirements to join the order to restore it to the proper path...\nMore specifically I am seeking to forbid animals from joining the order... I hope that I can count on your support...\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
-EVTDESC_CHI_3410_DIPLOMAT;Greetings [Root.GetSocietyRank] [Root.GetFirstName]\n\nI am gathering support to temporarily widen the range of curriculum allowed in the order.\nMore specifically I am seeking to allow diplomats in the order. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
-EVTDESC_CHI_3410_STEWARD;Greetings [Root.GetSocietyRank] [Root.GetFirstName]\n\nI am gathering support to temporarily widen the range of curriculum allowed in the order.\nMore specifically I am seeking to allow stewards in the order. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
-EVTDESC_CHI_3410_SPY;Greetings [Root.GetSocietyRank] [Root.GetFirstName]\n\nI am gathering support to temporarily widen the range of curriculum allowed in the order.\nMore specifically I am seeking to allow spies in the order. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
-EVTDESC_CHI_3410_SCHOLAR;Greetings [Root.GetSocietyRank] [Root.GetFirstName]\n\nI am gathering support to temporarily widen the range of curriculum allowed in the order.\nMore specifically I am seeking to allow scholars in the order. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
-EVTDESC_CHI_3410_PIETY;Greetings [Root.GetSocietyRank] [Root.GetFirstName]\n\nI am gathering support to distribute some of the resources of the order across the members.\nMore specifically I am seeking to organize a special ceremony for the [From.GetSocietyRank], to get us closer to [From.Religion.GetHighGodName].\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
-EVTDESC_CHI_3410_GOLD;Greetings [Root.GetSocietyRank] [Root.GetFirstName]\n\nI am gathering support to distribute some of the resources of the order across the members.\nMore specifically I am seeking funds to help the [From.GetSocietyRank] in their works.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
+EVTDESC_CHI_3410_FEM_ON;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nThese are dire times, and I am gathering support to change the requirements to join the order. I want to allow women to join, so that more of us can stand against the infidels. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_3410_FEM_OFF;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI am gathering support to return the order to its proper path. I want to forbid women from joining, as our founders did. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_3410_HER_ON;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nThese are dire times, and I am gathering support to change the requirements to join the order. I want to allow heretics to join, so that more of us can stand against the infidels. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_3410_HER_OFF;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI am gathering support to return the order to its proper path. I want to forbid heretics from joining, as our founders did. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_3410_ANI_ON;Greetings [Root.GetSocietyRank] [Root.GetFirstName]!\n\nThese are dire times, and I am gathering support to change the requirements to join the order. I want to allow animals to join, so that more of us can stand against the infidels! I hope that I can count on your support!\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_3410_ANI_OFF;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI am gathering support to return the order to its proper path. I want to forbid animals from joining... Yes, animals. I hope that I can count on your support...\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_3410_DIPLOMAT;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI am gathering support to let people of other callings into the order for a time. I want to recruit diplomats, who can win us friends where swords cannot. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_3410_STEWARD;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI am gathering support to let people of other callings into the order for a time. I want to recruit stewards, who can look after our lands and our gold. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_3410_SPY;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI am gathering support to let people of other callings into the order for a time. I want to recruit spies, who can tell us what our enemies are planning. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_3410_SCHOLAR;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI am gathering support to let people of other callings into the order for a time. I want to recruit scholars, who can preserve our knowledge and advise our leaders. I hope that I can count on your support.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_3410_PIETY;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI am gathering support to share some of the resources of the order among its members. I want to hold a special ceremony for those of our rank, to bring us closer to [From.Religion.GetHighGodName].\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_3410_GOLD;Greetings [Root.GetSocietyRank] [Root.GetFirstName],\n\nI am gathering support to share some of the resources of the order among its members. I am asking for funds to help those of our rank with their work.\n\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_3410;I approve.;;;;;;;;;;;;;;x
 EVTOPTB_CHI_3410;I'm sure [From.GetSheHe] can be more convincing.;;;;;;;;;;;;;;x
-EVTOPTB_CHI_3410_TT;Request a bribe..;;;;;;;;;;;;;;x
+EVTOPTB_CHI_3410_TT;Request a bribe.;;;;;;;;;;;;;x
 EVTOPTC_CHI_3410;I refuse.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3411;[Root.GetSocietyRank] [Root.GetFirstName]\n\nI approve of your cause and will back it when you submit it!\n\nSigned\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
-EVTOPTA_CHI_3411;I thanks you!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3412;[Root.GetSocietyRank] [Root.GetFirstName]\n\nYour idea is interesting, but I am not fully convinced.\nI am sure that you can make a... better argument.\n\nSigned\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x;;;;;;;;;;;;;;x
-EVTOPTA_CHI_3412;You will own [From.GetHerHim] a favor.;;;;;;;;;;;;;;x
-EVTOPTB_CHI_3412;Give [From.GetHerHim] ducats.;;;;;;;;;;;;;;x
+EVTDESC_CHI_3411;[Root.GetSocietyRank] [Root.GetFirstName],\n\nI approve of your cause and will support it when you present it!\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTOPTA_CHI_3411;Thank you!;;;;;;;;;;;;;x
+EVTDESC_CHI_3412;[Root.GetSocietyRank] [Root.GetFirstName],\n\nYour idea is interesting, but I am not fully convinced. I am sure that you can make a... better argument.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
+EVTOPTA_CHI_3412;You will owe [From.GetHerHim] a favor.;;;;;;;;;;;;;x
+EVTOPTB_CHI_3412;Give [From.GetHerHim] gold.;;;;;;;;;;;;;x
 EVTOPTC_CHI_3412;Give [From.GetHerHim] [Root.Religion.GetPietyName] and Fervor.;;;;;;;;;;;;;;x
-EVTOPTD_CHI_3412;I do not need such votes.;;;;;;;;;;;;;;x
+EVTOPTD_CHI_3412;I do not need votes like this.;;;;;;;;;;;;;x
 EVTDESC_CHI_34121;Very well, [Root.GetSocietyRank] [Root.GetFirstName].\nI will henceforth owe you a favor for your support.;;;;;;;;;;;;;;x
-EVTOPTA_CHI_34121;I'm sure It'' be handy when I'll attempt to pass my own votes.;;;;;;;;;;;;;;x
-EVTDESC_CHI_34122;Very well, [Root.GetSocietyRank] [Root.GetFirstName].\nThese ducats should sway your vote.;;;;;;;;;;;;;;x
+EVTOPTA_CHI_34121;It will be handy when I need votes of my own.;;;;;;;;;;;;;x
+EVTDESC_CHI_34122;Very well, [Root.GetSocietyRank] [Root.GetFirstName].\nThis gold should help you decide.;;;;;;;;;;;;;x
 EVTOPTA_CHI_34122;I am a simple [Root.GetManWoman].;;;;;;;;;;;;;;x
-EVTDESC_CHI_34123;Very well, [Root.GetSocietyRank] [Root.GetFirstName].\nI'll spread the word in the order about what a pious and magnanimous [Root.GetManWoman] you are.;;;;;;;;;;;;;;x
+EVTDESC_CHI_34123;Very well, [Root.GetSocietyRank] [Root.GetFirstName].\nI will tell the whole order what a pious and magnanimous [Root.GetManWoman] you are.;;;;;;;;;;;;;x
 EVTOPTA_CHI_34123;It is only the truth.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3413;[Root.GetSocietyRank] [Root.GetFirstName]\n\nI refuse to acknowledge your request and I will not support your proposal.\n\nSigned\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
+EVTDESC_CHI_3413;[Root.GetSocietyRank] [Root.GetFirstName],\n\nI will not support your proposal, now or ever.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_3413;It will pass with or without you!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3414_4;It is time to submit your proposal to the society's Grand Master.\nYou have the support of [Root.chivalry_holy_vote.GetValue] out of 4 possible votes including yours and those of the empty [Root.GetSocietyRank] seats. The more votes, the higher the chances of success.\nBacking out now would refund some Fervor but still prevent you from starting another vote for 5 years.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3414_8;It is time to submit your proposal to the society's Grand Master.\nYou have the support of [Root.chivalry_holy_vote.GetValue] out of 8 possible votes including yours and those of the empty [Root.GetSocietyRank] seats. The more votes, the higher the chances of success.\nBacking out now would refund some Fervor but still prevent you from starting another vote for 5 years.;;;;;;;;;;;;;;x
+EVTDESC_CHI_3414_4;It is time to present your proposal to the Grand Master.\nYou have the support of [Root.chivalry_holy_vote.GetValue] out of 4 possible votes, counting yours and those of the empty [Root.GetSocietyRank] seats. The more votes you have, the higher the chance of success.\nIf you back out now, some Fervor will be refunded, but you still can't start another vote for 5 years.;;;;;;;;;;;;;x
+EVTDESC_CHI_3414_8;It is time to present your proposal to the Grand Master.\nYou have the support of [Root.chivalry_holy_vote.GetValue] out of 8 possible votes, counting yours and those of the empty [Root.GetSocietyRank] seats. The more votes you have, the higher the chance of success.\nIf you back out now, some Fervor will be refunded, but you still can't start another vote for 5 years.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3414;It is time!;;;;;;;;;;;;;;x
 EVTOPTB_CHI_3414;I do not think the odds are in my favor this time.;;;;;;;;;;;;;;x
 # EVTDESC_CHI_3416_HAS;Word is spreading that the [From.GetSocietyRank] of [From.Society.GetName] have amended the laws of the order to allow women to join them in their battle against the infidels. Women may now apply to join on the same level as men.;;;;;;;;;;;;;;x
 # EVTDESC_CHI_3416_NOT;Word is spreading that the [From.GetSocietyRank] of [From.Society.GetName] have amended the laws of the order to forbid women from joining them in their battle against the infidels. Women who are part of the order will not be expelled.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3416_HAS;The §Y[From.Society.GetName]§! now §Gallow women§! in the order.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3416_NOT;The §Y[From.Society.GetName]§! now §Rforbid women§! in the order.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3416_HAS_custom;The §YHoly Order§! now §Gallow women§! in the order.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3416_NOT_custom;The §YHoly Order§! now §Rforbid women§! in the order.;;;;;;;;;;;;;;x
+EVTDESC_CHI_3416_HAS;§Y[From.Society.GetName]§! now §Gallows women§! to join.;;;;;;;;;;;;;x
+EVTDESC_CHI_3416_NOT;§Y[From.Society.GetName]§! now §Rforbids women§! to join.;;;;;;;;;;;;;x
+EVTDESC_CHI_3416_HAS_custom;The §YHoly Order§! now §Gallows women§! to join.;;;;;;;;;;;;;x
+EVTDESC_CHI_3416_NOT_custom;The §YHoly Order§! now §Rforbids women§! to join.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3416;It is an opportunity!;;;;;;;;;;;;;;x
 EVTOPTB_CHI_3416;It couldn't last...;;;;;;;;;;;;;;x
 EVTOPTC_CHI_3416;I see.;;;;;;;;;;;;;;x
 # EVTDESC_CHI_3417_HAS;Word is spreading that the [From.GetSocietyRank] of [From.Society.GetName] have amended the laws of the order to allow heretics to join them in their battle against the infidels. Heretics may now apply to join on the same level as those of the true faith.;;;;;;;;;;;;;;x
 # EVTDESC_CHI_3417_NOT;Word is spreading that the [From.GetSocietyRank] of [From.Society.GetName] have amended the laws of the order to forbid heretics from joining them in their battle against the infidels. Heretics who are part of the order will be expelled.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3417_HAS;The §Y[From.Society.GetName]§! now §Gallow heretics§! in the order.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3417_NOT;The §Y[From.Society.GetName]§! now §Rforbid heretics§! in the order.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3417_HAS_custom;The §YHoly Order§! now §Gallow heretics§! in the order.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3417_NOT_custom;The §YHoly Order§! now §Rforbid heretics§! in the order.;;;;;;;;;;;;;;x
+EVTDESC_CHI_3417_HAS;§Y[From.Society.GetName]§! now §Gallows heretics§! to join.;;;;;;;;;;;;;x
+EVTDESC_CHI_3417_NOT;§Y[From.Society.GetName]§! now §Rforbids heretics§! to join.;;;;;;;;;;;;;x
+EVTDESC_CHI_3417_HAS_custom;The §YHoly Order§! now §Gallows heretics§! to join.;;;;;;;;;;;;;x
+EVTDESC_CHI_3417_NOT_custom;The §YHoly Order§! now §Rforbids heretics§! to join.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3417;It is an opportunity!;;;;;;;;;;;;;;x
 EVTOPTB_CHI_3417;It couldn't last...;;;;;;;;;;;;;;x
 EVTOPTC_CHI_3417;I see.;;;;;;;;;;;;;;x
 # EVTDESC_CHI_3418_HAS;Word is spreading that the [From.GetSocietyRank] of [From.Society.GetName] have amended the laws of the order to allow... animals to join them in their battle against the infidels? Beasts may now apply to join on the same level as humans.;;;;;;;;;;;;;;x
 # EVTDESC_CHI_3418_NOT;Word is spreading that the [From.GetSocietyRank] of [From.Society.GetName] have amended the laws of the order to forbid animals from joining them in their battle against the infidels. Beast who are part of the order will be expelled.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3418_HAS;The §Y[From.Society.GetName]§! now §Gallow animals§! in the order.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3418_NOT;The §Y[From.Society.GetName]§! now §Rforbid animals§! in the order.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3418_HAS_custom;The §YHoly Order§! now §Gallow animals§! in the order.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3418_NOT_custom;The §YHoly Order§! now §Rforbid animals§! in the order.;;;;;;;;;;;;;;x
+EVTDESC_CHI_3418_HAS;§Y[From.Society.GetName]§! now §Gallows animals§! to join.;;;;;;;;;;;;;x
+EVTDESC_CHI_3418_NOT;§Y[From.Society.GetName]§! now §Rforbids animals§! to join.;;;;;;;;;;;;;x
+EVTDESC_CHI_3418_HAS_custom;The §YHoly Order§! now §Gallows animals§! to join.;;;;;;;;;;;;;x
+EVTDESC_CHI_3418_NOT_custom;The §YHoly Order§! now §Rforbids animals§! to join.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3418;Good!;;;;;;;;;;;;;;x
 EVTOPTB_CHI_3418;It is discriminatory.;;;;;;;;;;;;;;x
 EVTOPTC_CHI_3418;...What?;;;;;;;;;;;;;;x
-EVTOPTD_CHI_3418;Good, wait, animals were what?;;;;;;;;;;;;;;x
-EVTDESC_CHI_342;Normally, the order only allow knights and warriors to join their ranks. But [Root.GetSocietyRank] can attempt to influence their leader to temporarily recruit people of various educations to help the order in various non-militaristic areas.;;;;;;;;;;;;;;x
+EVTOPTD_CHI_3418;Good. Wait, animals were what?;;;;;;;;;;;;;x
+EVTDESC_CHI_342;Normally, the order only accepts knights and warriors. But a [Root.GetSocietyRank] can try to persuade the leader to recruit people with other talents for a time, to help the order in matters other than war.;;;;;;;;;;;;;x
 EVTOPTA_CHI_342;We need diplomats.;;;;;;;;;;;;;;x
 EVTOPTB_CHI_342;We need stewards.;;;;;;;;;;;;;;x
 EVTOPTC_CHI_342;We need spies.;;;;;;;;;;;;;;x
 EVTOPTD_CHI_342;We need scholars.;;;;;;;;;;;;;;x
 EVTOPTE_CHI_342;I've changed my mind.;;;;;;;;;;;;;;x
 # EVTDESC_CHI_3421;Word is spreading that the [From.GetSocietyRank] of [From.Society.GetName] is recruiting diplomats to join them in their battle against the infidels. They won't need to have the martial knowledge expected by regular members.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3421;The §Y[From.Society.GetName]§! are §Grecruiting diplomats§! for the order.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3421_custom;Holy Order;The §YHoly Order§! are §Grecruiting diplomats§! for the order.;;;;;;;;;;;;;;x
+EVTDESC_CHI_3421;§Y[From.Society.GetName]§! is §Grecruiting diplomats§!.;;;;;;;;;;;;;x
+EVTDESC_CHI_3421_custom;The §YHoly Order§! is §Grecruiting diplomats§!.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3421;It is an opportunity!;;;;;;;;;;;;;;x
 EVTOPTB_CHI_3421;I see.;;;;;;;;;;;;;;x
 # EVTDESC_CHI_3422;Word is spreading that the [From.GetSocietyRank] of [From.Society.GetName] is recruiting stewards to join them in their battle against the infidels. They won't need to have the martial knowledge expected by regular members.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3422;The §Y[From.Society.GetName]§! are §Grecruiting stewards§! for the order.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3422_custom;Holy Order;The §YHoly Order§! are §Grecruiting stewards§! for the order.;;;;;;;;;;;;;;x
+EVTDESC_CHI_3422;§Y[From.Society.GetName]§! is §Grecruiting stewards§!.;;;;;;;;;;;;;x
+EVTDESC_CHI_3422_custom;The §YHoly Order§! is §Grecruiting stewards§!.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3422;It is an opportunity!;;;;;;;;;;;;;;x
 EVTOPTB_CHI_3422;I see.;;;;;;;;;;;;;;x
 # EVTDESC_CHI_3423;Word is spreading that the [From.GetSocietyRank] of [From.Society.GetName] is recruiting spies to join them in their battle against the infidels. They won't need to have the martial knowledge expected by regular members.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3423;The §Y[From.Society.GetName]§! are §Grecruiting spies§! for the order.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3423_custom;Holy Order;The §YHoly Order§! are §Grecruiting spies§! for the order.;;;;;;;;;;;;;;x
+EVTDESC_CHI_3423;§Y[From.Society.GetName]§! is §Grecruiting spies§!.;;;;;;;;;;;;;x
+EVTDESC_CHI_3423_custom;The §YHoly Order§! is §Grecruiting spies§!.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3423;It is an opportunity!;;;;;;;;;;;;;;x
 EVTOPTB_CHI_3423;I see.;;;;;;;;;;;;;;x
 # EVTDESC_CHI_3424;Word is spreading that the [From.GetSocietyRank] of [From.Society.GetName] is recruiting scholars to join them in their battle against the infidels. They won't need to have the martial knowledge expected by regular members.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3424;The §Y[From.Society.GetName]§! are §Grecruiting scholars§! for the order.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3424_custom;Holy Order;The §YHoly Order§! are §Grecruiting scholars§! for the order.;;;;;;;;;;;;;;x
+EVTDESC_CHI_3424;§Y[From.Society.GetName]§! is §Grecruiting scholars§!.;;;;;;;;;;;;;x
+EVTDESC_CHI_3424_custom;The §YHoly Order§! is §Grecruiting scholars§!.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3424;It is an opportunity!;;;;;;;;;;;;;;x
 EVTOPTB_CHI_3424;I see.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3425;[Root.GetSocietyRank] [Root.GetFirstName]\n\nWhile your suggestion is sound, I do not think the order need to broaden its recruitment criteria at the moment.\n\nSigned\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
+EVTDESC_CHI_3425;[Root.GetSocietyRank] [Root.GetFirstName],\n\nYour suggestion is sound, but I do not think that the order needs to change its rules at the moment.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_3425;...Very well.;;;;;;;;;;;;;;x
-EVTDESC_CHI_343;The order has a wealth of assets to its disposition, the vast majority of it is the hand of the leader of the order. Members in the position of [Root.GetSocietyRank] can try to redirect some of these resources to themselves, for pious purpose of course.;;;;;;;;;;;;;;x
+EVTDESC_CHI_343;The order has great wealth at its disposal, and most of it is in the hands of its leader. A [Root.GetSocietyRank] can try to have some of it redirected to the members. For pious purposes, of course.;;;;;;;;;;;;;x
 EVTOPTA_CHI_343;Request [Root.Religion.GetPietyName].;;;;;;;;;;;;;;x
 EVTOPTB_CHI_343;Request money.;;;;;;;;;;;;;;x
 EVTOPTC_CHI_343;;;;;;;;;;;;;;;x
 EVTOPTD_CHI_343;I've changed my mind.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3431;[Root.GetSocietyRank] [Root.GetFirstName]\n\nI have considered your proposal and after much reflection I authorize of your request for an exclusive ceremony. I wish I could accompany you and your fellow [Root.GetSocietyRank]s but I have urgent matters to attend to.\n\nSigned\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
+EVTDESC_CHI_3431;[Root.GetSocietyRank] [Root.GetFirstName],\n\nI have considered your proposal, and after much reflection I approve your request for a special ceremony. I wish I could attend it with you and your fellow [Root.GetSocietyRank]s, but I have urgent matters to see to.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_3431;Good!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3432;[Root.GetSocietyRank] [Root.GetFirstName]\n\nI have considered your proposal and after much reflection I authorize of your request for additional funds. I have no doubt that you will use these funds to help the [From.Religion.GetName] faith.\n\nSigned\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
+EVTDESC_CHI_3432;[Root.GetSocietyRank] [Root.GetFirstName],\n\nI have considered your proposal, and after much reflection I approve your request for funds. I have no doubt that you will use them for the good of the [From.Religion.GetName] faith.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_3432;Good!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3434;[Root.GetSocietyRank] [Root.GetFirstName]\n\nI have considered your proposal and considering our present situation I unfortunately cannot approve of such redirection of our resources. I am certain that I have no need to explain to you that the need of the order pass before its members needs.\n\nSigned\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;;x
+EVTDESC_CHI_3434;[Root.GetSocietyRank] [Root.GetFirstName],\n\nI have considered your proposal, but in our present situation I cannot approve it. I am sure that I do not have to explain to you that the needs of the order come before those of its members.\n\nSigned,\n[From.GetSocietyRank] [From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_3434;...Curses.;;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_350_WEAPON;[From.GetFirstName] lie lifeless on the ground. Next to the body you see [From.GetHerHis] [chivalry_combat_trophy.GetName], still in good condition. You waste no time picking it up, a spare weapon or two is always useful and one of your fellow fighter may be interested in buying it.;;;;;;;;;;;;;;x
-EVTDESC_CHI_350_SKULL;[From.GetFirstName] lie lifeless on the ground. You waste no time to claim your due with one last swing, [From.GetHerHis] head. It will serve as a trophy from the foe you just killed.\n\n[From.GetSheHeCap] won't be needing it anymore anyways.;;;;;;;;;;;;;;x
-EVTDESC_CHI_350_BROKE;[From.GetFirstName] lie lifeless on the ground. Next to [From.GetHerHis] still warm body there is [From.GetHerHis] shattered weapon from the fight. You pick it up and keep it as a trophy.\n\n[From.GetSheHeCap] won't be needing it anymore.;;;;;;;;;;;;;;x
-EVTOPTA_CHI_350;One more to the pile!;;;;;;;;;;;;;;x
-EVTDESC_CHI_3511;You have asked a few members of [From.Society.GetName] if they knew of anyone with a spare weapon and [From.GetFirstName] appear to own more than one.\nYou can request that [From.GetSheHe] sells you [From.GetHerHis] [chivalry_combat_weapon.GetName] at a discount but [From.GetSheHe] would be more likely to refuse.;;;;;;;;;;;;;;x
-EVTOPTA_CHI_3511;Try to get it at lower price.;;;;;;;;;;;;;;x
-EVTOPTB_CHI_3511;Offer market value.;;;;;;;;;;;;;;x
+EVTDESC_CHI_350_WEAPON;[From.GetFirstName] lies lifeless on the ground. Next to the body you see [From.GetHerHis] [chivalry_combat_trophy.GetName], still in good condition. You waste no time picking it up. A spare weapon is always useful, and one of your fellow fighters may be interested in buying it.;;;;;;;;;;;;;x
+EVTDESC_CHI_350_SKULL;[From.GetFirstName] lies lifeless on the ground. With one last swing you claim your due: [From.GetHerHis] head. It will be a fine trophy.\n\n[From.GetSheHeCap] won't be needing it anymore.;;;;;;;;;;;;;x
+EVTDESC_CHI_350_BROKE;[From.GetFirstName] lies lifeless on the ground. Next to [From.GetHerHim] is [From.GetHerHis] weapon, shattered in the fight. You pick it up and keep it as a trophy.\n\n[From.GetSheHeCap] won't be needing it anymore.;;;;;;;;;;;;;x
+EVTOPTA_CHI_350;One more for the pile!;;;;;;;;;;;;;x
+EVTDESC_CHI_3511;You asked around in [From.Society.GetName] for anyone with a spare weapon, and it seems that [From.GetFirstName] owns more than one.\nYou can ask [From.GetHerHim] to sell you [From.GetHerHis] [chivalry_combat_weapon.GetName] at a discount, but [From.GetSheHe] would be more likely to refuse.;;;;;;;;;;;;;x
+EVTOPTA_CHI_3511;Try to get it at a lower price.;;;;;;;;;;;;;x
+EVTOPTB_CHI_3511;Offer the market value.;;;;;;;;;;;;;x
 EVTOPTC_CHI_3511;I am not interested in this weapon.;;;;;;;;;;;;;;x
-chivalry_offer_tooltip;Proposed amount, will not be spent if the offer is refused.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3512_CHEAP;A fellow from [From.Society.GetName] named [From.GetFirstName] is looking to buy your [chivalry_combat_weapon.GetName] at a discount. As you have several weapons already it is a good way to make some extra ducats, or you could wait for a higher offer.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3512_NORMAL;A fellow from [From.Society.GetName] named [From.GetFirstName] is looking to buy your [chivalry_combat_weapon.GetName]. As you have several weapons already it is a good way to make some extra ducats.;;;;;;;;;;;;;;x
+chivalry_offer_tooltip;Proposed amount. It is only spent if the offer is accepted.;;;;;;;;;;;;;;x
+EVTDESC_CHI_3512_CHEAP;A fellow member of [From.Society.GetName] named [From.GetFirstName] wants to buy your [chivalry_combat_weapon.GetName] at a discount. You have several weapons already, so it is a good way to make some extra gold. Or you could wait for a better offer.;;;;;;;;;;;;;x
+EVTDESC_CHI_3512_NORMAL;A fellow member of [From.Society.GetName] named [From.GetFirstName] wants to buy your [chivalry_combat_weapon.GetName]. You have several weapons already, so it is a good way to make some extra gold.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3512;It is yours.;;;;;;;;;;;;;;x
 EVTOPTB_CHI_3512;Not interested.;;;;;;;;;;;;;;x
 EVTOPTC_CHI_3512;That item is not for sale.;;;;;;;;;;;;;;x
 EVTOPTD_CHI_3512;I will never part with any of my babies!;;;;;;;;;;;;;;x
 chivalry_blocked_artifact;This artifact won't receive anymore purchase offers.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3513;Greetings [Root.GetFirstName],\n\nI accept your offer to sell you my [chivalry_combat_weapon.GetName] at your requested price.\n\nTake good care of it.\n[From.GetSocietyRank] [From.GetTitledFirstName];;;;;;;;;;;;;;x
+EVTDESC_CHI_3513;Greetings [Root.GetFirstName],\n\nI accept your offer. My [chivalry_combat_weapon.GetName] is yours for the price we agreed on.\n\nTake good care of it,\n[From.GetSocietyRank] [From.GetTitledFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_3513;Great! A weapon of my very own.;;;;;;;;;;;;;;x
-EVTDESC_CHI_3514;To [Root.GetFirstName],\n\nI am not willing to part with one of my weapon at this price at the moment. I still wish you luck in your searches of a partner.\n\n[From.GetSocietyRank] [From.GetTitledFirstName];;;;;;;;;;;;;;x
-EVTOPTA_CHI_3514;Fine, I didn't really want it anyways!;;;;;;;;;;;;;;x
+EVTDESC_CHI_3514;To [Root.GetFirstName],\n\nI am not willing to part with one of my weapons at that price. I wish you better luck elsewhere.\n\n[From.GetSocietyRank] [From.GetTitledFirstName];;;;;;;;;;;;;x
+EVTOPTA_CHI_3514;Fine, I didn't really want it anyway!;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_362;To the cowardly [Root.GetFirstName],\n\nYour total lack of actions put all Champions in history to shame, such a cowardly [Root.GetManWoman] has no right to be champion! Your [Root.GetSocietyRank]s voted and elected ME as the new champion! Do me a favor and keep resting!\n\nThe new champion,\n[From.GetFirstName];;;;;;;;;;;;;;x
+EVTDESC_CHI_362;To the cowardly [Root.GetFirstName],\n\nYour complete lack of action puts every Champion in history to shame! A coward has no right to the title, so your peers have voted and elected ME as the new Champion! Do me a favor and keep resting!\n\nThe new Champion,\n[From.GetFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_362;WHAT!?;;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_370;With the help of the [Root.Society.GetName], who supplied some reliable knights, you are now ready to become an elective militarized monastic order and protect the [Root.Religion.GetName] faith.\n\nThere is only one step left, the most important one. We shall be known as...;;;;;;;;;;;;;x
-EVTDESC_CHI_370_custom;With the help of the [chivalry_holy_society_one_name.GetName], who supplied some reliable knights, you are now ready to become an elective militarized monastic order and protect the [Root.Religion.GetName] faith.\n\nThere is only one step left, the most important one. We shall be known as...;;;;;;;;;;;;;x
+EVTDESC_CHI_370;With the help of [Root.Society.GetName], who supplied some reliable knights, you are ready to become an elective militarized monastic order and protect the [Root.Religion.GetName] faith.\n\nThere is only one step left, and it is the most important one. We shall be known as...;;;;;;;;;;;;;x
+EVTDESC_CHI_370_custom;With the help of the [chivalry_holy_society_one_name.GetName], who supplied some reliable knights, you are ready to become an elective militarized monastic order and protect the [Root.Religion.GetName] faith.\n\nThere is only one step left, and it is the most important one. We shall be known as...;;;;;;;;;;;;;x
 EVTOPTA_CHI_370;The Knights of the Silver Gauntlet!;;;;;;;;;;;;;x
 EVTOPTB_CHI_370;The White Wardens!;;;;;;;;;;;;;x
 EVTOPTC_CHI_370;The Scions of the First Dawn!;;;;;;;;;;;;;x
 EVTOPTD_CHI_370;The Order of the Burning Rose!;;;;;;;;;;;;;x
-chivalry_custom_title_tooltip;-This title is titular.\n-Your Liege may try to revoke it, as it is a breach of the feudal contract.\n-If an AI King / Emperor holds this title, they will probably destroy it.\n-Only one custom Mercenary or Holy Order can exist.;;;;;;;;;;;;;x
-chivalry_custom_true_title_tooltip;-This title is titular and you can only hold one duchy.\n-Your succession will become Open Elective and your vassals Appointed.\n-Marriage is not allowed.\n-Only one custom Mercenary or Holy Order can exist.;;;;;;;;;;;;;x
-EVTDESC_CHI_371;With the help of some fighters of the [Root.Society.GetName], you are now ready to become a mercenary band for hire by any nearby rulers with enough ducats.\n\nThere is only one step left, the most important one. We shall be known as...;;;;;;;;;;;;;x
+chivalry_custom_title_tooltip;-This title is titular.\n-Your liege may try to revoke it, as it is a breach of the feudal contract.\n-If an AI king or emperor holds this title, they will probably destroy it.\n-Only one custom mercenary band or holy order can exist.;;;;;;;;;;;;;x
+chivalry_custom_true_title_tooltip;-This title is titular, and you can only hold one duchy.\n-Your succession will become Open Elective and your vassals Appointed.\n-Marriage is not allowed.\n-Only one custom mercenary band or holy order can exist.;;;;;;;;;;;;;x
+EVTDESC_CHI_371;With the help of some fighters of [Root.Society.GetName], you are ready to become a mercenary band, for hire by any nearby ruler with enough gold.\n\nThere is only one step left, and it is the most important one. We shall be known as...;;;;;;;;;;;;;x
 EVTOPTA_CHI_371;The Dark Company!;;;;;;;;;;;;;x
 EVTOPTB_CHI_371;The Stormcoats!;;;;;;;;;;;;;x
 EVTOPTC_CHI_371;The Band of the Eagle!;;;;;;;;;;;;;x
 EVTOPTD_CHI_371;The Hounds of War!;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_372;As True Holy Orders cannot create secondary ducal titles, you will be given a temporary one for one year. If no other ducal title is created before then, you will become a simple count and your vassals will be freed.\nMake sure you have spare money and prestige.;;;;;;;;;;;;;x
+EVTDESC_CHI_372;True Holy Orders cannot create secondary ducal titles, so you will be given a temporary one for one year. If you do not create another ducal title before then, you will become a simple count and your vassals will be freed.\nMake sure that you have gold and prestige to spare.;;;;;;;;;;;;;x
 EVTOPTA_CHI_372;Proceed.;;;;;;;;;;;;;x
 EVTOPTA_CHI_372_TT;Since you do not have the True Holy Order rule enabled, no temporary title will be given.;;;;;;;;;;;;;x
 EVTOPTB_CHI_372;Cancel.;;;;;;;;;;;;;x
 EVTDESC_CHI_3721;One year has passed.\n\nThe temporary ducal title is now forfeit.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3721;Time to move on.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_3732;To [Root.GetTitledFirstName]\nI am currently at war and would like to hire [Root.PrimaryTitle.GetName] to fight for me. My cause is just, you will be paid upfront and you will receive more for every achievement you accomplish in the war.\n\nSigned,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_3732;To [Root.GetTitledFirstName],\n\nI am at war and would like to hire [Root.PrimaryTitle.GetName] to fight for me. My cause is just, you will be paid upfront, and you will receive more for everything you achieve in the war.\n\nSigned,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_3732;To war!;;;;;;;;;;;;;x
 chivalry_merc_help_infidel_tooltip;Helping a heretic or infidel:;;;;;;;;;;;;;x
-EVTOPTB_CHI_3732;I am not for hire at the moment...;;;;;;;;;;;;;x
+EVTOPTB_CHI_3732;I am not for hire at the moment.;;;;;;;;;;;;;x
 EVTOPTC_CHI_3732;Unfortunately, the incoming Crusade takes priority.;;;;;;;;;;;;;x
-EVTDESC_CHI_3735;To [Root.GetTitledFirstName]\nI am  under attack by infidels and I am requesting the services of [Root.PrimaryTitle.GetName] to fight the enemies of the [From.Religion.GetName] faith! You will be paid upfront and you will receive more for every achievement you accomplish in this holy war.\n\nSigned,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_3735;To [Root.GetTitledFirstName],\n\nInfidels are attacking me, and I request the services of [Root.PrimaryTitle.GetName] against the enemies of the [From.Religion.GetName] faith! You will be paid upfront, and you will receive more for everything you achieve in this holy war.\n\nSigned,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
 # chivalry_hired_pay_tooltip;\nYou will receive yearly letters with payments based on how many battles and sieges you have won with your army as the leading army and/or with you as a flank leader. Unsieging your employer's provinces and attacking the armies of your target's vassals do count. Failure to participate will hurt your reputation.;;;;;;;;;;;;;x
 EVTOPTA_CHI_3735;For [From.Religion.GetHighGodName]!;;;;;;;;;;;;;x
-EVTOPTB_CHI_3735;I am not for hire at the moment...;;;;;;;;;;;;;x
+EVTOPTB_CHI_3735;I am not for hire at the moment.;;;;;;;;;;;;;x
 EVTOPTC_CHI_3735;Unfortunately, the incoming Crusade takes priority.;;;;;;;;;;;;;x
 chivalry_pay_holy_tooltip;Various [From.Religion.GetName] institutions contribute to the initial payment.;;;;;;;;;;;;;x
-EVTDESC_CHI_376_NONE;[Root.GetTitledFirstName]\nShall I remind you of your contractual obligation to assist me in this war? I am expecting you to fulfill your duties in the future and to fight for every single coin I paid for [Root.PrimaryTitle.GetName].\n\nSigned,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_376_NONE;[Root.GetTitledFirstName],\n\nMust I remind you of your obligation to assist me in this war? I expect you to do your duty from now on, and to fight for every single coin I paid for [Root.PrimaryTitle.GetName].\n\nSigned,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
 EVTDESC_CHI_376_BAD;[Root.GetTitledFirstName]\nI must say that I was expecting better. I hope that this was simply due to a lack of opportunities.\nHere are the coins that I can offer for your effort.\n\nSigned,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
 EVTDESC_CHI_376_OK;[Root.GetTitledFirstName]\nI am satisfied with your actions in my war. Here is your due and I am expecting similar contributions in battle from you and your warriors next year.\n\nSigned,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
 EVTDESC_CHI_376_GOOD;[Root.GetTitledFirstName]\nWhat you did in the last year impressed me. I do not wish for the day that will make me have to face [Root.PrimaryTitle.GetName] in battle. Here is your just payment.\n\nSigned,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
 EVTOPTA_CHI_376;Glittering gold, paid for in blood.;;;;;;;;;;;;;x
 EVTOPTB_CHI_376;I had other priorities this year.;;;;;;;;;;;;;x
-EVTDESC_CHI_3760;[Root.GetTitledFirstName]\nWith this war over, I am no longer in need of the services of [Root.PrimaryTitle.GetName]. You are hereby freed from your obligations to me as of now.\n\nSigned,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
+EVTDESC_CHI_3760;[Root.GetTitledFirstName],\n\nThis war is over, and I no longer need the services of [Root.PrimaryTitle.GetName]. You are hereby freed from your obligations to me.\n\nSigned,\n[From.GetTitledFirstName];;;;;;;;;;;;;x
 EVTDESC_CHI_3760_WON;;;;;;;;;;;;;;x
 EVTDESC_CHI_3760_WHITE;;;;;;;;;;;;;;x
 EVTDESC_CHI_3760_LOSE;;;;;;;;;;;;;;x
 EVTDESC_CHI_3760_INVALID;;;;;;;;;;;;;;x
 EVTOPTA_CHI_3760;Time to find another employer.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_391;Without the prestige and presence of a Fighters Guilds, the various tournaments in your demesne slowly lost participants, to the point that they cannot be considered to have the same renown as before. Those that were already small were not salvageable and were dismantled.;;;;;;;;;;;;;x
-EVTOPTA_CHI_391;It was a waste of ducats, anyways.;;;;;;;;;;;;;x
+EVTDESC_CHI_391;Without the prestige of a Fighters' Guild behind them, the tournaments in your demesne slowly lost their participants, and with them their renown. The smallest ones could not be saved and were dismantled.;;;;;;;;;;;;;x
+EVTOPTA_CHI_391;They were a waste of gold anyway.;;;;;;;;;;;;;x
 risk_society_extra_reward_tooltip;Berserker Bonus;;;;;;;;;;;;;x

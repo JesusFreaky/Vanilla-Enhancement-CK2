@@ -43,7 +43,7 @@ border = GFX_event_normal_frame_economy
 			}
 		}
 		name = wine_cellar_drunk
-		health = -1
+		health = -0.25
 		fertility = 0.2
 	}
 }
@@ -93,7 +93,7 @@ border = GFX_event_normal_frame_intrigue
 	}
 	option = {
 		name = wine_cellar_no_evidence
-		add_trait = arbitrary
+		wealth = -5
 	}	
 	option = {
 		custom_tooltip = { text = likes_to_drink }
@@ -234,7 +234,7 @@ border = GFX_event_normal_frame_economy
 	option = {
 		name = wincel5opt2
 		prestige = -25
-		wealth = 75
+		wealth = 150
 		set_character_flag = NO_BOOZE_FOR_THIS_ONE
 	}
 }
@@ -305,10 +305,10 @@ border = GFX_event_normal_frame_economy
 		}
 		name = wincel7opt2
 		random_list = {
-			60 = { add_trait = wounded }
-			5 = { add_trait = maimed }
-			1 = { death = { death_reason = death_accident } }
-			34 = { }
+			45 = { prestige = 40 }
+			35 = { add_trait = wounded }
+			2 = { add_trait = maimed }
+			18 = { }
 		}
 	}
 	option = {
@@ -399,10 +399,10 @@ border = GFX_event_normal_frame_economy
 			family_palace = { has_building = fp_cellar_1 }
 		}
 		NOT = { has_character_flag = NO_BOOZE_FOR_THIS_ONE }
-		NOT = { has_character_flag = JOHN_G_MURDERED_AND_RAPED_MY_WIFE }
+		NOT = { has_character_flag = wandering_knight_welcomed }
 	}
 	immediate = {
-		set_character_flag = JOHN_G_MURDERED_AND_RAPED_MY_WIFE
+		set_character_flag = wandering_knight_welcomed
 	}
 	option = {
 		name = wincel11opt1
@@ -588,6 +588,17 @@ border = GFX_event_normal_frame_intrigue
 			FROMFROMFROM = { character_event = { id = wincel.23 days = 60 } }
 		}
 	}
+	option = {
+		name = wincel18opt2
+		prestige = -10
+		FROM = {
+			opinion = {
+				who = ROOT
+				modifier = uneasy_dinner_convo_wife_positive
+				months = 12
+			}
+		}
+	}
 }
 #Wife 3rd ping
 character_event = {
@@ -617,9 +628,14 @@ border = GFX_event_normal_frame_intrigue
 	option = {
 		name = wincel20opt
 		prestige = -20
-		FROM = {
-			impregnate = FROM
-			add_trait = pregnant
+		if = {
+			limit = {
+				FROM = {
+					is_pregnant = no
+					NOT = { age = 45 }
+				}
+			}
+			FROM = { impregnate = FROMFROM }
 		}
 	}
 }

@@ -552,6 +552,375 @@
 			}
 		}
 	}
+
+	25 = { # VE: norse hall
+		factor = 12
+
+		trigger = {
+			culture_group = north_germanic
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	26 = { # VE: norse village
+		factor = 8
+
+		trigger = {
+			culture_group = north_germanic
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	27 = { # VE: northern winter
+		factor = 6
+
+		trigger = {
+			OR = { culture_group = north_germanic culture_group = finno_ugric }
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	28 = { # VE: longships
+		factor = 6
+
+		trigger = {
+			culture_group = north_germanic
+			capital_scope = { is_coastal = yes }
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	29 = { # VE: green hills
+		factor = 10
+
+		trigger = {
+			culture_group = celtic
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	30 = { # VE: celtic hall
+		factor = 12
+
+		trigger = {
+			culture_group = celtic
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	31 = { # VE: great castle
+		factor = 8
+
+		trigger = {
+			OR = { culture_group = latin culture_group = west_germanic culture_group = central_germanic culture_group = iberian culture_group = west_slavic culture_group = magyar }
+			higher_real_tier_than = COUNT
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	32 = { # VE: cloister
+		factor = 10
+
+		trigger = {
+			religion_group = christian
+			OR = { trait = monk trait = nun trait = scholarly_theologian trait = mastermind_theologian trait = dutiful_cleric }
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	33 = { # VE: cathedral town
+		factor = 7
+
+		trigger = {
+			OR = { culture_group = central_germanic culture_group = west_germanic culture_group = latin }
+			religion_group = christian
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	34 = { # VE: italian town
+		factor = 14
+
+		trigger = {
+			OR = { culture = italian culture = roman culture = sardinian culture = dalmatian }
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	35 = { # VE: iberian town
+		factor = 12
+
+		trigger = {
+			culture_group = iberian
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	36 = { # VE: candles and icons
+		factor = 8
+
+		trigger = {
+			religion_group = christian
+			culture_group = byzantine
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	37 = { # VE: great church of the east
+		factor = 8
+
+		trigger = {
+			OR = { culture = greek culture = armenian culture = georgian culture = crimean_gothic culture = bulgarian }
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	38 = { # VE: slavic village
+		factor = 12
+
+		trigger = {
+			OR = { culture_group = east_slavic culture_group = west_slavic culture_group = south_slavic }
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	39 = { # VE: lakes and birches
+		factor = 14
+
+		trigger = {
+			OR = { culture_group = baltic culture_group = finno_ugric }
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	40 = { # VE: synagogue
+		factor = 20
+
+		trigger = {
+			OR = { culture_group = israelite religion_group = jewish_group }
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	41 = { # VE: trading port
+		factor = 40
+
+		trigger = {
+			is_merchant_republic = yes
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	42 = { # VE: nomad camp
+		factor = 10
+
+		trigger = {
+			culture_group = altaic
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	43 = { # VE: dry steppe
+		factor = 6
+
+		trigger = {
+			culture_group = altaic
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	44 = { # VE: iranian palace
+		factor = 14
+
+		trigger = {
+			culture_group = iranian
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	45 = { # VE: sacred fire
+		factor = 20
+
+		trigger = {
+			religion_group = zoroastrian_group
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	46 = { # VE: desert fortress
+		factor = 12
+
+		trigger = {
+			culture_group = arabic
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	47 = { # VE: andalusian street
+		factor = 12
+
+		trigger = {
+			OR = { culture = andalusian culture = berber }
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	48 = { # VE: mud brick city
+		factor = 14
+
+		trigger = {
+			OR = { culture_group = west_african culture_group = central_african }
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	49 = { # VE: savanna
+		factor = 14
+
+		trigger = {
+			OR = { culture_group = east_african culture_group = central_african }
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	50 = { # VE: tibetan fortress
+		factor = 14
+
+		trigger = {
+			culture_group = tibetan_group
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	51 = { # VE: chinese town
+		factor = 14
+
+		trigger = {
+			OR = { culture_group = chinese_group culture = khitan culture = jurchen }
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
+
+	52 = { # VE: mesoamerican city
+		factor = 14
+
+		trigger = {
+			culture_group = mesoamerican
+
+			NOR = {
+				trait = saint
+				is_offmap_tag_including_dead = offmap_china
+			}
+		}
+	}
 }
 
 # p1 hair  --- WARNING! Property 1 MUST be Hair, otherwise the hair hiding helmets wont work ---
@@ -4285,6 +4654,11 @@
 								artifact_type = crown_aztec_fylkir
 								artifact_type = iron_crown_of_lombardy
 								artifact_type = cursed_diamond_crown
+								artifact_type = ve_crown_st_edward
+								artifact_type = ve_crown_st_stephen
+								artifact_type = ve_crown_st_wenceslas
+								artifact_type = ve_cap_of_monomakh
+								artifact_type = ve_crown_recceswinth
 							}
 
 							is_artifact_equipped = yes
@@ -4426,6 +4800,46 @@
 			has_portrait_property = { layer = 19 index = 15 }
 		}
 	}
+
+	16 = { # VE: ve_crown_st_edward
+		factor = 1
+
+		trigger = {
+			has_portrait_property = { layer = 19 index = 16 }
+		}
+	}
+
+	17 = { # VE: ve_crown_st_stephen
+		factor = 1
+
+		trigger = {
+			has_portrait_property = { layer = 19 index = 17 }
+		}
+	}
+
+	18 = { # VE: ve_crown_st_wenceslas
+		factor = 1
+
+		trigger = {
+			has_portrait_property = { layer = 19 index = 18 }
+		}
+	}
+
+	19 = { # VE: ve_cap_of_monomakh
+		factor = 1
+
+		trigger = {
+			has_portrait_property = { layer = 19 index = 19 }
+		}
+	}
+
+	20 = { # VE: ve_crown_recceswinth
+		factor = 1
+
+		trigger = {
+			has_portrait_property = { layer = 19 index = 20 }
+		}
+	}
 }
 
 # p19 Special crowns
@@ -4468,6 +4882,11 @@
 								artifact_type = crown_aztec_fylkir
 								artifact_type = iron_crown_of_lombardy
 								artifact_type = cursed_diamond_crown
+								artifact_type = ve_crown_st_edward
+								artifact_type = ve_crown_st_stephen
+								artifact_type = ve_crown_st_wenceslas
+								artifact_type = ve_cap_of_monomakh
+								artifact_type = ve_crown_recceswinth
 							}
 
 							is_artifact_equipped = yes
@@ -4880,6 +5299,151 @@
 			}
 
 			year >= 1245
+		}
+	}
+
+	16 = { # VE: ve_crown_st_edward
+		factor = 100
+
+		hide_layers = { 5 = { } } # Hide layer 5 (headgear) when this frame is picked
+
+		trigger = {
+			any_artifact = {
+				artifact_type = ve_crown_st_edward
+				is_artifact_equipped = yes
+			}
+
+			trigger_if = {
+				limit = { in_command = yes }
+
+				NOT = {
+					has_game_rule = {
+						name = martial_headgear
+						value = on
+					}
+				}
+			}
+
+			NOR = {
+				has_minor_title = title_cardinal
+				has_minor_title = title_fraticelli_cardinal
+			}
+		}
+	}
+
+	17 = { # VE: ve_crown_st_stephen
+		factor = 100
+
+		hide_layers = { 5 = { } } # Hide layer 5 (headgear) when this frame is picked
+
+		trigger = {
+			any_artifact = {
+				artifact_type = ve_crown_st_stephen
+				is_artifact_equipped = yes
+			}
+
+			trigger_if = {
+				limit = { in_command = yes }
+
+				NOT = {
+					has_game_rule = {
+						name = martial_headgear
+						value = on
+					}
+				}
+			}
+
+			NOR = {
+				has_minor_title = title_cardinal
+				has_minor_title = title_fraticelli_cardinal
+			}
+		}
+	}
+
+	18 = { # VE: ve_crown_st_wenceslas
+		factor = 100
+
+		hide_layers = { 5 = { } } # Hide layer 5 (headgear) when this frame is picked
+
+		trigger = {
+			any_artifact = {
+				artifact_type = ve_crown_st_wenceslas
+				is_artifact_equipped = yes
+			}
+
+			trigger_if = {
+				limit = { in_command = yes }
+
+				NOT = {
+					has_game_rule = {
+						name = martial_headgear
+						value = on
+					}
+				}
+			}
+
+			NOR = {
+				has_minor_title = title_cardinal
+				has_minor_title = title_fraticelli_cardinal
+			}
+		}
+	}
+
+	19 = { # VE: ve_cap_of_monomakh
+		factor = 100
+
+		hide_layers = { 5 = { } } # Hide layer 5 (headgear) when this frame is picked
+
+		trigger = {
+			any_artifact = {
+				artifact_type = ve_cap_of_monomakh
+				is_artifact_equipped = yes
+			}
+
+			trigger_if = {
+				limit = { in_command = yes }
+
+				NOT = {
+					has_game_rule = {
+						name = martial_headgear
+						value = on
+					}
+				}
+			}
+
+			NOR = {
+				has_minor_title = title_cardinal
+				has_minor_title = title_fraticelli_cardinal
+			}
+		}
+	}
+
+	20 = { # VE: ve_crown_recceswinth
+		factor = 100
+
+		hide_layers = { 5 = { } } # Hide layer 5 (headgear) when this frame is picked
+
+		trigger = {
+			any_artifact = {
+				artifact_type = ve_crown_recceswinth
+				is_artifact_equipped = yes
+			}
+
+			trigger_if = {
+				limit = { in_command = yes }
+
+				NOT = {
+					has_game_rule = {
+						name = martial_headgear
+						value = on
+					}
+				}
+			}
+
+			NOR = {
+				has_minor_title = title_cardinal
+				has_minor_title = title_fraticelli_cardinal
+			}
 		}
 	}
 }

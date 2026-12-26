@@ -1,0 +1,283 @@
+# Vanilla Enhancement: portrait pieces that other files ask for under a name nobody defines, and children without a picture.
+spriteTypes = {
+	spriteType = {
+		name = "GFX_cuman_female_headhear_mid"
+		texturefile = "gfx\\characters\\cuman_female\\cuman_female_headgear_mid.dds"
+		noOfFrames = 12
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_english_male_headgear_mid_early"
+		texturefile = "gfx\\characters\\english_male\\english_male_headgear_mid_saxon.dds"
+		noOfFrames = 12
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_frankish_female_undermain_hair_behind_early"
+		texturefile = "gfx\\characters\\frankish_female\\frankish_female_undermain_hair_behind.dds"
+		noOfFrames = 20
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_character_saxon_male_pale"
+		texturefile = "gfx\\characters\\shared\\pale\\english_male_pale.dds"
+		noOfFrames = 2
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_character_saxon_female_pale"
+		texturefile = "gfx\\characters\\shared\\pale\\english_female_pale.dds"
+		noOfFrames = 2
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_character_norman_male_pale"
+		texturefile = "gfx\\characters\\shared\\pale\\english_male_pale.dds"
+		noOfFrames = 2
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_character_norman_female_pale"
+		texturefile = "gfx\\characters\\shared\\pale\\english_female_pale.dds"
+		noOfFrames = 2
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_norse_female_headgear_mid"
+		texturefile = "gfx\\characters\\shared\\empty.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_italian_male_headgear_mid"
+		texturefile = "gfx\\characters\\shared\\empty.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_italian_female_headgear_mid"
+		texturefile = "gfx\\characters\\shared\\empty.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_roman_female_headgear_behind_mid"
+		texturefile = "gfx\\characters\\shared\\empty.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_saxon_female_hair_ties_behind"
+		texturefile = "gfx\\characters\\shared\\empty.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_saxon_female_hair_ties_front"
+		texturefile = "gfx\\characters\\shared\\empty.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_society_monastic_order_stoics_male_headgear_mid"
+		texturefile = "gfx\\characters\\shared\\empty.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_female_lines_midage"
+		texturefile = "gfx\\characters\\ve_age\\ve_female_lines_midage.dds"
+		noOfFrames = 6
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_female_lines_oldage"
+		texturefile = "gfx\\characters\\ve_age\\ve_female_lines_oldage.dds"
+		noOfFrames = 6
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "PORTRAIT_andalusiangfx_child_male"
+		texturefile = "gfx\\characters\\default_son_southern.tga"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "PORTRAIT_andalusiangfx_child_female"
+		texturefile = "gfx\\characters\\default_daughter_southern.tga"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "PORTRAIT_dalmatiangfx_child_male"
+		texturefile = "gfx\\characters\\default_son_italian.tga"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "PORTRAIT_dalmatiangfx_child_female"
+		texturefile = "gfx\\characters\\default_daughter_italian.tga"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "PORTRAIT_trueoccitangfx_child_male"
+		texturefile = "gfx\\characters\\default_son_frankish.tga"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "PORTRAIT_trueoccitangfx_child_female"
+		texturefile = "gfx\\characters\\default_daughter_frankish.tga"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_fair_male_1"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_fair_male_1.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_olive_male_1"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_olive_male_1.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_dark_male_1"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_dark_male_1.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_fair_male_2"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_fair_male_2.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_olive_male_2"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_olive_male_2.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_dark_male_2"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_dark_male_2.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_fair_male_3"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_fair_male_3.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_olive_male_3"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_olive_male_3.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_dark_male_3"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_dark_male_3.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_fair_female_1"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_fair_female_1.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_olive_female_1"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_olive_female_1.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_dark_female_1"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_dark_female_1.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_fair_female_2"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_fair_female_2.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_olive_female_2"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_olive_female_2.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_dark_female_2"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_dark_female_2.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_fair_female_3"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_fair_female_3.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_olive_female_3"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_olive_female_3.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+	spriteType = {
+		name = "GFX_ve_reserve_dark_female_3"
+		texturefile = "gfx\\characters\\ve_reserve\\ve_reserve_dark_female_3.dds"
+		noOfFrames = 1
+		norefcount = yes
+		can_be_lowres = yes
+	}
+}

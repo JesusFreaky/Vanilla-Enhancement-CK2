@@ -189,6 +189,10 @@ border = GFX_event_normal_frame_intrigue
 			}
 		}
 		custom_tooltip = { text = perobs4opt4tooltip }
+		random = {
+			chance = 50
+			FROM = { add_trait = zealous }
+		}
 	}
 	option = {
 		name = perobs4opt5

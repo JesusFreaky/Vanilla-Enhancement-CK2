@@ -91,70 +91,70 @@ chivalry_local_wound_missing_tooltip;§FIs Missing§!;;;;;;;;;;;;;x
 chivalry_local_wound_limit_tooltip;§KMangled Beyond Recognition§!;;;;;;;;;;;;;x
 chivalry_local_wound_preg_tooltip;Pregnant;;;;;;;;;;;;;x
 chivalry_local_wound_hardpreg_tooltip;§YVulnerable Pregnancy, risking complications§!;;;;;;;;;;;;;x
-chivalry_duel_dodge_tooltip;Dodging §Gincrease§! the normal miss chances while §Rdecreasing§! the critical miss chances.;;;;;;;;;;;;;x
-chivalry_duel_counter_tooltip;Countering §Gincrease§! the critical miss chances while §Rdecreasing§! the normal miss chances.;;;;;;;;;;;;;x
+chivalry_duel_dodge_tooltip;Dodging §Gincreases§! the chance of a normal miss and §Rdecreases§! the chance of a critical miss.;;;;;;;;;;;;;x
+chivalry_duel_counter_tooltip;Countering §Gincreases§! the chance of a critical miss and §Rdecreases§! the chance of a normal miss.;;;;;;;;;;;;;x
 chivalry_duel_parry_tooltip;Parrying doesn't change the hit chances of the attack.;;;;;;;;;;;;;x
 chivalry_dance_with_death;Dancing with Death;;;;;;;;;;;;;x
 chivalry_dance_with_death_desc;This perfectly normal [From.GetMenWomen] is dancing with death on a daily basis.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_209_NONE;There is no nobody to hunt in the realm at the time.\nThey are either in hiding or recently avoided a duel.;;;;;;;;;;;;;x
-EVTDESC_CHI_209_OK;Bounty Hunting is challenging work. I guarantee you'll not go hungry.\nBecause at the end of the day, long as there's two people left on the planet, someone is gonna want someone dead.;;;;;;;;;;;;;x
+EVTDESC_CHI_209_NONE;There is nobody to hunt in the realm at the moment.\nThey are either in hiding or have recently escaped a duel.;;;;;;;;;;;;;x
+EVTDESC_CHI_209_OK;Bounty hunting is honest work, more or less, and you will never go hungry.\nAs long as there are two people left in the world, one of them will want the other dead.;;;;;;;;;;;;;x
 EVTOPTA_CHI_209;Hunt [chivalry_hunt_target_one.GetTitledFirstName].;;;;;;;;;;;;;x
 EVTOPTB_CHI_209;Hunt [chivalry_hunt_target_two.GetTitledFirstName].;;;;;;;;;;;;;x
 EVTOPTC_CHI_209;Hunt [chivalry_hunt_target_three.GetTitledFirstName].;;;;;;;;;;;;;x
 EVTOPTD_CHI_209;No interesting target.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_401;You contact the [From.GetSocietyRank] to tell him of your plan to offer some of your lands to the order.\nHe agree to offer more men to support you against infidels and to give you a portion of the income they receive from tithe and banking in the province.;;;;;;;;;;;;;x
+EVTDESC_CHI_401;You write to the [From.GetSocietyRank] about your plan to offer some of your lands to the order.\n[From.GetSheHeCap] agrees to send you more men against the infidels, and to give you a share of the tithes and banking income they collect in the province.;;;;;;;;;;;;;x
 EVTOPTA_CHI_401;This site should be appropriate.;;;;;;;;;;;;;x
 EVTOPTB_CHI_401;It will be expensive to renovate, but these ruins should do.;;;;;;;;;;;;;x
 EVTOPTC_CHI_401;That old castle will make for a suitable holy stronghold.;;;;;;;;;;;;;x
 EVTOPTD_CHI_401;I've changed my mind.;;;;;;;;;;;;;x
-EVTDESC_CHI_402;The Holy Order have finished moving the chapter elsewhere as they are no longer in control of the castle they once built here.;;;;;;;;;;;;;x
+EVTDESC_CHI_402;The Holy Order has finished moving its chapter elsewhere, as it no longer controls the castle it once built here.;;;;;;;;;;;;;x
 EVTOPTA_CHI_402;It was only a matter of time.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_410_FAT;Your companions train every day to stay in shape and to be ready for battle at a moment's notice. So you decided that it is time for a small training session in order to burn some of the extra fat you are carrying around.;;;;;;;;;;;;;x
-EVTDESC_CHI_410_THIN;Your companions train every day to stay in shape and to be ready for battle at a moment's notice. You've been stingy with the food and exercise lately, you are only skin and bones. It is time to make some gains.;;;;;;;;;;;;;x
-EVTOPTA_CHI_410;Shall I start with running or lifting heavy rocks...;;;;;;;;;;;;;x
+EVTDESC_CHI_410_FAT;Your companions train every day to be ready for battle at a moment's notice. You have fallen behind, and it shows. It is time to burn some of the extra fat you are carrying around.;;;;;;;;;;;;;x
+EVTDESC_CHI_410_THIN;Your companions train every day to be ready for battle at a moment's notice. You have eaten little and trained less, and now you are skin and bones. It is time to get some strength back.;;;;;;;;;;;;;x
+EVTOPTA_CHI_410;Shall I start by running, or by lifting heavy rocks?;;;;;;;;;;;;;x
 EVTOPTB_CHI_410;Let's increase the next feast's budget.;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_420;Many foes have attempted to reach your rightful place, but times and times again you have repelled all pretenders.\nNo one now can doubt your might and skills. The title of Grand Champion is yours and yours only, all shall remember your glorious exploits for the ages to come.;;;;;;;;;;;;;x
+EVTDESC_CHI_420;Many have tried to take your place, but time and time again you have turned them all away.\nNo one can doubt your skill now. The title of Grand Champion is yours and yours alone, and your exploits will be remembered for ages to come.;;;;;;;;;;;;;x
 EVTOPTA_CHI_420;I am the Grand Champion!;;;;;;;;;;;;;x
 EVTOPTB_CHI_420;The title is forever mine!;;;;;;;;;;;;;x
 EVTOPTC_CHI_420;No one can rival me!;;;;;;;;;;;;;x
 EVTOPTD_CHI_420;All are but worms before me!;;;;;;;;;;;;;x
 nick_chivalry_champion;the Champion;;;;;;;;;;;;;x
 #
-EVTDESC_CHI_4322;[From.GetSocietyRank] [From.GetFirstName] of the [From.Society.GetName] presents [From.GetHerselfHimself] before you followed, by some members of the order.\n"[Root.GetSocietyRank] [Root.GetFirstName]", [From.GetSheHe] says with a booming voice, "Surely you have heard the call. All members must answer and join the coming war. No doubt the courier must have lost your pledge, I have written another one in your stead... it only needs your seal.";;;;;;;;;;;;;x
-EVTOPTA_CHI_4322;Lost... of course. I thanks you [From.GetSocietyRank].;;;;;;;;;;;;;x
+EVTDESC_CHI_4322;[From.GetSocietyRank] [From.GetFirstName] of [From.Society.GetName] stands before you, followed by some members of the order.\n"[Root.GetSocietyRank] [Root.GetFirstName]," [From.GetSheHe] says in a booming voice, "surely you have heard the call. All members must answer it and join the coming war. No doubt the courier lost your pledge, so I have written another one for you... it only needs your seal.";;;;;;;;;;;;;x
+EVTOPTA_CHI_4322;Lost... of course. Thank you, [From.GetSocietyRank].;;;;;;;;;;;;;x
 EVTOPTB_CHI_4322;It wasn't lost and you know it!;;;;;;;;;;;;;x
-EVTDESC_CHI_433;You have received a letter from [From.GetTitledFirstName] [From.GetHerselfHimself].\n[From.GetSheHeCap] expresses indignation at your lack of reply to [From.GetHerHis] call to arm. Answering to such call, specially from the [From.RelHead.GetTitle], is the reason our order exist. Ignoring it could nearly be considered an admission to apostatising.;;;;;;;;;;;;;x
+EVTDESC_CHI_433;You have received a letter from [From.GetTitledFirstName].\n[From.GetSheHeCap] is indignant that you have not answered [From.GetHerHis] call to arms. Answering such a call, especially from the [From.RelHead.GetTitle], is the very reason our order exists. Ignoring it could almost be seen as apostasy.;;;;;;;;;;;;;x
 EVTOPTA_CHI_433;There is no slipping out of this one.;;;;;;;;;;;;;x
-EVTOPTB_CHI_433;I was never much of a zealot anyways.;;;;;;;;;;;;;x
-EVTDESC_CHI_4342;[From.GetSocietyRank] [From.GetFirstName] of the [From.Society.GetName] presents [From.GetHerselfHimself] before you followed, by some members of the order.\n"[Root.GetSocietyRank] [Root.GetFirstName]", [From.GetSheHe] says with a booming voice, "Surely you have heard the call. All members must answer and join the coming war. No doubt the courier must have lost your pledge, I have written another one in your stead... it only needs your seal.";;;;;;;;;;;;;x
-EVTOPTA_CHI_4342;Lost... of course. I thanks you [From.GetSocietyRank].;;;;;;;;;;;;;x
+EVTOPTB_CHI_433;I was never much of a zealot anyway.;;;;;;;;;;;;;x
+EVTDESC_CHI_4342;[From.GetSocietyRank] [From.GetFirstName] of [From.Society.GetName] stands before you, followed by some members of the order.\n"[Root.GetSocietyRank] [Root.GetFirstName]," [From.GetSheHe] says in a booming voice, "surely you have heard the call. All members must answer it and join the coming war. No doubt the courier lost your pledge, so I have written another one for you... it only needs your seal.";;;;;;;;;;;;;x
+EVTOPTA_CHI_4342;Lost... of course. Thank you, [From.GetSocietyRank].;;;;;;;;;;;;;x
 EVTOPTB_CHI_4342;It wasn't lost and you know it!;;;;;;;;;;;;;x
-EVTDESC_CHI_435;You have received a letter from [From.GetTitledFirstName] [From.GetHerselfHimself].\n[From.GetSheHeCap] expresses indignation at your lack of reply to [From.GetHerHis] call to arm. Answering to such call, specially from the [From.RelHead.GetTitle], is the reason our order exist. Ignoring it could nearly be considered an admission to apostatising.;;;;;;;;;;;;;x
+EVTDESC_CHI_435;You have received a letter from [From.GetTitledFirstName].\n[From.GetSheHeCap] is indignant that you have not answered [From.GetHerHis] call to arms. Answering such a call, especially from the [From.RelHead.GetTitle], is the very reason our order exists. Ignoring it could almost be seen as apostasy.;;;;;;;;;;;;;x
 EVTOPTA_CHI_435;There is no slipping out of this one.;;;;;;;;;;;;;x
-EVTOPTB_CHI_435;I was never much of a zealot anyways.;;;;;;;;;;;;;x
-EVTDESC_CHI_4362;[From.GetSocietyRank] [From.GetFirstName] of the [From.Society.GetName] presents [From.GetHerselfHimself] before you followed, by some members of the order.\n"[Root.GetSocietyRank] [Root.GetFirstName]", [From.GetSheHe] says with a booming voice, "Surely you have heard the call. All members must answer and defend the [From.Religion.GetName] faith. No doubt the courier must have lost your pledge, I have written another one in your stead... it only needs your seal.";;;;;;;;;;;;;x
-EVTOPTA_CHI_4362;Lost... of course. I thanks you [From.GetSocietyRank].;;;;;;;;;;;;;x
+EVTOPTB_CHI_435;I was never much of a zealot anyway.;;;;;;;;;;;;;x
+EVTDESC_CHI_4362;[From.GetSocietyRank] [From.GetFirstName] of [From.Society.GetName] stands before you, followed by some members of the order.\n"[Root.GetSocietyRank] [Root.GetFirstName]," [From.GetSheHe] says in a booming voice, "surely you have heard the call. All members must answer it and defend the [From.Religion.GetName] faith. No doubt the courier lost your pledge, so I have written another one for you... it only needs your seal.";;;;;;;;;;;;;x
+EVTOPTA_CHI_4362;Lost... of course. Thank you, [From.GetSocietyRank].;;;;;;;;;;;;;x
 EVTOPTB_CHI_4362;It wasn't lost and you know it!;;;;;;;;;;;;;x
-EVTDESC_CHI_4372;You have received a letter from [From.GetTitledFirstName].\n[From.GetSheHeCap] expresses indignation at your lack of reply to [From.GetHerHis] call to arm to protect the [From.Religion.GetName] faith. Answering to such call, specially when the faithfuls are being attacked, is the reason our order exist. Ignoring it could nearly be considered an admission to apostatising.;;;;;;;;;;;;;x
+EVTDESC_CHI_4372;You have received a letter from [From.GetTitledFirstName].\n[From.GetSheHeCap] is indignant that you have not answered [From.GetHerHis] call to protect the [From.Religion.GetName] faith. Answering such a call, especially when the faithful are under attack, is the very reason our order exists. Ignoring it could almost be seen as apostasy.;;;;;;;;;;;;;x
 EVTOPTA_CHI_4372;There is no slipping out of this one.;;;;;;;;;;;;;x
-EVTOPTB_CHI_4372;I was never much of a zealot anyways.;;;;;;;;;;;;;x
-EVTDESC_CHI_4382;[From.GetSocietyRank] [From.GetFirstName] of the [From.Society.GetName] presents [From.GetHerselfHimself] before you followed, by some members of the order.\n"[Root.GetSocietyRank] [Root.GetFirstName]", [From.GetSheHe] says with a booming voice, "Surely you have heard the call. All members must answer and defend the [From.Religion.GetName] faith. No doubt the courier must have lost your pledge, I have written another one in your stead... it only needs your seal.";;;;;;;;;;;;;x
-EVTOPTA_CHI_4382;Lost... of course. I thanks you [From.GetSocietyRank].;;;;;;;;;;;;;x
+EVTOPTB_CHI_4372;I was never much of a zealot anyway.;;;;;;;;;;;;;x
+EVTDESC_CHI_4382;[From.GetSocietyRank] [From.GetFirstName] of [From.Society.GetName] stands before you, followed by some members of the order.\n"[Root.GetSocietyRank] [Root.GetFirstName]," [From.GetSheHe] says in a booming voice, "surely you have heard the call. All members must answer it and defend the [From.Religion.GetName] faith. No doubt the courier lost your pledge, so I have written another one for you... it only needs your seal.";;;;;;;;;;;;;x
+EVTOPTA_CHI_4382;Lost... of course. Thank you, [From.GetSocietyRank].;;;;;;;;;;;;;x
 EVTOPTB_CHI_4382;It wasn't lost and you know it!;;;;;;;;;;;;;x
-EVTDESC_CHI_4392;You have received a letter from [From.GetTitledFirstName].\n[From.GetSheHeCap] expresses indignation at your lack of reply to [From.GetHerHis] call to arm to protect the [From.Religion.GetName] faith. Answering to such call, specially when the faithfuls are being attacked, is the reason our order exist. Ignoring it could nearly be considered an admission to apostatising.;;;;;;;;;;;;;x
+EVTDESC_CHI_4392;You have received a letter from [From.GetTitledFirstName].\n[From.GetSheHeCap] is indignant that you have not answered [From.GetHerHis] call to protect the [From.Religion.GetName] faith. Answering such a call, especially when the faithful are under attack, is the very reason our order exists. Ignoring it could almost be seen as apostasy.;;;;;;;;;;;;;x
 EVTOPTA_CHI_4392;There is no slipping out of this one.;;;;;;;;;;;;;x
-EVTOPTB_CHI_4392;I was never much of a zealot anyways.;;;;;;;;;;;;;x
-chivalry_revoked_ho;The religious authorities will revoke our status as a Holy Order for ignoring a Crusade/Jihad, making us no better than a simple mercenary band.;;;;;;;;;;;;;x
+EVTOPTB_CHI_4392;I was never much of a zealot anyway.;;;;;;;;;;;;;x
+chivalry_revoked_ho;The religious authorities will revoke our status as a holy order for ignoring a great holy war, leaving us no better than a simple mercenary band.;;;;;;;;;;;;;x
 forced_to_defend_crusade_TT;Cannot unpledge from the Crusade if your religious head or grand master forced you to be part of it.;Ne peut pas rompre la promesse d'engagement dans la croisade si le chef religieux vous y a forcé.;Ihr könnt nicht Euer Versprechen am Kreuzzug zurücknehmen, wenn Euch der religiöser Kopf dazu gezwungen hat ein Teil davon zu sein.;;No puedes desdecirte de la cruzada si el jefe religioso te obliga a participar.;;;;;x
 chivalry_join_pope_war_tt;[Root.GetTitledFirstName] will join the attacking side of the Great Holy War.;;;;;;;;;;;;;x
 chivalry_join_defender_war_tt;[Root.GetTitledFirstName] will join the defending side of the Great Holy War.;;;;;;;;;;;;;x
 #
 chivalry_power_training_stop;Cancel Military Training;;;;;;;;;;;;;x
-chivalry_power_training_stop_desc;This will cancel your request for military training.;;;;;;;;;;;;;x
+chivalry_power_training_stop_desc;Cancel your request for military training or the training under way. You still have to wait two years from the request before you can ask again.;;;;;;;;;;;;;x
 chivalry_power_gym;Get into Shape;;;;;;;;;;;;;x
 chivalry_power_gym_desc;Will train your body so it is more in shape, removing superfluous fat and building muscles.;;;;;;;;;;;;;x
 chivalry_power_gym_power_desc;§PGuild Hall§! Can train toward removing the Fat and Malnourished traits using some §Y[From.GetMaalSocietyCurrency]§!. If you keep training you will perfect your body.;;;;;;;;;;;;;x
@@ -164,7 +164,7 @@ chivalry_power_take_bounty;The Bounty Board;;;;;;;;;;;;;x
 chivalry_power_take_bounty_desc;Look for a §Ytarget§! in the realm to hunt for gold.\n§RIt may end in a duel to the death.§!;;;;;;;;;;;;;x
 chivalry_power_take_bounty_power_desc;§PGuild Hall§! Look at some of the bounties available in the realm, if there is any. Hunting them will earn you Ducats¤, Prestige and §Y[From.GetMaalSocietyCurrency]§!.;;;;;;;;;;;;;x
 chivalry_power_holy_castle;Offer land to [From.Society.GetName];;;;;;;;;;;;;x
-chivalry_power_holy_castle_desc;You will contact the Grand Master of the [From.Society.GetName] to give them land upon which they may build a castle. It won't be under your own jurisdiction but they will offer you support when you request men from the order or if you are being besieged.\nTo give one of your own castle, use the decision available from the province where it is located.;;;;;;;;;;;;;x
+chivalry_power_holy_castle_desc;You will contact the Grand Master of the [From.Society.GetName] to give them land upon which they may build a castle. It won't be under your own jurisdiction but they will offer you support when you request men from the order or if you are being besieged.\nTo give one of your own castles, use the decision available from the province where it is located.;;;;;;;;;;;;;x
 chivalry_power_holy_castle_power_desc;§PGuild Hall§! Allow you to spend §Y[From.GetMaalSocietyCurrency]§! and perhaps Ducats¤ to give some land to [From.Society.GetName]. It will bolster the province and allow them to send more men when you request it.;;;;;;;;;;;;;x
 chivalry_allow_holy_castle_tooltip;No empty holding but have room to create more.;;;;;;;;;;;;;x
 chivalry_no_holy_castle_tooltip;Any province have no holy order castle.;;;;;;;;;;;;;x
@@ -172,10 +172,10 @@ chivalry_start_holy_castle_tooltip;Contact the Grand Master.;;;;;;;;;;;;;x
 chivalry_power_holy_castle_province;Offer land to [From.Society.GetName];;;;;;;;;;;;;x
 chivalry_power_holy_castle_province_desc;You will contact the Grand Master of the [From.Society.GetName] to give them land upon which they may build a castle or offer them one of yours in this province. It won't be under your own jurisdiction but they will offer you support when you request men from the order or if you are being besieged.;;;;;;;;;;;;;x
 chivalry_power_army_fighter;Raise an Army;;;;;;;;;;;;;x
-chivalry_power_army_fighter_desc;Use your glorious deeds to rouse up the peasantry in your demesne to follow your banner, alongside anybody fighting in tournaments.\nThese armies will disband if you are not war.;;;;;;;;;;;;;x
+chivalry_power_army_fighter_desc;Use the fame of your deeds to rouse the peasants of your demesne to your banner, along with anyone who fights in your tournaments.\nThese armies disband when you are not at war.;;;;;;;;;;;;;x
 chivalry_power_army_fighter_power_desc;§PGuild Hall§! Spend §Y[From.GetMaalSocietyCurrency]§! to create an army in your capital, every tournaments you have created in your demesne will spawn additional troops.;;;;;;;;;;;;;x
 chivalry_power_army_holy;Request Military Support;;;;;;;;;;;;;x
-chivalry_power_army_holy_desc;If you are at war with infidels, you may request that a branch of [Root.Society.GetName] help you in your battles. The marshalls from the various holy order's castles in your demesne will send men as well.\nThese armies will disband if you are not war.;;;;;;;;;;;;;x
+chivalry_power_army_holy_desc;If you are at war with infidels, you may ask a branch of [Root.Society.GetName] to help you in battle. The marshals of the holy order castles in your demesne will send men as well.\nThese armies disband when you are not at war.;;;;;;;;;;;;;x
 chivalry_power_army_holy_power_desc;§PGuild Hall§! Spend §Y[From.GetMaalSocietyCurrency]§! to create an army in your capital, only usable if you are at war with infidels.;;;;;;;;;;;;;x
 chivalry_army_timer_tt;Need to wait 2 years for the troops to replenish;;;;;;;;;;;;;x
 chivalry_show_decisions_on;- Show [From.Society.GetName]'s Decisions;;;;;;;;;;;;;x
@@ -193,17 +193,17 @@ society_champion_blood_tt;Power: §YGrand Champion§!\nA Champion who can repels h
 chivalry_society_animal_kingdoms_tooltip;Has selected the animal kingdoms random world;;;;;;;;;;;;;x
 chivalry_animal_culture_tt;Is NOT an animal;;;;;;;;;;;;;x
 #
-chivalry_available_because_good_tt;Your guts tell you that [From.GetSheHe] knows what [From.GetSheHe] is talking about;;;;;;;;;;;;;x
-chivalry_available_because_bad_tt;Your guts tell you that [From.GetSheHe] doesn't know what [From.GetSheHe] is talking about;;;;;;;;;;;;;x
+chivalry_available_because_good_tt;Your gut tells you that [From.GetSheHe] knows what [From.GetSheHe] is talking about;;;;;;;;;;;;;x
+chivalry_available_because_bad_tt;Your gut tells you that [From.GetSheHe] doesn't know what [From.GetSheHe] is talking about;;;;;;;;;;;;;x
 # V replace correcty
 EVTOPTC_CHI_3101;*Skip the Duel Engine*;;;;;;;;;;;;;x
 EVTOPTB_CHI_3102;*Skip the Duel Engine*;;;;;;;;;;;;;x
 chivalry_duel_skip;You will ignore the duel system and the result will be random based on your combat skill and traits.;;;;;;;;;;;;;x
 #
-EVTOPTD_CHI_3732;Trade half of the ducats for boats.;;;;;;;;;;;;;x
-EVTOPTD_CHI_3735;Trade half of the ducats for boats.;;;;;;;;;;;;;x
+EVTOPTD_CHI_3732;Trade half of the gold for boats.;;;;;;;;;;;;;x
+EVTOPTD_CHI_3735;Trade half of the gold for boats.;;;;;;;;;;;;;x
 #
-chivalry_hired_pay_tooltip;You will receive payments based on how many battles and sieges you have won with your army as the leading army and/or with you as a flank leader.\nUnsieging your employer's provinces and attacking the armies of your target's vassals do count. Empty nomad provinces don't.\nYou can see your payments values on the description of your moblization law.\nFailure to participate will hurt your reputation.;;;;;;;;;;;;;x
+chivalry_hired_pay_tooltip;You will receive payments based on how many battles and sieges you have won with your army as the leading army and/or with you as a flank leader.\nUnsieging your employer's provinces and attacking the armies of your target's vassals do count. Empty nomad provinces don't.\nYou can see your payments values on the description of your mobilization law.\nFailure to participate will hurt your reputation.;;;;;;;;;;;;;x
 #
 CHIVALRY_RULE_DEATH_NAME;Duel Lethality;;;;;;;;;;;;;x
 CHIVALRY_RULE_DEATH_DEFAULT;Default;;;;;;;;;;;;;x

@@ -801,7 +801,7 @@ have_duplicate_smith_artifacts_tier_2_trigger = {
 	}
 	trigger_else_if = {
 		limit = { event_target:smith = { has_character_flag = weapon_axe } }
-		has_artifact = axe_tier_1_new
+		has_artifact = axe_tier_2_new
 	}
 	trigger_else_if = {
 		limit = { event_target:smith = { has_character_flag = weapon_mace } }

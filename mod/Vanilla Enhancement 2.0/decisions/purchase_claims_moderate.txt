@@ -113,7 +113,7 @@ title_decisions = {
 		allow = {
 			FROM = { 
 			    NOT = { has_claim = ROOT }
-			    wealth = 2000
+			    wealth = 2500
 				prestige = 1500
 			    piety = 250
 			}

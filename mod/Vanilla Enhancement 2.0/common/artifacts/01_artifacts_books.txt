@@ -1753,7 +1753,7 @@ good_cookbook = { # A Cookbook (Feeding a Realm)
 
 	quality = 3
 
-	monthly_character_wealth = 3
+	monthly_character_wealth = 1
 }
 
 cookbook_3_roman = { # Masterful Cookbook (Roman: Apicius)

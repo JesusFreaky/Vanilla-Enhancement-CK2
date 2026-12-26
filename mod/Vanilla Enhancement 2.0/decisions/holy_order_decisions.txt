@@ -3617,6 +3617,7 @@ decisions = {
 			num_of_holy_sites >= 1
 			religion_authority >= 0.50
 			piety >= 1000
+			prestige >= 300
 			wealth >= 500
 		}
 

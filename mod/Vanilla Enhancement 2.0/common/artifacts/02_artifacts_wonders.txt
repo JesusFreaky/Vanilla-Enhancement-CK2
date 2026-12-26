@@ -90,16 +90,16 @@ antiquity_book_history = {
 	slot = library
 	flags = { antiquity_book }
 
-	quality = 1
+	quality = 3
 	# stacking = no
 
 	active = {
 		learning >= 6
 	}
 
-	intrigue = 3
-	diplomacy = 3
-	martial = 3
+	intrigue = 1
+	diplomacy = 2
+	martial = 2
 	monthly_character_prestige = 0.1
 }
 

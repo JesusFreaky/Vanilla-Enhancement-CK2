@@ -22,6 +22,7 @@ decisions = {
 			}
 		}
 		allow = {
+			scaled_wealth >= 0.5
 			age >= 16
 			prisoner = no
 			OR = {
@@ -32,7 +33,10 @@ decisions = {
 				is_patrician = yes
 			}
 		}
-		effect = { add_trait = money_lender }
+		effect = {
+			scaled_wealth = -0.5
+			add_trait = money_lender
+		}
 		ai_will_do = {
 			factor = 5
 			modifier = {
@@ -133,7 +137,21 @@ decisions = {
 	repay_money_merc_1 = {
 		potential = { has_character_modifier = borrowed_from_lender_1 }
 		allow = {
-			wealth >= 350
+			trigger_if = {
+				limit = {
+					OR = {
+						is_tribal = yes
+						is_nomadic = yes
+						has_law = economy_law_0
+					}
+				}
+				wealth >= 450
+			}
+			trigger_else_if = {
+				limit = { has_law = economy_law_1 }
+				wealth >= 400
+			}
+			trigger_else = { wealth >= 350 }
 			has_character_modifier = borrowed_from_lender_1
 		}
 		effect = {
@@ -159,7 +177,21 @@ decisions = {
 	repay_money_merc_2 = {
 		potential = { has_character_modifier = borrowed_from_lender_2 }
 		allow = {
-			wealth >= 350
+			trigger_if = {
+				limit = {
+					OR = {
+						is_tribal = yes
+						is_nomadic = yes
+						has_law = economy_law_0
+					}
+				}
+				wealth >= 450
+			}
+			trigger_else_if = {
+				limit = { has_law = economy_law_1 }
+				wealth >= 400
+			}
+			trigger_else = { wealth >= 350 }
 			has_character_modifier = borrowed_from_lender_2
 		}
 		effect = {
@@ -185,7 +217,21 @@ decisions = {
 	repay_money_merc_3 = {
 		potential = { has_character_modifier = borrowed_from_lender_3 }
 		allow = {
-			wealth >= 350
+			trigger_if = {
+				limit = {
+					OR = {
+						is_tribal = yes
+						is_nomadic = yes
+						has_law = economy_law_0
+					}
+				}
+				wealth >= 450
+			}
+			trigger_else_if = {
+				limit = { has_law = economy_law_1 }
+				wealth >= 400
+			}
+			trigger_else = { wealth >= 350 }
 			has_character_modifier = borrowed_from_lender_3
 		}
 		effect = {
@@ -211,7 +257,21 @@ decisions = {
 	repay_money_merc_4 = {
 		potential = { has_character_modifier = borrowed_from_lender_4 }
 		allow = {
-			wealth >= 350
+			trigger_if = {
+				limit = {
+					OR = {
+						is_tribal = yes
+						is_nomadic = yes
+						has_law = economy_law_0
+					}
+				}
+				wealth >= 450
+			}
+			trigger_else_if = {
+				limit = { has_law = economy_law_1 }
+				wealth >= 400
+			}
+			trigger_else = { wealth >= 350 }
 			has_character_modifier = borrowed_from_lender_4
 		}
 		effect = {
@@ -237,7 +297,21 @@ decisions = {
 	repay_money_merc_5 = {
 		potential = { has_character_modifier = borrowed_from_lender_5 }
 		allow = {
-			wealth >= 350
+			trigger_if = {
+				limit = {
+					OR = {
+						is_tribal = yes
+						is_nomadic = yes
+						has_law = economy_law_0
+					}
+				}
+				wealth >= 450
+			}
+			trigger_else_if = {
+				limit = { has_law = economy_law_1 }
+				wealth >= 400
+			}
+			trigger_else = { wealth >= 350 }
 			has_character_modifier = borrowed_from_lender_5
 		}
 		effect = {
@@ -284,7 +358,10 @@ decisions = {
 				}
 			}
 		}
-		allow = { is_patrician = yes }
+		allow = {
+			is_patrician = yes
+			scaled_wealth >= 0.2
+		}
 		effect = {
 			character_event = {
 				id = flogi_finanz.21
@@ -324,12 +401,23 @@ decisions = {
 					has_character_modifier = investition_ausland_riesig_1
 					has_character_modifier = investition_ausland_riesig_2
 					has_character_modifier = investition_ausland_riesig_3
+					has_character_modifier = investition_ausland_fail
 				}
 			}
 		}
-		allow = { is_patrician = yes }
+		allow = {
+			is_patrician = yes
+			scaled_wealth >= 0.2
+		}
 		effect = {
 			random_independent_ruler = {
+				limit = {
+					NOT = { character = ROOT }
+					is_playable = yes
+					war = no
+					prisoner = no
+					is_within_diplo_range = ROOT
+				}
 				character_event = {
 					id = flogi_finanz.22
 					days = 1

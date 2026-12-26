@@ -133,7 +133,7 @@ upgrade_hidden_passageways_desc;A labyrinthine network of tunnels and passageway
 upgrade_hidden_room;Hidden Room;Pièces cachées;Geheimräume;;Sala secreta;;;;;;;;;x
 upgrade_hidden_room_desc;These rooms do not appear to be a part of the original plans for the [FromFrom.GetWonderTypeShortCap]...;Ces chambres ne semblent pas faire partie des plans d'origine...;Diese Räume scheinen nicht Teil der ursprünglichen Pläne für die [FromFrom.GetWonderTypeShortCap] gewesen zu sein ...;;Estas habitaciones no parecen ser parte de los planes originales del [FromFrom.GetWonderTypeShortCap]…;;;;;;;;;x
 upgrade_high_gopura;Gopuram;Gopura;;;;;;;;;;;;x
-upgrade_high_gopura_desc;An richly ornate high tower that serves as an entrance to the temple.;Une haute tour richement ornée qui sert d’entrée au temple.;Ein verzierter hoher Turm, der als Eingang zum Tempel dient.;;Una torre alta, suntuosamente adornada, que sirve como entrada al templo;;;;;;;;;x
+upgrade_high_gopura_desc;A richly ornate high tower that serves as an entrance to the temple.;Une haute tour richement ornée qui sert d’entrée au temple.;Ein verzierter hoher Turm, der als Eingang zum Tempel dient.;;Una torre alta, suntuosamente adornada, que sirve como entrada al templo;;;;;;;;;x
 upgrade_hippodrome;Hippodrome;;Hippodrom;;Hipódromo;;;;;;;;;x
 upgrade_hippodrome_desc;An attachment to the Amphitheater, for races.;Une annexe de l'amphithéâtre conçue pour les courses.;Ein Zusatz des Amphitheaters für Wagenrennen.;;Un anexo al anfiteatro para las carreras.;;;;;;;;;x
 upgrade_historical_mural;Historical Mural;Peinture murale;Historisches Wandbild;;Mural histórico;;;;;;;;;x

@@ -1,0 +1,361 @@
+#CODE;ENGLISH;FRENCH;GERMAN;;SPANISH;;;;;;;;;x
+ve_crown_st_edward;St Edward's Crown;;;;;;;;;;;;;x
+ve_crown_st_edward_desc;The crown of Edward the Confessor, kept by the monks of Westminster. No king of England is quite a king until it has touched his head.;;;;;;;;;;;;;x
+ve_tt_ve_crown_st_edward;§YSt Edward's Crown§!: +0.8 Monthly Prestige, +0.4 Monthly Piety, +2 Stewardship, +4 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_crown_st_stephen;Holy Crown of Saint Stephen;;;;;;;;;;;;;x
+ve_crown_st_stephen_desc;The crown of Hungary's first Christian king, sent by the Pope. The realm is said to belong to the crown, not to the one who wears it.;;;;;;;;;;;;;x
+ve_tt_ve_crown_st_stephen;§YHoly Crown of Saint Stephen§!: +0.7 Monthly Prestige, +0.5 Monthly Piety, +2 Diplomacy, +8 Church Opinion.\n;;;;;;;;;;;;;x
+ve_crown_st_wenceslas;Crown of Saint Wenceslas;;;;;;;;;;;;;x
+ve_crown_st_wenceslas_desc;The crown of Bohemia, set with sapphires as large as pigeon eggs. It belongs to the saint, who only lends it to the kings of his land.;;;;;;;;;;;;;x
+ve_tt_ve_crown_st_wenceslas;§YCrown of Saint Wenceslas§!: +0.8 Monthly Prestige, +0.3 Monthly Piety, +1 Stewardship, +1 Diplomacy, +4 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_cap_of_monomakh;Cap of Monomakh;;;;;;;;;;;;;x
+ve_cap_of_monomakh_desc;A cap of gold filigree trimmed with sable. The princes of Rus' say that it was a gift from an emperor in Constantinople.;;;;;;;;;;;;;x
+ve_tt_ve_cap_of_monomakh;§YCap of Monomakh§!: +0.9 Monthly Prestige, +0.2 Monthly Piety, +1 Martial, +1 Diplomacy, +4 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_crown_recceswinth;Votive Crown of Recceswinth;;;;;;;;;;;;;x
+ve_crown_recceswinth_desc;A crown of gold and sapphires made to hang above an altar. The Visigothic king Recceswinth gave it to God, and it was hidden when the Moors came.;;;;;;;;;;;;;x
+ve_tt_ve_crown_recceswinth;§YVotive Crown of Recceswinth§!: +0.3 Monthly Prestige, +0.4 Monthly Piety, +5 Church Opinion.\n;;;;;;;;;;;;;x
+ve_joyeuse;Joyeuse;;;;;;;;;;;;;x
+ve_joyeuse_desc;The sword of Charlemagne. The songs say that its blade changes color thirty times a day and that a splinter of the Holy Lance rests in its pommel.;;;;;;;;;;;;;x
+ve_tt_ve_joyeuse;§YJoyeuse§!: +1 Monthly Prestige, +2 Martial, +5 Vassal Opinion, +5% Morale Offense when leading troops.\n;;;;;;;;;;;;;x
+ve_oriflamme;The Oriflamme;;;;;;;;;;;;;x
+ve_oriflamme_desc;The red banner of the Abbey of Saint-Denis. When it is raised before the army of France, no quarter will be given.;;;;;;;;;;;;;x
+ve_tt_ve_oriflamme;§YThe Oriflamme§!: +0.4 Monthly Prestige, +1 Martial, +10% Morale Offense when leading troops, +5% Cavalry when leading troops.\n;;;;;;;;;;;;;x
+ve_szczerbiec;Szczerbiec;;;;;;;;;;;;;x
+ve_szczerbiec_desc;The Jagged Sword, notched against the Golden Gate of Kiev. The kings of Poland are girded with it when they are crowned.;;;;;;;;;;;;;x
+ve_tt_ve_szczerbiec;§YSzczerbiec§!: +0.7 Monthly Prestige, +1 Martial, +4 Vassal Opinion, +5 Personal Combat Skill.\n;;;;;;;;;;;;;x
+ve_tizona;Tizona;;;;;;;;;;;;;x
+ve_tizona_desc;The sword of Rodrigo Díaz de Vivar, El Cid. It frightens unworthy opponents before it is even drawn.;;;;;;;;;;;;;x
+ve_tt_ve_tizona;§YTizona§!: +1 Monthly Prestige, +2 Martial, +16 Personal Combat Skill, +10% Damage against Religious Enemies when leading troops.\n;;;;;;;;;;;;;x
+ve_cross_of_victory;Cross of Victory;;;;;;;;;;;;;x
+ve_cross_of_victory_desc;The oak cross that Pelagius carried at Covadonga, covered in gold and gems by the kings of Asturias.;;;;;;;;;;;;;x
+ve_tt_ve_cross_of_victory;§YCross of Victory§!: +0.1 Monthly Prestige, +0.4 Monthly Piety, +1 Martial, +5% Damage against Religious Enemies when leading troops.\n;;;;;;;;;;;;;x
+ve_stone_of_scone;Stone of Scone;;;;;;;;;;;;;x
+ve_stone_of_scone_desc;A plain block of sandstone with an iron ring at each end. The kings of Scots have been made upon it since before anyone wrote down their names.;;;;;;;;;;;;;x
+ve_tt_ve_stone_of_scone;§YStone of Scone§!: +0.4 Monthly Prestige, -3 Years of Short Reign, +4 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_cross_of_cong;Cross of Cong;;;;;;;;;;;;;x
+ve_cross_of_cong_desc;A processional cross of oak, bronze and silver, made for the High King of Ireland to hold a fragment of the True Cross.;;;;;;;;;;;;;x
+ve_tt_ve_cross_of_cong;§YCross of Cong§!: +0.1 Monthly Prestige, +0.4 Monthly Piety, +5 Church Opinion, +1 Learning.\n;;;;;;;;;;;;;x
+ve_raven_banner;The Raven Banner;;;;;;;;;;;;;x
+ve_raven_banner_desc;A white banner with a raven woven into it. When the raven beats its wings, Odin has promised victory. When it hangs still, the men write to their wives.;;;;;;;;;;;;;x
+ve_tt_ve_raven_banner;§YThe Raven Banner§!: +0.4 Monthly Prestige, +1 Martial, +10% Morale Offense when leading troops, +5% Heavy Infantry when leading troops.\n;;;;;;;;;;;;;x
+ve_dannebrog;The Dannebrog;;;;;;;;;;;;;x
+ve_dannebrog_desc;A red cloth with a white cross. The Danes swear that it fell from the sky when their king was losing a battle, and that he won it.;;;;;;;;;;;;;x
+ve_tt_ve_dannebrog;§YThe Dannebrog§!: +0.3 Monthly Prestige, +0.2 Monthly Piety, +1 Martial, +10% Morale Defense when leading troops, +5% Damage against Religious Enemies when leading troops.\n;;;;;;;;;;;;;x
+ve_st_olafs_axe;Axe of Saint Olaf;;;;;;;;;;;;;x
+ve_st_olafs_axe_desc;The axe that slew King Olaf at Stiklestad, now carried before the kings who followed him. Norway forgave the axe, and Olaf became a saint.;;;;;;;;;;;;;x
+ve_tt_ve_st_olafs_axe;§YAxe of Saint Olaf§!: +0.5 Monthly Prestige, +0.4 Monthly Piety, +1 Martial, +4 Church Opinion, +5 Tribal Opinion.\n;;;;;;;;;;;;;x
+ve_mantle_of_roger;Mantle of Roger II;;;;;;;;;;;;;x
+ve_mantle_of_roger_desc;A royal mantle of red silk from the workshops of Palermo. Two golden lions strike down two camels, and an Arabic text blesses the Christian king who wears it.;;;;;;;;;;;;;x
+ve_tt_ve_mantle_of_roger;§YMantle of Roger II§!: +0.6 Monthly Prestige, +1 Stewardship, +1 Diplomacy, +5 Town Opinion.\n;;;;;;;;;;;;;x
+ve_zulfiqar;Zulfiqar;;;;;;;;;;;;;x
+ve_zulfiqar_desc;The sword that the Prophet gave to Ali. There is no hero but Ali, and no sword but Zulfiqar.;;;;;;;;;;;;;x
+ve_tt_ve_zulfiqar;§YZulfiqar§!: +0.5 Monthly Prestige, +0.5 Monthly Piety, +3 Martial, +18 Personal Combat Skill, +5 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_uthman_quran;Codex of Uthman;;;;;;;;;;;;;x
+ve_uthman_quran_desc;One of the copies of the Quran that Caliph Uthman sent to the great cities. A brown stain on the page is said to be his blood.;;;;;;;;;;;;;x
+ve_tt_ve_uthman_quran;§YCodex of Uthman§!: +0.6 Monthly Piety, +3 Learning, +5 Same Religion Opinion, +5 Church Opinion.\n;;;;;;;;;;;;;x
+ve_menorah;Menorah of the Temple;;;;;;;;;;;;;x
+ve_menorah_desc;The seven-branched lamp of the Temple of Jerusalem. Rome carried it off in triumph, the Vandals took it from Rome, and Constantinople took it from the Vandals.;;;;;;;;;;;;;x
+ve_tt_ve_menorah;§YMenorah of the Temple§!: +0.2 Monthly Prestige, +1 Monthly Piety, +2 Learning, +10 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_hodegetria;Icon of the Hodegetria;;;;;;;;;;;;;x
+ve_hodegetria_desc;The Virgin who shows the way, painted by Saint Luke himself. She is carried along the walls of Constantinople when the city is in danger.;;;;;;;;;;;;;x
+ve_tt_ve_hodegetria;§YIcon of the Hodegetria§!: +0.1 Monthly Prestige, +0.6 Monthly Piety, +1 Diplomacy, +5 Same Religion Opinion, +10% Morale Defense when leading troops.\n;;;;;;;;;;;;;x
+ve_kebra_nagast;Kebra Nagast;;;;;;;;;;;;;x
+ve_kebra_nagast_desc;The Glory of the Kings. It tells how the Queen of Sheba bore a son to Solomon, and how the Ark of the Covenant came to Ethiopia.;;;;;;;;;;;;;x
+ve_tt_ve_kebra_nagast;§YKebra Nagast§!: +0.4 Monthly Prestige, +2 Learning, +1 Diplomacy, +8 Dynasty Opinion.\n;;;;;;;;;;;;;x
+ve_sulde;The Black Sulde;;;;;;;;;;;;;x
+ve_sulde_desc;A spear hung with the manes of black stallions. The spirit of Genghis Khan rests in it, and it goes before the horde in war.;;;;;;;;;;;;;x
+ve_tt_ve_sulde;§YThe Black Sulde§!: +0.5 Monthly Prestige, +2 Martial, +5 Tribal Opinion, +10% Horse Archers when leading troops, +10% Morale Offense when leading troops.\n;;;;;;;;;;;;;x
+ve_sosso_bala;The Sosso Bala;;;;;;;;;;;;;x
+ve_sosso_bala_desc;The balafon of the sorcerer king Soumaoro, taken by Sundiata Keita. Only the griots of the king may play it, and they know every debt in Mali.;;;;;;;;;;;;;x
+ve_tt_ve_sosso_bala;§YThe Sosso Bala§!: +0.6 Monthly Prestige, +2 Diplomacy, +5 Tribal Opinion.\n;;;;;;;;;;;;;x
+ve_khakhuli_icon;Khakhuli Icon;;;;;;;;;;;;;x
+ve_khakhuli_icon_desc;An icon of the Virgin in a golden triptych covered in enamels. King Demetrius of Georgia gave the jewels, and pilgrims bring what they can.;;;;;;;;;;;;;x
+ve_tt_ve_khakhuli_icon;§YKhakhuli Icon§!: +0.1 Monthly Prestige, +0.5 Monthly Piety, +1 Diplomacy, +5 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_art_days_60_tt;It arrives in §Y60 days§!.\n;;;;;;;;;;;;;x
+ve_art_days_120_tt;It arrives in §Y120 days§!.\n;;;;;;;;;;;;;x
+ve_art_days_165_tt;It arrives in §Y165 days§!.\n;;;;;;;;;;;;;x
+ve_art_days_240_tt;It arrives in §Y240 days§!.\n;;;;;;;;;;;;;x
+ve_art_days_330_tt;It arrives in §Y330 days§!.\n;;;;;;;;;;;;;x
+ve_art_days_300_tt;It arrives in §Y300 days§!.\n;;;;;;;;;;;;;x
+ve_relic_cd;Recent order;;;;;;;;;;;;;x
+ve_relic_cd_desc;;;;;;;;;;;;;;x
+ve_treasure_cd;Recent order;;;;;;;;;;;;;x
+ve_treasure_cd_desc;;;;;;;;;;;;;;x
+ve_book_cd;Recent order;;;;;;;;;;;;;x
+ve_book_cd_desc;;;;;;;;;;;;;;x
+VE_ART_RANK_3;An extraordinary relic.;;;;;;;;;;;;;x
+ve_art_rank_3_tt;Costs §Y5 years of income§! (600 to 2500 gold) and takes §Y330 days§!, or half of that with a councillor who has 15 in Diplomacy, Intrigue or Learning.\n;;;;;;;;;;;;;x
+VE_ART_RANK_2;A great relic.;;;;;;;;;;;;;x
+ve_art_rank_2_tt;Costs §Y3 years of income§! (250 to 1000 gold) and takes §Y240 days§!, or half of that with a councillor who has 15 in Diplomacy, Intrigue or Learning.\n;;;;;;;;;;;;;x
+VE_ART_RANK_1;A modest relic.;;;;;;;;;;;;;x
+ve_art_rank_1_tt;Costs §Y1.5 years of income§! (100 to 400 gold) and takes §Y120 days§!, or half of that with a councillor who has 15 in Diplomacy, Intrigue or Learning.\n;;;;;;;;;;;;;x
+VE_ART_CANCEL;Not today.;;;;;;;;;;;;;x
+VE_ART_BACK;Let me think again.;;;;;;;;;;;;;x
+VE_ART_MORE;What else is there?;;;;;;;;;;;;;x
+ve_art_cancel_tt;Nothing is spent, and you may decide again at any time.\n;;;;;;;;;;;;;x
+VE_ART_T_1;The Search for Relics;;;;;;;;;;;;;x
+VE_ART_D_1;'Every monastery has a bone, my [Root.GetTitle], and every pilgrim has a story. Most are worthless. But if you tell me what you wish to find, I know whom to ask, and I will not return without it.'\n\n§YModest§!: any ruler. §YGreat§!: dukes and above. §YExtraordinary§!: kings and above. You then choose the relic itself.;;;;;;;;;;;;;x
+VE_ART_FAMOUS;The remains of a famous man will do.;;;;;;;;;;;;;x
+ve_tt_bones_of_st_peter;+0.1 Monthly Prestige, +0.5 Monthly Piety, +10 Same Religion Opinion, -10% Build Cost, -10% Build Time, +1 Stewardship.\n;;;;;;;;;;;;;x
+ve_tt_ark_of_the_covenant;+0.1 Monthly Prestige, +1 Monthly Piety, +10 Same Religion Opinion, +2 Stewardship, +10% Morale Offense when leading troops, +10% Morale Defense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_staff_of_moses;+0.1 Monthly Prestige, +0.5 Monthly Piety, +16 Personal Combat Skill, +2 Stewardship, +5 Same Religion Opinion, +1 Martial, +10% Morale Offense when leading troops, +10% Morale Defense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_davids_harp;+0.1 Monthly Prestige, +0.5 Monthly Piety, +5 Same Religion Opinion, +4 Diplomacy.\n;;;;;;;;;;;;;x
+ve_tt_seal_of_mohammad;-5 Years of Short Reign, +0.5 Monthly Prestige, +10 Same Religion Opinion, +2 Diplomacy.\n;;;;;;;;;;;;;x
+ve_tt_holy_banner_of_mohammad;+0.1 Monthly Prestige, +5 Same Religion Opinion, -2% Revolt Risk, +1 Martial, +15% Morale Offense when leading troops, +15% Morale Defense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_blessed_mantle;+0.5 Monthly Piety, +0.5 Monthly Prestige, +5 Same Religion Opinion, +10% National Tax, +1 Diplomacy.\n;;;;;;;;;;;;;x
+ve_tt_cup_of_jamshid;+0.1 Monthly Prestige, +1 Health, +1 Diplomacy, +1 Martial, +1 Stewardship, +1 Intrigue, +1 Learning, +5 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_tt_babr_e_bayan;+0.1 Monthly Prestige, +0.5 Health, +2 Martial, +16 Personal Combat Skill, +1% Levy Size, +5 Zoroastrian Opinion.\n;;;;;;;;;;;;;x
+ve_tt_buddhas_tooth;+0.1 Monthly Prestige, -5 Years of Short Reign, +1 Monthly Piety, +3 Diplomacy, +10 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_tt_mountain_of_light_diamond;+1 Monthly Prestige, +5 Same Religion Opinion, -10% Build Cost, -10% Build Time, +3 Stewardship, -1 Health.\n;;;;;;;;;;;;;x
+ve_tt_mjolnir;+0.5 Monthly Prestige, +3 Martial, +20 Personal Combat Skill, +5 Same Religion Opinion, +20% Heavy Infantry when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_andvaranaut;+0.5 Monthly Prestige, +4 Stewardship, +10% National Tax, +5 Same Religion Opinion, -1 Health.\n;;;;;;;;;;;;;x
+ve_tt_fetish_of_souls;+0.1 Monthly Prestige, +0.5 Monthly Piety, +3 Intrigue, +10 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_tt_sampo;+0.5 Monthly Prestige, +0.5 Monthly Piety, +2 Stewardship, +10% National Tax, +5 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_tt_axe_of_perun;+0.5 Monthly Prestige, +2 Martial, +18 Personal Combat Skill, +5 Same Religion Opinion, +20% Light Infantry when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_axe_of_perkunas;+0.5 Monthly Prestige, +3 Martial, +18 Personal Combat Skill, +5 Same Religion Opinion, +20% Light Cavalry when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_yada_tashy;+1 Monthly Prestige, +2 Stewardship, +10% National Tax, +10 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_tt_shroud_of_jesus;+0.5 Monthly Piety, +0.5 Monthly Prestige, +5 Same Religion Opinion, +5% Levy Size, +1 Learning, +0.5 Health.\n;;;;;;;;;;;;;x
+ve_tt_seamless_robe_of_jesus;+0.5 Monthly Piety, +0.5 Monthly Prestige, +5 Same Religion Opinion, +10% National Tax, +1 Learning.\n;;;;;;;;;;;;;x
+ve_tt_crown_of_thorns;+0.1 Monthly Prestige, +1 Monthly Piety, +5 Same Religion Opinion, -3% Revolt Risk, +1 Diplomacy.\n;;;;;;;;;;;;;x
+ve_tt_fragment_of_true_cross;+0.1 Monthly Prestige, +0.5 Monthly Piety, +2 Diplomacy.\n;;;;;;;;;;;;;x
+ve_tt_holy_foreskin;+0.1 Monthly Prestige, +15% Fertility, +0.5 Health.\n;;;;;;;;;;;;;x
+ve_tt_image_of_edessa;+0.1 Monthly Prestige, +0.5 Monthly Piety, +0.25 Health, +5% National Tax.\n;;;;;;;;;;;;;x
+ve_tt_seal_of_solomon;+0.1 Monthly Prestige, +0.5 Monthly Piety, +4 Learning.\n;;;;;;;;;;;;;x
+ve_tt_tabernacle;+0.1 Monthly Prestige, +0.5 Monthly Piety, -2% Revolt Risk.\n;;;;;;;;;;;;;x
+ve_tt_sword_of_mohammad;+0.5 Monthly Prestige, +0.5 Monthly Piety, +3 Martial, +16 Personal Combat Skill.\n;;;;;;;;;;;;;x
+ve_tt_letter_of_mohammad;+0.1 Monthly Prestige, +0.5 Monthly Piety, +2 Learning.\n;;;;;;;;;;;;;x
+ve_tt_cloak_of_mohammad;+0.1 Monthly Prestige, +0.5 Monthly Piety, -2% Revolt Risk.\n;;;;;;;;;;;;;x
+ve_tt_blessed_sandals;+1 Monthly Prestige, +0.5 Monthly Piety, +1 Health.\n;;;;;;;;;;;;;x
+ve_tt_derafsh_kaviani;+1 Monthly Prestige, +10 Vassal Opinion, +20% Morale Offense when leading troops, +20% Morale Defense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cyrus_cylinder;+0.1 Monthly Prestige, -10% Build Cost, -10% Build Time, +1 Stewardship.\n;;;;;;;;;;;;;x
+ve_tt_elaborate_danda;+0.5 Monthly Prestige, +5% National Tax, +1 Diplomacy.\n;;;;;;;;;;;;;x
+ve_tt_sariraka_actual_body_part;+0.1 Monthly Prestige, +0.25 Monthly Piety, +3 Learning.\n;;;;;;;;;;;;;x
+ve_tt_gjallarhorn;+0.1 Monthly Prestige, +20% Morale Offense when leading troops, +20% Morale Defense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_fingerbone_of_saint;+0.1 Monthly Prestige, +0.25 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_chains_of_st_peter;+0.1 Monthly Prestige, +2 Learning.\n;;;;;;;;;;;;;x
+ve_tt_right_hand_st_demetrius;+0.1 Monthly Prestige, +2 Martial.\n;;;;;;;;;;;;;x
+ve_tt_veil_of_veronica;+0.1 Monthly Prestige, +0.5 Monthly Piety, -1% Revolt Risk.\n;;;;;;;;;;;;;x
+ve_tt_remains_of_st_cessianus;+0.1 Monthly Prestige, +5 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_tt_weeping_statue;+0.1 Monthly Prestige, +3% National Tax, +0.25 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_davids_sling;+0.5 Monthly Prestige, +1 Martial, +2 Vassal Opinion, +10 Personal Combat Skill.\n;;;;;;;;;;;;;x
+ve_tt_mohammads_beard;+0.25 Monthly Piety, +0.25 Monthly Prestige, +1 Diplomacy.\n;;;;;;;;;;;;;x
+ve_tt_water_of_blessed_mantle;+0.1 Monthly Prestige, +0.25 Monthly Piety, +0.25 Health.\n;;;;;;;;;;;;;x
+ve_tt_tooth_of_mohammad;+0.5 Monthly Prestige, +10% Center Command when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_mohammads_bowl;+0.1 Monthly Prestige, +5 Same Religion Opinion, -1% Revolt Risk.\n;;;;;;;;;;;;;x
+ve_tt_haoma_sapling;+0.1 Monthly Prestige, +0.25 Monthly Piety, +5 Same Religion Opinion, +10% Fertility, +0.25 Health.\n;;;;;;;;;;;;;x
+ve_tt_keshmar_cypress_branch;+0.5 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_sarira;+0.1 Monthly Prestige, +0.5 Monthly Piety, +5 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_tt_famous_head;+0.05 Monthly Prestige, +1 Learning.\n;;;;;;;;;;;;;x
+ve_tt_famous_tongue;+0.05 Monthly Prestige, +1 Diplomacy.\n;;;;;;;;;;;;;x
+ve_tt_infamous_tongue;+0.05 Monthly Prestige, +1 Intrigue.\n;;;;;;;;;;;;;x
+ve_tt_famous_hand;+0.05 Monthly Prestige, +5 Personal Combat Skill.\n;;;;;;;;;;;;;x
+ve_tt_famous_arm;+0.05 Monthly Prestige, +1 Stewardship.\n;;;;;;;;;;;;;x
+ve_tt_famous_foot;+0.05 Monthly Prestige, +5% Movement Speed when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_famous_ancient_weapon;+0.5 Monthly Prestige.\n;;;;;;;;;;;;;x
+VE_ART_T_2;Which Relic?;;;;;;;;;;;;;x
+VE_ART_D_2;'These are the ones that still have a trail to follow. Each has its keeper, and each keeper has his price.'\n\nHold the pointer over a relic to see what it gives you.;;;;;;;;;;;;;x
+VE_ART_T_30;The Treasures of the Realm;;;;;;;;;;;;;x
+VE_ART_D_30;'The people do not see your laws, my [Root.GetTitle]. They see what you wear and what is carried before you. Some of the treasures of this realm are locked away, pawned, or forgotten in a crypt. Give me the gold, and they will be yours again.';;;;;;;;;;;;;x
+VE_ART_OK_42;It is where it belongs.;;;;;;;;;;;;;x
+VE_ART_T_42;A Treasure Returns;;;;;;;;;;;;;x
+VE_ART_D_42;The doors are opened, the court kneels, and the old servants weep without shame. It was only a story for so long that some had stopped believing in it. Now it lies on a cushion in front of you.;;;;;;;;;;;;;x
+VE_ART_D_LIB;'A copy takes months, my [Root.GetTitle], and a good one costs as much as a warhorse. Still, a lord is known by his shelves.'\n\n§YFine§! works cost §Ya year of income§! (50 to 150 gold), §Ysuperb§! ones §Ytwo years§! (100 to 400) and §Ylegendary§! ones §Ythree and a half§! (250 to 1000). You only see the works that you can pay for, do not own, and that have already been written.;;;;;;;;;;;;;x
+VE_ART_SUB_diplomacy;Chronicles and courtly tales. (Diplomacy);;;;;;;;;;;;;x
+VE_ART_SUB_martial;War and heroes. (Martial);;;;;;;;;;;;;x
+VE_ART_SUB_stewardship;Laws, lands and numbers. (Stewardship);;;;;;;;;;;;;x
+VE_ART_SUB_intrigue;Secrets and cunning. (Intrigue);;;;;;;;;;;;;x
+VE_ART_SUB_learning;Faith, letters and science. (Learning);;;;;;;;;;;;;x
+VE_ART_T_50;The Copyist;;;;;;;;;;;;;x
+VE_ART_D_50;'A copy takes months, my [Root.GetTitle], and a good one costs as much as a warhorse. Still, a lord is known by his shelves.'\n\n§YFine§! works cost §Ya year of income§! (50 to 150 gold), §Ysuperb§! ones §Ytwo years§! (100 to 400) and §Ylegendary§! ones §Ythree and a half§! (250 to 1000). You only see the works that you can pay for, do not own, and that have already been written.;;;;;;;;;;;;;x
+ve_art_near_tt;Works from your own lands arrive in §Y120 days§!.\n;;;;;;;;;;;;;x
+ve_art_far_tt;Works from abroad arrive in §Y300 days§!.\n;;;;;;;;;;;;;x
+VE_ART_TRA_W;The Latin West.;;;;;;;;;;;;;x
+VE_ART_TRA_B;The British Isles.;;;;;;;;;;;;;x
+VE_ART_TRA_N;The North.;;;;;;;;;;;;;x
+VE_ART_TRA_E;The Slavic East.;;;;;;;;;;;;;x
+VE_ART_TRA_G;Greece and the Caucasus.;;;;;;;;;;;;;x
+VE_ART_TRA_I;The Islamic World.;;;;;;;;;;;;;x
+VE_ART_TRA_F;The Far East.;;;;;;;;;;;;;x
+VE_ART_T_51;The Copyist;;;;;;;;;;;;;x
+VE_ART_D_51;'And whose books? Those of our own monks and scholars are close at hand. The others must be bought from merchants, or begged from people who do not like us.';;;;;;;;;;;;;x
+ve_tt_cbs_delarose;§YLegendary§!: +3 Diplomacy, +1 Intrigue, +10 Attraction Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_lais;§YSuperb§!: +2 Diplomacy, +7 Attraction Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_blanq;§YSuperb§!: +2 Diplomacy, +0.25 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_cbs_origo;§YFine§!: +1 Diplomacy, +3 Dynasty Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_berengar;§YFine§!: +1 Diplomacy, +2 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_chronic;§YFine§!: +1 Diplomacy, +2 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_legenda;§YFine§!: +1 Diplomacy, +0.15 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_cbs_rijn;§YFine§!: +1 Diplomacy, +3 Church Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_regum;§YLegendary§!: +3 Diplomacy, +1 Martial, +0.4 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_brut;§YSuperb§!: +2 Diplomacy, +0.25 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_annales;§YFine§!: +1 Diplomacy, +0.15 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_dano;§YLegendary§!: +3 Diplomacy, +1 Martial, +0.4 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_haley;§YFine§!: +1 Diplomacy, +0.15 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_faerey;§YFine§!: +1 Diplomacy, +0.15 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_polono;§YSuperb§!: +2 Diplomacy, +3 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_hungaro;§YSuperb§!: +2 Diplomacy, +5 Dynasty Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_admini;§YLegendary§!: +3 Diplomacy, +1 Stewardship, +5 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_vepkh;§YLegendary§!: +3 Diplomacy, +1 Martial, +3 General Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_tractatus;§YSuperb§!: +2 Diplomacy, +2 General Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_layla;§YLegendary§!: +3 Diplomacy, +1 Intrigue, +10 Attraction Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_tarik;§YLegendary§!: +3 Diplomacy, +1 Learning, +0.4 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_bahram;§YSuperb§!: +2 Diplomacy, +7 Attraction Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_shujing;§YLegendary§!: +3 Diplomacy, +1 Stewardship, +5 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_yili;§YSuperb§!: +2 Diplomacy, +2 General Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_xiaojing;§YSuperb§!: +2 Diplomacy, +5 Dynasty Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_zhanguo;§YSuperb§!: +2 Diplomacy, +5% Plot Power.\n;;;;;;;;;;;;;x
+ve_tt_cbs_vetala;§YSuperb§!: +2 Diplomacy, +2 General Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_jizhong;§YFine§!: +1 Diplomacy, +0.15 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_caesarg;§YLegendary§!: +3 Martial, +1 Diplomacy, +10% Morale Offense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_liet;§YLegendary§!: +3 Martial, +1 Intrigue, +10 Personal Combat Skill.\n;;;;;;;;;;;;;x
+ve_tt_cbs_caesarc;§YSuperb§!: +2 Martial, +3 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_destroi;§YSuperb§!: +2 Martial, +0.25 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_walth;§YFine§!: +1 Martial, +4 Personal Combat Skill.\n;;;;;;;;;;;;;x
+ve_tt_cbs_erec;§YFine§!: +1 Martial, +4 Personal Combat Skill.\n;;;;;;;;;;;;;x
+ve_tt_cbs_troi;§YFine§!: +1 Martial, +3% Morale Offense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_cogad;§YSuperb§!: +2 Martial, +7.5% Damage against Religious Enemies when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_acallam;§YSuperb§!: +2 Martial, +5 Tribal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_febail;§YFine§!: +1 Martial, +3 Tribal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_maldon;§YFine§!: +1 Martial, +3% Morale Defense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_beowulf;§YLegendary§!: +3 Martial, +1 Diplomacy, +10 Personal Combat Skill.\n;;;;;;;;;;;;;x
+ve_tt_cbs_heims;§YLegendary§!: +3 Martial, +1 Diplomacy, +0.4 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_egils;§YSuperb§!: +2 Martial, +6 Personal Combat Skill.\n;;;;;;;;;;;;;x
+ve_tt_cbs_eirik;§YFine§!: +1 Martial, +3% Morale Offense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_hako;§YFine§!: +1 Martial, +3% Morale Offense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_herva;§YFine§!: +1 Martial, +4 Personal Combat Skill.\n;;;;;;;;;;;;;x
+ve_tt_cbs_povesti;§YSuperb§!: +2 Martial, +3 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_slovo;§YSuperb§!: +2 Martial, +5% Morale Defense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_lyvon;§YSuperb§!: +2 Martial, +7.5% Damage against Religious Enemies when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_leovi;§YLegendary§!: +3 Martial, +1 Stewardship, +10% Morale Defense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_prae;§YLegendary§!: +3 Martial, +1 Learning, +10% Morale Offense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_exped;§YSuperb§!: +2 Martial, +5% Morale Offense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_akritas;§YSuperb§!: +2 Martial, +7.5% Damage against Religious Enemies when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_greek;§YFine§!: +1 Martial, +0.15 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_sunzi;§YLegendary§!: +3 Martial, +1 Intrigue, +10% Morale Offense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_liu;§YSuperb§!: +2 Martial, +5% Plot Power.\n;;;;;;;;;;;;;x
+ve_tt_cbs_wuzi;§YSuperb§!: +2 Martial, +5% Morale Offense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_sima;§YSuperb§!: +2 Martial, +5% Morale Defense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_huang;§YSuperb§!: +2 Martial, +5% Morale Defense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_sanshil;§YSuperb§!: +2 Martial, +5% Plot Power.\n;;;;;;;;;;;;;x
+ve_tt_cbs_ety;§YLegendary§!: +3 Stewardship, +1 Learning, +5% Technology Growth.\n;;;;;;;;;;;;;x
+ve_tt_cbs_regula;§YSuperb§!: +2 Stewardship, +5 Church Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_fredegar;§YFine§!: +1 Stewardship, +2 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_aio;§YFine§!: +1 Stewardship, +2 Castle Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_barcino;§YFine§!: +1 Stewardship, +2 Castle Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_gonzales;§YFine§!: +1 Stewardship, +5% Damage against Religious Enemies when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_policrat;§YLegendary§!: +3 Stewardship, +1 Diplomacy, +5 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_tain;§YSuperb§!: +2 Stewardship, +5 Tribal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_hiberni;§YFine§!: +1 Stewardship, +3 Tribal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_islend;§YSuperb§!: +2 Stewardship, +5 Tribal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_sogur;§YSuperb§!: +2 Stewardship, +5 Tribal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_duk;§YFine§!: +1 Stewardship, +2 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_geoponica;§YLegendary§!: +3 Stewardship, +1 Learning, +2.5% National Tax.\n;;;;;;;;;;;;;x
+ve_tt_cbs_pasch;§YFine§!: +1 Stewardship, +3 Church Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_algebra;§YLegendary§!: +3 Stewardship, +1 Learning, +2.5% National Tax.\n;;;;;;;;;;;;;x
+ve_tt_cbs_hudud;§YSuperb§!: +2 Stewardship, +3 Town Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_remain;§YSuperb§!: +2 Stewardship, +3% Technology Growth.\n;;;;;;;;;;;;;x
+ve_tt_cbs_keita;§YSuperb§!: +2 Stewardship, +5 Tribal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_liji;§YLegendary§!: +3 Stewardship, +1 Diplomacy, +5 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_manas;§YLegendary§!: +3 Stewardship, +1 Diplomacy, +2.5% National Tax.\n;;;;;;;;;;;;;x
+ve_tt_cbs_guoyu;§YSuperb§!: +2 Stewardship, +3 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_chunq;§YSuperb§!: +2 Stewardship, +0.25 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_zuoz;§YSuperb§!: +2 Stewardship, +5% Morale Defense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_yanzi;§YFine§!: +1 Stewardship, +1 General Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_reyna;§YSuperb§!: +2 Intrigue, +5% Plot Power.\n;;;;;;;;;;;;;x
+ve_tt_cbs_emmae;§YFine§!: +1 Intrigue, +3 Dynasty Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_huon;§YFine§!: +1 Intrigue, +3% Defensive Plot Power.\n;;;;;;;;;;;;;x
+ve_tt_cbs_njals;§YLegendary§!: +3 Intrigue, +1 Martial, +8% Defensive Plot Power.\n;;;;;;;;;;;;;x
+ve_tt_cbs_apok;§YLegendary§!: +3 Intrigue, +1 Diplomacy, +8% Plot Power.\n;;;;;;;;;;;;;x
+ve_tt_cbs_suda;§YLegendary§!: +3 Intrigue, +1 Learning, +8% Defensive Plot Power.\n;;;;;;;;;;;;;x
+ve_tt_cbs_taktik;§YSuperb§!: +2 Intrigue, +3 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_seven;§YSuperb§!: +2 Intrigue, +5% Plot Power.\n;;;;;;;;;;;;;x
+ve_tt_cbs_kadam;§YSuperb§!: +2 Intrigue, +7 Attraction Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_zhouli;§YSuperb§!: +2 Intrigue, +3 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_xunzi;§YSuperb§!: +2 Intrigue, +5% Defensive Plot Power.\n;;;;;;;;;;;;;x
+ve_tt_cbs_ratna;§YFine§!: +1 Intrigue, +5 Attraction Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_consola;§YLegendary§!: +3 Learning, +1 Diplomacy, +0.3 Health.\n;;;;;;;;;;;;;x
+ve_tt_cbs_august;§YLegendary§!: +3 Learning, +1 Intrigue, +5 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_perceval;§YLegendary§!: +3 Learning, +1 Diplomacy, +0.4 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_cbs_mundi;§YLegendary§!: +3 Learning, +1 Stewardship, +5% Technology Growth.\n;;;;;;;;;;;;;x
+ve_tt_cbs_moralia;§YSuperb§!: +2 Learning, +5 Church Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_adversus;§YSuperb§!: +2 Learning, +7.5% Damage against Religious Enemies when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_sefer;§YSuperb§!: +2 Learning, +0.25 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_elucid;§YSuperb§!: +2 Learning, +5 Church Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_sic;§YSuperb§!: +2 Learning, +3% Technology Growth.\n;;;;;;;;;;;;;x
+ve_tt_cbs_virtutum;§YSuperb§!: +2 Learning, +5 Church Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_lion;§YSuperb§!: +2 Learning, +6 Personal Combat Skill.\n;;;;;;;;;;;;;x
+ve_tt_cbs_lancelot;§YSuperb§!: +2 Learning, +7 Attraction Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_hortus;§YSuperb§!: +2 Learning, +0.25 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_cbs_otia;§YSuperb§!: +2 Learning, +0.25 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_actibus;§YFine§!: +1 Learning, +3 Tribal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_pahnut;§YFine§!: +1 Learning, +3 Church Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_sponsus;§YFine§!: +1 Learning, +0.15 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_cbs_visio;§YFine§!: +1 Learning, +0.15 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_cbs_enide;§YFine§!: +1 Learning, +5 Attraction Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_cliges;§YFine§!: +1 Learning, +5 Attraction Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_arme;§YFine§!: +1 Learning, +0.1 Health.\n;;;;;;;;;;;;;x
+ve_tt_cbs_gregor;§YFine§!: +1 Learning, +0.15 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_cbs_musica;§YFine§!: +1 Learning, +1 General Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_anon;§YFine§!: +1 Learning, +1 General Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_gentis;§YLegendary§!: +3 Learning, +1 Diplomacy, +8 Church Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_hergest;§YLegendary§!: +3 Learning, +1 Diplomacy, +0.4 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_aneir;§YSuperb§!: +2 Learning, +5% Morale Offense when leading troops.\n;;;;;;;;;;;;;x
+ve_tt_cbs_talie;§YSuperb§!: +2 Learning, +6 Personal Combat Skill.\n;;;;;;;;;;;;;x
+ve_tt_cbs_vita;§YFine§!: +1 Learning, +3 Church Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_lament;§YFine§!: +1 Learning, +3% Defensive Plot Power.\n;;;;;;;;;;;;;x
+ve_tt_cbs_riming;§YFine§!: +1 Learning, +0.15 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_cbs_aethel;§YFine§!: +1 Learning, +3 Church Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_dunelm;§YFine§!: +1 Learning, +0.15 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_cbs_ormulum;§YFine§!: +1 Learning, +2 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_morale;§YFine§!: +1 Learning, +0.15 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_cbs_elien;§YFine§!: +1 Learning, +3 Church Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_patric;§YFine§!: +1 Learning, +0.15 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_cbs_wisse;§YFine§!: +1 Learning, +3% Defensive Plot Power.\n;;;;;;;;;;;;;x
+ve_tt_cbs_caerf;§YFine§!: +1 Learning, +0.15 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_owl;§YFine§!: +1 Learning, +1 General Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_cursor;§YFine§!: +1 Learning, +0.15 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_cbs_thorsdr;§YFine§!: +1 Learning, +4 Personal Combat Skill.\n;;;;;;;;;;;;;x
+ve_tt_cbs_roskil;§YFine§!: +1 Learning, +0.15 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_lejrek;§YFine§!: +1 Learning, +3 Tribal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_eccles;§YSuperb§!: +2 Learning, +5 Church Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_poimen;§YSuperb§!: +2 Learning, +3 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_shahna;§YLegendary§!: +3 Learning, +1 Martial, +0.4 Monthly Prestige.\n;;;;;;;;;;;;;x
+ve_tt_cbs_kitab;§YLegendary§!: +3 Learning, +1 Stewardship, +5% Technology Growth.\n;;;;;;;;;;;;;x
+ve_tt_cbs_tahafut;§YLegendary§!: +3 Learning, +1 Intrigue, +5 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_mantiq;§YLegendary§!: +3 Learning, +1 Diplomacy, +5 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_masnavi;§YLegendary§!: +3 Learning, +1 Diplomacy, +0.4 Monthly Piety.\n;;;;;;;;;;;;;x
+ve_tt_cbs_aghani;§YSuperb§!: +2 Learning, +2 General Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_fixed;§YSuperb§!: +2 Learning, +3% Technology Growth.\n;;;;;;;;;;;;;x
+ve_tt_cbs_khosrow;§YSuperb§!: +2 Learning, +7 Attraction Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_bustan;§YSuperb§!: +2 Learning, +2 General Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_nasiri;§YSuperb§!: +2 Learning, +3 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_autodid;§YSuperb§!: +2 Learning, +0.2 Health.\n;;;;;;;;;;;;;x
+ve_tt_cbs_qissa;§YFine§!: +1 Learning, +0.1 Health.\n;;;;;;;;;;;;;x
+ve_tt_cbs_pancha;§YLegendary§!: +3 Learning, +1 Intrigue, +8% Defensive Plot Power.\n;;;;;;;;;;;;;x
+ve_tt_cbs_lunyu;§YLegendary§!: +3 Learning, +1 Stewardship, +5 Vassal Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_iching;§YLegendary§!: +3 Learning, +1 Intrigue, +8% Defensive Plot Power.\n;;;;;;;;;;;;;x
+ve_tt_cbs_shijing;§YSuperb§!: +2 Learning, +2 General Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_dnyane;§YSuperb§!: +2 Learning, +3 Same Religion Opinion.\n;;;;;;;;;;;;;x
+ve_tt_cbs_erya;§YFine§!: +1 Learning, +2% Technology Growth.\n;;;;;;;;;;;;;x
+ve_tt_cbs_vamsa;§YFine§!: +1 Learning, +0.15 Monthly Piety.\n;;;;;;;;;;;;;x
+VE_ART_T_52;The Copyist;;;;;;;;;;;;;x
+VE_ART_D_52;'These I can have copied for you. Choose well. My eyes are not what they were.'\n\nHold the pointer over a work to see what it gives you.;;;;;;;;;;;;;x
+VE_ART_OK_62;A place for it on the shelf.;;;;;;;;;;;;;x
+VE_ART_T_62;The Copy Is Finished;;;;;;;;;;;;;x
+VE_ART_D_62;A bundle wrapped in oiled cloth is set before you. The ink is dark, the margins are straight, and in one corner the copyist has drawn a snail in armor, for reasons of his own.;;;;;;;;;;;;;x
+ve_seek_relic;Seek a Relic;;;;;;;;;;;;;x
+ve_seek_relic_desc;Send a councillor after a relic. You choose which one, and you see its §Yprice§!, its §Ybonuses§! and the §Ydate§! it will arrive before you pay. The search never fails.;;;;;;;;;;;;;x
+ve_seek_relic_tt;Choose which relic to look for.\n;;;;;;;;;;;;;x
+ve_restore_treasure;Restore a Treasure of the Realm;;;;;;;;;;;;;x
+ve_restore_treasure_desc;Some crowns, swords and banners belong to a throne. If you hold that throne and no other ruler has the piece, you can bring it back for §Ythree years of income§! (250 to 1000 gold). It arrives in §Y300 days§!.;;;;;;;;;;;;;x
+ve_restore_treasure_tt;Choose which treasure to restore.\n;;;;;;;;;;;;;x
+ve_order_book;Order a Copy of a Book;;;;;;;;;;;;;x
+ve_order_book_desc;Have one of the great works of the age copied for your library. You choose the subject and the work, and see its §Yprice§! and its §Ybonuses§!. Up to §Yfour§! books can be in use at a time.;;;;;;;;;;;;;x
+ve_order_book_tt;Choose the subject and the work.\n;;;;;;;;;;;;;x
+ve_art_council_tt;Has a councillor who can see to it;;;;;;;;;;;;;x
+ve_art_cd_tt;Has NOT placed such an order in the past year;;;;;;;;;;;;;x
+ve_books_left_tt;There is a work that you can afford and do not own;;;;;;;;;;;;;x
+ve_relic_room_tt;Has room for another great relic. Those of the search count, wherever they came from: §Y2§! for counts, §Y3§! for dukes, §Y5§! for kings and §Y7§! for emperors;;;;;;;;;;;;;x
+ve_treasure_free_tt;At least one of the treasures you may claim is NOT in the hands of another ruler;;;;;;;;;;;;;x
+EVTDESC_VE_SHROUD;[relic_hunter.GetTitledFirstName] unrolls a long strip of old linen across the table, and the chapel falls silent. The faint shape of a man lies upon it, front and back, with the marks of nails at the wrists. This is the cloth in which Christ was laid in the tomb.;;;;;;;;;;;;;x
+EVTOPTF_HERMES.50;The §YRadius Astronomicus§!, to measure the heavens.;;;;;;;;;;;;;x

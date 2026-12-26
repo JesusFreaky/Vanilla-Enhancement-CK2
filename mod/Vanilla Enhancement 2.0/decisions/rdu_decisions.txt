@@ -5,6 +5,7 @@ decisions = {
 	is_high_prio = yes
 
 		potential = {
+		multiplayer = no
 		OR = {
 		trait = rdu_more_options
 		has_character_flag = ruler_designer_unlocked_char
@@ -32,6 +33,7 @@ decisions = {
 		ai = no
 
 		potential = {
+		multiplayer = no
 		OR = {
 		trait = rdu_more_options
 		has_character_flag = ruler_designer_unlocked_char

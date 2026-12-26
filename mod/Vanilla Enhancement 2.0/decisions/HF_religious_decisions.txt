@@ -1350,7 +1350,8 @@ decisions = {
 			}
 		}
 
-		allow = {
+		allow = {
+			piety >= 800
 			is_in_society = no
 			is_incapable = no
 			NOT = { trait = zealous }

@@ -58,7 +58,7 @@ EVTDESC1000109112;An impoverished knight had recently died, leaving behind an or
 EVTOPTA1000109112;Send the child to live with one of my trusted knights.;Envoyez l'enfant vivre avec un de mes chevaliers de confiance.;;;;;;;;;;x
 EVTOPTB1000109112;Bring the child to a monastery.;Amenez l'enfant dans un monastère.;;;;;;;;;;x
 EVTOPTC1000109112;Invite the child to my court.;Invitez l'enfant à ma cour.;;;;;;;;;;x
-EVTDESC1000109113;You’ve made a fool of myself while sparring, acting like a full coward in front of the other men.;Vous m'avez ridiculisé en m’entraînant, comme un lâche devant les autres hommes.;;;;;;;;;;x
+EVTDESC1000109113;You’ve made a fool of yourself while sparring, acting like a full coward in front of the other men.;Vous m'avez ridiculisé en m’entraînant, comme un lâche devant les autres hommes.;;;;;;;;;;x
 EVTOPTA1000109113;I can’t help it!;Je n'y peux rien !;;;;;;;;;;x
 EVTOPTB1000109113;I mustn’t embarrass myself like this!;Je ne dois pas me mettre dans l'embarras comme ça !;;;;;;;;;;x
 EVTOPTC1000109113;It’s actually a tactical trick. IT'S A TRAP!;C'est en fait un tour tactique. C'EST UN PIÈGE !;;;;;;;;;;x
@@ -407,7 +407,7 @@ EVTOPTC1000109342;I need someone like that in my life.;J'ai besoin de quelqu'un 
 #African Flavor Events 1 ;;;;;;;;;;;;;;x
 EVTDESC1000109343;At the traditional Abyssinian coffee ceremony, you reach over for some salt and sprinkle it carefully into your coffee. Raising your cup, you drink the first round of coffee, called “Awel” in the Tigrinya language. The taste is bitter, yet soothing. Today’s coffee is perhaps the best in all of Abyssinia!;Lors de la traditionnelle cérémonie du café abyssinien, vous prenez un peu de sel et le saupoudrez soigneusement dans votre café. En levant votre tasse, vous buvez le premier café, appelé "Awel" en langue tigrinya. Le goût est amer, mais apaisant. Le café d'aujourd'hui est peut-être le meilleur de toute l'Abyssinie !;;;;;;;;;;x
 EVTOPTA1000109343;I’d like some kollo with the coffee, please.;Je voudrais du kollo avec le café, s'il vous plaît.;;;;;;;;;;x
-EVTDESC1000109344;Today you have a bit of spare time and decide to engage in idle talk with one of your courtiers. As you both walk outside, your courtier points to the the vast expanse of savanna outside. He asks, “There are many animals where we live, but I’ve wondered - which one do you admire the most?”;Aujourd'hui, vous avez un peu de temps libre et vous décidez de vous engager dans des conversations oiseuses avec l'un de vos courtisans. Lorsque vous marchez tous les deux dehors, votre courtisan vous montre la vaste étendue de la savane à l'extérieur. Il demande :"Il y a beaucoup d'animaux là où nous vivons, mais je me suis demandé - lequel admirez-vous le plus ?";;;;;;;;;;x
+EVTDESC1000109344;Today you have a bit of spare time and decide to engage in idle talk with one of your courtiers. As you both walk outside, your courtier points to the vast expanse of savanna outside. He asks, “There are many animals where we live, but I’ve wondered - which one do you admire the most?”;Aujourd'hui, vous avez un peu de temps libre et vous décidez de vous engager dans des conversations oiseuses avec l'un de vos courtisans. Lorsque vous marchez tous les deux dehors, votre courtisan vous montre la vaste étendue de la savane à l'extérieur. Il demande :"Il y a beaucoup d'animaux là où nous vivons, mais je me suis demandé - lequel admirez-vous le plus ?";;;;;;;;;;x
 EVTOPTA1000109344;The lion, of course - who can match its regal power and prestige?;Le lion, bien sûr - qui peut rivaliser avec son pouvoir royal et son prestige ?;;;;;;;;;;x
 EVTOPTB1000109344;The giraffe. It’s tall, like me.;La girafe. Elle est grande, comme moi.;;;;;;;;;;x
 EVTOPTC1000109344;The grace of the gazelle appeals to me.;La grâce de la gazelle m'impressionne.;;;;;;;;;;x
@@ -453,7 +453,6 @@ EVTDESC1000109356;I was having a pleasant walk through one of the nearby village
 EVTOPTA1000109356;Give her one more coin, then run away as far as I can.;Donne-lui une pièce de plus, puis fuir aussi loin que je peux.;;;;;;;;;;x
 EVTOPTB1000109356;Fine, poor girl, have all the gold and jewels I’m carrying!;Très bien, pauvre fille, prends tout l'or et les bijoux que je porte !;;;;;;;;;;x
 EVTOPTC1000109356;Guards! Get this whore out of my sight!;Gardes ! Sortez cette pute de ma vue !;;;;;;;;;;x
-EVTOPTD1000109356;If you want more, you need to give me something special in return...;Si vous en voulez plus, vous devez me donner quelque chose de spécial en retour ...;;;;;;;;;;x
 #Alcohol Flavor Events ;;;;;;;;;;;;;;x
 EVTDESC1000109357;One of my courtiers has challenged me to a drinking contest. I have a good feeling I can best the fool!;Un de mes courtisans m'a mis au défi de participer à un concours de boisson. J'ai l'impression que je peux faire mieux que l'imbécile !;;;;;;;;;;x
 EVTOPTA1000109357;Let’s go for it!;Allons-y pour ça !;;;;;;;;;;x
@@ -534,7 +533,7 @@ EVTOPTB1000109379;Shake it off.;Le secouer.;;;;;;;;;;x
 EVTOPTC1000109379;Smash and kill it!;Le tuer !;;;;;;;;;;x
 EVTDESC1000109380;You’ve just made a quick trip to one of the local oases. While resting with your entourage on the journey back, you fail to notice a scorpion nearby - you accidentally irritate it, and it stings you hard! Your men quickly dispose of the creature while you squirm in pain.;Vous venez de faire un rapide voyage dans l'une des oasis locales. Pendant que vous vous reposez avec votre entourage pendant le voyage de retour, vous ne remarquez pas un scorpion à proximité - vous l'irritez accidentellement, et cela vous pique durement ! Vos hommes se débarrassent rapidement de la créature pendant que vous vous tortillez dans la douleur.;;;;;;;;;;x
 EVTOPTA1000109380;Ow! Ow!;Ouille ! Ouille !;;;;;;;;;;x
-EVTOPTB1000109380;Thankfully, I dodged it just it time. False alarm!;Heureusement, j'ai évité le moment venu. Fausse alerte !;;;;;;;;;;x
+EVTOPTB1000109380;Thankfully, I dodged it just in time. False alarm!;Heureusement, j'ai évité le moment venu. Fausse alerte !;;;;;;;;;;x
 #Turkish Events ;;;;;;;;;;;;;;x
 EVTDESC1000109381;This year’s annual Oil Wrestling tournament, or Yagli Gures tournament, in our province is drawing an unusually large amount of spectators. What a sight it is, to see such brave and mighty men compete for glory! And so, the fame of our humble land has increased as a result.;Cette année, la lutte turque, ou tournoi Yagli Gures, dans notre province attire un nombre inhabituellement élevé de spectateurs. Quel spectacle de voir des hommes si courageux et si puissants rivaliser pour la gloire ! Et ainsi, la renommée de notre humble terre s'est accrue en conséquence.;;;;;;;;;;x
 EVTOPTA1000109381;Excellent.;Excellent.;;;;;;;;;;x;x
@@ -799,7 +798,7 @@ EVTDESC1000109467;It was sad knowing you would never see your first love again. 
 EVTOPTA1000109467;Everyone has a place in society, including myself.;Chacun a sa place dans la société, moi y compris.;;;;;;;;;;x
 EVTOPTB1000109467;Life is terrible, and no one is ever happy.;La vie est terrible et personne n'est jamais heureux.;;;;;;;;;;x
 EVTOPTC1000109467;No matter what, I will see my love again in heaven.;Quoi qu'il arrive, je reverrai mon amour au ciel.;;;;;;;;;;x
-EVTOPTD1000109467;True love is stupid idea.;Le vrai amour est une idée stupide.;;;;;;;;;;x
+EVTOPTD1000109467;True love is a stupid idea.;Le vrai amour est une idée stupide.;;;;;;;;;;x
 EVTDESC1000109468;You got lost while hunting in your territory. As you find your way back, you by chance come to a small but hazardous river. You suddenly remember how you were once here, as a young man, hunting with your friends. One of them nearly died tripping on a slippery rock. At the time you thought it hilarious, seeing your friend slip like that. ;Vous vous êtes perdu en chassant sur votre territoire. En cherchant le chemin du retour, vous arrivez par hasard à une petite rivière, mais dangereuse. Vous vous souvenez soudainement de la façon dont vous étiez là, jeune homme, à chasser avec vos amis. L'un d'eux a failli mourir en trébuchant sur un rocher glissant. À l'époque, vous trouviez ça hilarant de voir votre amie glisser comme ça.;;;;;;;;;;x
 EVTOPTA1000109468;Now I see we were foolish to ignore the dangers.;Maintenant, je vois que nous avons été stupides d'ignorer les dangers.;;;;;;;;;;x
 old_childhood_friend_merchant;The two of you engage in good conversation. It is always good to see an old friend!;Vous parlez entre vous. C'est toujours bon de voir un vieil ami !;;;;;;;;;;x

@@ -14,7 +14,7 @@ on_yearly_pulse = {
 
 		# Monks and Mystics events
 		 30 = MNM.7823 # AI-only disciple recruitment
-		100 = MNM.9000 # Artifact rumor
+		100 = 0 # Vanilla Enhancement: was MNM.9000. See the ve_seek_relic decision
 		100 = MNM.3910 # Commission painting
 
 		# Artifact events

@@ -117,15 +117,6 @@ character_event = {
 				trait = shy
 			}
 		}
-		if = {
-			limit = {
-				trait = slothful
-			}
-			random = {
-				remove_trait = slothful
-				chance = 50
-			}
-		}
 		add_character_modifier = {
 			name = advice_giver
 			duration = 90
@@ -137,7 +128,6 @@ character_event = {
 		trigger = {
 #			AND = {
 				NOT = { trait = diligent }
-				NOT = { trait = content }
 #			}
 		}
 		ai_chance = {
@@ -622,6 +612,7 @@ character_event = {
 	
 	option = { #Horse meat
 		name = "EVTOPTA1000109368"
+		prestige = 5
 		add_character_modifier = {
 			name = best_meal_in_ages
 			duration = 30
@@ -629,6 +620,7 @@ character_event = {
 	}
 	option = { #Mutton
 		name = "EVTOPTB1000109368"
+		piety = 5
 		add_character_modifier = {
 			name = best_meal_in_ages
 			duration = 30
@@ -636,6 +628,7 @@ character_event = {
 	}
 	option = { #Goat testicles
 		name = "EVTOPTC1000109368"
+		random = { chance = 10 add_trait = brave }
 		add_character_modifier = {
 			name = best_meal_in_ages
 			duration = 30

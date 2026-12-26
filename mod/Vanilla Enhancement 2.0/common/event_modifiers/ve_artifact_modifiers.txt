@@ -1,0 +1,10 @@
+# Vanilla Enhancement: espera entre encomendas (ocultos)
+ve_relic_cd = {
+	icon = 1
+}
+ve_treasure_cd = {
+	icon = 1
+}
+ve_book_cd = {
+	icon = 1
+}

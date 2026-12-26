@@ -322,3 +322,9 @@ ve_merchants_east_rank_3_male;Syndic;;;;;;;;;;;;;x
 ve_merchants_east_rank_3_female;Syndic;;;;;;;;;;;;;x
 ve_merchants_east_rank_4_male;Prince of Merchants;;;;;;;;;;;;;x
 ve_merchants_east_rank_4_female;Princess of Merchants;;;;;;;;;;;;;x
+EVTDESC_VMER.30;[Root.GetTitledFirstName],\n\nYour name has been read aloud at our table, and nobody objected. That is rarer than you may think.\n\nPay your share into the common chest and a seat is yours. We ask for no oath and we do not ask how you pray. We ask only that you settle your accounts on the day you said you would.\n\n[ve_merchant_leader.GetSocietyRank] [ve_merchant_leader.GetFirstName];;;;;;;;;;;;;x
+EVTOPTA_VMER.30;Pay my share and take the seat.;;;;;;;;;;;;;x
+EVTOPTB_VMER.30;Not today.;;;;;;;;;;;;;x
+opinion_chivalry_bounty;Bounty;;;;;;;;;;;;;x
+opinion_chivalry_client;Client;;;;;;;;;;;;;x
+antagonize_stop_cooldown;Recently Antagonized;;;;;;;;;;;;;x

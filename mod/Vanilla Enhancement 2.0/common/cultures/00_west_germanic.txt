@@ -168,7 +168,7 @@ west_germanic = {
 			}
 		}
 
-		graphical_cultures = { englishgfx } # englishgfx
+		graphical_cultures = { middleenglishgfx englishgfx } # VE
 		unit_graphical_cultures = { englishgfx } # not defined in vanilla
 		color = { 0.8 0.2 0.2 }
 

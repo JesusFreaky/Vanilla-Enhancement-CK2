@@ -1,121 +1,124 @@
 # Caesar's Books by CaesarTheRoman
 
 cbs_taktik = {
-	quality = 3
-	intrigue = 3
-	learning = 1
-	plot_power_modifier = 0.05
 	picture = "GFX_cbs_intrigue"
 	slot = library
 	flags = { about_intrigue book cbs_book }
+
+	quality = 3
+	intrigue = 2
+	vassal_opinion = 3
 }
 
 cbs_suda = {
-	quality = 3
-	intrigue = 3
-	learning = 1
-	plot_power_modifier = 0.05
 	picture = "GFX_cbs_intrigue"
 	slot = library
 	flags = { about_intrigue book cbs_book }
+
+	quality = 4
+	intrigue = 3
+	learning = 1
+	defensive_plot_power_modifier = 0.08
 }
 
 cbs_ratna = {
-	quality = 3
-	intrigue = 3
-	learning = 1
-	plot_power_modifier = 0.05
 	picture = "GFX_cbs_scroll_intrigue"
 	slot = library
 	flags = { about_intrigue book cbs_book }
+
+	quality = 2
+	intrigue = 1
+	sex_appeal_opinion = 5
 }
 
 cbs_kadam = {
-	quality = 3
-	intrigue = 3
-	learning = 1
-	plot_power_modifier = 0.05
 	picture = "GFX_cbs_scroll_intrigue"
 	slot = library
 	flags = { about_intrigue book cbs_book }
+
+	quality = 3
+	intrigue = 2
+	sex_appeal_opinion = 7
 }
 
 cbs_emmae = {
-	quality = 3
-	intrigue = 3
-	learning = 1
-	plot_power_modifier = 0.05
 	picture = "GFX_cbs_intrigue"
 	slot = library
 	flags = { about_intrigue book cbs_book }
+
+	quality = 2
+	intrigue = 1
+	dynasty_opinion = 3
 }
 
 cbs_apok = {
-	quality = 3
-	intrigue = 3
-	learning = 1
-	plot_power_modifier = 0.05
 	picture = "GFX_cbs_intrigue"
 	slot = library
 	flags = { about_intrigue book cbs_book }
+
+	quality = 4
+	intrigue = 3
+	diplomacy = 1
+	plot_power_modifier = 0.08
 }
 
 cbs_huon = {
-	quality = 3
-	intrigue = 3
-	learning = 1
-	plot_power_modifier = 0.05
 	picture = "GFX_cbs_intrigue"
 	slot = library
 	flags = { about_intrigue book cbs_book }
+
+	quality = 2
+	intrigue = 1
+	defensive_plot_power_modifier = 0.03
 }
 
 cbs_seven = {
-	quality = 3
-	intrigue = 3
-	learning = 1
-	plot_power_modifier = 0.05
 	picture = "GFX_cbs_intrigue"
 	slot = library
 	flags = { about_intrigue book cbs_book }
+
+	quality = 3
+	intrigue = 2
+	plot_power_modifier = 0.05
 }
 
 cbs_reyna = {
-	quality = 3
-	intrigue = 3
-	learning = 1
-	plot_power_modifier = 0.05
 	picture = "GFX_cbs_intrigue"
 	slot = library
 	flags = { about_intrigue book cbs_book }
+
+	quality = 3
+	intrigue = 2
+	plot_power_modifier = 0.05
 }
 
 cbs_njals = {
-	quality = 3
-	intrigue = 3
-	learning = 1
-	plot_power_modifier = 0.05
 	picture = "GFX_cbs_intrigue"
 	slot = library
 	flags = { about_intrigue book cbs_book }
+
+	quality = 4
+	intrigue = 3
+	martial = 1
+	defensive_plot_power_modifier = 0.08
 }
 
 cbs_zhouli = {
-	quality = 3
-	intrigue = 3
-	learning = 1
-	plot_power_modifier = 0.05
 	picture = "GFX_cbs_chinese_intrigue"
 	slot = library
 	flags = { about_intrigue book cbs_book }
+
+	quality = 3
+	intrigue = 2
+	vassal_opinion = 3
 }
 
 cbs_xunzi = {
-	quality = 3
-	intrigue = 3
-	learning = 1
-	plot_power_modifier = 0.05
 	picture = "GFX_cbs_chinese_intrigue"
 	slot = library
 	flags = { about_intrigue book cbs_book }
+
+	quality = 3
+	intrigue = 2
+	defensive_plot_power_modifier = 0.05
 }

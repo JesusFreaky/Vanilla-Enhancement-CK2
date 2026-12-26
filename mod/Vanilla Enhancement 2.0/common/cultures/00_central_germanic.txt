@@ -84,7 +84,7 @@ central_germanic = {
 	}
 
 	german = {
-		graphical_cultures = { germangfx } # germangfx
+		graphical_cultures = { highgermangfx germangfx } # VE
 		color = { 0.5 0.5 0.5 }
 
 		male_names = {

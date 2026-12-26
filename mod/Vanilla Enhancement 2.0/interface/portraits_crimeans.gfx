@@ -341,6 +341,7 @@ spriteTypes = {
 			"GFX_crimean_male_hair_behind:p1:h:y"
 			"GFX_crimean_male_beard_behind:p4:h:y"
 			":p5:c6"
+			"GFX_ve_reserve_fair_male_1:p2"
 			"GFX_crimean_male_base:p2"
 			"GFX_crimean_male_neck:d0"
 			"GFX_crimean_male_chin:d1"
@@ -420,6 +421,7 @@ spriteTypes = {
 			"GFX_crimean_male_hair_behind_midage:p1:h:y"
 			"GFX_crimean_male_beard_behind_midage:p4:h:y"
 			":p5:c6"
+			"GFX_ve_reserve_fair_male_2:p2"
 			"GFX_crimean_male_base_midage:p2"
 			"GFX_crimean_male_neck_midage:d0"
 			"GFX_crimean_male_chin_midage:d1"
@@ -509,6 +511,7 @@ spriteTypes = {
 			"GFX_crimean_male_hair_behind_oldage:p1:h:y"
 			"GFX_crimean_male_beard_behind_oldage:p4:h:y"
 			":p5:c6"
+			"GFX_ve_reserve_fair_male_3:p2"
 			"GFX_crimean_male_base_oldage:p2"
 			"GFX_crimean_male_neck_oldage:d0"
 			"GFX_crimean_male_chin_oldage:d1"
@@ -554,15 +557,13 @@ spriteTypes = {
 		}
 
 		hair_color_index = 8
-		hair_color = { # dark, base, highlight
-
-			 { 10 10 10 } {  50 50 50 } { 255 255 255 }
-			 { 10 10 10 } {  67 55 50 } { 255 255 255 }
-			 { 10 10 10 } { 93 66 53 } { 255 255 255 }
-			 { 10 10 10 } { 125 85 56 } { 255 255 255 }
-			 { 15 8 0 } { 176 155 108 } { 255 255 255 }
-
-		 }
+		hair_color = {
+			{ 10 10 10 } { 125 125 125 } { 255 255 255 }
+			{ 20 20 20 } { 165 162 158 } { 255 255 255 }
+			{ 10 10 10 } { 92 90 88 } { 240 240 240 }
+			{ 30 30 30 } { 195 193 190 } { 255 255 255 }
+			{ 12 10 9 } { 110 102 95 } { 245 240 235 }
+		}
 
 
 		eye_color_index = 9
@@ -847,6 +848,7 @@ spriteTypes = {
 			"GFX_character_special_crowns_behind:p18"
 			"GFX_crimean_female_hair_behind:p1:h:y"
 			":p5:c6"
+			"GFX_ve_reserve_fair_female_1:p2"
 			"GFX_crimean_female_base:p2"
 			"GFX_crimean_female_neck:d0"
 			"GFX_crimean_female_chin:d1"
@@ -927,6 +929,7 @@ spriteTypes = {
 			"GFX_character_special_crowns_behind:p18"
 			"GFX_crimean_female_hair_behind_midage:p1:h:y"
 			":p5:c6"
+			"GFX_ve_reserve_fair_female_2:p2"
 			"GFX_crimean_female_base_midage:p2"
 			"GFX_crimean_female_neck_midage:d0"
 			"GFX_crimean_female_chin_midage:d1"
@@ -936,6 +939,7 @@ spriteTypes = {
 			"GFX_crimean_female_eyes_midage:d6"
 			"GFX_crimean_female_nose_midage:d3"
 			"GFX_crimean_female_eyes2:d6:e"
+			"GFX_ve_female_lines_midage:d1"
 			"GFX_character_freckles:p20"
 			"GFX_character_german_female_pale:p22"
 			"GFX_character_scars:p7:y"
@@ -1007,6 +1011,7 @@ spriteTypes = {
 			"GFX_character_special_crowns_behind:p18"
 			"GFX_crimean_female_hair_behind_oldage:p1:h:y"
 			":p5:c6"
+			"GFX_ve_reserve_fair_female_3:p2"
 			"GFX_crimean_female_base_oldage:p2"
 			"GFX_crimean_female_neck_oldage:d0"
 			"GFX_crimean_female_chin_oldage:d1"
@@ -1016,6 +1021,7 @@ spriteTypes = {
 			"GFX_crimean_female_eyes_oldage:d6"
 			"GFX_crimean_female_nose_oldage:d3"
 			"GFX_crimean_female_eyes2:d6:e"
+			"GFX_ve_female_lines_oldage:d1"
 			"GFX_character_freckles:p20"
 			"GFX_character_german_female_pale:p22"
 			"GFX_character_scars:p7:y"
@@ -1052,15 +1058,13 @@ spriteTypes = {
 		}
 
 		hair_color_index = 8
-		hair_color = { # dark, base, highlight
-
-			 { 10 10 10 } {  50 50 50 } { 255 255 255 }
-			 { 10 10 10 } {  67 55 50 } { 255 255 255 }
-			 { 10 10 10 } { 93 66 53 } { 255 255 255 }
-			 { 10 10 10 } { 125 85 56 } { 255 255 255 }
-			 { 15 8 0 } { 176 155 108 } { 255 255 255 }
-
-		 }
+		hair_color = {
+			{ 10 10 10 } { 125 125 125 } { 255 255 255 }
+			{ 20 20 20 } { 165 162 158 } { 255 255 255 }
+			{ 10 10 10 } { 92 90 88 } { 240 240 240 }
+			{ 30 30 30 } { 195 193 190 } { 255 255 255 }
+			{ 12 10 9 } { 110 102 95 } { 245 240 235 }
+		}
 
 
 		eye_color_index = 9

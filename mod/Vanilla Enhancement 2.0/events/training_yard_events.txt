@@ -513,9 +513,11 @@ border = GFX_event_normal_frame_war
 	only_capable = yes
 	
 	trigger = {
-		any_courtier = {
-			has_job_title = job_marshal
-			NOT = { has_character_flag = marshal_trayar_tutor }
+		NOT = {
+			any_courtier = {
+				has_job_title = job_marshal
+				has_character_flag = marshal_trayar_tutor
+			}
 		}
 		has_character_flag = improving_martial_education
 	}

@@ -465,15 +465,8 @@ religion_spread = {
 		num_religion_provinces > 60
 	}
 	mult_modifier = {
-		factor = 0.6
+		factor = 0 # VE: sem India
 		religion = jain
-		year >= 1000
-		NOT = {
-			has_alternate_start_setting = {
-				setting = religion
-				option = full_random
-			}
-		}
 	}
 	mult_modifier = {
 		factor = 0.3

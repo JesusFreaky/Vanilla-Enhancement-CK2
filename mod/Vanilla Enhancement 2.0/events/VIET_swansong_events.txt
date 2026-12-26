@@ -1411,7 +1411,7 @@ character_event = {
 	trigger = {
 		in_command = no
 		any_child = {
-			age = 13
+			age = 16
 			NOT = { age = 25 }
 			NOT = { trait = chaste }
 			NOT = { trait = celibate }
@@ -1471,7 +1471,7 @@ character_event = {
 		}
 		random_child = {
 			limit = {
-				age = 13
+				age = 16
 				NOT = { age = 25 }
 				NOT = { trait = chaste }
 				NOT = { trait = celibate }
@@ -1499,7 +1499,7 @@ character_event = {
 		}
 		random_child = {
 			limit = {
-				age = 13
+				age = 16
 				NOT = { age = 25 }
 				NOT = { trait = chaste }
 				NOT = { trait = celibate }
@@ -2193,6 +2193,10 @@ character_event = {
 	option = {#yes
 		name = VIETScarboroughFair.27.b
 		prestige = -1
+		random = {
+			add_trait = wroth
+			chance = 5
+		}
 	}
 }
 
@@ -2303,7 +2307,7 @@ province_event = {
 		name = VIETScarboroughFair.29.a
 		trigger = {
 			owner = {
-				age = 14
+				age = 16
 				OR = {
 					AND = {
 						is_female = no

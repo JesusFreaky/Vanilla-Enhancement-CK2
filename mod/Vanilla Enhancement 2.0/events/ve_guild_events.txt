@@ -95,11 +95,9 @@ character_event = {
 			OR = {
 				has_character_flag = chivalry_being_trained
 				has_character_flag = chivalry_requested_training
-				has_character_flag = chivalry_timer_training_flag
 			}
 		}
 		clr_character_flag = chivalry_requested_training
-		clr_character_flag = chivalry_timer_training_flag
 		clr_character_flag = chivalry_being_trained
 		clr_character_flag = mission_chivalry_training_option_book
 		clr_character_flag = mission_chivalry_training_option_spare
@@ -120,7 +118,7 @@ character_event = {
 			society = {
 				any_society_member = {
 					limit = {
-						has_quest = quest_indian_monastic_order_pilgrimage
+						has_quest = mission_chivalry_training
 						ROOT = { is_quest_target_of = PREV }
 					}
 					clr_quest = mission_chivalry_training

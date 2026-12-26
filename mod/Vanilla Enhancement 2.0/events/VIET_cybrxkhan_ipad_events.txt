@@ -3681,10 +3681,6 @@ character_event = {
 	weight_multiplier = {
 		days = 1
 		modifier = {
-			factor = 3
-			has_character_flag = VIET_koyomi
-		}
-		modifier = {
 			factor = 1.2
 			trait = gregarious
 		}
@@ -3784,20 +3780,6 @@ character_event = {
 		event_target:target_VIET_araragi_toothbrusher = {
 			piety = -3
 		}
-	}
-	option = { #Ok
-		name = VIETmisc.2104.d
-		trigger = {
-			has_character_flag = VIET_koyomi
-		}
-		event_target:target_VIET_araragi_toothbrusher = {
-			piety = -3
-		}
-		add_character_modifier = {
-			name = lustful_ruler
-			duration = 365
-		}
-		custom_tooltip = { text = VIET_toothbrush_sexy_times_amateurs }
 	}
 }
 
@@ -10436,40 +10418,6 @@ character_event = {
 		}
 		prestige = -5
 	}
-	option = { #...
-		name = VIETmisc.2245.c
-		trigger = {
-			age = 13
-			is_female = no
-		}
-		random = {
-			add_trait = lustful
-			chance = 10
-		}
-		prestige = -5
-	}
-	option = { #...
-		name = VIETmisc.2245.d
-		trigger = {
-			age = 13
-			is_female = no
-			OR = {
-				religion_group = zoroastrian_group
-				religion = messalian
-				has_religion_feature = religion_holy_family 
-				has_religion_feature = religion_feature_zun
-			}
-			NOT = { religion = manichaean }
-			any_sibling = {
-				is_female = yes
-			}
-		}
-		random = {
-			add_trait = lustful
-			chance = 10
-		}
-		prestige = -5
-	}
 }
 
 # Miscalculations
@@ -12895,8 +12843,8 @@ character_event = {
 		name = VIETmisc.2287.b
 		prestige = -1
 		random = {
-			add_trait = depressed
-			chance = 25
+			add_trait = cynical
+			chance = 15
 		}
 	}
 }

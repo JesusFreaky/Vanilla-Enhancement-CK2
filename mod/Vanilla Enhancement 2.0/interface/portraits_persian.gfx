@@ -337,6 +337,7 @@ spriteTypes = {
 			"GFX_persian_male_hair_behind:p1:h:y"
 			":p5:c6"
 			"GFX_persian_male_beard_behind:p4:h:y"
+			"GFX_ve_reserve_olive_male_1:p2"
 			"GFX_persian_male_base:p2"
 			"GFX_persian_male_neck:d0"
 			"GFX_persian_male_chin:d1"
@@ -415,6 +416,7 @@ spriteTypes = {
 			"GFX_persian_male_hair_behind_midage:p1:h:y"
 			"GFX_persian_male_beard_behind_midage:p4:h:y"
 			":p5:c6"
+			"GFX_ve_reserve_olive_male_2:p2"
 			"GFX_persian_male_base_midage:p2"
 			"GFX_persian_male_neck_midage:d0"
 			"GFX_persian_male_chin_midage:d1"
@@ -493,6 +495,7 @@ spriteTypes = {
 			"GFX_persian_male_hair_behind_oldage:p1:h:y"
 			"GFX_persian_male_beard_behind_oldage:p4:h:y"
 			":p5:c6"
+			"GFX_ve_reserve_olive_male_3:p2"
 			"GFX_persian_male_base_oldage:p2"
 			"GFX_persian_male_neck_oldage:d0"
 			"GFX_persian_male_chin_oldage:d1"
@@ -825,6 +828,7 @@ spriteTypes = {
 			"GFX_character_special_crowns_behind:p18"
 			"GFX_persian_female_hair_behind:p1:h:y"
 			":p5:c6"
+			"GFX_ve_reserve_olive_female_1:p2"
 			"GFX_persian_female_base:p2"
 			"GFX_persian_female_neck:d0"
 			"GFX_persian_female_chin:d1"
@@ -902,6 +906,7 @@ spriteTypes = {
 			"GFX_character_special_crowns_behind:p18"
 			"GFX_persian_female_hair_behind_midage:p1:h:y"
 			":p5:c6"
+			"GFX_ve_reserve_olive_female_2:p2"
 			"GFX_persian_female_base_midage:p2"
 			"GFX_persian_female_neck_midage:d0"
 			"GFX_persian_female_chin_midage:d1"
@@ -979,6 +984,7 @@ spriteTypes = {
 			"GFX_character_special_crowns_behind:p18"
 			"GFX_persian_female_hair_behind_oldage:p1:h:y"
 			":p5:c6"
+			"GFX_ve_reserve_olive_female_3:p2"
 			"GFX_persian_female_base_oldage:p2"
 			"GFX_persian_female_neck_oldage:d0"
 			"GFX_persian_female_chin_oldage:d1"
@@ -1023,12 +1029,12 @@ spriteTypes = {
 		}
 
 		hair_color_index = 8
-		hair_color = { # dark, base, highlight
-			{ 10 10 10 } {  50 50 50 } { 255 255 255 } #Black
-			{ 15 8 0 } { 80 47 22 } { 255 255 255 } #Medium Brown
-			{ 10 10 10 } { 27 25 23 } { 255 255 255 } #Second Black
-			{ 20 12 8 } { 78 54 37 } { 255 255 255 } #Second Brown
-			{ 10 10 10 } { 65 65 65 } { 255 255 255 } #Third Black
+		hair_color = {
+			{ 10 10 10 } { 125 125 125 } { 255 255 255 }
+			{ 20 20 20 } { 165 162 158 } { 255 255 255 }
+			{ 10 10 10 } { 92 90 88 } { 240 240 240 }
+			{ 30 30 30 } { 195 193 190 } { 255 255 255 }
+			{ 12 10 9 } { 110 102 95 } { 245 240 235 }
 		}
 
 		eye_color_index = 9

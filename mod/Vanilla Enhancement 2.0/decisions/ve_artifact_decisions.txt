@@ -1,0 +1,258 @@
+# Vanilla Enhancement: reliquias, tesouros e livros. Gerado por Ferramentas/Artefatos VE/artefatos.py
+decisions = {
+	ve_seek_relic = {
+		ai_check_interval = 60
+		only_playable = yes
+
+		potential = {
+			is_adult = yes
+			is_incapable = no
+			is_landed = yes
+			has_dlc = "Mystics"
+			OR = {
+				ve_relics_3_trigger = yes
+				ve_relics_2_trigger = yes
+				ve_relics_1_trigger = yes
+				ve_relics_0_trigger = yes
+			}
+
+			trigger_if = {
+				limit = { ai = yes }
+				higher_real_tier_than = COUNT
+				mercenary = no
+				NOT = { government = order_government }
+			}
+		}
+
+		allow = {
+			prisoner = no
+			is_inaccessible_trigger = no
+			scaled_wealth = { value = 1.5 min = 100 max = 400 }
+			custom_tooltip = {
+				text = ve_relic_room_tt
+				ve_relic_room_trigger = yes
+			}
+
+			custom_tooltip = {
+				text = ve_art_council_tt
+				any_voter = {
+					is_councillor = yes
+					ai = yes
+					prisoner = no
+					is_incapable = no
+					is_inaccessible_trigger = no
+				}
+			}
+
+			trigger_if = {
+				limit = { has_character_modifier = ve_relic_cd }
+				custom_tooltip = {
+					text = ve_art_cd_tt
+					always = no
+				}
+			}
+		}
+
+		effect = {
+			custom_tooltip = {
+				text = ve_seek_relic_tt
+
+				if = {
+					limit = { ai = yes }
+					add_character_modifier = { name = ve_relic_cd years = 10 hidden = yes }
+				}
+				else = {
+					add_character_modifier = { name = ve_relic_cd years = 1 hidden = yes }
+				}
+				character_event = { id = VEART.1 }
+			}
+		}
+
+		ai_will_do = {
+			factor = 0.5
+
+			trigger = {
+				wealth >= 400
+			}
+
+			mult_modifier = {
+				factor = 0.5
+				trait = greedy
+			}
+			mult_modifier = {
+				factor = 2
+				OR = {
+					trait = ambitious
+					trait = zealous
+				}
+			}
+		}
+	}
+
+	ve_restore_treasure = {
+		ai_check_interval = 60
+		only_playable = yes
+
+		potential = {
+			is_adult = yes
+			is_incapable = no
+			is_landed = yes
+			ve_treasure_claim_trigger = yes
+
+			trigger_if = {
+				limit = { ai = yes }
+				higher_real_tier_than = COUNT
+				mercenary = no
+				NOT = { government = order_government }
+			}
+		}
+
+		allow = {
+			prisoner = no
+			is_inaccessible_trigger = no
+			scaled_wealth = { value = 3 min = 250 max = 1000 }
+			custom_tooltip = {
+				text = ve_treasure_free_tt
+				ve_treasure_free_trigger = yes
+			}
+
+			custom_tooltip = {
+				text = ve_art_council_tt
+				any_voter = {
+					is_councillor = yes
+					ai = yes
+					prisoner = no
+					is_incapable = no
+					is_inaccessible_trigger = no
+				}
+			}
+
+			trigger_if = {
+				limit = { has_character_modifier = ve_treasure_cd }
+				custom_tooltip = {
+					text = ve_art_cd_tt
+					always = no
+				}
+			}
+		}
+
+		effect = {
+			custom_tooltip = {
+				text = ve_restore_treasure_tt
+
+				if = {
+					limit = { ai = yes }
+					add_character_modifier = { name = ve_treasure_cd years = 10 hidden = yes }
+				}
+				else = {
+					add_character_modifier = { name = ve_treasure_cd years = 1 hidden = yes }
+				}
+				character_event = { id = VEART.30 }
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+
+			trigger = {
+				wealth >= 500
+			}
+
+			mult_modifier = {
+				factor = 0.5
+				trait = greedy
+			}
+			mult_modifier = {
+				factor = 2
+				OR = {
+					trait = ambitious
+					trait = proud
+				}
+			}
+		}
+	}
+
+	ve_order_book = {
+		ai_check_interval = 60
+		only_playable = yes
+
+		potential = {
+			is_adult = yes
+			is_incapable = no
+			is_landed = yes
+
+
+			trigger_if = {
+				limit = { ai = yes }
+				higher_real_tier_than = COUNT
+				mercenary = no
+				NOT = { government = order_government }
+			}
+		}
+
+		allow = {
+			prisoner = no
+			is_inaccessible_trigger = no
+			scaled_wealth = { value = 1 min = 50 max = 150 }
+			custom_tooltip = {
+				text = ve_books_left_tt
+				OR = { OR = { ve_books_100_trigger = yes ve_books_101_trigger = yes ve_books_102_trigger = yes ve_books_103_trigger = yes ve_books_104_trigger = yes ve_books_105_trigger = yes ve_books_106_trigger = yes ve_books_107_trigger = yes } OR = { ve_books_108_trigger = yes ve_books_109_trigger = yes ve_books_110_trigger = yes ve_books_111_trigger = yes ve_books_112_trigger = yes ve_books_113_trigger = yes ve_books_114_trigger = yes } OR = { ve_books_115_trigger = yes ve_books_116_trigger = yes ve_books_117_trigger = yes ve_books_118_trigger = yes ve_books_119_trigger = yes ve_books_120_trigger = yes ve_books_121_trigger = yes } OR = { ve_books_122_trigger = yes ve_books_123_trigger = yes ve_books_124_trigger = yes ve_books_125_trigger = yes ve_books_126_trigger = yes } OR = { ve_books_127_trigger = yes ve_books_128_trigger = yes ve_books_129_trigger = yes ve_books_130_trigger = yes ve_books_131_trigger = yes ve_books_132_trigger = yes ve_books_133_trigger = yes ve_books_134_trigger = yes ve_books_135_trigger = yes ve_books_136_trigger = yes ve_books_137_trigger = yes ve_books_138_trigger = yes ve_books_139_trigger = yes } }
+			}
+
+			custom_tooltip = {
+				text = ve_art_council_tt
+				any_voter = {
+					is_councillor = yes
+					ai = yes
+					prisoner = no
+					is_incapable = no
+					is_inaccessible_trigger = no
+				}
+			}
+
+			trigger_if = {
+				limit = { has_character_modifier = ve_book_cd }
+				custom_tooltip = {
+					text = ve_art_cd_tt
+					always = no
+				}
+			}
+		}
+
+		effect = {
+			custom_tooltip = {
+				text = ve_order_book_tt
+
+				if = {
+					limit = { ai = yes }
+					add_character_modifier = { name = ve_book_cd years = 10 hidden = yes }
+				}
+				else = {
+					add_character_modifier = { name = ve_book_cd years = 1 hidden = yes }
+				}
+				character_event = { id = VEART.50 }
+			}
+		}
+
+		ai_will_do = {
+			factor = 0.3
+
+			trigger = {
+				wealth >= 300
+				NOT = { any_artifact = { count >= 4 has_artifact_flag = book } }
+			}
+
+			mult_modifier = {
+				factor = 0.5
+				trait = greedy
+			}
+			mult_modifier = {
+				factor = 2
+				OR = {
+					trait = ambitious
+					trait = scholar
+				}
+			}
+		}
+	}
+}

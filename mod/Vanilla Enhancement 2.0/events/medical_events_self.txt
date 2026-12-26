@@ -9,7 +9,7 @@ hide_window = yes
 is_triggered_only = yes
 	option = {
 		name = OK
-		liege = { character_event = { id  = selper.6 } }
+		FROM = { character_event = { id  = selper.6 } }
 	}
 }
 # 2nd tier bounce event
@@ -19,7 +19,7 @@ hide_window = yes
 is_triggered_only = yes
 	option = {
 		name = OK
-		liege = { character_event = { id  = selper.11 } }
+		FROM = { character_event = { id  = selper.11 } }
 	}
 }
 # syphilitic bounce event
@@ -29,7 +29,7 @@ hide_window = yes
 is_triggered_only = yes
 	option = {
 		name = OK
-		liege = { character_event = { id  = selper.12 } }
+		FROM = { character_event = { id  = selper.12 } }
 	}
 }
 # plague bounce event
@@ -39,7 +39,7 @@ hide_window = yes
 is_triggered_only = yes
 	option = {
 		name = OK
-		liege = { character_event = { id  = selper.15 } }
+		FROM = { character_event = { id  = selper.15 } }
 	}
 }
 # pneumonic bounce event
@@ -49,7 +49,7 @@ hide_window = yes
 is_triggered_only = yes
 	option = {
 		name = OK
-		liege = { character_event = { id  = selper.16 } }
+		FROM = { character_event = { id  = selper.16 } }
 	}
 }
 # 1st tier cure attempt self

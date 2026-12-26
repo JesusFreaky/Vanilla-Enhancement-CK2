@@ -1,284 +1,292 @@
 # Caesar's Books by CaesarTheRoman
 
 cbs_admini = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 4
+	diplomacy = 3
+	stewardship = 1
+	vassal_opinion = 5
 }
 
 cbs_haley = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_ancient_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 2
+	diplomacy = 1
+	monthly_character_prestige = 0.15
 }
 
 cbs_tarik = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_arab_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 4
+	diplomacy = 3
+	learning = 1
+	monthly_character_prestige = 0.4
 }
 
 cbs_chronic = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 2
+	diplomacy = 1
+	vassal_opinion = 2
 }
 
 cbs_annales = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_ancient_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 2
+	diplomacy = 1
+	monthly_character_prestige = 0.15
 }
 
 cbs_tractatus = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_ancient_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 3
+	diplomacy = 2
+	general_opinion = 2
 }
 
 cbs_origo = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_ancient_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 2
+	diplomacy = 1
+	dynasty_opinion = 3
 }
 
 cbs_legenda = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 2
+	diplomacy = 1
+	monthly_character_piety = 0.15
 }
 
 cbs_layla = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_arab_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 4
+	diplomacy = 3
+	intrigue = 1
+	sex_appeal_opinion = 10
 }
 
 cbs_regum = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 4
+	diplomacy = 3
+	martial = 1
+	monthly_character_prestige = 0.4
 }
 
 cbs_brut = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 3
+	diplomacy = 2
+	monthly_character_prestige = 0.25
 }
 
 cbs_berengar = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 2
+	diplomacy = 1
+	vassal_opinion = 2
 }
 
 cbs_dano = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 4
+	diplomacy = 3
+	martial = 1
+	monthly_character_prestige = 0.4
 }
 
 cbs_hungaro = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 3
+	diplomacy = 2
+	dynasty_opinion = 5
 }
 
 cbs_polono = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 3
+	diplomacy = 2
+	vassal_opinion = 3
 }
 
 cbs_rijn = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 2
+	diplomacy = 1
+	church_opinion = 3
 }
 
 cbs_vepkh = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 4
+	diplomacy = 3
+	martial = 1
+	general_opinion = 3
 }
 
 
 cbs_bahram = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_scroll_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 3
+	diplomacy = 2
+	sex_appeal_opinion = 7
 }
 
 
 cbs_lais = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 3
+	diplomacy = 2
+	sex_appeal_opinion = 7
 }
 
 
 cbs_vetala = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_scroll_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 3
+	diplomacy = 2
+	general_opinion = 2
 }
 
 cbs_faerey = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_ancient_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 2
+	diplomacy = 1
+	monthly_character_prestige = 0.15
 }
 
 cbs_delarose = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 4
+	diplomacy = 3
+	intrigue = 1
+	sex_appeal_opinion = 10
 }
 
 cbs_blanq = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 3
+	diplomacy = 2
+	monthly_character_piety = 0.25
 }
 
 cbs_shujing = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_chinese_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 4
+	diplomacy = 3
+	stewardship = 1
+	vassal_opinion = 5
 }
 
 cbs_yili = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_chinese_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 3
+	diplomacy = 2
+	general_opinion = 2
 }
 
 cbs_xiaojing = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_chinese_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 3
+	diplomacy = 2
+	dynasty_opinion = 5
 }
 
 cbs_jizhong = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_chinese_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 2
+	diplomacy = 1
+	monthly_character_prestige = 0.15
 }
 
 cbs_zhanguo = {
-	quality = 3
-	diplomacy = 3
-	learning = 1
-	vassal_opinion = 5
 	picture = "GFX_cbs_chinese_diplomacy"
 	slot = library
 	flags = { about_diplomacy book cbs_book }
+
+	quality = 3
+	diplomacy = 2
+	plot_power_modifier = 0.05
 }

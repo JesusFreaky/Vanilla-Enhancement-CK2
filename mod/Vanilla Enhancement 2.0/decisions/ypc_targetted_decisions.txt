@@ -24,7 +24,10 @@ targetted_decisions = {
 		potential = {
 			prisoner = no
 			trait = possessed
-			NOT = { has_character_flag = possessed_subject_for_curing }
+			OR = {
+				NOT = { has_character_flag = possessed_subject_for_curing }
+				had_character_flag = { flag = possessed_subject_for_curing days = 365 }
+			}
 		}
 		allow = {
 			in_command = no

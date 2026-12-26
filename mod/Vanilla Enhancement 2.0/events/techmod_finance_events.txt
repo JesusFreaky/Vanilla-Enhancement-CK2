@@ -33,6 +33,19 @@ character_event = {
 			limit = { has_law = economy_law_3 }
 			wealth = -350
 		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
+			wealth = -350
+		}
 		remove_character_modifier = borrowed_from_lender_1
 		remove_character_modifier = ve_loan_term
 	}
@@ -63,6 +76,19 @@ character_event = {
 		}
 		if = {
 			limit = { has_law = economy_law_3 }
+			wealth = -320
+		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
 			wealth = -320
 		}
 		remove_character_modifier = borrowed_from_lender_1
@@ -113,6 +139,19 @@ character_event = {
 		}
 		if = {
 			limit = { has_law = economy_law_3 }
+			wealth = -330
+		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
 			wealth = -330
 		}
 		remove_character_modifier = borrowed_from_lender_1
@@ -221,6 +260,19 @@ character_event = {
 			limit = { has_law = economy_law_3 }
 			wealth = -350
 		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
+			wealth = -350
+		}
 		remove_character_modifier = borrowed_from_lender_2
 		add_character_modifier = {
 			name = borrowed_from_lender_1
@@ -255,6 +307,19 @@ character_event = {
 		}
 		if = {
 			limit = { has_law = economy_law_3 }
+			wealth = -320
+		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
 			wealth = -320
 		}
 		remove_character_modifier = borrowed_from_lender_2
@@ -309,6 +374,19 @@ character_event = {
 		}
 		if = {
 			limit = { has_law = economy_law_3 }
+			wealth = -330
+		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
 			wealth = -330
 		}
 		remove_character_modifier = borrowed_from_lender_2
@@ -425,6 +503,19 @@ character_event = {
 			limit = { has_law = economy_law_3 }
 			wealth = -350
 		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
+			wealth = -350
+		}
 		remove_character_modifier = borrowed_from_lender_3
 		add_character_modifier = {
 			name = borrowed_from_lender_2
@@ -459,6 +550,19 @@ character_event = {
 		}
 		if = {
 			limit = { has_law = economy_law_3 }
+			wealth = -320
+		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
 			wealth = -320
 		}
 		remove_character_modifier = borrowed_from_lender_3
@@ -513,6 +617,19 @@ character_event = {
 		}
 		if = {
 			limit = { has_law = economy_law_3 }
+			wealth = -330
+		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
 			wealth = -330
 		}
 		remove_character_modifier = borrowed_from_lender_3
@@ -629,6 +746,19 @@ character_event = {
 			limit = { has_law = economy_law_3 }
 			wealth = -350
 		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
+			wealth = -350
+		}
 		remove_character_modifier = borrowed_from_lender_4
 		add_character_modifier = {
 			name = borrowed_from_lender_3
@@ -663,6 +793,19 @@ character_event = {
 		}
 		if = {
 			limit = { has_law = economy_law_3 }
+			wealth = -320
+		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
 			wealth = -320
 		}
 		remove_character_modifier = borrowed_from_lender_4
@@ -717,6 +860,19 @@ character_event = {
 		}
 		if = {
 			limit = { has_law = economy_law_3 }
+			wealth = -330
+		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
 			wealth = -330
 		}
 		remove_character_modifier = borrowed_from_lender_4
@@ -833,6 +989,19 @@ character_event = {
 			limit = { has_law = economy_law_3 }
 			wealth = -350
 		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
+			wealth = -350
+		}
 		remove_character_modifier = borrowed_from_lender_5
 		add_character_modifier = {
 			name = borrowed_from_lender_4
@@ -867,6 +1036,19 @@ character_event = {
 		}
 		if = {
 			limit = { has_law = economy_law_3 }
+			wealth = -320
+		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
 			wealth = -320
 		}
 		remove_character_modifier = borrowed_from_lender_5
@@ -921,6 +1103,19 @@ character_event = {
 		}
 		if = {
 			limit = { has_law = economy_law_3 }
+			wealth = -330
+		}
+		if = { # sem lei economica
+			limit = {
+				is_tribal = no
+				is_nomadic = no
+				NOR = {
+					has_law = economy_law_0
+					has_law = economy_law_1
+					has_law = economy_law_2
+					has_law = economy_law_3
+				}
+			}
 			wealth = -330
 		}
 		remove_character_modifier = borrowed_from_lender_5
@@ -1013,6 +1208,7 @@ character_event = {
 	is_triggered_only = yes
 	option = {
 		name = EVTNAME9
+		trigger = { scaled_wealth >= 0.2 }
 		scaled_wealth = -0.2
 		random_list = {
 			25 = {
@@ -1048,6 +1244,7 @@ character_event = {
 	}
 	option = {
 		name = EVTNAME10
+		trigger = { scaled_wealth >= 0.4 }
 		scaled_wealth = -0.4
 		random_list = {
 			25 = {
@@ -1083,6 +1280,7 @@ character_event = {
 	}
 	option = {
 		name = EVTNAME11
+		trigger = { scaled_wealth >= 0.6 }
 		scaled_wealth = -0.6
 		random_list = {
 			25 = {
@@ -1180,6 +1378,7 @@ character_event = {
 	is_triggered_only = yes
 	option = {
 		name = EVTNAME9
+		trigger = { scaled_wealth >= 0.2 }
 		scaled_wealth = -0.2
 		random_list = {
 			25 = {
@@ -1259,6 +1458,7 @@ character_event = {
 	}
 	option = {
 		name = EVTNAME10
+		trigger = { scaled_wealth >= 0.4 }
 		scaled_wealth = -0.4
 		random_list = {
 			25 = {
@@ -1338,6 +1538,7 @@ character_event = {
 	}
 	option = {
 		name = EVTNAME11
+		trigger = { scaled_wealth >= 0.6 }
 		scaled_wealth = -0.6
 		random_list = {
 			25 = {
@@ -1429,7 +1630,7 @@ character_event = {
 
 character_event = {
 	id = flogi_finanz.24
-	desc = EVTDESC7
+	desc = EVTDESC_VE_INVEST_NO
 	picture = GFX_evt_council
 	is_triggered_only = yes
 	option = {

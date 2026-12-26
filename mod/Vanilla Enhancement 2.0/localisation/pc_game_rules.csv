@@ -3,13 +3,13 @@ RULE_PURCHASE_CLAIMS_TIER;§BPurchase Claims:§! Highest Tier;;;;;;;;;;;;;x
 RULE_GROUP_PC;Purchase Claims;;;;;;;;;;;;;x
 
 PC_CHEAP;Cheap;;;;;;;;;;;;;x
-PC_CHEAP_DESC;The cost of purchasing a claim is low.;;;;;;;;;;;;;x
+PC_CHEAP_DESC;A claim costs §Y150 gold§! for a county, §Y400§! for a duchy and §Y1,000§! for a kingdom.;;;;;;;;;;;;;x
 
 PC_MODERATE;Moderate;;;;;;;;;;;;;x
-PC_MODERATE_DESC;The cost of purchasing a claim is medium.;;;;;;;;;;;;;x
+PC_MODERATE_DESC;A claim costs §Y400 gold§! for a county, §Y1,000§! for a duchy and §Y2,500§! for a kingdom.;;;;;;;;;;;;;x
 
 PC_EXPENSIVE;Expensive;;;;;;;;;;;;;x
-PC_EXPENSIVE_DESC;The cost of purchasing a claim is high.;;;;;;;;;;;;;x
+PC_EXPENSIVE_DESC;A claim costs §Y800 gold§! for a county, §Y3,000§! for a duchy and §Y5,000§! for a kingdom.;;;;;;;;;;;;;x
 
 PC_COUNT;County;;;;;;;;;;;;x
 PC_COUNT_DESC;You can only purchase county claims.;;;;;;;;;;;;;x

@@ -14,6 +14,8 @@ frisiangfx = { skin_tone = 0 }
 
 truesaxongfx = { skin_tone = 0 }
 
+middleenglishgfx = { skin_tone = 0 } # VE
+
 saxongfx = { # DLC Modified
 	skin_tone = 0
 }

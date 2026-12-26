@@ -79,9 +79,11 @@ border = GFX_event_normal_frame_diplomacy
 	min_age = 16
 	
 	trigger = {
-		any_courtier = {
-			has_job_title = job_chancellor
-			NOT = { has_character_flag = chancellor_library_tutor }
+		NOT = {
+			any_courtier = {
+				has_job_title = job_chancellor
+				has_character_flag = chancellor_library_tutor
+			}
 		}
 		has_character_flag = improving_diplomatical_education
 	}
@@ -173,9 +175,11 @@ border = GFX_event_normal_frame_intrigue
 	min_age = 16
 	
 	trigger = {
-		any_courtier = {
-			has_job_title = job_spymaster
-			NOT = { has_character_flag = spymaster_secretpassages_tutor }
+		NOT = {
+			any_courtier = {
+				has_job_title = job_spymaster
+				has_character_flag = spymaster_secretpassages_tutor
+			}
 		}
 		has_character_flag = improving_intrigue_education
 	}
@@ -267,9 +271,11 @@ border = GFX_event_normal_frame_economy
 	min_age = 16
 	
 	trigger = {
-		any_courtier = {
-			has_job_title = job_treasurer
-			NOT = { has_character_flag = steward_study_tutor }
+		NOT = {
+			any_courtier = {
+				has_job_title = job_treasurer
+				has_character_flag = steward_study_tutor
+			}
 		}
 		has_character_flag = improving_stewardship_education
 	}

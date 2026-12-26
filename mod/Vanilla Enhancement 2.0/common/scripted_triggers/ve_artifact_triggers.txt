@@ -1,0 +1,504 @@
+# Vanilla Enhancement: gatilhos dos artefatos. Gerado por Ferramentas/Artefatos VE/artefatos.py
+
+ve_relics_3_trigger = {
+	OR = {
+		AND = { religion_group = christian NOT = { has_artifact = bones_of_st_peter } }
+		AND = { OR = { religion_group = jewish_group religion_group = christian } NOT = { has_artifact = ark_of_the_covenant } }
+		AND = { OR = { religion_group = jewish_group religion_group = christian religion_group = muslim } NOT = { has_artifact = staff_of_moses } }
+		AND = { OR = { religion_group = jewish_group religion_group = christian religion_group = muslim } NOT = { has_artifact = davids_harp } }
+		AND = { religion_group = muslim NOT = { has_artifact = seal_of_mohammad } }
+		AND = { religion_group = muslim NOT = { has_artifact = holy_banner_of_mohammad } }
+		AND = { religion_group = muslim NOT = { has_artifact = blessed_mantle } }
+		AND = { religion_group = zoroastrian_group NOT = { has_artifact = cup_of_jamshid } }
+		AND = { OR = { religion_group = zoroastrian_group culture_group = iranian } NOT = { has_artifact = babr_e_bayan } }
+		AND = { religion_group = indian_group NOT = { has_artifact = buddhas_tooth } }
+		AND = { OR = { religion_group = indian_group culture_group = iranian } NOT = { has_artifact = mountain_of_light_diamond } }
+		AND = { religion_openly_norse_or_reformed_trigger = yes NOT = { has_artifact = mjolnir } }
+		AND = { religion_openly_norse_or_reformed_trigger = yes NOT = { has_artifact = andvaranaut } }
+		AND = { religion_openly_west_african_or_reformed_trigger = yes NOT = { has_artifact = fetish_of_souls } }
+		AND = { religion_openly_finnish_or_reformed_trigger = yes NOT = { has_artifact = sampo } }
+		AND = { religion_openly_slavic_or_reformed_trigger = yes NOT = { has_artifact = axe_of_perun } }
+		AND = { religion_openly_baltic_or_reformed_trigger = yes NOT = { has_artifact = axe_of_perkunas } }
+		AND = { religion_openly_tengri_or_reformed_trigger = yes NOT = { has_artifact = yada_tashy } }
+	}
+}
+
+ve_relics_2_trigger = {
+	OR = {
+		AND = { religion_group = christian NOT = { has_artifact = shroud_of_jesus } }
+		AND = { religion_group = christian NOT = { has_artifact = seamless_robe_of_jesus } }
+		AND = { religion_group = christian NOT = { has_artifact = crown_of_thorns } }
+		AND = { religion_group = christian NOT = { has_artifact = fragment_of_true_cross } }
+		AND = { religion_group = christian NOT = { has_artifact = holy_foreskin } }
+		AND = { religion_group = christian NOT = { has_artifact = image_of_edessa } }
+		AND = { OR = { religion_group = jewish_group religion_group = christian religion_group = muslim } NOT = { has_artifact = seal_of_solomon } }
+		AND = { religion_group = jewish_group NOT = { has_artifact = tabernacle } }
+		AND = { religion_group = muslim NOT = { has_artifact = sword_of_mohammad } }
+		AND = { religion_group = muslim NOT = { has_artifact = letter_of_mohammad } }
+		AND = { religion_group = muslim NOT = { has_artifact = cloak_of_mohammad } }
+		AND = { religion_group = muslim NOT = { has_artifact = blessed_sandals } }
+		AND = { OR = { religion_group = zoroastrian_group culture_group = iranian has_landed_title = e_persia has_landed_title = k_persia } NOT = { has_artifact = derafsh_kaviani } }
+		AND = { OR = { religion_group = zoroastrian_group culture_group = iranian } NOT = { has_artifact = cyrus_cylinder } }
+		AND = { religion_group = indian_group NOT = { has_artifact = elaborate_danda } }
+		AND = { religion_group = indian_group NOT = { has_artifact = sariraka_actual_body_part } }
+		AND = { religion_openly_norse_or_reformed_trigger = yes NOT = { has_artifact = gjallarhorn } }
+	}
+}
+
+ve_relics_1_trigger = {
+	OR = {
+		AND = { religion_group = christian NOT = { has_artifact = fingerbone_of_saint } }
+		AND = { religion_group = christian NOT = { has_artifact = chains_of_st_peter } }
+		AND = { religion_group = christian NOT = { has_artifact = right_hand_st_demetrius } }
+		AND = { religion_group = christian NOT = { has_artifact = veil_of_veronica } }
+		AND = { religion_group = christian NOT = { has_artifact = remains_of_st_cessianus } }
+		AND = { religion_group = christian NOT = { has_artifact = weeping_statue } }
+		AND = { religion_group = jewish_group NOT = { has_artifact = davids_sling } }
+		AND = { religion_group = muslim NOT = { has_artifact = mohammads_beard } }
+		AND = { religion_group = muslim NOT = { has_artifact = water_of_blessed_mantle } }
+		AND = { religion_group = muslim NOT = { has_artifact = tooth_of_mohammad } }
+		AND = { religion_group = muslim NOT = { has_artifact = mohammads_bowl } }
+		AND = { religion_group = zoroastrian_group NOT = { has_artifact = haoma_sapling } }
+		AND = { religion_group = zoroastrian_group NOT = { has_artifact = keshmar_cypress_branch } }
+		AND = { religion_group = indian_group NOT = { has_artifact = sarira } }
+	}
+}
+
+ve_relics_0_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = famous_head } }
+		AND = { NOT = { has_artifact = famous_tongue } }
+		AND = { NOT = { has_artifact = infamous_tongue } }
+		AND = { NOT = { has_artifact = famous_hand } }
+		AND = { NOT = { has_artifact = famous_arm } }
+		AND = { NOT = { has_artifact = famous_foot } }
+		AND = { NOT = { has_artifact = famous_ancient_weapon } }
+	}
+}
+
+ve_relic_room_trigger = {
+	OR = {
+		AND = { lower_real_tier_than = DUKE NOT = { any_artifact = { count >= 2 has_artifact_flag = ve_relic } } }
+		AND = { higher_real_tier_than = COUNT lower_real_tier_than = KING NOT = { any_artifact = { count >= 3 has_artifact_flag = ve_relic } } }
+		AND = { higher_real_tier_than = DUKE lower_real_tier_than = EMPEROR NOT = { any_artifact = { count >= 5 has_artifact_flag = ve_relic } } }
+		AND = { higher_real_tier_than = KING NOT = { any_artifact = { count >= 7 has_artifact_flag = ve_relic } } }
+	}
+}
+
+ve_treasure_claim_trigger = {
+	OR = {
+		AND = { has_landed_title = k_england religion_group = christian year >= 1066 NOT = { has_artifact = ve_crown_st_edward } }
+		AND = { has_landed_title = k_hungary religion_group = christian year >= 1000 NOT = { has_artifact = ve_crown_st_stephen } }
+		AND = { has_landed_title = k_bohemia religion_group = christian year >= 1000 NOT = { has_artifact = ve_crown_st_wenceslas } }
+		AND = { OR = { has_landed_title = k_ruthenia has_landed_title = e_russia } religion_group = christian year >= 1113 NOT = { has_artifact = ve_cap_of_monomakh } }
+		AND = { OR = { has_landed_title = k_leon has_landed_title = k_castille has_landed_title = k_asturias has_landed_title = k_andalusia } religion_group = christian NOT = { has_artifact = ve_crown_recceswinth } }
+		AND = { OR = { has_landed_title = k_france has_landed_title = e_hre } religion_group = christian NOT = { has_artifact = ve_joyeuse } }
+		AND = { has_landed_title = k_france religion_group = christian year >= 1124 NOT = { has_artifact = ve_oriflamme } }
+		AND = { has_landed_title = k_poland year >= 1025 NOT = { has_artifact = ve_szczerbiec } }
+		AND = { OR = { has_landed_title = k_castille has_landed_title = k_leon has_landed_title = k_aragon } religion_group = christian year >= 1099 NOT = { has_artifact = ve_tizona } }
+		AND = { OR = { has_landed_title = k_leon has_landed_title = k_asturias } religion_group = christian year >= 908 NOT = { has_artifact = ve_cross_of_victory } }
+		AND = { has_landed_title = k_scotland year >= 843 NOT = { has_artifact = ve_stone_of_scone } }
+		AND = { has_landed_title = k_ireland religion_group = christian year >= 1123 NOT = { has_artifact = ve_cross_of_cong } }
+		AND = { OR = { has_landed_title = k_denmark has_landed_title = k_norway has_landed_title = k_sweden } religion_openly_norse_or_reformed_trigger = yes NOT = { has_artifact = ve_raven_banner } }
+		AND = { has_landed_title = k_denmark religion_group = christian year >= 1219 NOT = { has_artifact = ve_dannebrog } }
+		AND = { has_landed_title = k_norway religion_group = christian year >= 1031 NOT = { has_artifact = ve_st_olafs_axe } }
+		AND = { has_landed_title = k_sicily year >= 1133 NOT = { has_artifact = ve_mantle_of_roger } }
+		AND = { OR = { has_landed_title = d_shiite has_landed_title = k_egypt has_landed_title = k_arabia has_landed_title = e_arabia } religion = shiite NOT = { has_artifact = ve_zulfiqar } }
+		AND = { OR = { has_landed_title = d_sunni has_landed_title = e_arabia } religion = sunni NOT = { has_artifact = ve_uthman_quran } }
+		AND = { has_landed_title = k_israel religion_group = jewish_group NOT = { has_artifact = ve_menorah } }
+		AND = { has_landed_title = e_byzantium religion_group = christian NOT = { has_artifact = ve_hodegetria } }
+		AND = { has_landed_title = k_abyssinia OR = { religion_group = christian religion_group = jewish_group } year >= 1225 NOT = { has_artifact = ve_kebra_nagast } }
+		AND = { OR = { has_landed_title = e_mongol_empire has_landed_title = e_golden_horde has_landed_title = e_ilkhanate has_landed_title = e_chagatai } year >= 1206 NOT = { has_artifact = ve_sulde } }
+		AND = { has_landed_title = k_mali year >= 1235 NOT = { has_artifact = ve_sosso_bala } }
+		AND = { has_landed_title = k_georgia religion_group = christian year >= 1125 NOT = { has_artifact = ve_khakhuli_icon } }
+	}
+}
+
+ve_treasure_free_trigger = {
+	OR = {
+		AND = { has_landed_title = k_england religion_group = christian year >= 1066 NOT = { has_artifact = ve_crown_st_edward } NOT = { any_playable_ruler = { has_artifact = ve_crown_st_edward } } }
+		AND = { has_landed_title = k_hungary religion_group = christian year >= 1000 NOT = { has_artifact = ve_crown_st_stephen } NOT = { any_playable_ruler = { has_artifact = ve_crown_st_stephen } } }
+		AND = { has_landed_title = k_bohemia religion_group = christian year >= 1000 NOT = { has_artifact = ve_crown_st_wenceslas } NOT = { any_playable_ruler = { has_artifact = ve_crown_st_wenceslas } } }
+		AND = { OR = { has_landed_title = k_ruthenia has_landed_title = e_russia } religion_group = christian year >= 1113 NOT = { has_artifact = ve_cap_of_monomakh } NOT = { any_playable_ruler = { has_artifact = ve_cap_of_monomakh } } }
+		AND = { OR = { has_landed_title = k_leon has_landed_title = k_castille has_landed_title = k_asturias has_landed_title = k_andalusia } religion_group = christian NOT = { has_artifact = ve_crown_recceswinth } NOT = { any_playable_ruler = { has_artifact = ve_crown_recceswinth } } }
+		AND = { OR = { has_landed_title = k_france has_landed_title = e_hre } religion_group = christian NOT = { has_artifact = ve_joyeuse } NOT = { any_playable_ruler = { has_artifact = ve_joyeuse } } }
+		AND = { has_landed_title = k_france religion_group = christian year >= 1124 NOT = { has_artifact = ve_oriflamme } NOT = { any_playable_ruler = { has_artifact = ve_oriflamme } } }
+		AND = { has_landed_title = k_poland year >= 1025 NOT = { has_artifact = ve_szczerbiec } NOT = { any_playable_ruler = { has_artifact = ve_szczerbiec } } }
+		AND = { OR = { has_landed_title = k_castille has_landed_title = k_leon has_landed_title = k_aragon } religion_group = christian year >= 1099 NOT = { has_artifact = ve_tizona } NOT = { any_playable_ruler = { has_artifact = ve_tizona } } }
+		AND = { OR = { has_landed_title = k_leon has_landed_title = k_asturias } religion_group = christian year >= 908 NOT = { has_artifact = ve_cross_of_victory } NOT = { any_playable_ruler = { has_artifact = ve_cross_of_victory } } }
+		AND = { has_landed_title = k_scotland year >= 843 NOT = { has_artifact = ve_stone_of_scone } NOT = { any_playable_ruler = { has_artifact = ve_stone_of_scone } } }
+		AND = { has_landed_title = k_ireland religion_group = christian year >= 1123 NOT = { has_artifact = ve_cross_of_cong } NOT = { any_playable_ruler = { has_artifact = ve_cross_of_cong } } }
+		AND = { OR = { has_landed_title = k_denmark has_landed_title = k_norway has_landed_title = k_sweden } religion_openly_norse_or_reformed_trigger = yes NOT = { has_artifact = ve_raven_banner } NOT = { any_playable_ruler = { has_artifact = ve_raven_banner } } }
+		AND = { has_landed_title = k_denmark religion_group = christian year >= 1219 NOT = { has_artifact = ve_dannebrog } NOT = { any_playable_ruler = { has_artifact = ve_dannebrog } } }
+		AND = { has_landed_title = k_norway religion_group = christian year >= 1031 NOT = { has_artifact = ve_st_olafs_axe } NOT = { any_playable_ruler = { has_artifact = ve_st_olafs_axe } } }
+		AND = { has_landed_title = k_sicily year >= 1133 NOT = { has_artifact = ve_mantle_of_roger } NOT = { any_playable_ruler = { has_artifact = ve_mantle_of_roger } } }
+		AND = { OR = { has_landed_title = d_shiite has_landed_title = k_egypt has_landed_title = k_arabia has_landed_title = e_arabia } religion = shiite NOT = { has_artifact = ve_zulfiqar } NOT = { any_playable_ruler = { has_artifact = ve_zulfiqar } } }
+		AND = { OR = { has_landed_title = d_sunni has_landed_title = e_arabia } religion = sunni NOT = { has_artifact = ve_uthman_quran } NOT = { any_playable_ruler = { has_artifact = ve_uthman_quran } } }
+		AND = { has_landed_title = k_israel religion_group = jewish_group NOT = { has_artifact = ve_menorah } NOT = { any_playable_ruler = { has_artifact = ve_menorah } } }
+		AND = { has_landed_title = e_byzantium religion_group = christian NOT = { has_artifact = ve_hodegetria } NOT = { any_playable_ruler = { has_artifact = ve_hodegetria } } }
+		AND = { has_landed_title = k_abyssinia OR = { religion_group = christian religion_group = jewish_group } year >= 1225 NOT = { has_artifact = ve_kebra_nagast } NOT = { any_playable_ruler = { has_artifact = ve_kebra_nagast } } }
+		AND = { OR = { has_landed_title = e_mongol_empire has_landed_title = e_golden_horde has_landed_title = e_ilkhanate has_landed_title = e_chagatai } year >= 1206 NOT = { has_artifact = ve_sulde } NOT = { any_playable_ruler = { has_artifact = ve_sulde } } }
+		AND = { has_landed_title = k_mali year >= 1235 NOT = { has_artifact = ve_sosso_bala } NOT = { any_playable_ruler = { has_artifact = ve_sosso_bala } } }
+		AND = { has_landed_title = k_georgia religion_group = christian year >= 1125 NOT = { has_artifact = ve_khakhuli_icon } NOT = { any_playable_ruler = { has_artifact = ve_khakhuli_icon } } }
+	}
+}
+
+ve_books_100_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_delarose } year >= 1275 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_lais } year >= 1170 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_blanq } year >= 1283 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_origo } scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_berengar } year >= 924 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_chronic } year >= 974 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_101_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_legenda } year >= 1019 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_rijn } year >= 1271 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_102_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_regum } year >= 1136 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_brut } year >= 1155 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_annales } year >= 970 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_103_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_dano } year >= 1208 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_haley } year >= 985 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_faerey } year >= 1210 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_104_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_polono } year >= 1117 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_hungaro } year >= 1200 scaled_wealth = { value = 2 min = 100 max = 400 } }
+	}
+}
+
+ve_books_105_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_admini } year >= 952 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_vepkh } year >= 1200 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_tractatus } scaled_wealth = { value = 2 min = 100 max = 400 } }
+	}
+}
+
+ve_books_106_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_layla } year >= 850 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_tarik } year >= 915 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_bahram } year >= 1197 scaled_wealth = { value = 2 min = 100 max = 400 } }
+	}
+}
+
+ve_books_107_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_shujing } scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_yili } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_xiaojing } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_zhanguo } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_vetala } year >= 1070 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_jizhong } scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_108_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_caesarg } scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_liet } year >= 1200 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_caesarc } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_destroi } year >= 1287 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_walth } year >= 920 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_erec } year >= 1185 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_109_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_troi } year >= 1190 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_110_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_cogad } year >= 1110 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_acallam } year >= 1200 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_febail } scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_maldon } year >= 992 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_111_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_beowulf } scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_heims } year >= 1230 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_egils } year >= 1240 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_eirik } year >= 955 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_hako } year >= 961 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_herva } year >= 1250 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_112_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_povesti } year >= 1113 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_slovo } year >= 1187 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_lyvon } year >= 1227 scaled_wealth = { value = 2 min = 100 max = 400 } }
+	}
+}
+
+ve_books_113_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_leovi } year >= 907 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_prae } year >= 965 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_exped } year >= 958 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_akritas } year >= 1100 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_greek } year >= 900 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_114_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_sunzi } scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_liu } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_wuzi } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_sima } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_huang } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_sanshil } scaled_wealth = { value = 2 min = 100 max = 400 } }
+	}
+}
+
+ve_books_115_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_ety } scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_regula } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_fredegar } scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_aio } year >= 1170 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_barcino } year >= 1180 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_gonzales } year >= 1255 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_116_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_policrat } year >= 1159 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_tain } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_hiberni } year >= 1188 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_117_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_islend } year >= 1130 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_sogur } year >= 1280 scaled_wealth = { value = 2 min = 100 max = 400 } }
+	}
+}
+
+ve_books_118_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_duk } year >= 1200 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_119_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_geoponica } year >= 950 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_pasch } scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_120_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_algebra } year >= 820 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_hudud } year >= 982 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_remain } year >= 1000 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_keita } year >= 1250 scaled_wealth = { value = 2 min = 100 max = 400 } }
+	}
+}
+
+ve_books_121_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_liji } scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_manas } year >= 1129 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_guoyu } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_chunq } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_zuoz } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_yanzi } scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_122_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_reyna } year >= 1250 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_emmae } year >= 1042 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_huon } year >= 1220 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_123_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_njals } year >= 1280 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+	}
+}
+
+ve_books_124_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_apok } scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_suda } year >= 980 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_taktik } year >= 975 scaled_wealth = { value = 2 min = 100 max = 400 } }
+	}
+}
+
+ve_books_125_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_seven } year >= 900 scaled_wealth = { value = 2 min = 100 max = 400 } }
+	}
+}
+
+ve_books_126_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_kadam } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_zhouli } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_xunzi } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_ratna } scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_127_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_consola } scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_august } scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_perceval } year >= 1190 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_mundi } year >= 1230 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_moralia } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_adversus } scaled_wealth = { value = 2 min = 100 max = 400 } }
+	}
+}
+
+ve_books_128_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_sefer } year >= 953 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_elucid } year >= 1098 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_sic } year >= 1121 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_virtutum } year >= 1151 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_lion } year >= 1180 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_lancelot } year >= 1181 scaled_wealth = { value = 2 min = 100 max = 400 } }
+	}
+}
+
+ve_books_129_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_hortus } year >= 1185 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_otia } year >= 1214 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_actibus } scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_pahnut } year >= 965 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_sponsus } year >= 1100 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_visio } year >= 1149 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_130_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_enide } year >= 1170 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_cliges } year >= 1176 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_arme } year >= 1190 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_gregor } year >= 1190 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_musica } year >= 1240 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_anon } year >= 1275 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_131_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_gentis } scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_hergest } year >= 1382 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_aneir } year >= 1265 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_talie } year >= 1320 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_vita } scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_lament } year >= 900 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_132_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_riming } year >= 960 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_aethel } year >= 980 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_dunelm } year >= 1107 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_ormulum } year >= 1170 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_morale } year >= 1170 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_elien } year >= 1175 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_133_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_patric } year >= 1184 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_wisse } year >= 1230 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_caerf } year >= 1250 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_owl } year >= 1250 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_cursor } year >= 1300 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_134_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_thorsdr } year >= 990 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_roskil } year >= 1140 scaled_wealth = { value = 1 min = 50 max = 150 } }
+		AND = { NOT = { has_artifact = cbs_lejrek } year >= 1170 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_135_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_eccles } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_poimen } scaled_wealth = { value = 2 min = 100 max = 400 } }
+	}
+}
+
+ve_books_136_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_shahna } year >= 1010 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_kitab } year >= 1021 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_tahafut } year >= 1095 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_mantiq } year >= 1177 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_masnavi } year >= 1273 scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_aghani } year >= 960 scaled_wealth = { value = 2 min = 100 max = 400 } }
+	}
+}
+
+ve_books_137_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_fixed } year >= 964 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_khosrow } year >= 1180 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_bustan } year >= 1257 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_nasiri } year >= 1260 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_autodid } year >= 1270 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_qissa } year >= 1300 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_138_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_pancha } scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_lunyu } scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_iching } scaled_wealth = { value = 3.5 min = 250 max = 1000 } }
+		AND = { NOT = { has_artifact = cbs_shijing } scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_dnyane } year >= 1290 scaled_wealth = { value = 2 min = 100 max = 400 } }
+		AND = { NOT = { has_artifact = cbs_erya } scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}
+
+ve_books_139_trigger = {
+	OR = {
+		AND = { NOT = { has_artifact = cbs_vamsa } year >= 980 scaled_wealth = { value = 1 min = 50 max = 150 } }
+	}
+}

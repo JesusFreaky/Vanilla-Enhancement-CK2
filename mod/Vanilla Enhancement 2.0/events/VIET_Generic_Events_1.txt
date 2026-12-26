@@ -4272,60 +4272,6 @@ character_event = {
 		}
 	}
 
-	option = {
-		name = "EVTOPTD1000109356" #Give me something in return
-		tooltip_info = lustful
-		trigger = {
-			trait = lustful
-			OR = {
-				is_female = no
-				AND = {
-					is_female = yes
-					trait = homosexual
-				}
-			}
-		}
-		ai_chance = {
-			factor = 1
-			modifier = {
-				factor = 1.2
-				trait = cruel
-			}
-			modifier = {
-				factor = 0.8
-				trait = kind
-			}
-			modifier = {
-				factor = 1.2
-				trait = gregarious
-			}
-			modifier = {
-				factor = 0.8
-				trait = shy
-			}
-			modifier = {
-				factor = 1.2
-				trait = arbitrary
-			}
-			modifier = {
-				factor = 0.8
-				trait = just
-			}
-			modifier = {
-				factor = 1.2
-				trait = zealous
-			}
-			modifier = {
-				factor = 0
-				trait = celibate
-			}
-		}
-		decadence = 1
-		add_character_modifier = {
-			name = VIET_one_time_lovemaking
-			duration = 888
-		}
-	}
 }
 
 

@@ -1,0 +1,36 @@
+#CODE;ENGLISH;FRENCH;GERMAN;;SPANISH;;;;;;;;;x
+EVTDESC_VE_SMITH_QUALITY;'Then only the quality is left to settle, my [Root.GetTitle]. The better the work, the longer it takes and the more it costs.'\n\n§YGood§!: any ruler. §YFine§!: dukes and above. §YSuperb§!: kings and above. §YLegendary§!: emperors.\n\nOnly what your title allows, your treasury can pay for and you do not own yet is listed.;;;;;;;;;;;;;x
+EVTDESC_VE_SMITH_QUALITY_WORKSHOP;'Then only the quality is left to settle, my [Root.GetTitle]. With a workshop like yours, I can do in half the time what others would not even attempt.'\n\n§YGood§!: any ruler. §YFine§!: counts and above. §YSuperb§!: dukes and above. §YLegendary§!: kings and above.\n\nOnly what your title allows, your treasury can pay for and you do not own yet is listed.;;;;;;;;;;;;;x
+ve_smith_back_tt;Return to the first choice. You pay nothing.;;;;;;;;;;;;;x
+EVTOPTA_VE_ZWEIHANDER;A great two-handed sword.;;;;;;;;;;;;;x
+EVTOPTA_VE_ZWEIHANDER_TT;Made only in §YFine§! quality. It is as good in personal combat as a legendary sword, but only a strong or very skilled fighter can wield it.\n;;;;;;;;;;;;;x
+ve_smith_zweihander_tt;You receive a §YFine§! two-handed sword: §G+15§! Personal Combat Skill.;;;;;;;;;;;;;x
+ve_smith_order_cancelled_tt;The order is cancelled and your gold is returned.;;;;;;;;;;;;;x
+EVTOPTA_VE_SMITH_OWNED;I already have every one of these.;;;;;;;;;;;;;x
+VE_SMITH_TIER_1;Good work, at a fair price.;;;;;;;;;;;;;x
+ve_smith_weapon_1_tt;You receive a [smith.GetWeaponsmithWeapon] of §YGood§! quality: §G+1§! Martial, §G+5§! Personal Combat Skill and §G+0.25§! monthly prestige. The troops it favors gain up to §G+5%§!.;;;;;;;;;;;;;x
+ve_smith_bow_1_tt;You receive a bow of §YGood§! quality: §G+1§! Martial, §G+5§! Personal Combat Skill and §G+1§! monthly prestige. The troops it favors gain up to §G+10%§!.;;;;;;;;;;;;;x
+ve_smith_armor_1_tt;You receive armor of §YGood§! quality: §G+1§! Martial, §G+5§! Personal Combat Skill and §G+0.25§! monthly prestige.;;;;;;;;;;;;;x
+ve_smith_jewels_1_tt;You receive the crown jewels of your faith in §YGood§! quality, two or three pieces. Each one gives monthly prestige and opinion: up to §G+1§! with castle holders and §G+2§! with tribes. Pieces you already own are not repeated.;;;;;;;;;;;;;x
+ve_smith_days_90_tt;Delivered in §Y90 days§!, guaranteed. If you die first, your heir receives it.;;;;;;;;;;;;;x
+ve_smith_days_45_tt;Delivered in §Y45 days§!, guaranteed. If you die first, your heir receives it.;;;;;;;;;;;;;x
+VE_SMITH_TIER_2;Fine work.;;;;;;;;;;;;;x
+ve_smith_weapon_2_tt;You receive a [smith.GetWeaponsmithWeapon] of §YFine§! quality: §G+1§! Martial, §G+7§! Personal Combat Skill and §G+0.5§! monthly prestige. The troops it favors gain up to §G+10%§!.;;;;;;;;;;;;;x
+ve_smith_bow_2_tt;You receive a bow of §YFine§! quality: §G+1§! Martial, §G+7§! Personal Combat Skill and §G+1§! monthly prestige. The troops it favors gain up to §G+10%§!.;;;;;;;;;;;;;x
+ve_smith_armor_2_tt;You receive armor of §YFine§! quality: §G+1§! Martial, §G+7§! Personal Combat Skill and §G+0.5§! monthly prestige. Troops you lead gain §G+5%§! Morale Offense.;;;;;;;;;;;;;x
+ve_smith_jewels_2_tt;You receive the crown jewels of your faith in §YFine§! quality, two or three pieces. Each one gives monthly prestige and opinion: up to §G+2§! with castle holders and §G+4§! with tribes. Pieces you already own are not repeated.;;;;;;;;;;;;;x
+ve_smith_days_180_tt;Delivered in §Y180 days§!, guaranteed. If you die first, your heir receives it.;;;;;;;;;;;;;x
+VE_SMITH_TIER_3;Superb work, fit for a king.;;;;;;;;;;;;;x
+ve_smith_weapon_3_tt;You receive a [smith.GetWeaponsmithWeapon] of §YSuperb§! quality: §G+2§! Martial, §G+10§! Personal Combat Skill and §G+0.75§! monthly prestige. The troops it favors gain up to §G+15%§!. You choose between three designs on delivery.;;;;;;;;;;;;;x
+ve_smith_bow_3_tt;You receive a bow of §YSuperb§! quality: §G+2§! Martial, §G+10§! Personal Combat Skill and §G+1§! monthly prestige. The troops it favors gain up to §G+15%§!. You choose between three designs on delivery.;;;;;;;;;;;;;x
+ve_smith_armor_3_tt;You receive armor of §YSuperb§! quality: §G+1§! Martial, §G+10§! Personal Combat Skill and §G+0.75§! monthly prestige. Troops you lead gain §G+10%§! Morale Offense. You choose between three designs on delivery.;;;;;;;;;;;;;x
+ve_smith_jewels_3_tt;You receive the crown jewels of your faith in §YSuperb§! quality, two or three pieces. Each one gives monthly prestige and opinion: up to §G+3§! with castle holders and §G+6§! with tribes. Pieces you already own are not repeated.;;;;;;;;;;;;;x
+ve_smith_days_240_tt;Delivered in §Y240 days§!, guaranteed. If you die first, your heir receives it.;;;;;;;;;;;;;x
+ve_smith_days_120_tt;Delivered in §Y120 days§!, guaranteed. If you die first, your heir receives it.;;;;;;;;;;;;;x
+VE_SMITH_TIER_4;A legendary masterpiece.;;;;;;;;;;;;;x
+ve_smith_weapon_4_tt;You receive a [smith.GetWeaponsmithWeapon] of §YLegendary§! quality: §G+2§! Martial, §G+15§! Personal Combat Skill and §G+1§! monthly prestige. The troops it favors gain up to §G+20%§!. You choose between three designs on delivery.;;;;;;;;;;;;;x
+ve_smith_bow_4_tt;You receive a bow of §YLegendary§! quality: §G+2§! Martial, §G+15§! Personal Combat Skill and §G+1§! monthly prestige. The troops it favors gain up to §G+20%§!. You choose between three designs on delivery.;;;;;;;;;;;;;x
+ve_smith_armor_4_tt;You receive armor of §YLegendary§! quality: §G+2§! Martial, §G+15§! Personal Combat Skill and §G+1§! monthly prestige. Troops you lead gain §G+15%§! Morale Offense. You choose between three designs on delivery.;;;;;;;;;;;;;x
+ve_smith_jewels_4_tt;You receive the crown jewels of your faith in §YLegendary§! quality, two or three pieces. Each one gives monthly prestige and opinion: up to §G+4§! with castle holders and §G+7§! with tribes. Pieces you already own are not repeated.;;;;;;;;;;;;;x
+ve_smith_days_300_tt;Delivered in §Y300 days§!, guaranteed. If you die first, your heir receives it.;;;;;;;;;;;;;x
+ve_smith_days_150_tt;Delivered in §Y150 days§!, guaranteed. If you die first, your heir receives it.;;;;;;;;;;;;;x

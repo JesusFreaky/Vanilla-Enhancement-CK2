@@ -43,7 +43,7 @@ border = GFX_event_normal_frame_economy
 			}
 		}
 		name = wine_cellar_drunk
-		health = -1
+		health = -0.25
 		fertility = 0.2
 	}
 }

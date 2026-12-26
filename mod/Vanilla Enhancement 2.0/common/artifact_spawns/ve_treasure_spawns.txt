@@ -1,0 +1,708 @@
+# Vanilla Enhancement: quem ja comeca com cada tesouro. Gerado por Ferramentas/Artefatos VE/artefatos.py
+
+ve_crown_st_edward = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = k_england
+			religion_group = christian
+			year >= 1066
+		}
+	}
+
+	artifacts = {
+		ve_crown_st_edward = {
+			value = 1
+		}
+	}
+}
+
+ve_crown_st_stephen = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = k_hungary
+			religion_group = christian
+			year >= 1000
+		}
+	}
+
+	artifacts = {
+		ve_crown_st_stephen = {
+			value = 1
+		}
+	}
+}
+
+ve_crown_st_wenceslas = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = k_bohemia
+			religion_group = christian
+			year >= 1000
+		}
+	}
+
+	artifacts = {
+		ve_crown_st_wenceslas = {
+			value = 1
+		}
+	}
+}
+
+ve_cap_of_monomakh = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			OR = { has_landed_title = k_ruthenia has_landed_title = e_russia }
+			religion_group = christian
+			year >= 1113
+		}
+	}
+
+	artifacts = {
+		ve_cap_of_monomakh = {
+			value = 1
+		}
+	}
+}
+
+ve_crown_recceswinth = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			OR = { has_landed_title = k_leon has_landed_title = k_castille has_landed_title = k_asturias has_landed_title = k_andalusia }
+			religion_group = christian
+		}
+	}
+
+	artifacts = {
+		ve_crown_recceswinth = {
+			value = 1
+		}
+	}
+}
+
+ve_joyeuse = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			character = 6392
+		}
+	}
+
+	artifacts = {
+		ve_joyeuse = {
+			value = 1
+		}
+	}
+}
+
+ve_oriflamme = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = k_france
+			religion_group = christian
+			year >= 1124
+		}
+	}
+
+	artifacts = {
+		ve_oriflamme = {
+			value = 1
+		}
+	}
+}
+
+ve_szczerbiec = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = k_poland
+			year >= 1025
+		}
+	}
+
+	artifacts = {
+		ve_szczerbiec = {
+			value = 1
+		}
+	}
+}
+
+ve_tizona = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			OR = { has_landed_title = k_castille has_landed_title = k_leon has_landed_title = k_aragon }
+			religion_group = christian
+			year >= 1099
+		}
+	}
+
+	artifacts = {
+		ve_tizona = {
+			value = 1
+		}
+	}
+}
+
+ve_cross_of_victory = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			OR = { has_landed_title = k_leon has_landed_title = k_asturias }
+			religion_group = christian
+			year >= 908
+		}
+	}
+
+	artifacts = {
+		ve_cross_of_victory = {
+			value = 1
+		}
+	}
+}
+
+ve_stone_of_scone = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = k_scotland
+			year >= 843
+		}
+	}
+
+	artifacts = {
+		ve_stone_of_scone = {
+			value = 1
+		}
+	}
+}
+
+ve_cross_of_cong = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = k_ireland
+			religion_group = christian
+			year >= 1123
+		}
+	}
+
+	artifacts = {
+		ve_cross_of_cong = {
+			value = 1
+		}
+	}
+}
+
+ve_raven_banner = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			OR = { has_landed_title = k_denmark has_landed_title = k_norway has_landed_title = k_sweden }
+			religion_openly_norse_or_reformed_trigger = yes
+		}
+	}
+
+	artifacts = {
+		ve_raven_banner = {
+			value = 1
+		}
+	}
+}
+
+ve_dannebrog = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = k_denmark
+			religion_group = christian
+			year >= 1219
+		}
+	}
+
+	artifacts = {
+		ve_dannebrog = {
+			value = 1
+		}
+	}
+}
+
+ve_st_olafs_axe = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = k_norway
+			religion_group = christian
+			year >= 1031
+		}
+	}
+
+	artifacts = {
+		ve_st_olafs_axe = {
+			value = 1
+		}
+	}
+}
+
+ve_mantle_of_roger = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = k_sicily
+			year >= 1133
+		}
+	}
+
+	artifacts = {
+		ve_mantle_of_roger = {
+			value = 1
+		}
+	}
+}
+
+ve_zulfiqar = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			OR = { has_landed_title = d_shiite has_landed_title = k_egypt has_landed_title = k_arabia has_landed_title = e_arabia }
+			religion = shiite
+		}
+	}
+
+	artifacts = {
+		ve_zulfiqar = {
+			value = 1
+		}
+	}
+}
+
+ve_uthman_quran = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			OR = { has_landed_title = d_sunni has_landed_title = e_arabia }
+			religion = sunni
+		}
+	}
+
+	artifacts = {
+		ve_uthman_quran = {
+			value = 1
+		}
+	}
+}
+
+ve_menorah = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = k_israel
+			religion_group = jewish_group
+		}
+	}
+
+	artifacts = {
+		ve_menorah = {
+			value = 1
+		}
+	}
+}
+
+ve_hodegetria = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = e_byzantium
+			religion_group = christian
+		}
+	}
+
+	artifacts = {
+		ve_hodegetria = {
+			value = 1
+		}
+	}
+}
+
+ve_kebra_nagast = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = k_abyssinia
+			OR = { religion_group = christian religion_group = jewish_group }
+			year >= 1225
+		}
+	}
+
+	artifacts = {
+		ve_kebra_nagast = {
+			value = 1
+		}
+	}
+}
+
+ve_sulde = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			OR = { has_landed_title = e_mongol_empire has_landed_title = e_golden_horde has_landed_title = e_ilkhanate has_landed_title = e_chagatai }
+			year >= 1206
+		}
+	}
+
+	artifacts = {
+		ve_sulde = {
+			value = 1
+		}
+	}
+}
+
+ve_sosso_bala = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = k_mali
+			year >= 1235
+		}
+	}
+
+	artifacts = {
+		ve_sosso_bala = {
+			value = 1
+		}
+	}
+}
+
+ve_khakhuli_icon = {
+	max_amount = 1
+	spawn_date = -1.1.1
+
+	spawn_chance = {
+		value = 100
+
+		trigger = {
+			is_alternate_start = no
+		}
+	}
+
+	weight = {
+		value = 0
+
+		additive_modifier = {
+			value = 100
+			has_landed_title = k_georgia
+			religion_group = christian
+			year >= 1125
+		}
+	}
+
+	artifacts = {
+		ve_khakhuli_icon = {
+			value = 1
+		}
+	}
+}

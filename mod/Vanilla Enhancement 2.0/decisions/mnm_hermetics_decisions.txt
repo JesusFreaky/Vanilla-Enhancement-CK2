@@ -543,6 +543,7 @@ society_decisions = {
 					NOT = { has_artifact = hermetic_cypher_machine }
 					NOT = { has_artifact = hermetic_plate_armor }
 					NOT = { has_artifact = hermetic_glasses }
+					NOT = { has_artifact = radius_astronomicus }
 				}
 			}
 		}

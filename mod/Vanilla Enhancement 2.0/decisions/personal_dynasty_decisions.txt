@@ -17,7 +17,8 @@ targetted_decisions = {
 	cure_1st_disease_dynasty = {
 		filter = court
 		ai_target_filter = court
-		from_potential = {
+		from_potential = {
+			NOT = { has_dlc = "Reapers" } # sem o DLC: medico da corte do Personal Castle
 			OR = {
 				capital_holding = {
 					has_building = ca_medical_1
@@ -55,7 +56,8 @@ targetted_decisions = {
 		filter = court
 		ai_target_filter = court
 		
-		from_potential = {
+		from_potential = {
+			NOT = { has_dlc = "Reapers" } # sem o DLC: medico da corte do Personal Castle
 			OR = {
 				capital_holding = {
 					has_building = ca_medical_2
@@ -100,7 +102,8 @@ targetted_decisions = {
 		filter = court
 		ai_target_filter = court
 		
-		from_potential = {
+		from_potential = {
+			NOT = { has_dlc = "Reapers" } # sem o DLC: medico da corte do Personal Castle
 			OR = {
 				capital_holding = {
 					has_building = ca_medical_3
@@ -139,7 +142,8 @@ targetted_decisions = {
 		filter = court
 		ai_target_filter = court
 		
-		from_potential = {
+		from_potential = {
+			NOT = { has_dlc = "Reapers" } # sem o DLC: medico da corte do Personal Castle
 			OR = {
 				capital_holding = {
 					has_building = ca_medical_3
@@ -178,7 +182,8 @@ targetted_decisions = {
 	cure_pneumonic_dynasty = {
 		filter = court
 		ai_target_filter = court
-		from_potential = {
+		from_potential = {
+			NOT = { has_dlc = "Reapers" } # sem o DLC: medico da corte do Personal Castle
 			OR = {
 				capital_holding = {
 					has_building = ca_medical_3

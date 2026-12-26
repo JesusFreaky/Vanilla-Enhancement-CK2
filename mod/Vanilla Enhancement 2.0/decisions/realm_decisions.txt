@@ -2605,7 +2605,7 @@ decisions = {
 		}
 
 		allow = {
-			wealth >= 20
+			wealth >= 30
 			prestige >= 100
 			war = no
 			is_adult = yes

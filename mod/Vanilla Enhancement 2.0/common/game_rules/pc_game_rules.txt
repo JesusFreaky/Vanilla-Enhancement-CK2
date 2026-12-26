@@ -2,14 +2,14 @@ purchase_claims_cost = {
 	name = "RULE_PURCHASE_CLAIMS_COST"
 	group = "RULE_GROUP_PC"
 	option = {
-		name = cheap
-		text = "PC_CHEAP"
-		desc = "PC_CHEAP_DESC"
-	}
-	option = {
 		name = moderate
 		text = "PC_MODERATE"
 		desc = "PC_MODERATE_DESC"
+	}
+	option = {
+		name = cheap
+		text = "PC_CHEAP"
+		desc = "PC_CHEAP_DESC"
 	}
 	option = {
 		name = expensive

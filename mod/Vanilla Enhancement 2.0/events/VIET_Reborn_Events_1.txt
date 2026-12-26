@@ -7779,7 +7779,7 @@ character_event = {
 		}
 		else = {
 			random_list = {
-				10 = { add_trait = lustful }
+				10 = { add_trait = wroth }
 				10 = { add_trait = cynical }
 				10 = { add_trait = gluttonous }
 			}	
@@ -21547,7 +21547,7 @@ character_event = {
 	
 	is_triggered_only = yes
 
-	min_age = 13
+	min_age = 16
 	only_rulers = yes
 	capable_only = yes
 	prisoner = no
@@ -25119,6 +25119,7 @@ character_event = {
 		name = VIETmisc.8246.a
 		add_character_modifier = {
 			name = VIET_three_kingdoms_guan_yu
+			duration = -1
 		}
 	}
 	option = { # General
@@ -25156,24 +25157,28 @@ character_event = {
 		name = VIETmisc.8247.a
 		add_character_modifier = {
 			name = VIET_three_kingdoms_zhuge_liang
+			duration = -1
 		}
 	}
 	option = { # Strategist
 		name = VIETmisc.8247.b
 		add_character_modifier = {
 			name = VIET_three_kingdoms_sima_yi
+			duration = -1
 		}
 	}
 	option = { # Strategist
 		name = VIETmisc.8247.c
 		add_character_modifier = {
 			name = VIET_three_kingdoms_zhou_yu
+			duration = -1
 		}
 	}
 	option = { # Strategist
 		name = VIETmisc.8247.d
 		add_character_modifier = {
 			name = VIET_three_kingdoms_chen_gong
+			duration = -1
 		}
 	}
 }
@@ -25190,24 +25195,28 @@ character_event = {
 		name = VIETmisc.8248.a
 		add_character_modifier = {
 			name = VIET_three_kingdoms_diaochan
+			duration = -1
 		}
 	}
 	option = { # Ladies
 		name = VIETmisc.8248.b
 		add_character_modifier = {
 			name = VIET_three_kingdoms_sun_shangxiang
+			duration = -1
 		}
 	}
 	option = { # Ladies
 		name = VIETmisc.8248.c
 		add_character_modifier = {
 			name = VIET_three_kingdoms_qiao_sisters
+			duration = -1
 		}
 	}
 	option = { # Ladies
 		name = VIETmisc.8248.d
 		add_character_modifier = {
 			name = VIET_three_kingdoms_huang_yueying
+			duration = -1
 		}
 	}
 }

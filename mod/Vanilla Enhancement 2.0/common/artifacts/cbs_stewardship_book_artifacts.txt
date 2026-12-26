@@ -1,241 +1,247 @@
 # Caesar's Books by CaesarTheRoman
 
 cbs_geoponica = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 4
+	stewardship = 3
+	learning = 1
+	global_tax_modifier = 0.025
 }
 
 cbs_hudud = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_arab_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 3
+	stewardship = 2
+	town_opinion = 3
 }
 
 cbs_fredegar = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 2
+	stewardship = 1
+	vassal_opinion = 2
 }
 
 cbs_ety = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 4
+	stewardship = 3
+	learning = 1
+	tech_growth_modifier = 0.05
 }
 
 cbs_pasch = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 2
+	stewardship = 1
+	church_opinion = 3
 }
 
 cbs_remain = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_arab_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 3
+	stewardship = 2
+	tech_growth_modifier = 0.03
 }
 
 cbs_regula = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 3
+	stewardship = 2
+	church_opinion = 5
 }
 
 cbs_algebra = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_arab_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 4
+	stewardship = 3
+	learning = 1
+	global_tax_modifier = 0.025
 }
 
 cbs_aio = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 2
+	stewardship = 1
+	castle_opinion = 2
 }
 
 cbs_islend = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_ancient_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 3
+	stewardship = 2
+	tribal_opinion = 5
 }
 
 cbs_barcino = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 2
+	stewardship = 1
+	castle_opinion = 2
 }
 
 cbs_hiberni = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 2
+	stewardship = 1
+	tribal_opinion = 3
 }
 
 cbs_duk = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 2
+	stewardship = 1
+	vassal_opinion = 2
 }
 
 cbs_policrat = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 4
+	stewardship = 3
+	diplomacy = 1
+	vassal_opinion = 5
 }
 
 cbs_tain = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_ancient_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 3
+	stewardship = 2
+	tribal_opinion = 5
 }
 
 cbs_manas = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_scroll_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 4
+	stewardship = 3
+	diplomacy = 1
+	global_tax_modifier = 0.025
 }
 
 cbs_sogur = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 3
+	stewardship = 2
+	tribal_opinion = 5
 }
 
 cbs_gonzales = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 2
+	stewardship = 1
+	command_modifier = { religious_enemy = 0.05 }
 }
 
 cbs_keita = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_ancient_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 3
+	stewardship = 2
+	tribal_opinion = 5
 }
 
 cbs_guoyu = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_chinese_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 3
+	stewardship = 2
+	vassal_opinion = 3
 }
 
 cbs_yanzi = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_chinese_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 2
+	stewardship = 1
+	general_opinion = 1
 }
 
 cbs_liji = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_chinese_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 4
+	stewardship = 3
+	diplomacy = 1
+	vassal_opinion = 5
 }
 
 cbs_chunq = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_chinese_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 3
+	stewardship = 2
+	monthly_character_prestige = 0.25
 }
 
 cbs_zuoz = {
-	quality = 3
-	stewardship = 3
-	learning = 1
-	monthly_character_wealth = 0.5
 	picture = "GFX_cbs_chinese_stewardship"
 	slot = library
 	flags = { about_stewardship book cbs_book }
+
+	quality = 3
+	stewardship = 2
+	command_modifier = { morale_defence = 0.05 }
 }

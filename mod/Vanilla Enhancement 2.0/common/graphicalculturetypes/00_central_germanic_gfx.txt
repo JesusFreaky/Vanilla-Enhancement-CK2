@@ -15,3 +15,5 @@ germangfx = { # DLC Modified
 lombardgfx = { skin_tone = 0 }
 
 suebigfx = { skin_tone = 0 }
+
+highgermangfx = { skin_tone = 0 } # VE

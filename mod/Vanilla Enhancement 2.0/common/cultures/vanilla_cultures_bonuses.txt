@@ -622,7 +622,7 @@ finno_ugric = {
 }
 
 baltic = {
-	lettigallish = {
+	latgalian = {
 		modifier = Lettigallish_culture_modifier
 		character_modifier = {
 	light_cavalry_offensive = 0.075##half

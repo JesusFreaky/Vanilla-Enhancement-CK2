@@ -10,7 +10,27 @@ decisions = {
 		}
 
 		allow = {
-			always = yes
+			trigger_if = {
+				limit = { tier = emperor }
+				wealth >= 1000
+			}
+			trigger_else_if = {
+				limit = { tier = king }
+				wealth >= 800
+			}
+			trigger_else_if = {
+				limit = { tier = duke }
+				wealth >= 600
+			}
+			trigger_else_if = {
+				limit = { tier = count }
+				wealth >= 400
+			}
+			trigger_else_if = {
+				limit = { tier = baron }
+				wealth >= 200
+			}
+			trigger_else = { wealth >= 100 }
 		}
 
 		effect = {
@@ -1410,7 +1430,6 @@ society_decisions = {
 			OR = {
 				has_character_flag = chivalry_being_trained
 				has_character_flag = chivalry_requested_training
-				has_character_flag = chivalry_timer_training_flag
 			}
 		}
 
@@ -1419,7 +1438,6 @@ society_decisions = {
 
 		effect = {
 			clr_character_flag = chivalry_requested_training
-			clr_character_flag = chivalry_timer_training_flag
 			clr_character_flag = chivalry_being_trained
 			clr_character_flag = mission_chivalry_training_option_book
 			clr_character_flag = mission_chivalry_training_option_spare
@@ -1440,7 +1458,7 @@ society_decisions = {
 				society = {
 					any_society_member = {
 						limit = {
-							has_quest = quest_indian_monastic_order_pilgrimage
+							has_quest = mission_chivalry_training
 							ROOT = { is_quest_target_of = PREV }
 						}
 						clr_quest = mission_chivalry_training
@@ -3481,6 +3499,27 @@ targeted_decisions = {
 		}
 
 		allow = {
+			trigger_if = {
+				limit = { tier = emperor }
+				FROM = { wealth >= 500 }
+			}
+			trigger_else_if = {
+				limit = { tier = king }
+				FROM = { wealth >= 400 }
+			}
+			trigger_else_if = {
+				limit = { tier = duke }
+				FROM = { wealth >= 300 }
+			}
+			trigger_else_if = {
+				limit = { tier = count }
+				FROM = { wealth >= 200 }
+			}
+			trigger_else_if = {
+				limit = { tier = baron }
+				FROM = { wealth >= 100 }
+			}
+			trigger_else = { FROM = { wealth >= 50 } }
 			NOT = { is_fighter_societies_trigger = yes }
 			FROM = { NOT = { is_fighter_societies_trigger = yes } }
 			FROM = { is_incapable = no }

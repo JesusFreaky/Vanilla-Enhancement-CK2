@@ -6,6 +6,7 @@ hide_window = yes
 	is_triggered_only = yes
 
 	immediate = {
+		clr_character_flag = possessed_subject_for_curing
 		set_character_flag = possessed_subject_for_curing
 		liege = {
 			character_event = { id = chaper.2 }
@@ -282,9 +283,11 @@ border = GFX_event_normal_frame_religion
 	min_age = 16
 	
 	trigger = {
-		any_courtier = {
-			has_job_title = job_spiritual
-			NOT = { has_character_flag = lord_spiritual_chapel_tutor }
+		NOT = {
+			any_courtier = {
+				has_job_title = job_spiritual
+				has_character_flag = lord_spiritual_chapel_tutor
+			}
 		}
 		has_character_flag = improving_theological_education
 	}

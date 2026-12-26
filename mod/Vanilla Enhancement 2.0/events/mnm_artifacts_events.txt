@@ -2477,6 +2477,10 @@ character_event = {
 	border = GFX_event_normal_frame_religion
 
 	desc = {
+		text = EVTDESC_VE_SHROUD
+		trigger = { has_character_flag = shroud_of_jesus }
+	}
+	desc = {
 		text = EVTDESC_MNM_9835
 		trigger = { has_character_flag = famous_head }
 	}
@@ -2606,7 +2610,7 @@ character_event = {
 	}
 	desc = {
 		text = EVTDESC_MNM_9852
-		trigger = { has_character_flag = cyrus_cilinder }
+		trigger = { has_character_flag = cyrus_cylinder }
 	}
 	desc = {
 		text = EVTDESC_MNM_9202
@@ -2649,6 +2653,7 @@ character_event = {
 			famous_arm                = { add_artifact = famous_arm }
 			famous_foot               = { add_artifact = famous_foot }
 			famous_ancient_weapon     = { add_artifact = famous_ancient_weapon }
+			shroud_of_jesus = { add_artifact = shroud_of_jesus }
 			seamless_robe_of_jesus    = { add_artifact = seamless_robe_of_jesus }
 			crown_of_thorns           = { add_artifact = crown_of_thorns }
 			fragment_of_true_cross    = { add_artifact = fragment_of_true_cross }
@@ -2816,6 +2821,7 @@ character_event = {
 		clr_character_flag = famous_arm
 		clr_character_flag = famous_foot
 		clr_character_flag = famous_ancient_weapon
+		clr_character_flag = shroud_of_jesus
 		clr_character_flag = seamless_robe_of_jesus
 		clr_character_flag = crown_of_thorns
 		clr_character_flag = fragment_of_true_cross
@@ -2841,7 +2847,7 @@ character_event = {
 		clr_character_flag = derafsh_kaviani
 		clr_character_flag = haoma_sapling
 		clr_character_flag = keshmar_cypress_branch
-		clr_character_flag = cyrus_cilinder
+		clr_character_flag = cyrus_cylinder
 		clr_character_flag = elaborate_danda
 		clr_character_flag = sarira
 		clr_character_flag = sariraka_actual_body_part

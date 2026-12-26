@@ -13,6 +13,7 @@ cbs_exped = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 958 # Written by then
 			capital_scope = {
 				region = world_middle_east_asia_minor
 			}
@@ -40,6 +41,7 @@ cbs_hako = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 961 # Written by then
 			capital_scope = {
 				region = world_europe_north
 			}
@@ -67,6 +69,7 @@ cbs_leovi = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 907 # Written by then
 			capital_scope = {
 				region = world_middle_east_asia_minor
 			}
@@ -94,6 +97,7 @@ cbs_greek = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 900 # Written by then
 			capital_scope = {
 				OR = {
 					region = world_europe_west
@@ -127,6 +131,7 @@ cbs_prae = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 965 # Written by then
 			capital_scope = {
 				region = world_middle_east_asia_minor
 			}
@@ -154,6 +159,7 @@ cbs_walth = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 920 # Written by then
 			capital_scope = {
 				region = world_europe_west
 			}
@@ -181,6 +187,7 @@ cbs_eirik = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 955 # Written by then
 			capital_scope = {
 				region = world_europe_north
 			}
@@ -235,6 +242,7 @@ cbs_maldon = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 992 # Written by then
 			capital_scope = {
 				region = world_europe_west_british_isles
 			}
@@ -289,6 +297,7 @@ cbs_liet = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1200 # Written by then
 			capital_scope = {
 				region = world_europe_west
 			}
@@ -316,6 +325,7 @@ cbs_slovo = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1187 # Written by then
 			capital_scope = {
 				region = world_europe_east
 			}
@@ -343,6 +353,7 @@ cbs_povesti = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1113 # Written by then
 			capital_scope = {
 				region = world_europe_east
 			}
@@ -370,6 +381,7 @@ cbs_troi = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1190 # Written by then
 			capital_scope = {
 				region = world_europe_west
 			}
@@ -397,6 +409,7 @@ cbs_cogad = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1110 # Written by then
 			capital_scope = {
 				region = world_europe_west_british_isles
 			}
@@ -424,6 +437,7 @@ cbs_acallam = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1200 # Written by then
 			capital_scope = {
 				region = world_europe_west_british_isles
 			}
@@ -451,6 +465,7 @@ cbs_akritas = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1100 # Written by then
 			capital_scope = {
 				region = world_middle_east_asia_minor
 			}
@@ -478,6 +493,7 @@ cbs_erec = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1185 # Written by then
 			capital_scope = {
 				region = world_europe_west
 			}
@@ -505,6 +521,7 @@ cbs_destroi = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1287 # Written by then
 			capital_scope = {
 				region = world_europe_west
 			}
@@ -532,6 +549,7 @@ cbs_herva = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1250 # Written by then
 			capital_scope = {
 				region = world_europe_north
 			}
@@ -559,6 +577,7 @@ cbs_lyvon = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1227 # Written by then
 			capital_scope = {
 				OR = {
 					region = world_europe_east
@@ -589,6 +608,7 @@ cbs_heims = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1230 # Written by then
 			capital_scope = {
 				region = world_europe_north
 			}
@@ -616,6 +636,7 @@ cbs_egils = {
 		additive_modifier = {
 			value = 100
 			higher_tier_than = BARON
+			year >= 1240 # Written by then
 			capital_scope = {
 				region = world_europe_north
 			}

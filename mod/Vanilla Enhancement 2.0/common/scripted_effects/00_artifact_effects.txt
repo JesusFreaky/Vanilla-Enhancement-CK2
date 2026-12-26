@@ -618,9 +618,9 @@ give_goldsmith_artifacts_tier_1_effect = {
 				religion_group = jewish_group
 			}
 		}
-		add_artifact = the_lily_crown
-		add_artifact = noble_scepter
-		add_artifact = engraved_sword
+		if = { limit = { NOT = { has_artifact = the_lily_crown } } add_artifact = the_lily_crown }
+		if = { limit = { NOT = { has_artifact = noble_scepter } } add_artifact = noble_scepter }
+		if = { limit = { NOT = { has_artifact = engraved_sword } } add_artifact = engraved_sword }
 	}
 	else_if = {
 		limit = {
@@ -629,8 +629,8 @@ give_goldsmith_artifacts_tier_1_effect = {
 				religion_openly_west_african_or_reformed_trigger = yes
 			}
 		}
-		add_artifact = engraved_dagger
-		add_artifact = silver_bracelets
+		if = { limit = { NOT = { has_artifact = engraved_dagger } } add_artifact = engraved_dagger }
+		if = { limit = { NOT = { has_artifact = silver_bracelets } } add_artifact = silver_bracelets }
 	}
 	else_if = {
 		limit = {
@@ -639,8 +639,8 @@ give_goldsmith_artifacts_tier_1_effect = {
 				religion_openly_bon_or_reformed_trigger = yes
 			}
 		}
-		add_artifact = engraved_dagger
-		add_artifact = collar_of_pearls
+		if = { limit = { NOT = { has_artifact = engraved_dagger } } add_artifact = engraved_dagger }
+		if = { limit = { NOT = { has_artifact = collar_of_pearls } } add_artifact = collar_of_pearls }
 	}
 	else_if = {
 		limit = {
@@ -649,17 +649,17 @@ give_goldsmith_artifacts_tier_1_effect = {
 				religion_openly_zun_or_reformed_trigger = yes
 			}
 		}
-		add_artifact = circlet_of_twilight
-		add_artifact = silver_staff
+		if = { limit = { NOT = { has_artifact = circlet_of_twilight } } add_artifact = circlet_of_twilight }
+		if = { limit = { NOT = { has_artifact = silver_staff } } add_artifact = silver_staff }
 	}
 	else_if = {
 		limit = { religion_openly_norse_or_reformed_trigger = yes }
-		add_artifact = iron_crown
-		add_artifact = engraved_sword
+		if = { limit = { NOT = { has_artifact = iron_crown } } add_artifact = iron_crown }
+		if = { limit = { NOT = { has_artifact = engraved_sword } } add_artifact = engraved_sword }
 	}
 	else = {
-		add_artifact = engraved_crown
-		add_artifact = ceremonial_axe
+		if = { limit = { NOT = { has_artifact = engraved_crown } } add_artifact = engraved_crown }
+		if = { limit = { NOT = { has_artifact = ceremonial_axe } } add_artifact = ceremonial_axe }
 	}
 }
 
@@ -671,9 +671,9 @@ give_goldsmith_artifacts_tier_2_effect = {
 				religion_group = jewish_group
 			}
 		}
-		add_artifact = crown_of_pearls
-		add_artifact = ruby_scepter
-		add_artifact = golden_sword
+		if = { limit = { NOT = { has_artifact = crown_of_pearls } } add_artifact = crown_of_pearls }
+		if = { limit = { NOT = { has_artifact = ruby_scepter } } add_artifact = ruby_scepter }
+		if = { limit = { NOT = { has_artifact = golden_sword } } add_artifact = golden_sword }
 	}
 	else_if = {
 		limit = {
@@ -682,8 +682,8 @@ give_goldsmith_artifacts_tier_2_effect = {
 				religion_openly_west_african_or_reformed_trigger = yes
 			}
 		}
-		add_artifact = bejeweled_dagger
-		add_artifact = golden_bracelets
+		if = { limit = { NOT = { has_artifact = bejeweled_dagger } } add_artifact = bejeweled_dagger }
+		if = { limit = { NOT = { has_artifact = golden_bracelets } } add_artifact = golden_bracelets }
 	}
 	else_if = {
 		limit = {
@@ -692,8 +692,8 @@ give_goldsmith_artifacts_tier_2_effect = {
 				religion_openly_bon_or_reformed_trigger = yes
 			}
 		}
-		add_artifact = bejeweled_dagger
-		add_artifact = necklace_of_radiance
+		if = { limit = { NOT = { has_artifact = bejeweled_dagger } } add_artifact = bejeweled_dagger }
+		if = { limit = { NOT = { has_artifact = necklace_of_radiance } } add_artifact = necklace_of_radiance }
 	}
 	else_if = {
 		limit = {
@@ -702,17 +702,17 @@ give_goldsmith_artifacts_tier_2_effect = {
 				religion_openly_zun_or_reformed_trigger = yes
 			}
 		}
-		add_artifact = circlet_of_the_heavens
-		add_artifact = golden_staff
+		if = { limit = { NOT = { has_artifact = circlet_of_the_heavens } } add_artifact = circlet_of_the_heavens }
+		if = { limit = { NOT = { has_artifact = golden_staff } } add_artifact = golden_staff }
 	}
 	else_if = {
 		limit = { religion_openly_norse_or_reformed_trigger = yes }
-		add_artifact = crown_of_the_sea
-		add_artifact = golden_sword
+		if = { limit = { NOT = { has_artifact = crown_of_the_sea } } add_artifact = crown_of_the_sea }
+		if = { limit = { NOT = { has_artifact = golden_sword } } add_artifact = golden_sword }
 	}
 	else = {
-		add_artifact = amber_crown
-		add_artifact = obsidian_axe
+		if = { limit = { NOT = { has_artifact = amber_crown } } add_artifact = amber_crown }
+		if = { limit = { NOT = { has_artifact = obsidian_axe } } add_artifact = obsidian_axe }
 	}
 }
 
@@ -724,9 +724,9 @@ give_goldsmith_artifacts_tier_3_effect = {
 				religion_group = jewish_group
 			}
 		}
-		add_artifact = crown_of_majesty
-		add_artifact = emerald_scepter
-		add_artifact = sword_of_heroes
+		if = { limit = { NOT = { has_artifact = crown_of_majesty } } add_artifact = crown_of_majesty }
+		if = { limit = { NOT = { has_artifact = emerald_scepter } } add_artifact = emerald_scepter }
+		if = { limit = { NOT = { has_artifact = sword_of_heroes } } add_artifact = sword_of_heroes }
 	}
 	else_if = {
 		limit = {
@@ -735,8 +735,8 @@ give_goldsmith_artifacts_tier_3_effect = {
 				religion_openly_west_african_or_reformed_trigger = yes
 			}
 		}
-		add_artifact = dagger_of_glory
-		add_artifact = ruby_bracelets
+		if = { limit = { NOT = { has_artifact = dagger_of_glory } } add_artifact = dagger_of_glory }
+		if = { limit = { NOT = { has_artifact = ruby_bracelets } } add_artifact = ruby_bracelets }
 	}
 	else_if = {
 		limit = {
@@ -745,8 +745,8 @@ give_goldsmith_artifacts_tier_3_effect = {
 				religion_openly_bon_or_reformed_trigger = yes
 			}
 		}
-		add_artifact = dagger_of_glory
-		add_artifact = celestial_necklace
+		if = { limit = { NOT = { has_artifact = dagger_of_glory } } add_artifact = dagger_of_glory }
+		if = { limit = { NOT = { has_artifact = celestial_necklace } } add_artifact = celestial_necklace }
 	}
 	else_if = {
 		limit = {
@@ -755,17 +755,17 @@ give_goldsmith_artifacts_tier_3_effect = {
 				religion_openly_zun_or_reformed_trigger = yes
 			}
 		}
-		add_artifact = circlet_of_the_heavens
-		add_artifact = staff_of_majesty
+		if = { limit = { NOT = { has_artifact = circlet_of_the_heavens } } add_artifact = circlet_of_the_heavens }
+		if = { limit = { NOT = { has_artifact = staff_of_majesty } } add_artifact = staff_of_majesty }
 	}
 	else_if = {
 		limit = { religion_openly_norse_or_reformed_trigger = yes }
-		add_artifact = crown_of_crows
-		add_artifact = sword_of_heroes
+		if = { limit = { NOT = { has_artifact = crown_of_crows } } add_artifact = crown_of_crows }
+		if = { limit = { NOT = { has_artifact = sword_of_heroes } } add_artifact = sword_of_heroes }
 	}
 	else = {
-		add_artifact = heros_crown
-		add_artifact = axe_of_the_ancestors
+		if = { limit = { NOT = { has_artifact = heros_crown } } add_artifact = heros_crown }
+		if = { limit = { NOT = { has_artifact = axe_of_the_ancestors } } add_artifact = axe_of_the_ancestors }
 	}
 }
 
@@ -777,9 +777,9 @@ give_goldsmith_artifacts_tier_4_effect = {
 				religion_group = jewish_group
 			}
 		}
-		add_artifact = crown_of_majesty_2
-		add_artifact = emerald_scepter_2
-		add_artifact = sword_of_heroes_2
+		if = { limit = { NOT = { has_artifact = crown_of_majesty_2 } } add_artifact = crown_of_majesty_2 }
+		if = { limit = { NOT = { has_artifact = emerald_scepter_2 } } add_artifact = emerald_scepter_2 }
+		if = { limit = { NOT = { has_artifact = sword_of_heroes_2 } } add_artifact = sword_of_heroes_2 }
 	}
 	else_if = {
 		limit = {
@@ -788,8 +788,8 @@ give_goldsmith_artifacts_tier_4_effect = {
 				religion_openly_west_african_or_reformed_trigger = yes
 			}
 		}
-		add_artifact = dagger_of_glory_2
-		add_artifact = ruby_bracelets_2
+		if = { limit = { NOT = { has_artifact = dagger_of_glory_2 } } add_artifact = dagger_of_glory_2 }
+		if = { limit = { NOT = { has_artifact = ruby_bracelets_2 } } add_artifact = ruby_bracelets_2 }
 	}
 	else_if = {
 		limit = {
@@ -798,8 +798,8 @@ give_goldsmith_artifacts_tier_4_effect = {
 				religion_openly_bon_or_reformed_trigger = yes
 			}
 		}
-		add_artifact = dagger_of_glory_2
-		add_artifact = celestial_necklace_2
+		if = { limit = { NOT = { has_artifact = dagger_of_glory_2 } } add_artifact = dagger_of_glory_2 }
+		if = { limit = { NOT = { has_artifact = celestial_necklace_2 } } add_artifact = celestial_necklace_2 }
 	}
 	else_if = {
 		limit = {
@@ -808,17 +808,17 @@ give_goldsmith_artifacts_tier_4_effect = {
 				religion_openly_zun_or_reformed_trigger = yes
 			}
 		}
-		add_artifact = circlet_of_the_heavens_2
-		add_artifact = staff_of_majesty_2
+		if = { limit = { NOT = { has_artifact = circlet_of_the_heavens_2 } } add_artifact = circlet_of_the_heavens_2 }
+		if = { limit = { NOT = { has_artifact = staff_of_majesty_2 } } add_artifact = staff_of_majesty_2 }
 	}
 	else_if = {
 		limit = { religion_openly_norse_or_reformed_trigger = yes }
-		add_artifact = crown_of_crows_2
-		add_artifact = sword_of_heroes_2
+		if = { limit = { NOT = { has_artifact = crown_of_crows_2 } } add_artifact = crown_of_crows_2 }
+		if = { limit = { NOT = { has_artifact = sword_of_heroes_2 } } add_artifact = sword_of_heroes_2 }
 	}
 	else = {
-		add_artifact = heros_crown_2
-		add_artifact = axe_of_the_ancestors_2
+		if = { limit = { NOT = { has_artifact = heros_crown_2 } } add_artifact = heros_crown_2 }
+		if = { limit = { NOT = { has_artifact = axe_of_the_ancestors_2 } } add_artifact = axe_of_the_ancestors_2 }
 	}
 }
 
@@ -1329,4 +1329,52 @@ clear_smith_employer_flags_effect = {
 	clr_character_flag = smith_complete
 	clr_character_flag = smith_upgrade
 	clr_character_flag = smith_steal
+	clr_character_flag = ve_smith_order_1
+	clr_character_flag = ve_smith_order_2
+	clr_character_flag = ve_smith_order_3
+	clr_character_flag = ve_smith_order_4
+}
+
+# Gives back the full price of the current order (MNM.9112, MNM.9137, MNM.9138)
+ve_smith_refund_effect = {
+	if = {
+		limit = {
+			OR = {
+				has_character_flag = ve_smith_order_4
+				check_variable = { which = local_smithed_item_tier value == 4 }
+			}
+		}
+
+		scaled_wealth = { value = 5.5 min = 600 max = 2500 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_character_flag = ve_smith_order_3
+				check_variable = { which = local_smithed_item_tier value == 3 }
+			}
+		}
+
+		scaled_wealth = { value = 3.5 min = 300 max = 1200 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_character_flag = ve_smith_order_2
+				check_variable = { which = local_smithed_item_tier value == 2 }
+			}
+		}
+
+		scaled_wealth = { value = 2 min = 120 max = 400 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_character_flag = ve_smith_order_1
+				check_variable = { which = local_smithed_item_tier value == 1 }
+			}
+		}
+
+		scaled_wealth = { value = 1 min = 50 max = 100 }
+	}
 }

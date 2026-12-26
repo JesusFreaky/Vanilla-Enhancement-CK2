@@ -53,7 +53,7 @@ only_capable = yes
 	}
 	option = {
 		name = dont_allow_library
-		add_trait = proud
+		random = { chance = 25 add_trait = proud }
 		any_courtier = {
 			limit = {
 				learning = 8

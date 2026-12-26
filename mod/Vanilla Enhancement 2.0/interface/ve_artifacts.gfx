@@ -1,0 +1,206 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ve_crown_st_edward"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_crown_st_edward.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_crown_st_edward_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_crown_st_edward_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_crown_st_stephen"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_crown_st_stephen.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_crown_st_stephen_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_crown_st_stephen_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_crown_st_wenceslas"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_crown_st_wenceslas.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_crown_st_wenceslas_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_crown_st_wenceslas_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_cap_of_monomakh"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_cap_of_monomakh.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_cap_of_monomakh_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_cap_of_monomakh_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_crown_recceswinth"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_crown_recceswinth.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_crown_recceswinth_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_crown_recceswinth_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_joyeuse"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_joyeuse.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_joyeuse_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_joyeuse_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_oriflamme"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_oriflamme.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_oriflamme_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_oriflamme_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_szczerbiec"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_szczerbiec.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_szczerbiec_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_szczerbiec_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_tizona"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_tizona.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_tizona_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_tizona_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_cross_of_victory"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_cross_of_victory.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_cross_of_victory_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_cross_of_victory_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_stone_of_scone"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_stone_of_scone.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_stone_of_scone_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_stone_of_scone_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_cross_of_cong"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_cross_of_cong.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_cross_of_cong_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_cross_of_cong_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_raven_banner"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_raven_banner.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_raven_banner_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_raven_banner_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_dannebrog"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_dannebrog.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_dannebrog_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_dannebrog_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_st_olafs_axe"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_st_olafs_axe.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_st_olafs_axe_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_st_olafs_axe_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_mantle_of_roger"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_mantle_of_roger.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_mantle_of_roger_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_mantle_of_roger_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_zulfiqar"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_zulfiqar.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_zulfiqar_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_zulfiqar_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_uthman_quran"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_uthman_quran.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_uthman_quran_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_uthman_quran_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_menorah"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_menorah.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_menorah_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_menorah_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_hodegetria"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_hodegetria.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_hodegetria_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_hodegetria_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_kebra_nagast"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_kebra_nagast.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_kebra_nagast_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_kebra_nagast_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_sulde"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_sulde.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_sulde_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_sulde_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_sosso_bala"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_sosso_bala.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_sosso_bala_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_sosso_bala_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_khakhuli_icon"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_khakhuli_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_khakhuli_icon_small"
+		texturefile = "gfx\\interface\\inventory\\artifacts\\ve_khakhuli_icon_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_seek_relic"
+		texturefile = "gfx\\interface\\decision_icon_ve_seek_relic.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_restore_treasure"
+		texturefile = "gfx\\interface\\decision_icon_ve_restore_treasure.dds"
+	}
+	spriteType = {
+		name = "GFX_ve_order_book"
+		texturefile = "gfx\\interface\\decision_icon_ve_order_book.dds"
+	}
+}

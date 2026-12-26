@@ -388,3 +388,43 @@ character_event = {
 		prestige = 100
 	}
 }
+
+# VMER.30 - Pediu para entrar na liga (botao da janela das sociedades)
+letter_event = {
+	id = VMER.30
+	desc = EVTDESC_VMER.30
+	border = GFX_event_letter_frame_economy
+	portrait = event_target:ve_merchant_leader
+
+	is_triggered_only = yes # on_character_ask_to_join_society
+
+	trigger = {
+		FROM = {
+			leader = { is_ve_merchant_trigger = yes }
+		}
+	}
+
+	immediate = {
+		set_character_flag = society_join_block
+
+		FROM = {
+			leader = { save_event_target_as = ve_merchant_leader }
+		}
+	}
+
+	option = {
+		name = EVTOPTA_VMER.30
+
+		join_society = FROM
+		scaled_wealth = -0.25
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = EVTOPTB_VMER.30
+		ai_chance = { factor = 0 }
+	}
+
+	after = {
+		clr_character_flag = society_join_block
+	}
+}

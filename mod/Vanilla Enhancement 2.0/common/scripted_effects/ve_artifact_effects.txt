@@ -1,0 +1,949 @@
+# Vanilla Enhancement: efeitos dos artefatos. Gerado por Ferramentas/Artefatos VE/artefatos.py
+# Uma encomenda guarda a marca do artefato em quem pagou e em quem foi buscar
+
+# FROM the messenger to the ruler who will receive it
+ve_copy_relic_order_effect = {
+	trigger_switch = {
+		on_trigger = has_character_flag
+
+		ve_order_bones_of_st_peter = { event_target:ve_relic_patron = { set_character_flag = ve_order_bones_of_st_peter } }
+		ve_order_ark_of_the_covenant = { event_target:ve_relic_patron = { set_character_flag = ve_order_ark_of_the_covenant } }
+		ve_order_staff_of_moses = { event_target:ve_relic_patron = { set_character_flag = ve_order_staff_of_moses } }
+		ve_order_davids_harp = { event_target:ve_relic_patron = { set_character_flag = ve_order_davids_harp } }
+		ve_order_seal_of_mohammad = { event_target:ve_relic_patron = { set_character_flag = ve_order_seal_of_mohammad } }
+		ve_order_holy_banner_of_mohammad = { event_target:ve_relic_patron = { set_character_flag = ve_order_holy_banner_of_mohammad } }
+		ve_order_blessed_mantle = { event_target:ve_relic_patron = { set_character_flag = ve_order_blessed_mantle } }
+		ve_order_cup_of_jamshid = { event_target:ve_relic_patron = { set_character_flag = ve_order_cup_of_jamshid } }
+		ve_order_babr_e_bayan = { event_target:ve_relic_patron = { set_character_flag = ve_order_babr_e_bayan } }
+		ve_order_buddhas_tooth = { event_target:ve_relic_patron = { set_character_flag = ve_order_buddhas_tooth } }
+		ve_order_mountain_of_light_diamond = { event_target:ve_relic_patron = { set_character_flag = ve_order_mountain_of_light_diamond } }
+		ve_order_mjolnir = { event_target:ve_relic_patron = { set_character_flag = ve_order_mjolnir } }
+		ve_order_andvaranaut = { event_target:ve_relic_patron = { set_character_flag = ve_order_andvaranaut } }
+		ve_order_fetish_of_souls = { event_target:ve_relic_patron = { set_character_flag = ve_order_fetish_of_souls } }
+		ve_order_sampo = { event_target:ve_relic_patron = { set_character_flag = ve_order_sampo } }
+		ve_order_axe_of_perun = { event_target:ve_relic_patron = { set_character_flag = ve_order_axe_of_perun } }
+		ve_order_axe_of_perkunas = { event_target:ve_relic_patron = { set_character_flag = ve_order_axe_of_perkunas } }
+		ve_order_yada_tashy = { event_target:ve_relic_patron = { set_character_flag = ve_order_yada_tashy } }
+		ve_order_shroud_of_jesus = { event_target:ve_relic_patron = { set_character_flag = ve_order_shroud_of_jesus } }
+		ve_order_seamless_robe_of_jesus = { event_target:ve_relic_patron = { set_character_flag = ve_order_seamless_robe_of_jesus } }
+		ve_order_crown_of_thorns = { event_target:ve_relic_patron = { set_character_flag = ve_order_crown_of_thorns } }
+		ve_order_fragment_of_true_cross = { event_target:ve_relic_patron = { set_character_flag = ve_order_fragment_of_true_cross } }
+		ve_order_holy_foreskin = { event_target:ve_relic_patron = { set_character_flag = ve_order_holy_foreskin } }
+		ve_order_image_of_edessa = { event_target:ve_relic_patron = { set_character_flag = ve_order_image_of_edessa } }
+		ve_order_seal_of_solomon = { event_target:ve_relic_patron = { set_character_flag = ve_order_seal_of_solomon } }
+		ve_order_tabernacle = { event_target:ve_relic_patron = { set_character_flag = ve_order_tabernacle } }
+		ve_order_sword_of_mohammad = { event_target:ve_relic_patron = { set_character_flag = ve_order_sword_of_mohammad } }
+		ve_order_letter_of_mohammad = { event_target:ve_relic_patron = { set_character_flag = ve_order_letter_of_mohammad } }
+		ve_order_cloak_of_mohammad = { event_target:ve_relic_patron = { set_character_flag = ve_order_cloak_of_mohammad } }
+		ve_order_blessed_sandals = { event_target:ve_relic_patron = { set_character_flag = ve_order_blessed_sandals } }
+		ve_order_derafsh_kaviani = { event_target:ve_relic_patron = { set_character_flag = ve_order_derafsh_kaviani } }
+		ve_order_cyrus_cylinder = { event_target:ve_relic_patron = { set_character_flag = ve_order_cyrus_cylinder } }
+		ve_order_elaborate_danda = { event_target:ve_relic_patron = { set_character_flag = ve_order_elaborate_danda } }
+		ve_order_sariraka_actual_body_part = { event_target:ve_relic_patron = { set_character_flag = ve_order_sariraka_actual_body_part } }
+		ve_order_gjallarhorn = { event_target:ve_relic_patron = { set_character_flag = ve_order_gjallarhorn } }
+		ve_order_fingerbone_of_saint = { event_target:ve_relic_patron = { set_character_flag = ve_order_fingerbone_of_saint } }
+		ve_order_chains_of_st_peter = { event_target:ve_relic_patron = { set_character_flag = ve_order_chains_of_st_peter } }
+		ve_order_right_hand_st_demetrius = { event_target:ve_relic_patron = { set_character_flag = ve_order_right_hand_st_demetrius } }
+		ve_order_veil_of_veronica = { event_target:ve_relic_patron = { set_character_flag = ve_order_veil_of_veronica } }
+		ve_order_remains_of_st_cessianus = { event_target:ve_relic_patron = { set_character_flag = ve_order_remains_of_st_cessianus } }
+		ve_order_weeping_statue = { event_target:ve_relic_patron = { set_character_flag = ve_order_weeping_statue } }
+		ve_order_davids_sling = { event_target:ve_relic_patron = { set_character_flag = ve_order_davids_sling } }
+		ve_order_mohammads_beard = { event_target:ve_relic_patron = { set_character_flag = ve_order_mohammads_beard } }
+		ve_order_water_of_blessed_mantle = { event_target:ve_relic_patron = { set_character_flag = ve_order_water_of_blessed_mantle } }
+		ve_order_tooth_of_mohammad = { event_target:ve_relic_patron = { set_character_flag = ve_order_tooth_of_mohammad } }
+		ve_order_mohammads_bowl = { event_target:ve_relic_patron = { set_character_flag = ve_order_mohammads_bowl } }
+		ve_order_haoma_sapling = { event_target:ve_relic_patron = { set_character_flag = ve_order_haoma_sapling } }
+		ve_order_keshmar_cypress_branch = { event_target:ve_relic_patron = { set_character_flag = ve_order_keshmar_cypress_branch } }
+		ve_order_sarira = { event_target:ve_relic_patron = { set_character_flag = ve_order_sarira } }
+		ve_order_famous_head = { event_target:ve_relic_patron = { set_character_flag = ve_order_famous_head } }
+		ve_order_famous_tongue = { event_target:ve_relic_patron = { set_character_flag = ve_order_famous_tongue } }
+		ve_order_infamous_tongue = { event_target:ve_relic_patron = { set_character_flag = ve_order_infamous_tongue } }
+		ve_order_famous_hand = { event_target:ve_relic_patron = { set_character_flag = ve_order_famous_hand } }
+		ve_order_famous_arm = { event_target:ve_relic_patron = { set_character_flag = ve_order_famous_arm } }
+		ve_order_famous_foot = { event_target:ve_relic_patron = { set_character_flag = ve_order_famous_foot } }
+		ve_order_famous_ancient_weapon = { event_target:ve_relic_patron = { set_character_flag = ve_order_famous_ancient_weapon } }
+	}
+}
+
+ve_clr_relic_order_effect = {
+	clr_character_flag = ve_order_bones_of_st_peter
+	clr_character_flag = ve_order_ark_of_the_covenant
+	clr_character_flag = ve_order_staff_of_moses
+	clr_character_flag = ve_order_davids_harp
+	clr_character_flag = ve_order_seal_of_mohammad
+	clr_character_flag = ve_order_holy_banner_of_mohammad
+	clr_character_flag = ve_order_blessed_mantle
+	clr_character_flag = ve_order_cup_of_jamshid
+	clr_character_flag = ve_order_babr_e_bayan
+	clr_character_flag = ve_order_buddhas_tooth
+	clr_character_flag = ve_order_mountain_of_light_diamond
+	clr_character_flag = ve_order_mjolnir
+	clr_character_flag = ve_order_andvaranaut
+	clr_character_flag = ve_order_fetish_of_souls
+	clr_character_flag = ve_order_sampo
+	clr_character_flag = ve_order_axe_of_perun
+	clr_character_flag = ve_order_axe_of_perkunas
+	clr_character_flag = ve_order_yada_tashy
+	clr_character_flag = ve_order_shroud_of_jesus
+	clr_character_flag = ve_order_seamless_robe_of_jesus
+	clr_character_flag = ve_order_crown_of_thorns
+	clr_character_flag = ve_order_fragment_of_true_cross
+	clr_character_flag = ve_order_holy_foreskin
+	clr_character_flag = ve_order_image_of_edessa
+	clr_character_flag = ve_order_seal_of_solomon
+	clr_character_flag = ve_order_tabernacle
+	clr_character_flag = ve_order_sword_of_mohammad
+	clr_character_flag = ve_order_letter_of_mohammad
+	clr_character_flag = ve_order_cloak_of_mohammad
+	clr_character_flag = ve_order_blessed_sandals
+	clr_character_flag = ve_order_derafsh_kaviani
+	clr_character_flag = ve_order_cyrus_cylinder
+	clr_character_flag = ve_order_elaborate_danda
+	clr_character_flag = ve_order_sariraka_actual_body_part
+	clr_character_flag = ve_order_gjallarhorn
+	clr_character_flag = ve_order_fingerbone_of_saint
+	clr_character_flag = ve_order_chains_of_st_peter
+	clr_character_flag = ve_order_right_hand_st_demetrius
+	clr_character_flag = ve_order_veil_of_veronica
+	clr_character_flag = ve_order_remains_of_st_cessianus
+	clr_character_flag = ve_order_weeping_statue
+	clr_character_flag = ve_order_davids_sling
+	clr_character_flag = ve_order_mohammads_beard
+	clr_character_flag = ve_order_water_of_blessed_mantle
+	clr_character_flag = ve_order_tooth_of_mohammad
+	clr_character_flag = ve_order_mohammads_bowl
+	clr_character_flag = ve_order_haoma_sapling
+	clr_character_flag = ve_order_keshmar_cypress_branch
+	clr_character_flag = ve_order_sarira
+	clr_character_flag = ve_order_famous_head
+	clr_character_flag = ve_order_famous_tongue
+	clr_character_flag = ve_order_infamous_tongue
+	clr_character_flag = ve_order_famous_hand
+	clr_character_flag = ve_order_famous_arm
+	clr_character_flag = ve_order_famous_foot
+	clr_character_flag = ve_order_famous_ancient_weapon
+	clr_character_flag = ve_relic_pending
+}
+
+ve_relic_found_effect = { # Turns the order into the flag that MNM.9800 and MNM.9801 read
+	trigger_switch = {
+		on_trigger = has_character_flag
+
+		ve_order_bones_of_st_peter = { set_character_flag = bones_of_st_peter }
+		ve_order_ark_of_the_covenant = { set_character_flag = ark_of_the_covenant }
+		ve_order_staff_of_moses = { set_character_flag = staff_of_moses }
+		ve_order_davids_harp = { set_character_flag = davids_harp }
+		ve_order_seal_of_mohammad = { set_character_flag = seal_of_mohammad }
+		ve_order_holy_banner_of_mohammad = { set_character_flag = holy_banner_of_mohammad }
+		ve_order_blessed_mantle = { set_character_flag = blessed_mantle }
+		ve_order_cup_of_jamshid = { set_character_flag = cup_of_jamshid }
+		ve_order_babr_e_bayan = { set_character_flag = babr_e_bayan }
+		ve_order_buddhas_tooth = { set_character_flag = buddhas_tooth }
+		ve_order_mountain_of_light_diamond = { set_character_flag = mountain_of_light_diamond }
+		ve_order_mjolnir = { set_character_flag = mjolnir }
+		ve_order_andvaranaut = { set_character_flag = andvaranaut }
+		ve_order_fetish_of_souls = { set_character_flag = fetish_of_souls }
+		ve_order_sampo = { set_character_flag = sampo }
+		ve_order_axe_of_perun = { set_character_flag = axe_of_perun }
+		ve_order_axe_of_perkunas = { set_character_flag = axe_of_perkunas }
+		ve_order_yada_tashy = { set_character_flag = yada_tashy }
+		ve_order_shroud_of_jesus = { set_character_flag = shroud_of_jesus }
+		ve_order_seamless_robe_of_jesus = { set_character_flag = seamless_robe_of_jesus }
+		ve_order_crown_of_thorns = { set_character_flag = crown_of_thorns }
+		ve_order_fragment_of_true_cross = { set_character_flag = fragment_of_true_cross }
+		ve_order_holy_foreskin = { set_character_flag = holy_foreskin }
+		ve_order_image_of_edessa = { set_character_flag = image_of_edessa }
+		ve_order_seal_of_solomon = { set_character_flag = seal_of_solomon }
+		ve_order_tabernacle = { set_character_flag = tabernacle }
+		ve_order_sword_of_mohammad = { set_character_flag = sword_of_mohammad }
+		ve_order_letter_of_mohammad = { set_character_flag = letter_of_mohammad }
+		ve_order_cloak_of_mohammad = { set_character_flag = cloak_of_mohammad }
+		ve_order_blessed_sandals = { set_character_flag = blessed_sandals }
+		ve_order_derafsh_kaviani = { set_character_flag = derafsh_kaviani }
+		ve_order_cyrus_cylinder = { set_character_flag = cyrus_cylinder }
+		ve_order_elaborate_danda = { set_character_flag = elaborate_danda }
+		ve_order_sariraka_actual_body_part = { set_character_flag = sariraka_actual_body_part }
+		ve_order_gjallarhorn = { set_character_flag = gjallarhorn }
+		ve_order_fingerbone_of_saint = { set_character_flag = fingerbone_of_saint }
+		ve_order_chains_of_st_peter = { set_character_flag = chains_of_st_peter }
+		ve_order_right_hand_st_demetrius = { set_character_flag = right_hand_st_demetrius }
+		ve_order_veil_of_veronica = { set_character_flag = veil_of_veronica }
+		ve_order_remains_of_st_cessianus = { set_character_flag = remains_of_st_cessianus }
+		ve_order_weeping_statue = { set_character_flag = weeping_statue }
+		ve_order_davids_sling = { set_character_flag = davids_sling }
+		ve_order_mohammads_beard = { set_character_flag = mohammads_beard }
+		ve_order_water_of_blessed_mantle = { set_character_flag = water_of_blessed_mantle }
+		ve_order_tooth_of_mohammad = { set_character_flag = tooth_of_mohammad }
+		ve_order_mohammads_bowl = { set_character_flag = mohammads_bowl }
+		ve_order_haoma_sapling = { set_character_flag = haoma_sapling }
+		ve_order_keshmar_cypress_branch = { set_character_flag = keshmar_cypress_branch }
+		ve_order_sarira = { set_character_flag = sarira }
+		ve_order_famous_head = { set_character_flag = famous_head }
+		ve_order_famous_tongue = { set_character_flag = famous_tongue }
+		ve_order_infamous_tongue = { set_character_flag = infamous_tongue }
+		ve_order_famous_hand = { set_character_flag = famous_hand }
+		ve_order_famous_arm = { set_character_flag = famous_arm }
+		ve_order_famous_foot = { set_character_flag = famous_foot }
+		ve_order_famous_ancient_weapon = { set_character_flag = famous_ancient_weapon }
+	}
+}
+
+ve_relic_send_60_effect = {
+	set_character_flag = ve_relic_pending
+	character_event = { id = VEART.20 days = 60 }
+
+	event_target:ve_relic_agent = {
+		character_event = { id = VEART.21 days = 62 } # The heir receives it, if the ruler has died
+	}
+}
+
+ve_relic_send_120_effect = {
+	set_character_flag = ve_relic_pending
+	character_event = { id = VEART.20 days = 120 }
+
+	event_target:ve_relic_agent = {
+		character_event = { id = VEART.21 days = 122 } # The heir receives it, if the ruler has died
+	}
+}
+
+ve_relic_send_165_effect = {
+	set_character_flag = ve_relic_pending
+	character_event = { id = VEART.20 days = 165 }
+
+	event_target:ve_relic_agent = {
+		character_event = { id = VEART.21 days = 167 } # The heir receives it, if the ruler has died
+	}
+}
+
+ve_relic_send_240_effect = {
+	set_character_flag = ve_relic_pending
+	character_event = { id = VEART.20 days = 240 }
+
+	event_target:ve_relic_agent = {
+		character_event = { id = VEART.21 days = 242 } # The heir receives it, if the ruler has died
+	}
+}
+
+ve_relic_send_330_effect = {
+	set_character_flag = ve_relic_pending
+	character_event = { id = VEART.20 days = 330 }
+
+	event_target:ve_relic_agent = {
+		character_event = { id = VEART.21 days = 332 } # The heir receives it, if the ruler has died
+	}
+}
+
+# FROM the messenger to the ruler who will receive it
+ve_copy_treasure_order_effect = {
+	trigger_switch = {
+		on_trigger = has_character_flag
+
+		ve_order_ve_crown_st_edward = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_crown_st_edward } }
+		ve_order_ve_crown_st_stephen = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_crown_st_stephen } }
+		ve_order_ve_crown_st_wenceslas = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_crown_st_wenceslas } }
+		ve_order_ve_cap_of_monomakh = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_cap_of_monomakh } }
+		ve_order_ve_crown_recceswinth = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_crown_recceswinth } }
+		ve_order_ve_joyeuse = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_joyeuse } }
+		ve_order_ve_oriflamme = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_oriflamme } }
+		ve_order_ve_szczerbiec = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_szczerbiec } }
+		ve_order_ve_tizona = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_tizona } }
+		ve_order_ve_cross_of_victory = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_cross_of_victory } }
+		ve_order_ve_stone_of_scone = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_stone_of_scone } }
+		ve_order_ve_cross_of_cong = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_cross_of_cong } }
+		ve_order_ve_raven_banner = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_raven_banner } }
+		ve_order_ve_dannebrog = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_dannebrog } }
+		ve_order_ve_st_olafs_axe = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_st_olafs_axe } }
+		ve_order_ve_mantle_of_roger = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_mantle_of_roger } }
+		ve_order_ve_zulfiqar = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_zulfiqar } }
+		ve_order_ve_uthman_quran = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_uthman_quran } }
+		ve_order_ve_menorah = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_menorah } }
+		ve_order_ve_hodegetria = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_hodegetria } }
+		ve_order_ve_kebra_nagast = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_kebra_nagast } }
+		ve_order_ve_sulde = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_sulde } }
+		ve_order_ve_sosso_bala = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_sosso_bala } }
+		ve_order_ve_khakhuli_icon = { event_target:ve_treasure_patron = { set_character_flag = ve_order_ve_khakhuli_icon } }
+	}
+}
+
+ve_clr_treasure_order_effect = {
+	clr_character_flag = ve_order_ve_crown_st_edward
+	clr_character_flag = ve_order_ve_crown_st_stephen
+	clr_character_flag = ve_order_ve_crown_st_wenceslas
+	clr_character_flag = ve_order_ve_cap_of_monomakh
+	clr_character_flag = ve_order_ve_crown_recceswinth
+	clr_character_flag = ve_order_ve_joyeuse
+	clr_character_flag = ve_order_ve_oriflamme
+	clr_character_flag = ve_order_ve_szczerbiec
+	clr_character_flag = ve_order_ve_tizona
+	clr_character_flag = ve_order_ve_cross_of_victory
+	clr_character_flag = ve_order_ve_stone_of_scone
+	clr_character_flag = ve_order_ve_cross_of_cong
+	clr_character_flag = ve_order_ve_raven_banner
+	clr_character_flag = ve_order_ve_dannebrog
+	clr_character_flag = ve_order_ve_st_olafs_axe
+	clr_character_flag = ve_order_ve_mantle_of_roger
+	clr_character_flag = ve_order_ve_zulfiqar
+	clr_character_flag = ve_order_ve_uthman_quran
+	clr_character_flag = ve_order_ve_menorah
+	clr_character_flag = ve_order_ve_hodegetria
+	clr_character_flag = ve_order_ve_kebra_nagast
+	clr_character_flag = ve_order_ve_sulde
+	clr_character_flag = ve_order_ve_sosso_bala
+	clr_character_flag = ve_order_ve_khakhuli_icon
+	clr_character_flag = ve_treasure_pending
+}
+
+ve_give_treasure_effect = {
+	trigger_switch = {
+		on_trigger = has_character_flag
+
+		ve_order_ve_crown_st_edward = { add_artifact = ve_crown_st_edward }
+		ve_order_ve_crown_st_stephen = { add_artifact = ve_crown_st_stephen }
+		ve_order_ve_crown_st_wenceslas = { add_artifact = ve_crown_st_wenceslas }
+		ve_order_ve_cap_of_monomakh = { add_artifact = ve_cap_of_monomakh }
+		ve_order_ve_crown_recceswinth = { add_artifact = ve_crown_recceswinth }
+		ve_order_ve_joyeuse = { add_artifact = ve_joyeuse }
+		ve_order_ve_oriflamme = { add_artifact = ve_oriflamme }
+		ve_order_ve_szczerbiec = { add_artifact = ve_szczerbiec }
+		ve_order_ve_tizona = { add_artifact = ve_tizona }
+		ve_order_ve_cross_of_victory = { add_artifact = ve_cross_of_victory }
+		ve_order_ve_stone_of_scone = { add_artifact = ve_stone_of_scone }
+		ve_order_ve_cross_of_cong = { add_artifact = ve_cross_of_cong }
+		ve_order_ve_raven_banner = { add_artifact = ve_raven_banner }
+		ve_order_ve_dannebrog = { add_artifact = ve_dannebrog }
+		ve_order_ve_st_olafs_axe = { add_artifact = ve_st_olafs_axe }
+		ve_order_ve_mantle_of_roger = { add_artifact = ve_mantle_of_roger }
+		ve_order_ve_zulfiqar = { add_artifact = ve_zulfiqar }
+		ve_order_ve_uthman_quran = { add_artifact = ve_uthman_quran }
+		ve_order_ve_menorah = { add_artifact = ve_menorah }
+		ve_order_ve_hodegetria = { add_artifact = ve_hodegetria }
+		ve_order_ve_kebra_nagast = { add_artifact = ve_kebra_nagast }
+		ve_order_ve_sulde = { add_artifact = ve_sulde }
+		ve_order_ve_sosso_bala = { add_artifact = ve_sosso_bala }
+		ve_order_ve_khakhuli_icon = { add_artifact = ve_khakhuli_icon }
+	}
+}
+
+ve_treasure_send_300_effect = {
+	set_character_flag = ve_treasure_pending
+	character_event = { id = VEART.40 days = 300 }
+
+	event_target:ve_treasure_agent = {
+		character_event = { id = VEART.41 days = 302 } # The heir receives it, if the ruler has died
+	}
+}
+
+# FROM the messenger to the ruler who will receive it
+ve_copy_book_order_effect = {
+	trigger_switch = {
+		on_trigger = has_character_flag
+
+		ve_order_cbs_admini = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_admini } }
+		ve_order_cbs_haley = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_haley } }
+		ve_order_cbs_tarik = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_tarik } }
+		ve_order_cbs_chronic = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_chronic } }
+		ve_order_cbs_annales = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_annales } }
+		ve_order_cbs_tractatus = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_tractatus } }
+		ve_order_cbs_origo = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_origo } }
+		ve_order_cbs_legenda = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_legenda } }
+		ve_order_cbs_layla = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_layla } }
+		ve_order_cbs_regum = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_regum } }
+		ve_order_cbs_brut = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_brut } }
+		ve_order_cbs_berengar = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_berengar } }
+		ve_order_cbs_dano = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_dano } }
+		ve_order_cbs_hungaro = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_hungaro } }
+		ve_order_cbs_polono = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_polono } }
+		ve_order_cbs_rijn = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_rijn } }
+		ve_order_cbs_vepkh = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_vepkh } }
+		ve_order_cbs_bahram = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_bahram } }
+		ve_order_cbs_lais = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_lais } }
+		ve_order_cbs_vetala = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_vetala } }
+		ve_order_cbs_faerey = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_faerey } }
+		ve_order_cbs_delarose = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_delarose } }
+		ve_order_cbs_blanq = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_blanq } }
+		ve_order_cbs_shujing = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_shujing } }
+		ve_order_cbs_yili = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_yili } }
+		ve_order_cbs_xiaojing = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_xiaojing } }
+		ve_order_cbs_jizhong = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_jizhong } }
+		ve_order_cbs_zhanguo = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_zhanguo } }
+		ve_order_cbs_taktik = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_taktik } }
+		ve_order_cbs_suda = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_suda } }
+		ve_order_cbs_ratna = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_ratna } }
+		ve_order_cbs_kadam = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_kadam } }
+		ve_order_cbs_emmae = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_emmae } }
+		ve_order_cbs_apok = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_apok } }
+		ve_order_cbs_huon = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_huon } }
+		ve_order_cbs_seven = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_seven } }
+		ve_order_cbs_reyna = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_reyna } }
+		ve_order_cbs_njals = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_njals } }
+		ve_order_cbs_zhouli = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_zhouli } }
+		ve_order_cbs_xunzi = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_xunzi } }
+		ve_order_cbs_fixed = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_fixed } }
+		ve_order_cbs_pahnut = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_pahnut } }
+		ve_order_cbs_sefer = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_sefer } }
+		ve_order_cbs_thorsdr = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_thorsdr } }
+		ve_order_cbs_shahna = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_shahna } }
+		ve_order_cbs_aghani = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_aghani } }
+		ve_order_cbs_aethel = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_aethel } }
+		ve_order_cbs_vamsa = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_vamsa } }
+		ve_order_cbs_actibus = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_actibus } }
+		ve_order_cbs_eccles = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_eccles } }
+		ve_order_cbs_gentis = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_gentis } }
+		ve_order_cbs_kitab = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_kitab } }
+		ve_order_cbs_sponsus = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_sponsus } }
+		ve_order_cbs_elucid = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_elucid } }
+		ve_order_cbs_tahafut = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_tahafut } }
+		ve_order_cbs_dunelm = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_dunelm } }
+		ve_order_cbs_ormulum = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_ormulum } }
+		ve_order_cbs_roskil = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_roskil } }
+		ve_order_cbs_lejrek = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_lejrek } }
+		ve_order_cbs_sic = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_sic } }
+		ve_order_cbs_hortus = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_hortus } }
+		ve_order_cbs_enide = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_enide } }
+		ve_order_cbs_cliges = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_cliges } }
+		ve_order_cbs_lion = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_lion } }
+		ve_order_cbs_lancelot = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_lancelot } }
+		ve_order_cbs_perceval = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_perceval } }
+		ve_order_cbs_khosrow = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_khosrow } }
+		ve_order_cbs_otia = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_otia } }
+		ve_order_cbs_mundi = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_mundi } }
+		ve_order_cbs_musica = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_musica } }
+		ve_order_cbs_caerf = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_caerf } }
+		ve_order_cbs_talie = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_talie } }
+		ve_order_cbs_aneir = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_aneir } }
+		ve_order_cbs_hergest = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_hergest } }
+		ve_order_cbs_pancha = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_pancha } }
+		ve_order_cbs_nasiri = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_nasiri } }
+		ve_order_cbs_autodid = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_autodid } }
+		ve_order_cbs_anon = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_anon } }
+		ve_order_cbs_dnyane = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_dnyane } }
+		ve_order_cbs_cursor = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_cursor } }
+		ve_order_cbs_lament = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_lament } }
+		ve_order_cbs_riming = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_riming } }
+		ve_order_cbs_moralia = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_moralia } }
+		ve_order_cbs_poimen = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_poimen } }
+		ve_order_cbs_adversus = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_adversus } }
+		ve_order_cbs_vita = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_vita } }
+		ve_order_cbs_consola = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_consola } }
+		ve_order_cbs_august = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_august } }
+		ve_order_cbs_elien = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_elien } }
+		ve_order_cbs_visio = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_visio } }
+		ve_order_cbs_morale = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_morale } }
+		ve_order_cbs_patric = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_patric } }
+		ve_order_cbs_virtutum = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_virtutum } }
+		ve_order_cbs_arme = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_arme } }
+		ve_order_cbs_gregor = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_gregor } }
+		ve_order_cbs_wisse = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_wisse } }
+		ve_order_cbs_mantiq = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_mantiq } }
+		ve_order_cbs_masnavi = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_masnavi } }
+		ve_order_cbs_bustan = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_bustan } }
+		ve_order_cbs_qissa = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_qissa } }
+		ve_order_cbs_owl = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_owl } }
+		ve_order_cbs_lunyu = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_lunyu } }
+		ve_order_cbs_erya = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_erya } }
+		ve_order_cbs_iching = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_iching } }
+		ve_order_cbs_shijing = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_shijing } }
+		ve_order_cbs_exped = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_exped } }
+		ve_order_cbs_hako = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_hako } }
+		ve_order_cbs_leovi = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_leovi } }
+		ve_order_cbs_greek = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_greek } }
+		ve_order_cbs_prae = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_prae } }
+		ve_order_cbs_walth = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_walth } }
+		ve_order_cbs_eirik = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_eirik } }
+		ve_order_cbs_beowulf = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_beowulf } }
+		ve_order_cbs_maldon = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_maldon } }
+		ve_order_cbs_febail = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_febail } }
+		ve_order_cbs_liet = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_liet } }
+		ve_order_cbs_slovo = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_slovo } }
+		ve_order_cbs_povesti = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_povesti } }
+		ve_order_cbs_troi = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_troi } }
+		ve_order_cbs_cogad = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_cogad } }
+		ve_order_cbs_acallam = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_acallam } }
+		ve_order_cbs_akritas = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_akritas } }
+		ve_order_cbs_erec = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_erec } }
+		ve_order_cbs_destroi = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_destroi } }
+		ve_order_cbs_herva = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_herva } }
+		ve_order_cbs_lyvon = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_lyvon } }
+		ve_order_cbs_heims = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_heims } }
+		ve_order_cbs_egils = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_egils } }
+		ve_order_cbs_caesarg = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_caesarg } }
+		ve_order_cbs_caesarc = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_caesarc } }
+		ve_order_cbs_liu = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_liu } }
+		ve_order_cbs_sunzi = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_sunzi } }
+		ve_order_cbs_wuzi = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_wuzi } }
+		ve_order_cbs_sima = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_sima } }
+		ve_order_cbs_huang = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_huang } }
+		ve_order_cbs_sanshil = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_sanshil } }
+		ve_order_cbs_geoponica = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_geoponica } }
+		ve_order_cbs_hudud = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_hudud } }
+		ve_order_cbs_fredegar = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_fredegar } }
+		ve_order_cbs_ety = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_ety } }
+		ve_order_cbs_pasch = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_pasch } }
+		ve_order_cbs_remain = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_remain } }
+		ve_order_cbs_regula = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_regula } }
+		ve_order_cbs_algebra = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_algebra } }
+		ve_order_cbs_aio = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_aio } }
+		ve_order_cbs_islend = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_islend } }
+		ve_order_cbs_barcino = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_barcino } }
+		ve_order_cbs_hiberni = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_hiberni } }
+		ve_order_cbs_duk = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_duk } }
+		ve_order_cbs_policrat = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_policrat } }
+		ve_order_cbs_tain = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_tain } }
+		ve_order_cbs_manas = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_manas } }
+		ve_order_cbs_sogur = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_sogur } }
+		ve_order_cbs_gonzales = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_gonzales } }
+		ve_order_cbs_keita = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_keita } }
+		ve_order_cbs_guoyu = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_guoyu } }
+		ve_order_cbs_yanzi = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_yanzi } }
+		ve_order_cbs_liji = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_liji } }
+		ve_order_cbs_chunq = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_chunq } }
+		ve_order_cbs_zuoz = { event_target:ve_book_patron = { set_character_flag = ve_order_cbs_zuoz } }
+	}
+}
+
+ve_clr_book_order_effect = {
+	clr_character_flag = ve_order_cbs_admini
+	clr_character_flag = ve_order_cbs_haley
+	clr_character_flag = ve_order_cbs_tarik
+	clr_character_flag = ve_order_cbs_chronic
+	clr_character_flag = ve_order_cbs_annales
+	clr_character_flag = ve_order_cbs_tractatus
+	clr_character_flag = ve_order_cbs_origo
+	clr_character_flag = ve_order_cbs_legenda
+	clr_character_flag = ve_order_cbs_layla
+	clr_character_flag = ve_order_cbs_regum
+	clr_character_flag = ve_order_cbs_brut
+	clr_character_flag = ve_order_cbs_berengar
+	clr_character_flag = ve_order_cbs_dano
+	clr_character_flag = ve_order_cbs_hungaro
+	clr_character_flag = ve_order_cbs_polono
+	clr_character_flag = ve_order_cbs_rijn
+	clr_character_flag = ve_order_cbs_vepkh
+	clr_character_flag = ve_order_cbs_bahram
+	clr_character_flag = ve_order_cbs_lais
+	clr_character_flag = ve_order_cbs_vetala
+	clr_character_flag = ve_order_cbs_faerey
+	clr_character_flag = ve_order_cbs_delarose
+	clr_character_flag = ve_order_cbs_blanq
+	clr_character_flag = ve_order_cbs_shujing
+	clr_character_flag = ve_order_cbs_yili
+	clr_character_flag = ve_order_cbs_xiaojing
+	clr_character_flag = ve_order_cbs_jizhong
+	clr_character_flag = ve_order_cbs_zhanguo
+	clr_character_flag = ve_order_cbs_taktik
+	clr_character_flag = ve_order_cbs_suda
+	clr_character_flag = ve_order_cbs_ratna
+	clr_character_flag = ve_order_cbs_kadam
+	clr_character_flag = ve_order_cbs_emmae
+	clr_character_flag = ve_order_cbs_apok
+	clr_character_flag = ve_order_cbs_huon
+	clr_character_flag = ve_order_cbs_seven
+	clr_character_flag = ve_order_cbs_reyna
+	clr_character_flag = ve_order_cbs_njals
+	clr_character_flag = ve_order_cbs_zhouli
+	clr_character_flag = ve_order_cbs_xunzi
+	clr_character_flag = ve_order_cbs_fixed
+	clr_character_flag = ve_order_cbs_pahnut
+	clr_character_flag = ve_order_cbs_sefer
+	clr_character_flag = ve_order_cbs_thorsdr
+	clr_character_flag = ve_order_cbs_shahna
+	clr_character_flag = ve_order_cbs_aghani
+	clr_character_flag = ve_order_cbs_aethel
+	clr_character_flag = ve_order_cbs_vamsa
+	clr_character_flag = ve_order_cbs_actibus
+	clr_character_flag = ve_order_cbs_eccles
+	clr_character_flag = ve_order_cbs_gentis
+	clr_character_flag = ve_order_cbs_kitab
+	clr_character_flag = ve_order_cbs_sponsus
+	clr_character_flag = ve_order_cbs_elucid
+	clr_character_flag = ve_order_cbs_tahafut
+	clr_character_flag = ve_order_cbs_dunelm
+	clr_character_flag = ve_order_cbs_ormulum
+	clr_character_flag = ve_order_cbs_roskil
+	clr_character_flag = ve_order_cbs_lejrek
+	clr_character_flag = ve_order_cbs_sic
+	clr_character_flag = ve_order_cbs_hortus
+	clr_character_flag = ve_order_cbs_enide
+	clr_character_flag = ve_order_cbs_cliges
+	clr_character_flag = ve_order_cbs_lion
+	clr_character_flag = ve_order_cbs_lancelot
+	clr_character_flag = ve_order_cbs_perceval
+	clr_character_flag = ve_order_cbs_khosrow
+	clr_character_flag = ve_order_cbs_otia
+	clr_character_flag = ve_order_cbs_mundi
+	clr_character_flag = ve_order_cbs_musica
+	clr_character_flag = ve_order_cbs_caerf
+	clr_character_flag = ve_order_cbs_talie
+	clr_character_flag = ve_order_cbs_aneir
+	clr_character_flag = ve_order_cbs_hergest
+	clr_character_flag = ve_order_cbs_pancha
+	clr_character_flag = ve_order_cbs_nasiri
+	clr_character_flag = ve_order_cbs_autodid
+	clr_character_flag = ve_order_cbs_anon
+	clr_character_flag = ve_order_cbs_dnyane
+	clr_character_flag = ve_order_cbs_cursor
+	clr_character_flag = ve_order_cbs_lament
+	clr_character_flag = ve_order_cbs_riming
+	clr_character_flag = ve_order_cbs_moralia
+	clr_character_flag = ve_order_cbs_poimen
+	clr_character_flag = ve_order_cbs_adversus
+	clr_character_flag = ve_order_cbs_vita
+	clr_character_flag = ve_order_cbs_consola
+	clr_character_flag = ve_order_cbs_august
+	clr_character_flag = ve_order_cbs_elien
+	clr_character_flag = ve_order_cbs_visio
+	clr_character_flag = ve_order_cbs_morale
+	clr_character_flag = ve_order_cbs_patric
+	clr_character_flag = ve_order_cbs_virtutum
+	clr_character_flag = ve_order_cbs_arme
+	clr_character_flag = ve_order_cbs_gregor
+	clr_character_flag = ve_order_cbs_wisse
+	clr_character_flag = ve_order_cbs_mantiq
+	clr_character_flag = ve_order_cbs_masnavi
+	clr_character_flag = ve_order_cbs_bustan
+	clr_character_flag = ve_order_cbs_qissa
+	clr_character_flag = ve_order_cbs_owl
+	clr_character_flag = ve_order_cbs_lunyu
+	clr_character_flag = ve_order_cbs_erya
+	clr_character_flag = ve_order_cbs_iching
+	clr_character_flag = ve_order_cbs_shijing
+	clr_character_flag = ve_order_cbs_exped
+	clr_character_flag = ve_order_cbs_hako
+	clr_character_flag = ve_order_cbs_leovi
+	clr_character_flag = ve_order_cbs_greek
+	clr_character_flag = ve_order_cbs_prae
+	clr_character_flag = ve_order_cbs_walth
+	clr_character_flag = ve_order_cbs_eirik
+	clr_character_flag = ve_order_cbs_beowulf
+	clr_character_flag = ve_order_cbs_maldon
+	clr_character_flag = ve_order_cbs_febail
+	clr_character_flag = ve_order_cbs_liet
+	clr_character_flag = ve_order_cbs_slovo
+	clr_character_flag = ve_order_cbs_povesti
+	clr_character_flag = ve_order_cbs_troi
+	clr_character_flag = ve_order_cbs_cogad
+	clr_character_flag = ve_order_cbs_acallam
+	clr_character_flag = ve_order_cbs_akritas
+	clr_character_flag = ve_order_cbs_erec
+	clr_character_flag = ve_order_cbs_destroi
+	clr_character_flag = ve_order_cbs_herva
+	clr_character_flag = ve_order_cbs_lyvon
+	clr_character_flag = ve_order_cbs_heims
+	clr_character_flag = ve_order_cbs_egils
+	clr_character_flag = ve_order_cbs_caesarg
+	clr_character_flag = ve_order_cbs_caesarc
+	clr_character_flag = ve_order_cbs_liu
+	clr_character_flag = ve_order_cbs_sunzi
+	clr_character_flag = ve_order_cbs_wuzi
+	clr_character_flag = ve_order_cbs_sima
+	clr_character_flag = ve_order_cbs_huang
+	clr_character_flag = ve_order_cbs_sanshil
+	clr_character_flag = ve_order_cbs_geoponica
+	clr_character_flag = ve_order_cbs_hudud
+	clr_character_flag = ve_order_cbs_fredegar
+	clr_character_flag = ve_order_cbs_ety
+	clr_character_flag = ve_order_cbs_pasch
+	clr_character_flag = ve_order_cbs_remain
+	clr_character_flag = ve_order_cbs_regula
+	clr_character_flag = ve_order_cbs_algebra
+	clr_character_flag = ve_order_cbs_aio
+	clr_character_flag = ve_order_cbs_islend
+	clr_character_flag = ve_order_cbs_barcino
+	clr_character_flag = ve_order_cbs_hiberni
+	clr_character_flag = ve_order_cbs_duk
+	clr_character_flag = ve_order_cbs_policrat
+	clr_character_flag = ve_order_cbs_tain
+	clr_character_flag = ve_order_cbs_manas
+	clr_character_flag = ve_order_cbs_sogur
+	clr_character_flag = ve_order_cbs_gonzales
+	clr_character_flag = ve_order_cbs_keita
+	clr_character_flag = ve_order_cbs_guoyu
+	clr_character_flag = ve_order_cbs_yanzi
+	clr_character_flag = ve_order_cbs_liji
+	clr_character_flag = ve_order_cbs_chunq
+	clr_character_flag = ve_order_cbs_zuoz
+	clr_character_flag = ve_book_pending
+}
+
+ve_give_book_effect = {
+	trigger_switch = {
+		on_trigger = has_character_flag
+
+		ve_order_cbs_admini = { add_artifact = cbs_admini }
+		ve_order_cbs_haley = { add_artifact = cbs_haley }
+		ve_order_cbs_tarik = { add_artifact = cbs_tarik }
+		ve_order_cbs_chronic = { add_artifact = cbs_chronic }
+		ve_order_cbs_annales = { add_artifact = cbs_annales }
+		ve_order_cbs_tractatus = { add_artifact = cbs_tractatus }
+		ve_order_cbs_origo = { add_artifact = cbs_origo }
+		ve_order_cbs_legenda = { add_artifact = cbs_legenda }
+		ve_order_cbs_layla = { add_artifact = cbs_layla }
+		ve_order_cbs_regum = { add_artifact = cbs_regum }
+		ve_order_cbs_brut = { add_artifact = cbs_brut }
+		ve_order_cbs_berengar = { add_artifact = cbs_berengar }
+		ve_order_cbs_dano = { add_artifact = cbs_dano }
+		ve_order_cbs_hungaro = { add_artifact = cbs_hungaro }
+		ve_order_cbs_polono = { add_artifact = cbs_polono }
+		ve_order_cbs_rijn = { add_artifact = cbs_rijn }
+		ve_order_cbs_vepkh = { add_artifact = cbs_vepkh }
+		ve_order_cbs_bahram = { add_artifact = cbs_bahram }
+		ve_order_cbs_lais = { add_artifact = cbs_lais }
+		ve_order_cbs_vetala = { add_artifact = cbs_vetala }
+		ve_order_cbs_faerey = { add_artifact = cbs_faerey }
+		ve_order_cbs_delarose = { add_artifact = cbs_delarose }
+		ve_order_cbs_blanq = { add_artifact = cbs_blanq }
+		ve_order_cbs_shujing = { add_artifact = cbs_shujing }
+		ve_order_cbs_yili = { add_artifact = cbs_yili }
+		ve_order_cbs_xiaojing = { add_artifact = cbs_xiaojing }
+		ve_order_cbs_jizhong = { add_artifact = cbs_jizhong }
+		ve_order_cbs_zhanguo = { add_artifact = cbs_zhanguo }
+		ve_order_cbs_taktik = { add_artifact = cbs_taktik }
+		ve_order_cbs_suda = { add_artifact = cbs_suda }
+		ve_order_cbs_ratna = { add_artifact = cbs_ratna }
+		ve_order_cbs_kadam = { add_artifact = cbs_kadam }
+		ve_order_cbs_emmae = { add_artifact = cbs_emmae }
+		ve_order_cbs_apok = { add_artifact = cbs_apok }
+		ve_order_cbs_huon = { add_artifact = cbs_huon }
+		ve_order_cbs_seven = { add_artifact = cbs_seven }
+		ve_order_cbs_reyna = { add_artifact = cbs_reyna }
+		ve_order_cbs_njals = { add_artifact = cbs_njals }
+		ve_order_cbs_zhouli = { add_artifact = cbs_zhouli }
+		ve_order_cbs_xunzi = { add_artifact = cbs_xunzi }
+		ve_order_cbs_fixed = { add_artifact = cbs_fixed }
+		ve_order_cbs_pahnut = { add_artifact = cbs_pahnut }
+		ve_order_cbs_sefer = { add_artifact = cbs_sefer }
+		ve_order_cbs_thorsdr = { add_artifact = cbs_thorsdr }
+		ve_order_cbs_shahna = { add_artifact = cbs_shahna }
+		ve_order_cbs_aghani = { add_artifact = cbs_aghani }
+		ve_order_cbs_aethel = { add_artifact = cbs_aethel }
+		ve_order_cbs_vamsa = { add_artifact = cbs_vamsa }
+		ve_order_cbs_actibus = { add_artifact = cbs_actibus }
+		ve_order_cbs_eccles = { add_artifact = cbs_eccles }
+		ve_order_cbs_gentis = { add_artifact = cbs_gentis }
+		ve_order_cbs_kitab = { add_artifact = cbs_kitab }
+		ve_order_cbs_sponsus = { add_artifact = cbs_sponsus }
+		ve_order_cbs_elucid = { add_artifact = cbs_elucid }
+		ve_order_cbs_tahafut = { add_artifact = cbs_tahafut }
+		ve_order_cbs_dunelm = { add_artifact = cbs_dunelm }
+		ve_order_cbs_ormulum = { add_artifact = cbs_ormulum }
+		ve_order_cbs_roskil = { add_artifact = cbs_roskil }
+		ve_order_cbs_lejrek = { add_artifact = cbs_lejrek }
+		ve_order_cbs_sic = { add_artifact = cbs_sic }
+		ve_order_cbs_hortus = { add_artifact = cbs_hortus }
+		ve_order_cbs_enide = { add_artifact = cbs_enide }
+		ve_order_cbs_cliges = { add_artifact = cbs_cliges }
+		ve_order_cbs_lion = { add_artifact = cbs_lion }
+		ve_order_cbs_lancelot = { add_artifact = cbs_lancelot }
+		ve_order_cbs_perceval = { add_artifact = cbs_perceval }
+		ve_order_cbs_khosrow = { add_artifact = cbs_khosrow }
+		ve_order_cbs_otia = { add_artifact = cbs_otia }
+		ve_order_cbs_mundi = { add_artifact = cbs_mundi }
+		ve_order_cbs_musica = { add_artifact = cbs_musica }
+		ve_order_cbs_caerf = { add_artifact = cbs_caerf }
+		ve_order_cbs_talie = { add_artifact = cbs_talie }
+		ve_order_cbs_aneir = { add_artifact = cbs_aneir }
+		ve_order_cbs_hergest = { add_artifact = cbs_hergest }
+		ve_order_cbs_pancha = { add_artifact = cbs_pancha }
+		ve_order_cbs_nasiri = { add_artifact = cbs_nasiri }
+		ve_order_cbs_autodid = { add_artifact = cbs_autodid }
+		ve_order_cbs_anon = { add_artifact = cbs_anon }
+		ve_order_cbs_dnyane = { add_artifact = cbs_dnyane }
+		ve_order_cbs_cursor = { add_artifact = cbs_cursor }
+		ve_order_cbs_lament = { add_artifact = cbs_lament }
+		ve_order_cbs_riming = { add_artifact = cbs_riming }
+		ve_order_cbs_moralia = { add_artifact = cbs_moralia }
+		ve_order_cbs_poimen = { add_artifact = cbs_poimen }
+		ve_order_cbs_adversus = { add_artifact = cbs_adversus }
+		ve_order_cbs_vita = { add_artifact = cbs_vita }
+		ve_order_cbs_consola = { add_artifact = cbs_consola }
+		ve_order_cbs_august = { add_artifact = cbs_august }
+		ve_order_cbs_elien = { add_artifact = cbs_elien }
+		ve_order_cbs_visio = { add_artifact = cbs_visio }
+		ve_order_cbs_morale = { add_artifact = cbs_morale }
+		ve_order_cbs_patric = { add_artifact = cbs_patric }
+		ve_order_cbs_virtutum = { add_artifact = cbs_virtutum }
+		ve_order_cbs_arme = { add_artifact = cbs_arme }
+		ve_order_cbs_gregor = { add_artifact = cbs_gregor }
+		ve_order_cbs_wisse = { add_artifact = cbs_wisse }
+		ve_order_cbs_mantiq = { add_artifact = cbs_mantiq }
+		ve_order_cbs_masnavi = { add_artifact = cbs_masnavi }
+		ve_order_cbs_bustan = { add_artifact = cbs_bustan }
+		ve_order_cbs_qissa = { add_artifact = cbs_qissa }
+		ve_order_cbs_owl = { add_artifact = cbs_owl }
+		ve_order_cbs_lunyu = { add_artifact = cbs_lunyu }
+		ve_order_cbs_erya = { add_artifact = cbs_erya }
+		ve_order_cbs_iching = { add_artifact = cbs_iching }
+		ve_order_cbs_shijing = { add_artifact = cbs_shijing }
+		ve_order_cbs_exped = { add_artifact = cbs_exped }
+		ve_order_cbs_hako = { add_artifact = cbs_hako }
+		ve_order_cbs_leovi = { add_artifact = cbs_leovi }
+		ve_order_cbs_greek = { add_artifact = cbs_greek }
+		ve_order_cbs_prae = { add_artifact = cbs_prae }
+		ve_order_cbs_walth = { add_artifact = cbs_walth }
+		ve_order_cbs_eirik = { add_artifact = cbs_eirik }
+		ve_order_cbs_beowulf = { add_artifact = cbs_beowulf }
+		ve_order_cbs_maldon = { add_artifact = cbs_maldon }
+		ve_order_cbs_febail = { add_artifact = cbs_febail }
+		ve_order_cbs_liet = { add_artifact = cbs_liet }
+		ve_order_cbs_slovo = { add_artifact = cbs_slovo }
+		ve_order_cbs_povesti = { add_artifact = cbs_povesti }
+		ve_order_cbs_troi = { add_artifact = cbs_troi }
+		ve_order_cbs_cogad = { add_artifact = cbs_cogad }
+		ve_order_cbs_acallam = { add_artifact = cbs_acallam }
+		ve_order_cbs_akritas = { add_artifact = cbs_akritas }
+		ve_order_cbs_erec = { add_artifact = cbs_erec }
+		ve_order_cbs_destroi = { add_artifact = cbs_destroi }
+		ve_order_cbs_herva = { add_artifact = cbs_herva }
+		ve_order_cbs_lyvon = { add_artifact = cbs_lyvon }
+		ve_order_cbs_heims = { add_artifact = cbs_heims }
+		ve_order_cbs_egils = { add_artifact = cbs_egils }
+		ve_order_cbs_caesarg = { add_artifact = cbs_caesarg }
+		ve_order_cbs_caesarc = { add_artifact = cbs_caesarc }
+		ve_order_cbs_liu = { add_artifact = cbs_liu }
+		ve_order_cbs_sunzi = { add_artifact = cbs_sunzi }
+		ve_order_cbs_wuzi = { add_artifact = cbs_wuzi }
+		ve_order_cbs_sima = { add_artifact = cbs_sima }
+		ve_order_cbs_huang = { add_artifact = cbs_huang }
+		ve_order_cbs_sanshil = { add_artifact = cbs_sanshil }
+		ve_order_cbs_geoponica = { add_artifact = cbs_geoponica }
+		ve_order_cbs_hudud = { add_artifact = cbs_hudud }
+		ve_order_cbs_fredegar = { add_artifact = cbs_fredegar }
+		ve_order_cbs_ety = { add_artifact = cbs_ety }
+		ve_order_cbs_pasch = { add_artifact = cbs_pasch }
+		ve_order_cbs_remain = { add_artifact = cbs_remain }
+		ve_order_cbs_regula = { add_artifact = cbs_regula }
+		ve_order_cbs_algebra = { add_artifact = cbs_algebra }
+		ve_order_cbs_aio = { add_artifact = cbs_aio }
+		ve_order_cbs_islend = { add_artifact = cbs_islend }
+		ve_order_cbs_barcino = { add_artifact = cbs_barcino }
+		ve_order_cbs_hiberni = { add_artifact = cbs_hiberni }
+		ve_order_cbs_duk = { add_artifact = cbs_duk }
+		ve_order_cbs_policrat = { add_artifact = cbs_policrat }
+		ve_order_cbs_tain = { add_artifact = cbs_tain }
+		ve_order_cbs_manas = { add_artifact = cbs_manas }
+		ve_order_cbs_sogur = { add_artifact = cbs_sogur }
+		ve_order_cbs_gonzales = { add_artifact = cbs_gonzales }
+		ve_order_cbs_keita = { add_artifact = cbs_keita }
+		ve_order_cbs_guoyu = { add_artifact = cbs_guoyu }
+		ve_order_cbs_yanzi = { add_artifact = cbs_yanzi }
+		ve_order_cbs_liji = { add_artifact = cbs_liji }
+		ve_order_cbs_chunq = { add_artifact = cbs_chunq }
+		ve_order_cbs_zuoz = { add_artifact = cbs_zuoz }
+	}
+}
+
+ve_book_send_120_effect = {
+	set_character_flag = ve_book_pending
+	character_event = { id = VEART.60 days = 120 }
+
+	event_target:ve_book_agent = {
+		character_event = { id = VEART.61 days = 122 } # The heir receives it, if the ruler has died
+	}
+}
+
+ve_book_send_300_effect = {
+	set_character_flag = ve_book_pending
+	character_event = { id = VEART.60 days = 300 }
+
+	event_target:ve_book_agent = {
+		character_event = { id = VEART.61 days = 302 } # The heir receives it, if the ruler has died
+	}
+}
+
+ve_give_relic_effect = {
+	trigger_switch = {
+		on_trigger = has_character_flag
+
+		ve_order_bones_of_st_peter = { add_artifact = bones_of_st_peter }
+		ve_order_ark_of_the_covenant = { add_artifact = ark_of_the_covenant }
+		ve_order_staff_of_moses = { add_artifact = staff_of_moses }
+		ve_order_davids_harp = { add_artifact = davids_harp }
+		ve_order_seal_of_mohammad = { add_artifact = seal_of_mohammad }
+		ve_order_holy_banner_of_mohammad = { add_artifact = holy_banner_of_mohammad }
+		ve_order_blessed_mantle = { add_artifact = blessed_mantle }
+		ve_order_cup_of_jamshid = { add_artifact = cup_of_jamshid }
+		ve_order_babr_e_bayan = { add_artifact = babr_e_bayan }
+		ve_order_buddhas_tooth = { add_artifact = buddhas_tooth }
+		ve_order_mountain_of_light_diamond = { add_artifact = mountain_of_light_diamond }
+		ve_order_mjolnir = { add_artifact = mjolnir }
+		ve_order_andvaranaut = { add_artifact = andvaranaut }
+		ve_order_fetish_of_souls = { add_artifact = fetish_of_souls }
+		ve_order_sampo = { add_artifact = sampo }
+		ve_order_axe_of_perun = { add_artifact = axe_of_perun }
+		ve_order_axe_of_perkunas = { add_artifact = axe_of_perkunas }
+		ve_order_yada_tashy = { add_artifact = yada_tashy }
+		ve_order_shroud_of_jesus = { add_artifact = shroud_of_jesus }
+		ve_order_seamless_robe_of_jesus = { add_artifact = seamless_robe_of_jesus }
+		ve_order_crown_of_thorns = { add_artifact = crown_of_thorns }
+		ve_order_fragment_of_true_cross = { add_artifact = fragment_of_true_cross }
+		ve_order_holy_foreskin = { add_artifact = holy_foreskin }
+		ve_order_image_of_edessa = { add_artifact = image_of_edessa }
+		ve_order_seal_of_solomon = { add_artifact = seal_of_solomon }
+		ve_order_tabernacle = { add_artifact = tabernacle }
+		ve_order_sword_of_mohammad = { add_artifact = sword_of_mohammad }
+		ve_order_letter_of_mohammad = { add_artifact = letter_of_mohammad }
+		ve_order_cloak_of_mohammad = { add_artifact = cloak_of_mohammad }
+		ve_order_blessed_sandals = { add_artifact = blessed_sandals }
+		ve_order_derafsh_kaviani = { add_artifact = derafsh_kaviani }
+		ve_order_cyrus_cylinder = { add_artifact = cyrus_cylinder }
+		ve_order_elaborate_danda = { add_artifact = elaborate_danda }
+		ve_order_sariraka_actual_body_part = { add_artifact = sariraka_actual_body_part }
+		ve_order_gjallarhorn = { add_artifact = gjallarhorn }
+		ve_order_fingerbone_of_saint = { add_artifact = fingerbone_of_saint }
+		ve_order_chains_of_st_peter = { add_artifact = chains_of_st_peter }
+		ve_order_right_hand_st_demetrius = { add_artifact = right_hand_st_demetrius }
+		ve_order_veil_of_veronica = { add_artifact = veil_of_veronica }
+		ve_order_remains_of_st_cessianus = { add_artifact = remains_of_st_cessianus }
+		ve_order_weeping_statue = { add_artifact = weeping_statue }
+		ve_order_davids_sling = { add_artifact = davids_sling }
+		ve_order_mohammads_beard = { add_artifact = mohammads_beard }
+		ve_order_water_of_blessed_mantle = { add_artifact = water_of_blessed_mantle }
+		ve_order_tooth_of_mohammad = { add_artifact = tooth_of_mohammad }
+		ve_order_mohammads_bowl = { add_artifact = mohammads_bowl }
+		ve_order_haoma_sapling = { add_artifact = haoma_sapling }
+		ve_order_keshmar_cypress_branch = { add_artifact = keshmar_cypress_branch }
+		ve_order_sarira = { add_artifact = sarira }
+		ve_order_famous_head = { add_artifact = famous_head }
+		ve_order_famous_tongue = { add_artifact = famous_tongue }
+		ve_order_infamous_tongue = { add_artifact = infamous_tongue }
+		ve_order_famous_hand = { add_artifact = famous_hand }
+		ve_order_famous_arm = { add_artifact = famous_arm }
+		ve_order_famous_foot = { add_artifact = famous_foot }
+		ve_order_famous_ancient_weapon = { add_artifact = famous_ancient_weapon }
+	}
+}
+
+ve_relic_deliver_effect = {
+	save_event_target_as = relic_ruler
+	ve_relic_found_effect = yes
+	ve_clr_relic_order_effect = yes
+
+	if = {
+		limit = {
+			OR = {
+				has_character_flag = bones_of_st_peter
+				has_character_flag = ark_of_the_covenant
+				has_character_flag = staff_of_moses
+				has_character_flag = davids_harp
+				has_character_flag = seal_of_mohammad
+				has_character_flag = holy_banner_of_mohammad
+				has_character_flag = blessed_mantle
+				has_character_flag = cup_of_jamshid
+				has_character_flag = babr_e_bayan
+				has_character_flag = buddhas_tooth
+				has_character_flag = mountain_of_light_diamond
+				has_character_flag = mjolnir
+				has_character_flag = andvaranaut
+				has_character_flag = fetish_of_souls
+				has_character_flag = sampo
+				has_character_flag = axe_of_perun
+				has_character_flag = axe_of_perkunas
+				has_character_flag = yada_tashy
+			}
+		}
+		narrative_event = { id = MNM.9800 }
+	}
+	else = {
+		character_event = { id = MNM.9801 }
+	}
+}

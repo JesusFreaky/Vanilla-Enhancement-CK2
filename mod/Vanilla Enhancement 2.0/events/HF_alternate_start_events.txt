@@ -457,33 +457,6 @@ narrative_event = {
 		}
 
 		activate_title = {
-			title = d_bulls_rishabha
-			status = yes
-		}
-
-		create_character = {
-			random_traits = no
-			dynasty = random
-			religion = jain
-			culture = kannada
-			female = no
-			age = 33
-			add_trait = brilliant_strategist
-			add_trait = zealous
-			add_trait = humble
-			add_trait = ambitious
-			add_trait = strategist
-			add_trait = holy_warrior
-			add_trait = kshatriya
-		}
-
-		new_character = {
-			wealth = 500
-			grant_title = d_bulls_rishabha
-			set_government_type = order_government
-		}
-
-		activate_title = {
 			title = d_knights_hospitaller
 			status = yes
 		}

@@ -1,0 +1,505 @@
+# Vanilla Enhancement: tesouros historicos. Gerado por Ferramentas/Artefatos VE/artefatos.py
+
+ve_crown_st_edward = {
+	picture = "GFX_ve_crown_st_edward"
+	slot = crown
+	flags = { ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	active = {
+		religion_group = christian
+	}
+
+	allowed_gift = {
+		religion_group = christian
+	}
+
+	monthly_character_prestige = 0.8
+	monthly_character_piety = 0.4
+	stewardship = 2
+	vassal_opinion = 4
+}
+
+ve_crown_st_stephen = {
+	picture = "GFX_ve_crown_st_stephen"
+	slot = crown
+	flags = { ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	active = {
+		religion_group = christian
+	}
+
+	allowed_gift = {
+		religion_group = christian
+	}
+
+	monthly_character_prestige = 0.7
+	monthly_character_piety = 0.5
+	diplomacy = 2
+	church_opinion = 8
+}
+
+ve_crown_st_wenceslas = {
+	picture = "GFX_ve_crown_st_wenceslas"
+	slot = crown
+	flags = { ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	active = {
+		religion_group = christian
+	}
+
+	allowed_gift = {
+		religion_group = christian
+	}
+
+	monthly_character_prestige = 0.8
+	monthly_character_piety = 0.3
+	stewardship = 1
+	diplomacy = 1
+	vassal_opinion = 4
+}
+
+ve_cap_of_monomakh = {
+	picture = "GFX_ve_cap_of_monomakh"
+	slot = crown
+	flags = { ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	active = {
+		religion_group = christian
+	}
+
+	allowed_gift = {
+		religion_group = christian
+	}
+
+	monthly_character_prestige = 0.9
+	monthly_character_piety = 0.2
+	martial = 1
+	diplomacy = 1
+	vassal_opinion = 4
+}
+
+ve_crown_recceswinth = {
+	picture = "GFX_ve_crown_recceswinth"
+	flags = { ve_treasure unique }
+
+	quality = 3
+	stacking = no
+
+	active = {
+		religion_group = christian
+	}
+
+	allowed_gift = {
+		religion_group = christian
+	}
+
+	monthly_character_prestige = 0.3
+	monthly_character_piety = 0.4
+	church_opinion = 5
+}
+
+ve_joyeuse = {
+	picture = "GFX_ve_joyeuse"
+	slot = ceremonial_weapon
+	flags = { ve_treasure unique }
+
+	quality = 5
+	stacking = no
+
+	active = {
+		religion_group = christian
+	}
+
+	allowed_gift = {
+		religion_group = christian
+	}
+
+	monthly_character_prestige = 1
+	martial = 2
+	vassal_opinion = 5
+	command_modifier = {
+		morale_offence = 0.05
+	}
+}
+
+ve_oriflamme = {
+	picture = "GFX_ve_oriflamme"
+	flags = { ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	active = {
+		religion_group = christian
+	}
+
+	allowed_gift = {
+		religion_group = christian
+	}
+
+	monthly_character_prestige = 0.4
+	martial = 1
+	command_modifier = {
+		morale_offence = 0.1
+		cavalry = 0.05
+	}
+}
+
+ve_szczerbiec = {
+	picture = "GFX_ve_szczerbiec"
+	slot = ceremonial_weapon
+	flags = { ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	monthly_character_prestige = 0.7
+	martial = 1
+	vassal_opinion = 4
+	combat_rating = 5
+}
+
+ve_tizona = {
+	picture = "GFX_ve_tizona"
+	slot = weapon
+	flags = { ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	active = {
+		religion_group = christian
+	}
+
+	allowed_gift = {
+		religion_group = christian
+	}
+
+	monthly_character_prestige = 1
+	martial = 2
+	combat_rating = 16
+	command_modifier = {
+		religious_enemy = 0.1
+	}
+}
+
+ve_cross_of_victory = {
+	picture = "GFX_ve_cross_of_victory"
+	flags = { ve_treasure unique }
+
+	quality = 3
+	stacking = no
+
+	active = {
+		religion_group = christian
+	}
+
+	allowed_gift = {
+		religion_group = christian
+	}
+
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.4
+	martial = 1
+	command_modifier = {
+		religious_enemy = 0.05
+	}
+}
+
+ve_stone_of_scone = {
+	picture = "GFX_ve_stone_of_scone"
+	flags = { ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	monthly_character_prestige = 0.4
+	short_reign_length = -3
+	vassal_opinion = 4
+}
+
+ve_cross_of_cong = {
+	picture = "GFX_ve_cross_of_cong"
+	flags = { ve_treasure unique }
+
+	quality = 3
+	stacking = no
+
+	active = {
+		religion_group = christian
+	}
+
+	allowed_gift = {
+		religion_group = christian
+	}
+
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.4
+	church_opinion = 5
+	learning = 1
+}
+
+ve_raven_banner = {
+	picture = "GFX_ve_raven_banner"
+	flags = { ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	active = {
+		religion_openly_norse_or_reformed_trigger = yes
+	}
+
+	allowed_gift = {
+		religion_openly_norse_or_reformed_trigger = yes
+	}
+
+	monthly_character_prestige = 0.4
+	martial = 1
+	command_modifier = {
+		morale_offence = 0.1
+		heavy_infantry = 0.05
+	}
+}
+
+ve_dannebrog = {
+	picture = "GFX_ve_dannebrog"
+	flags = { ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	active = {
+		religion_group = christian
+	}
+
+	allowed_gift = {
+		religion_group = christian
+	}
+
+	monthly_character_prestige = 0.3
+	monthly_character_piety = 0.2
+	martial = 1
+	command_modifier = {
+		morale_defence = 0.1
+		religious_enemy = 0.05
+	}
+}
+
+ve_st_olafs_axe = {
+	picture = "GFX_ve_st_olafs_axe"
+	slot = ceremonial_weapon
+	flags = { ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	active = {
+		religion_group = christian
+	}
+
+	allowed_gift = {
+		religion_group = christian
+	}
+
+	monthly_character_prestige = 0.5
+	monthly_character_piety = 0.4
+	martial = 1
+	church_opinion = 4
+	tribal_opinion = 5
+}
+
+ve_mantle_of_roger = {
+	picture = "GFX_ve_mantle_of_roger"
+	slot = ceremonial_torso
+	flags = { ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	monthly_character_prestige = 0.6
+	stewardship = 1
+	diplomacy = 1
+	town_opinion = 5
+}
+
+ve_zulfiqar = {
+	picture = "GFX_ve_zulfiqar"
+	slot = weapon
+	flags = { ve_treasure unique }
+
+	quality = 5
+	stacking = no
+
+	active = {
+		religion = shiite
+	}
+
+	allowed_gift = {
+		religion = shiite
+	}
+
+	monthly_character_prestige = 0.5
+	monthly_character_piety = 0.5
+	martial = 3
+	combat_rating = 18
+	same_religion_opinion = 5
+}
+
+ve_uthman_quran = {
+	picture = "GFX_ve_uthman_quran"
+	slot = library
+	flags = { book ve_treasure unique }
+
+	quality = 5
+	stacking = no
+
+	active = {
+		religion_group = muslim
+	}
+
+	allowed_gift = {
+		religion_group = muslim
+	}
+
+	monthly_character_piety = 0.6
+	learning = 3
+	same_religion_opinion = 5
+	church_opinion = 5
+}
+
+ve_menorah = {
+	picture = "GFX_ve_menorah"
+	flags = { ve_treasure unique }
+
+	quality = 5
+	stacking = no
+
+	active = {
+		religion_group = jewish_group
+	}
+
+	allowed_gift = {
+		religion_group = jewish_group
+	}
+
+	monthly_character_prestige = 0.2
+	monthly_character_piety = 1
+	learning = 2
+	same_religion_opinion = 10
+}
+
+ve_hodegetria = {
+	picture = "GFX_ve_hodegetria"
+	flags = { ve_treasure unique }
+
+	quality = 5
+	stacking = no
+
+	active = {
+		religion_group = christian
+	}
+
+	allowed_gift = {
+		religion_group = christian
+	}
+
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.6
+	diplomacy = 1
+	same_religion_opinion = 5
+	command_modifier = {
+		morale_defence = 0.1
+	}
+}
+
+ve_kebra_nagast = {
+	picture = "GFX_ve_kebra_nagast"
+	slot = library
+	flags = { book ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	active = {
+		OR = { religion_group = christian religion_group = jewish_group }
+	}
+
+	allowed_gift = {
+		OR = { religion_group = christian religion_group = jewish_group }
+	}
+
+	monthly_character_prestige = 0.4
+	learning = 2
+	diplomacy = 1
+	dynasty_opinion = 8
+}
+
+ve_sulde = {
+	picture = "GFX_ve_sulde"
+	flags = { ve_treasure unique }
+
+	quality = 5
+	stacking = no
+
+	active = {
+		OR = { is_nomadic = yes culture_group = altaic }
+	}
+
+	allowed_gift = {
+		OR = { is_nomadic = yes culture_group = altaic }
+	}
+
+	monthly_character_prestige = 0.5
+	martial = 2
+	tribal_opinion = 5
+	command_modifier = {
+		horse_archers = 0.1
+		morale_offence = 0.1
+	}
+}
+
+ve_sosso_bala = {
+	picture = "GFX_ve_sosso_bala"
+	flags = { ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	monthly_character_prestige = 0.6
+	diplomacy = 2
+	tribal_opinion = 5
+}
+
+ve_khakhuli_icon = {
+	picture = "GFX_ve_khakhuli_icon"
+	flags = { ve_treasure unique }
+
+	quality = 4
+	stacking = no
+
+	active = {
+		religion_group = christian
+	}
+
+	allowed_gift = {
+		religion_group = christian
+	}
+
+	monthly_character_prestige = 0.1
+	monthly_character_piety = 0.5
+	diplomacy = 1
+	same_religion_opinion = 5
+}
